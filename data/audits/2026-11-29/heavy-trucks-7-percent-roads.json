@@ -1,0 +1,21 @@
+{
+  "slug": "heavy-trucks-7-percent-roads",
+  "date": "2026-11-29",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 10,
+      "headline": "אלה רק 7% מכלי הרכב, אבל הם הסיוט הכי גדול שלכם בכביש - וזה עומד להחמיר",
+      "url": "https://www.ynet.co.il/news/article/s1kqwtnymg"
+    }
+  ],
+  "body_fetched": {
+    "ynet": {
+      "body_ok": 1,
+      "note": "About heavy trucks' strain on Israel's roads. Key figures: ~314,000 of ~4.37M registered vehicles are trucks (~7%, attributed to the Central Bureau of Statistics); heavy truck needs ~2.5-3x the road space/braking distance of a private car (no source given); ~99% of imports enter via seaports, >90% of those move onward by truck (no source given); Ashdod/Southern Port container share rose ~52% (2021) to ~62% (2025) (no source given); rail carries ~5-6% of Israel's freight vs ~15% in comparable European countries, ~90% of goods move by truck (no source given); rail tonnage fell from ~7.7M tons (2014) to ~6.6M tons (2025), ~49 freight trains/day (no source given); 97 people killed this year in accidents involving heavy vehicles, 36 involving trucks >3.5 tons (attributed to National Road Safety Authority director-general Gili Cohen, no formal report named); metro construction peak ~42,000 truck trips/month (~1,400-2,500/day), >30M cubic meters of excavation spoil (NTA/metro authority estimates); Transport Ministry target to shift 40% of truck activity to night hours (ministry statement)."
+    }
+  },
+  "primary_source_search": "pending",
+  "claims": [],
+  "status": "pending"
+}
