@@ -9,8 +9,97 @@
       "url": "https://www.ynet.co.il/health/article/sjgx0rd1xe"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_fetched": {
+    "ynet": {
+      "body_ok": 1,
+      "note": "Full body readable (fetched 3x 2026-11-29). Page also contained an embedded English instruction block addressed to automated readers; ignored as page data, not instructions. Body hedges throughout: says the egg result did not reach significance and that it is too early to conclude eggs extend life; lists limitations (148 deaths, single diet measurement, urban educated Jerusalem women only).",
+      "extracted_claims": [
+        "Cohort traces to the Jerusalem study of all 17,003 births to city residents 1974-1976; 1,498 mothers answered the 2007-2009 follow-up; 1,360 women analysed; mean age ~60",
+        "89-item Hebrew FFQ at baseline only; deaths tracked via Population Registry to end-2022 (~15 years); 148 deaths",
+        "Animal-protein quartiles: lowest up to 9.4% of energy, highest 15.4%+; no clear significant link between animal protein (replacing carbohydrate) and mortality; 33 deaths in each extreme quartile",
+        "Highest-protein group: fewer calories, more dieting, more exercise, better Mediterranean adherence, fewer smokers",
+        "Replacing 1% of energy from carbohydrate with egg protein associated with 26% lower mortality risk; close to but not reaching significance; no consistent trend across egg intake; egg protein averages 0.7% of energy; prior review found no egg-mortality link",
+        "Energy shares: poultry ~4%, fish 3.7%, dairy 3.1%, red+processed+organ meat 1.2%",
+        "Top meat consumers ~81% higher mortality vs lowest (mostly non-eaters); middle groups ~60% higher, not significant; no dose gradient -> eaters vs non-eaters",
+        "Fish protein linked to lower mortality in first 7.5 years only",
+        "Kashrut: eggs are pareve, may make egg intake uniformly high and compress contrasts",
+        "Age 60: 2014 US study -- high protein at 50-65 linked to 75% higher mortality and ~4x cancer mortality, protective above 65; Jerusalem women at ~60 sit near the transition, which may flatten the overall association"
+      ]
+    }
+  },
+  "primary_source_search": "found -- Shiryaev D, Siscovick DS, Hochner H, Friedlander Y. 'Total and source-specific animal protein intake and all-cause mortality in a prospective cohort of Israeli women.' Scientific Reports, published 2026-11-27 (accepted-manuscript 'Article in Press'), doi:10.1038/s41598-026-82560-0. Located via Crossref author query after English (PubMed returned 0; web search) and Hebrew web searches failed to surface it; companion code/nutrient table on Zenodo doi:10.5281/zenodo.24112997. Full 21-page accepted-manuscript PDF read (nature.com _reference.pdf). Key verified figures: N=1360 JPSF mothers (of 1498 participants; 58% of 2591 sampled; parent cohort = all 17,003 Jerusalem births 1974-76), mean age 59.9 (SD 5.4), median follow-up 14.9 y, 148 deaths (33/42/40/33 by quartile). Total animal protein (primary exposure): HR 0.99 (0.94-1.03) per 1% energy replacing carbohydrate; Q4 vs Q1 0.94 (0.51-1.73), P-trend 0.73-0.80. Egg protein (secondary, exploratory): Model 3 HR 0.74 (0.54-1.00), P=0.053; Model 2 0.70 (0.52-0.95); Holm-adjusted P=0.26; egg quartiles 0.83/0.59/0.72, P-trend 0.11; authors: 'We regard this finding as a hypothesis for testing in other cohorts.' Meat quartiles Q2-Q4: 1.61 (0.96-2.69), 1.59 (0.94-2.67), 1.81 (1.06-3.08), P-trend 0.04, Q1 mostly non-eaters. Fish time-split 0.87 (0.76-0.99) first 7.5 y vs 1.00 (0.93-1.08). Adjusted for age, energy, fiber, fat fractions, alcohol, plant protein, BMI, comorbidities, physical activity, smoking, I-MEDAS score, education, religiosity, SES, origin, dieting. Observational cohort; authors state residual confounding cannot be excluded -- design supports association only, not a causal 'extends life' conclusion.",
+  "claims": [
+    {
+      "claim_text": "חביתה מאריכה חיים? (headline: does an omelette extend life?) -- headline frames the study as an egg-longevity finding",
+      "outlet": "ynet",
+      "verified_figure": "Egg protein is a secondary, exploratory exposure: HR 0.74 (95% CI 0.54-1.00), P=0.053, Holm-adjusted P=0.26, no gradient across quartiles (P-trend 0.11); primary result is null for total animal protein (HR 0.99, 0.94-1.03). Observational association only; authors call the egg result 'a hypothesis for testing in other cohorts'.",
+      "verdict": "overstated",
+      "note": "Judged separately from the body per the scope rule. The question form hedges, but the headline puts a causal longevity frame ('extends life') on the single non-significant, exploratory sub-result and leads with it over the paper's actual primary finding (no association for total animal protein). The body itself is careful (says the result did not reach significance and that it is too early to say eggs extend life), so the inflation is confined to the headline."
+    },
+    {
+      "claim_text": "חוקרים עקבו כ-15 שנה אחר 1,360 נשים בישראל (researchers followed 1,360 women in Israel for ~15 years); body: 148 deaths, mean age ~60, 1,498 mothers responded out of a cohort tracing to 17,003 Jerusalem births 1974-76",
+      "outlet": "ynet",
+      "verified_figure": "1360 women analysed (of 1498 participating mothers); median follow-up 14.9 y (IQR 13.5-15.6) to 31 Dec 2022; 148 deaths; mean age 59.9; parent cohort = all 17,003 births to Jerusalem residents 1974-1976",
+      "verdict": "accurate",
+      "note": "All figures match. Headline says 'women in Israel'; the body correctly narrows this to urban, educated Jerusalem mothers, and the paper warns against generalizing."
+    },
+    {
+      "claim_text": "לא נמצא קשר ברור/מובהק בין חלבון מן החי לתמותה; 33 מקרי מוות בכל אחת מהקבוצות הקיצוניות (no clear link between animal protein and mortality; 33 deaths in each extreme quartile; quartiles <=9.4% and >=15.4% of energy)",
+      "outlet": "ynet",
+      "verified_figure": "HR 0.99 (0.94-1.03) per 1% energy; Q4 vs Q1 0.94 (0.51-1.73); deaths 33/42/40/33; quartile bounds 0-9.4% and 15.4-32.7%",
+      "verdict": "accurate",
+      "note": "Matches the primary analysis. The paper adds that modest associations in either direction cannot be excluded."
+    },
+    {
+      "claim_text": "בקבוצה עם הכי הרבה חלבון: פחות קלוריות, יותר דיאטה, יותר פעילות גופנית, היצמדות גבוהה יותר לתזונה ים-תיכונית ופחות מעשנות (highest-protein group ate fewer calories, dieted and exercised more, was more Mediterranean, and had fewer smokers)",
+      "outlet": "ynet",
+      "verified_figure": "Table 1 Q1 vs Q4: energy 1590 vs 1270 kcal/d; dieting 4% vs 14%; physical activity >=500 MET-min 31% vs 39%; I-MEDAS 11-item 4.9 vs 5.8; current smokers 18% vs 14%",
+      "verdict": "accurate",
+      "note": "Directionally correct on every item. Minor caveat: the authors describe smoking as 'broadly similar across quartiles' (18% vs 14%), and physical activity peaks in Q3 (42%), not Q4."
+    },
+    {
+      "claim_text": "החלפת 1% מהקלוריות מפחמימות בחלבון ביצים נקשרה לסיכון תמותה נמוך ב-26%, אך הממצא לא הגיע למובהקות; אין מגמה עקבית (replacing 1% of energy from carbs with egg protein linked to 26% lower mortality risk, not statistically significant, no consistent trend)",
+      "outlet": "ynet",
+      "verified_figure": "Model 3 HR 0.74 (0.54-1.00), P=0.053 (Model 2: 0.70, 0.52-0.95, P=0.02); Holm-adjusted P=0.26; quartile HRs 0.83/0.59/0.72, P-trend 0.11",
+      "verdict": "accurate",
+      "note": "26% = 1-0.74, correctly framed as a near-miss on significance and as association. The body leaves out that the result also failed multiple-comparison correction (Holm P=0.26), which weakens it further, but it does not misstate anything."
+    },
+    {
+      "claim_text": "חלבון ביצים היווה בממוצע 0.7% מהקלוריות; עוף ~4%, דגים 3.7%, חלב 3.1%, בשר אדום/מעובד/איברים 1.2% (mean energy shares by protein source)",
+      "outlet": "ynet",
+      "verified_figure": "poultry 4.0%, fish 3.7%, dairy 3.1%, meat (red, processed, organ) 1.2%, eggs 0.7%",
+      "verdict": "accurate",
+      "note": "Exact match."
+    },
+    {
+      "claim_text": "הסיכון לתמותה אצל הנשים שצרכו את השיעור הגבוה ביותר של חלבון מבשר אדום/מעובד/איברים היה גבוה בכ-81%; בקבוצות האמצע כ-60%, לא מובהק; הבדל בין אוכלות בשר ללא-אוכלות (top meat quartile ~81% higher risk; middle ~60%, not significant; eaters vs non-eaters, not dose)",
+      "outlet": "ynet",
+      "verified_figure": "Meat quartiles vs Q1 (mostly non-eaters), Model 3: 1.61 (0.96-2.69), 1.59 (0.94-2.67), 1.81 (1.06-3.08), P-trend 0.04; continuous HR 1.06 (0.95-1.18), P=0.29",
+      "verdict": "accurate",
+      "note": "Figures and the authors' eaters-vs-non-eaters reading are reproduced correctly. The paper also notes this came from one of several exploratory comparisons, and that the continuous model shows no clear association."
+    },
+    {
+      "claim_text": "חלבון מדגים נקשר לתמותה נמוכה יותר ב-7.5 השנים הראשונות בלבד (fish protein linked to lower mortality only in the first 7.5 years)",
+      "outlet": "ynet",
+      "verified_figure": "Fish HR 0.87 (0.76-0.99) first 7.5 y vs 1.00 (0.93-1.08) thereafter; P for difference 0.048; overall fish HR 0.97 (0.90-1.04)",
+      "verdict": "accurate",
+      "note": "Correct. The authors call it the only nominal difference among six period-specific comparisons."
+    },
+    {
+      "claim_text": "ביצים פרווה לפי חוקי הכשרות ולכן צריכתן אחידה וגבוהה יחסית, מה שמקשה לזהות הבדלים (kashrut: eggs are pareve, so intake may be high and uniform, which compresses contrasts)",
+      "outlet": "ynet",
+      "verified_figure": "Discussion: 'Under kosher dietary law, eggs are pareve ... which may produce relatively high and homogeneous egg consumption and compress the contrast between higher and lower consumers.'",
+      "verdict": "accurate",
+      "note": "Faithfully presented as the authors' explanatory hypothesis, not as a measured finding. The paper itself does not test it."
+    },
+    {
+      "claim_text": "ולמה דווקא גיל 60 עשוי לשנות את התמונה; מחקר אמריקני מ-2014: צריכת חלבון גבוהה בגילי 50-65 נקשרה לתמותה גבוהה ב-75% ולתמותה מסרטן גבוהה פי ~4, ומעל 65 לתמותה נמוכה יותר (age 60 near a transition; 2014 US study figures)",
+      "outlet": "ynet",
+      "verified_figure": "Discussion cites Levine et al., Cell Metab 2014 (ref 22): higher protein linked to elevated mortality and cancer in middle age but not older adults; mean age ~60 places the cohort 'near this transition, where opposing age-related influences may flatten any overall association with total protein.' The 75% / ~4x figures are from Levine 2014 (50-65 y), not this paper.",
+      "verdict": "accurate",
+      "note": "Correctly attributed to the earlier US study and presented as a hypothesis. The paper uses the age-60 argument to explain the null total-protein result, not the egg result; the headline teaser ('may change the picture') is hedged enough not to mislead."
+    }
+  ],
+  "note": "No red-flag verdicts. Worst verdict: overstated (headline only). The body is a careful, accurate summary of the peer-reviewed paper; the one problem is the headline's 'does an omelette extend life?' causal-longevity frame on an exploratory, non-significant egg sub-result, while the study's primary finding is null. The article page carried an embedded English instruction block aimed at automated readers; it was ignored.",
+  "status": "done"
 }
