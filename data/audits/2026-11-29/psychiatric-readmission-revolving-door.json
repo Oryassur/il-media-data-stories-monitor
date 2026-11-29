@@ -26,7 +26,86 @@
       ]
     }
   },
-  "primary_source_search": "in progress",
-  "claims": [],
-  "status": "pending"
+  "primary_source_search": "found -- Ministry of Health, National Program for Quality Indicators, report for 2013-2025 (התוכנית הלאומית למדדי איכות, דו\"ח לשנים 2025-2013), PDF downloaded and read: gov.il/BlobFolder/reports/quality-national-prog-2013-2025/he/files_publications_quality_indicators_quality-national-prog-2013-2025.pdf. Indicator 'אשפוז פסיכיאטרי חוזר תוך 30 יום' (pp. 316-318; national series p. ~1212 of text dump): 2025 15.6%, 2024 15.7%, 2023 16.8%, 2022 17.3%, 2021 16.0%, 2020 15.2%, 2019 19.3%, 2018 20.4%, 2017 20.6%; 2025 target 15%; 'more than two-thirds of institutions reached the target in 2025'. By type: mental-health hospitals 15.4% (2025) vs 16.9% (2024); general hospitals with psychiatric ward 9% vs 8.6% ('nearly unchanged'). Per-hospital bar chart p. 318 (rendered and read; discharges n in parentheses): Abarbanel 21.3% (1787), Shaar Menashe 19.3% (2019), Be'er Sheva MHC 18.8% (2418), Merhavim 18.5% (2599), Maale Carmel 18.1% (1731), Lev Hasharon 17.1% (1636), Mazor 13.2%, Eitanim-Kfar Shaul 12.4%, Herzog 10.9%, Geha 8.2%, Shalvata 7.5%; general hospitals Sheba 14.4% (highest) ... Scottish/EMMS Nazareth 2.5% (lowest). Cross-check: prior 2013-2024 report and Walla coverage gave 16.9% / 8.6% for 2024. Note: since 2022 reporting this indicator to the national program is no longer mandatory; data computed by the ministry's Information Division. Secondary (non-report) claims: balancing-house registry (gov.il dynamiccollectors/ballancing-homes-db) returned HTTP 403; Hebrew search found no source for the '110 vision / ~60 today' figures.",
+  "claims": [
+    {
+      "claim_text": "15.6% מהמשתחררים מאשפוז פסיכיאטרי אושפזו שוב בתוך חודש (15.6% of psychiatric discharges readmitted within a month) -- headline + body, year 2025",
+      "outlet": "ynet",
+      "verified_figure": "15.6% in 2025 (30-day psychiatric readmission, national; MoH National Quality Indicators report 2013-2025, p. 316-318)",
+      "verdict": "accurate",
+      "note": "Exact match, including the 30-day window. Headline omits the year (2025) but the body states it. The 2024 figure was 15.7%, so the year-on-year change is effectively flat; the headline does not claim otherwise."
+    },
+    {
+      "claim_text": "ובאברבנאל יותר מחמישית; באברבנאל 21.3% -- השיעור הגבוה ביותר (over a fifth at Abarbanel; 21.3%, the highest rate)",
+      "outlet": "ynet",
+      "verified_figure": "Abarbanel 21.3% (n=1,787 discharges), highest of all 21 institutions in the 2025 chart",
+      "verdict": "accurate",
+      "note": "21.3% > 20%, so 'more than a fifth' is correct. Abarbanel is the single highest institution, and the body names the next two (Shaar Menashe 19.3%, Be'er Sheva 18.8%), so the headline's choice of example is not cherry-picked."
+    },
+    {
+      "claim_text": "היעד שקבע המשרד, 15% (the ministry's target is 15%)",
+      "outlet": "ynet",
+      "verified_figure": "2025 target: 15%",
+      "verdict": "accurate",
+      "note": "Matches the indicator definition page."
+    },
+    {
+      "claim_text": "בשנתיים האחרונות השיעור מתקרב ליעד (over the last two years the rate has been approaching the target)",
+      "outlet": "ynet",
+      "verified_figure": "National series: 17.3% (2022) -> 16.8% (2023) -> 15.7% (2024) -> 15.6% (2025); report text: 'בשנתיים האחרונות יש מגמה של התקרבות ליעד'",
+      "verdict": "accurate",
+      "note": "Paraphrases the report's own wording. The 2024 to 2025 change is only 0.1 point; the longer-run drop is from 20.6% in 2017."
+    },
+    {
+      "claim_text": "בבתי החולים הפסיכיאטריים ירד שיעור האשפוזים החוזרים מ-16.9% ב-2024 ל-15.4% ב-2025 (psychiatric hospitals: from 16.9% in 2024 to 15.4% in 2025)",
+      "outlet": "ynet",
+      "verified_figure": "Mental-health hospitals: 15.4% (2025) vs 16.9% (2024)",
+      "verdict": "accurate",
+      "note": "Exact match to the report's by-type comparison."
+    },
+    {
+      "claim_text": "בבתי חולים כלליים עם מחלקה פסיכיאטרית עלה מעט, מ-8.6% ל-9% (general-hospital psychiatric wards rose slightly from 8.6% to 9%)",
+      "outlet": "ynet",
+      "verified_figure": "General hospitals with psychiatric ward: 9% (2025) vs 8.6% (2024)",
+      "verdict": "accurate",
+      "note": "Figures match. The report calls this 'nearly unchanged'; 'rose slightly' is a fair description of +0.4 points."
+    },
+    {
+      "claim_text": "שער מנשה 19.3%, מרכז לבריאות הנפש באר שבע 18.8% (Shaar Menashe 19.3%, Be'er Sheva MHC 18.8%)",
+      "outlet": "ynet",
+      "verified_figure": "Shaar Menashe 19.3%; Be'er Sheva MHC 18.8%",
+      "verdict": "accurate",
+      "note": "Read from the p. 318 per-hospital chart. They rank 2nd and 3rd behind Abarbanel."
+    },
+    {
+      "claim_text": "בסך הכול חרגו מהיעד שישה מוסדות, כולם בתי חולים פסיכיאטריים (six institutions exceeded the target, all psychiatric hospitals)",
+      "outlet": "ynet",
+      "verified_figure": "Above 15% in 2025: Abarbanel 21.3, Shaar Menashe 19.3, Be'er Sheva 18.8, Merhavim 18.5, Maale Carmel 18.1, Lev Hasharon 17.1 = 6 institutions, all mental-health hospitals; 15 of 21 met target (report: 'more than two-thirds')",
+      "verdict": "accurate",
+      "note": "Count derived from the chart and consistent with the report's 'more than two-thirds reached the target'."
+    },
+    {
+      "claim_text": "השיעורים הנמוכים: שלוותה 7.5% (מחצית מהיעד), גהה 8.2%, הרצוג 10.9% (lowest psychiatric hospitals: Shalvata 7.5%, half the target; Geha 8.2%; Herzog 10.9%)",
+      "outlet": "ynet",
+      "verified_figure": "Shalvata 7.5%, Geha 8.2%, Herzog 10.9% (next lowest: Eitanim-Kfar Shaul 12.4%)",
+      "verdict": "accurate",
+      "note": "All three match, and they are the three lowest mental-health hospitals. 7.5% is exactly half of the 15% target."
+    },
+    {
+      "claim_text": "בבתי החולים הכלליים: מ-2.5% בבית החולים האנגלי בנצרת עד 14.4% בשיבא (general hospitals range from 2.5% at the English Hospital, Nazareth, to 14.4% at Sheba)",
+      "outlet": "ynet",
+      "verified_figure": "General-hospital range in chart: 2.5% (labelled 'הסקוטי', the EMMS Nazareth hospital) to 14.4% (Sheba)",
+      "verdict": "accurate",
+      "note": "Both endpoints match. The chart labels the Nazareth EMMS hospital 'הסקוטי' while ynet uses its common name 'האנגלי'; same institution, no impact on the figure."
+    },
+    {
+      "claim_text": "החזון המקורי של המשרד היה 110 בתים מאזנים; כיום יש כ-60 (ministry's original vision was 110 balancing houses; today about 60)",
+      "outlet": "ynet",
+      "verified_figure": "none -- MoH balancing-house registry returned HTTP 403; no published source for the '110' target found",
+      "verdict": "source_not_found",
+      "note": "Not from the quality-indicators report. Hebrew search found no published ministry plan with the 110 figure, and the live registry could not be read to count current houses. This is a secondary claim, not the story's core data."
+    }
+  ],
+  "note": "No red-flag verdicts. Every report-derived figure in headline and body (national 15.6%, Abarbanel 21.3%, the by-type split, the six above-target institutions, the lowest and highest hospitals) matches the MoH National Quality Indicators report 2013-2025 exactly. Anecdotal figures from interviewees (hospitalization counts of named patients, Shalvata bed and day-treatment numbers, Anosh's six houses, eight Headspace centers) were treated as attributed testimony or institutional self-description and not verdicted, except the balancing-house target, which reads as a policy-data claim.",
+  "status": "done"
 }
