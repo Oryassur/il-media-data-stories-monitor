@@ -12,10 +12,131 @@
   "body_fetched": {
     "ynet": {
       "body_ok": 1,
-      "note": "About heavy trucks' strain on Israel's roads. Key figures: ~314,000 of ~4.37M registered vehicles are trucks (~7%, attributed to the Central Bureau of Statistics); heavy truck needs ~2.5-3x the road space/braking distance of a private car (no source given); ~99% of imports enter via seaports, >90% of those move onward by truck (no source given); Ashdod/Southern Port container share rose ~52% (2021) to ~62% (2025) (no source given); rail carries ~5-6% of Israel's freight vs ~15% in comparable European countries, ~90% of goods move by truck (no source given); rail tonnage fell from ~7.7M tons (2014) to ~6.6M tons (2025), ~49 freight trains/day (no source given); 97 people killed this year in accidents involving heavy vehicles, 36 involving trucks >3.5 tons (attributed to National Road Safety Authority director-general Gili Cohen, no formal report named); metro construction peak ~42,000 truck trips/month (~1,400-2,500/day), >30M cubic meters of excavation spoil (NTA/metro authority estimates); Transport Ministry target to shift 40% of truck activity to night hours (ministry statement)."
+      "note": "Re-fetched 2026-11-29 (WebFetch): full body readable. Author Sivan Chilai, published 27.11.26. Earlier summary confirmed and extended: article also states Eilat port previously handled ~39% of vehicle imports, Haifa port's vehicle-import share rose ~13%->~49%, Ashdod's fell ~48%->~41% (no years given); Ashdod+Southern Port share of general-cargo discharge fell ~31% (2021) -> ~26% (2025); rail 2024: ~6.15M tons on ~48 trains/day; metro spoil weight ~51-80M tons; IMEC corridor projected up to 3M containers/yr. The 2.5-3 car-equivalence sentence follows a sentence on both road space and braking distance and does not say which it refers to. The 97/36 death figures are not explicitly attributed; RSA DG Gili Cohen is quoted reacting to 'the data'. Only the 7% figure (CBS), the metro truck-trip estimate (NTA/Metro Authority) and the 40% night-shift target (Transport Ministry) carry attributions.",
+      "extracted_claims": [
+        "~314,000 of ~4.37M registered vehicles are trucks (~7%) -- CBS",
+        "Heavy truck ~ equivalent to 2.5-3 private cars (road space / braking distance) -- no source",
+        "~99% of goods arriving in Israel enter via seaports; >90% of them move onward by truck -- no source",
+        "Ashdod+Southern Port container share ~52% (2021) -> ~62% (2025) -- no source",
+        "Ashdod+Southern Port share of general-cargo discharge ~31% (2021) -> ~26% (2025) -- no source",
+        "Vehicle imports: Eilat formerly ~39%; Haifa ~13% -> ~49%; Ashdod ~48% -> ~41% -- no source, no years",
+        "Rail ~5-6% of Israel's freight vs ~15% of land freight in similar-size European countries; ~90% of goods move by truck -- no source",
+        "Rail tonnage ~7.7M t (2014) -> ~6.15M t on ~48 trains/day (2024) -> ~6.6M t on ~49 trains/day (2025) -- no source",
+        "97 killed since start of 2026 in accidents involving heavy vehicles, 36 involving trucks >3.5t -- implicitly RSA",
+        "Metro: >30M m3 spoil (~51-80M t); peak ~42,000 truck trips/month (~1,400-2,500/day) -- NTA/Metro Authority estimates",
+        "Transport Ministry target: shift 40% of truck activity to night hours",
+        "IMEC corridor expected to carry up to 3M containers/yr -- projection, not audited"
+      ]
     }
   },
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "primary_source_search": "done -- Primary sources read directly: (1) CBS 'Motor Vehicles 2024' (Publication 1978, Nov 2025, cbs.gov.il PDF, text extracted): end-2024 4,220,410 vehicles, 305,080 trucks (127,973 >3.5t); 2025 CBS figures via Maariv 18/10/2026: 4,370,695 vehicles, 313,792 trucks. (2) Israel Shipping & Ports Authority 'Statistical Yearbook Shipping and Ports 2025' (gov.il PDF, text extracted): Table 2.1 container TEU by port 2010-2025; Tables 3.1 general-cargo discharge and 3.3.1 vehicle discharge by port. (3) State Comptroller special report 'The Metro in Gush Dan' (Dec 2025, mevaker.gov.il PDF, text extracted): NTA estimates 44.6M m3 excavated material (~80.3M t at 1.8 t/m3), 2.5M truck trips for spoil +1.1-1.2M return trips, ~72,000 truck trips/month at 2027-28 peak (~15 sites in parallel). (4) State Comptroller 2015 freight-rail report: 2014 rail freight ~7.7M t (Globes English reported 7.5M t). Israel Railways 2025 annual report (via ice.co.il): 6.6M t in 2025 vs 6.1M t in 2024. (5) National Road Safety Authority monthly bulletin (Aluma 07/2026, text extracted): monthly heavy-vehicle death counts only, no cumulative 2026 figure; later bulletins / RSA dashboard not reachable (Aluma_10_2026 returned empty). No published source for 97/36 found in Hebrew or English search. (6) Eurostat freight modal split 2023: rail 16.9% of EU inland tonne-km (5.5% of all modes incl. maritime). Globes 2018: Israel Railways 6.5% of tonne-km vs 15-18% in Western Europe; no current official Israeli modal-split figure found. (7) TPS/JNS June 2026: Transport Ministry plan to shift up to 40% of trucking to nighttime. (8) Truck passenger-car-equivalent: HCM 2010 Exhibit 11-10 (1.5 level / 2.5 rolling / 4.5 mountainous); no Israeli source for 2.5-3. (9) 99% of trade by sea: Kohelet Policy Forum ports report, JPost; '>90% onward by truck' not found (Kohelet's 90% refers to share handled by Ashdod+Haifa port companies). 49 freight trains/day not found.",
+  "claims": [
+    {
+      "claim_text": "מתוך כ-4.37 מיליון כלי רכב הרשומים בישראל, כ-314 אלף הם משאיות - כ-7% בלבד (headline + body: ~314k of ~4.37M vehicles are trucks, ~7%)",
+      "outlet": "ynet",
+      "verified_figure": "CBS 2025: 313,792 trucks / 4,370,695 vehicles = 7.18%; CBS end-2024: 305,080 / 4,220,410 = 7.2%, of which 127,973 trucks >3.5t (~3.0% of all vehicles)",
+      "verdict": "accurate",
+      "note": "Exact match to CBS. Caveat: the CBS 'truck' category includes light commercial vehicles up to 3.5t (~58% of trucks in 2024); heavy trucks >3.5t are ~3% of the fleet. The headline's 'nightmare' framing is about heavy trucks, but the 7% itself is correctly quoted."
+    },
+    {
+      "claim_text": "משאית כבדה ... מרחק השקול לשניים וחצי עד שלושה רכבים פרטיים (heavy truck ~ equivalent to 2.5-3 private cars in road space/braking distance)",
+      "outlet": "ynet",
+      "verified_figure": "HCM 2010 truck passenger-car-equivalent (PCE): 1.5 level / 2.5 rolling / 4.5 mountainous terrain; research for high-truck-share conditions ~2.8-3.0. No Israeli source located.",
+      "verdict": "imprecise",
+      "note": "Plausibly derived from the PCE concept, which is terrain- and context-dependent, not a fixed 2.5-3. The article does not say whether it means road space or braking distance; PCE is a capacity measure, not a braking-distance ratio."
+    },
+    {
+      "claim_text": "כ-99% מהסחורות המגיעות לישראל נכנסות דרך נמלי הים (~99% of goods arriving in Israel enter via seaports)",
+      "outlet": "ynet",
+      "verified_figure": "Kohelet Policy Forum ports-competition report: ~99% of goods trade volume passes through seaports; same figure widely cited (JPost)",
+      "verdict": "accurate",
+      "note": "Standard by-volume figure. Not stated in the 2025 Shipping & Ports yearbook itself; found only in policy/secondary sources."
+    },
+    {
+      "claim_text": "ויותר מ-90% מהן משונעות מהנמלים ... על גבי משאיות (>90% of those move onward from the ports by truck)",
+      "outlet": "ynet",
+      "verified_figure": "none -- no published share of port cargo moved onward by truck found",
+      "verdict": "source_not_found",
+      "note": "Hebrew and English search found no source. Kohelet's '90%' refers to trade handled by the Ashdod and Haifa port companies, a different measure. Plausible given rail's small share, but not verified."
+    },
+    {
+      "claim_text": "בתחום המכולות, חלקם המשותף של נמל אשדוד ונמל הדרום זינק מכ-52% בשנת 2021 לכ-62% בשנת 2025 (Ashdod+Southern Port container share ~52% -> ~62%)",
+      "outlet": "ynet",
+      "verified_figure": "Shipping & Ports Authority yearbook 2025, Table 2.1 (thousand TEU): 2021 Ashdod 1,612 + South 24 = 1,636 / 3,133 = 52.2%; 2025 Ashdod 1,248 + South 885 = 2,133 / 3,445 = 61.9%",
+      "verdict": "accurate",
+      "note": "Exact match to the official yearbook (no source named in the article). Yearbook 2025 split: Haifa 20%, Bayport 18%, Ashdod 36%, Southern 26%."
+    },
+    {
+      "claim_text": "חלקם המשותף של נמל אשדוד ונמל הדרום בפריקת מטען כללי ירד מ-31% בשנת 2021 ל-26% בלבד בשנת 2025 (Ashdod+Southern Port share of general-cargo discharge fell ~31% -> ~26%)",
+      "outlet": "ynet",
+      "verified_figure": "Shipping & Ports Authority yearbook 2025, Table 3.1 general-cargo discharge (thousand t): 2021 Ashdod 1,215 / 4,405 = 27.6%; 2025 Ashdod 1,225 + South 114 = 1,339 / 4,744 = 28.2%. Total general-cargo movement (Table 3): 32.9% (2021) -> 29.2% (2025)",
+      "verdict": "contradicted",
+      "note": "For the measure the article names (discharge), the official share rose slightly (27.6% -> 28.2%) instead of falling to 26%. No cut of the yearbook reproduces 31%/26%; total general-cargo movement does decline (32.9% -> 29.2%) but by different amounts. The article names no source, so a different unpublished dataset cannot be ruled out. Column alignment was checked against the yearbook's own year-on-year % changes and row totals."
+    },
+    {
+      "claim_text": "נמל אילת ... שריכז בעבר כ-39% מיבוא כלי הרכב; נמל חיפה הגדיל את נתח ייבוא הרכבים שלו מכ-13% לכ-49%; חלקו של נמל אשדוד ירד מ-48% ל-41% (vehicle-import shares, no years given)",
+      "outlet": "ynet",
+      "verified_figure": "Yearbook 2025 Table 3.3.1 vehicle discharge: 2021 Eilat 107,750 / 275,605 = 39.1%, Haifa 35,240 = 12.8%, Ashdod 132,615 = 48.1%; 2024 Haifa 154,105 / 297,765 = 51.8%, Ashdod 124,505 = 41.8%; 2025 Haifa 158,734 / 295,840 = 53.7%, Ashdod 102,931 = 34.8% (Bayport 34,175 = 11.6%)",
+      "verdict": "imprecise",
+      "note": "Start points (39%, 13%, 48%) match 2021 exactly. End points match no single year: Ashdod 41% matches 2024, but Haifa's 2024 share was 51.8%, not 49%. Using 2025, the article's other end year, Haifa rose more (to ~54%) and Ashdod fell more (to ~35%) than stated. Direction is right; magnitudes and dating are off."
+    },
+    {
+      "claim_text": "חלקה של רכבת ישראל בהובלת מטענים עומד על 5% עד 6% בלבד; כ-90% מכלל הסחורות בארץ נעות על גלגלי משאיות (rail ~5-6% of freight; ~90% of goods move by truck)",
+      "outlet": "ynet",
+      "verified_figure": "Latest located figure: Globes 2018, Israel Railways 6.5% of freight tonne-km. No current official Israeli freight modal split (CBS / Transport Ministry) found.",
+      "verdict": "source_not_found",
+      "note": "Consistent in magnitude with the 2018 figure, but no current primary source found in Hebrew or English. The basis (tonnes vs tonne-km) is not stated, and the ~90% truck share is unsourced."
+    },
+    {
+      "claim_text": "במדינות אירופיות בעלות שטח דומה, כ-15% מהמטענים היבשתיים מובלים באמצעות רכבות משא (~15% of land freight by rail in European countries of similar area)",
+      "outlet": "ynet",
+      "verified_figure": "Eurostat 2023: rail = 16.9% of EU inland freight tonne-km (EU-27 average; 5.5% if maritime/air included). Globes 2018 (citing comparisons): 15-18% in Western Europe",
+      "verdict": "imprecise",
+      "note": "Matches the EU-wide inland average, not a 'similar-area countries' benchmark. Country shares vary widely (Eurostat: Lithuania highest at 31.7% of total freight), and no source using a similar-area comparison set was found."
+    },
+    {
+      "claim_text": "בשנת 2014 הובילה הרכבת כ-7.7 מיליון טונות מטען ... 2024: כ-6.15 מיליון טונות על גבי כ-48 רכבות ביום ... 2025: כ-6.6 מיליון טונות באמצעות כ-49 רכבות משא ביום (rail tonnage 7.7M t 2014 -> 6.15M t 2024 -> 6.6M t 2025)",
+      "outlet": "ynet",
+      "verified_figure": "State Comptroller 2015: 2014 ~7.7M t (Globes English: 7.5M t); Israel Railways annual report: 6.1M t (2024), 6.6M t (2025). Intermediate peak per State Comptroller 2020: ~9.1M t (2017), ~8.54M t (2018). Trains/day (48/49) not found",
+      "verdict": "accurate",
+      "note": "Tonnages match primary sources. Context the article omits: tonnage peaked around 9.1M t in 2017, so the decline from the peak is steeper than the 2014 baseline shows, and 2025 rose from 2024 (which the article does note). The 48/49 trains-per-day figures could not be verified."
+    },
+    {
+      "claim_text": "מתחילת השנה נהרגו 97 בני אדם בתאונות שבהן היו מעורבים כלי רכב כבדים, מתוכם 36 בתאונות במעורבות משאיות ששוקלות יותר משלוש טונות וחצי (97 killed in 2026 YTD in heavy-vehicle accidents; 36 with trucks >3.5t)",
+      "outlet": "ynet",
+      "verified_figure": "none -- RSA monthly bulletins (Aluma) give monthly heavy-vehicle deaths only (e.g. July 2026), with no cumulative 2026 total; later bulletins / RSA dashboard not reachable. Context: Or Yarok, 116 trucks and buses involved in fatal crashes in 2025",
+      "verdict": "source_not_found",
+      "note": "No published 2026 year-to-date heavy-vehicle death total found in Hebrew or English. The RSA bulletin warns heavy-vehicle death counts may double-count crashes with both a bus and a truck. Order of magnitude is plausible against 2025, but the figures are unverified."
+    },
+    {
+      "claim_text": "כריית המנהרות והקמת התחנות תייצר יותר מ-30 מיליון מטרים מעוקבים של עודפי עפר, כמות שמשקלה מוערך בכ-51 עד 80 מיליון טונה (>30M m3 of metro excavation spoil, ~51-80M t)",
+      "outlet": "ynet",
+      "verified_figure": "State Comptroller Dec 2025 (citing NTA estimates): ~44.6M m3 excavated material, ~80.3M t (Comptroller's calc at 1.8 t/m3); NTA CEO (Israel Hayom): ~40M m3; Calcalist 2025: >30M m3; Bizportal: ~34M m3",
+      "verdict": "imprecise",
+      "note": ">30M m3 is technically true but well below NTA's latest estimate of 44.6M m3 reported by the Comptroller. The tonnage range mixes bases: 80M t matches 44.6M m3 x 1.8, while 51M t matches ~30M m3 x 1.7. The low end understates the project's own estimate."
+    },
+    {
+      "claim_text": "בשיא העבודות יידרשו כ-42 אלף נסיעות משאית בחודש (~42,000 truck trips/month at peak -- attributed to NTA and Metro Authority estimates)",
+      "outlet": "ynet",
+      "verified_figure": "State Comptroller Dec 2025, citing NTA estimates: ~72,000 trucks entering/leaving sites per month in 2027-28 (~15 sites in parallel); repeated 3 times in the report as '72,000 truck trips per month'",
+      "verdict": "contradicted",
+      "note": "The only reachable version of the NTA estimate gives 72,000/month, not 42,000. Bizportal (Nov 2026) also printed 42,000 and attributed it to the Comptroller report, but the report says 72,000, so this looks like a 7->4 transcription error that spread between outlets. The article's own upper bound of ~2,500/day (~75,000/month, matching NTA CEO Ben Meir's 2,500 trucks) fits 72,000, not 42,000."
+    },
+    {
+      "claim_text": "בין 1,400 ל-2,500 נסיעות של משאיות כבדות בכל יום (~1,400-2,500 heavy-truck trips per day)",
+      "outlet": "ynet",
+      "verified_figure": "72,000/month / 30 = ~2,400/day (Comptroller/NTA); NTA CEO Itamar Ben Meir (Bizportal, Nov 2026): ~2,500 trucks of spoil at the ~2030 peak",
+      "verdict": "imprecise",
+      "note": "The upper bound matches NTA's figures. The lower bound (~1,400/day = 42,000/30) comes from the contradicted monthly figure, so the range understates the low end of the peak estimate."
+    },
+    {
+      "claim_text": "תוכנית משרד התחבורה להסטת 40% מפעילות המשאיות לשעות הלילה (Transport Ministry target to shift 40% of truck activity to night hours)",
+      "outlet": "ynet",
+      "verified_figure": "TPS/JNS June 2026: Transport & Road Safety Ministry national plan to shift up to 40% of trucking to nighttime, with incentives and recruitment of foreign heavy-vehicle drivers",
+      "verdict": "accurate",
+      "note": "Matches the reported ministry plan ('up to 40%'). The ministry plan document itself was not located; verified via news-agency report of the ministry's announcement."
+    }
+  ],
+  "status": "done",
+  "note": "Red-flag verdicts: 2 x contradicted (general-cargo discharge share 31%->26% vs official 27.6%->28.2%; metro peak 42,000 truck trips/month vs NTA/Comptroller 72,000). The headline's 7% and the container-share shift (52%->62%) are exactly right against CBS and the Shipping & Ports Authority. Several port, rail and road-safety figures have no source in the article; 3 claims remain source_not_found (97/36 heavy-vehicle deaths, >90% onward by truck, current rail modal share). The IMEC 3M-containers projection was not audited (forward-looking)."
 }
