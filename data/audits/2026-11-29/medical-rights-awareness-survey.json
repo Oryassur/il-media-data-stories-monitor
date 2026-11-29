@@ -10,8 +10,89 @@
       "note": "sponsored/branded content, in partnership with 'הפניקס' (The Phoenix insurance company)"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_fetched": {
+    "ynet": {
+      "body_ok": 1,
+      "note": "Full articleBody extracted from JSON-LD. Byline 'בשיתוף הפניקס' (sponsored); datePublished 2026-11-22T12:38Z (homepage rank 7 observed 2026-11-29). Survey attributed to 'חברת מדגם בשיתוף הפניקס ו-ynet'. No sample size, population, fieldwork dates, survey mode or margin of error stated. Sub-group findings given as direction only, no percentages. Article closes with a Phoenix A-list doctor-network promotion (160 NIS co-pay) and a legal disclaimer.",
+      "extracted_claims": [
+        "52% of Israelis do not know their medical rights at all or know them only slightly",
+        "Only 6% know their medical rights well",
+        "27% of respondents gave up a specialist visit in the past year because of the difficulty of the process",
+        "34% of respondents did not know in advance how much they would actually pay for the appointment",
+        "The younger the respondent, the higher the tendency to give up a specialist visit",
+        "Women give up more than men; people without children give up more than parents",
+        "Headline: bureaucracy causes Israelis to give up medical treatment",
+        "Expert quote (Prof. Roy Mano): studies show >3 months delay from diagnosis to treatment in bladder cancer may worsen outcomes and cure rates",
+        "Expert quote (Prof. Avner Belkin): delay in glaucoma diagnosis/treatment can cause irreversible vision loss"
+      ]
+    }
+  },
+  "primary_source_search": "not found -- Searched Hebrew and English (Midgam/מדגם + הפניקס + 52%/27%/34%, fnx.co.il press release, 'ויתרו או דחו', 38% בני 25-34, Phoenix A-list survey). No Midgam report, Phoenix press release, questionnaire, sample size, fieldwork dates or margin of error located; fnx.co.il pages found describe only the A-list product. Only other coverage: Bizportal, 2026-11-22 (byline ענת גלעד, not labeled sponsored, does not name Phoenix): 'סקר חדש של חברת מדגם' -- 34% booked a specialist without knowing the price in advance; '27% ויתרו או דחו ביקור כזה בשנה האחרונה בגלל מורכבות התהליך'; 38% among ages 25-34; 52% know their rights 'במידה מועטה או בכלל לא'. No 6% figure and no gender or children breakdown. Bizportal appears to draw on the same survey release, so it is an echo rather than independent verification. Wording discrepancy: Bizportal's 27% is 'gave up OR POSTPONED'; ynet's is 'gave up' only. It could not be determined which matches the questionnaire.",
+  "claims": [
+    {
+      "claim_text": "52% מהישראלים אינם מכירים כלל את זכויותיהם הרפואיות או מכירים אותן במידה מועטה בלבד (52% of Israelis don't know their medical rights at all or know them only slightly)",
+      "outlet": "ynet",
+      "verified_figure": "none from primary source; Bizportal 2026-11-22 reports the same 52% ('במידה מועטה או בכלל לא') attributed to Midgam",
+      "verdict": "source_not_found",
+      "note": "Consistent with the only other report, but no Midgam/Phoenix report was found, and neither outlet gives the sample size or margin of error. The headline's '52% don't know their rights' compresses 'not at all or only slightly' into 'don't know'. The body states the full wording correctly."
+    },
+    {
+      "claim_text": "רק 6% מהישראלים מכירים אותן היטב (only 6% know their rights well)",
+      "outlet": "ynet",
+      "verified_figure": "none -- figure appears only in ynet",
+      "verdict": "source_not_found",
+      "note": "Not in the Bizportal coverage; primary not located."
+    },
+    {
+      "claim_text": "27% מהנשאלים ויתרו בשנה האחרונה על ביקור אצל רופא מומחה בשל הקושי בתהליך (27% gave up a specialist visit in the past year due to the difficulty of the process)",
+      "outlet": "ynet",
+      "verified_figure": "Bizportal 2026-11-22: '27% ויתרו או דחו ביקור כזה' (gave up OR postponed); primary not found",
+      "verdict": "source_not_found",
+      "note": "Watch item: the same 27% is described as 'gave up or postponed' by Bizportal and as 'gave up' by ynet. If the questionnaire item combined forgoing and postponing, ynet's wording (and the headline 'לוותר על טיפול') would overstate it. Without the primary source this cannot be decided, so no stronger verdict is given."
+    },
+    {
+      "claim_text": "34% מהנשאלים בסקר לא ידעו מראש כמה ישלמו בפועל על התור (34% didn't know in advance how much they'd actually pay)",
+      "outlet": "ynet",
+      "verified_figure": "Bizportal: 34% 'קבעו תור אצל מומחה בלי לדעת מראש כמה ישלמו'; primary not found",
+      "verdict": "source_not_found",
+      "note": "Matches the secondary report; primary not located."
+    },
+    {
+      "claim_text": "ככל שהנשאלים צעירים יותר, כך עולה הנטייה לוותר על ביקור אצל רופא מומחה (the younger the respondents, the higher the tendency to forgo a specialist visit)",
+      "outlet": "ynet",
+      "verified_figure": "Bizportal: 38% among ages 25-34 (vs 27% overall); no full age table found",
+      "verdict": "source_not_found",
+      "note": "Direction is consistent with Bizportal's single age-group figure, but a monotonic age gradient cannot be confirmed without the primary tables."
+    },
+    {
+      "claim_text": "נשים נוטות לוותר יותר מגברים, וגם בקרב אנשים ללא ילדים שיעור הוויתור גבוה יותר מאשר בקרב הורים (women forgo more than men; childless more than parents)",
+      "outlet": "ynet",
+      "verified_figure": "none -- no percentages in ynet or elsewhere",
+      "verdict": "source_not_found",
+      "note": "No figures, subgroup sizes or significance testing published anywhere found. Note that the headline asks 'אילו אוכלוסיות מוותרות יותר' but the body gives only age, gender and parenthood, not periphery, Arab society or the elderly."
+    },
+    {
+      "claim_text": "כותרת: הבירוקרטיה גורמת לישראלים לוותר על טיפול רפואי (headline: bureaucracy causes Israelis to forgo medical treatment)",
+      "outlet": "ynet",
+      "verified_figure": "article body's own figure: 27% self-reported forgoing a SPECIALIST VISIT 'due to difficulty in the process' (Bizportal: 'gave up or postponed' due to 'complexity of the process')",
+      "verdict": "overstated",
+      "note": "Headline goes beyond the body: one self-reported item about specialist visits becomes 'medical treatment' in general, and 'difficulty/complexity of the process' becomes 'bureaucracy' as the cause. This verdict compares the headline with the body's own figure. The underlying number itself is unverified (see above)."
+    },
+    {
+      "claim_text": "קיימים מחקרים המראים שעיכוב של יותר משלושה חודשים בין האבחנה לתחילת הטיפול [בסרטן שלפוחית השתן] עלול להביא לתוצאות פחות טובות ולירידה באחוזי הריפוי (studies show >3-month diagnosis-to-treatment delay in bladder cancer may worsen outcomes)",
+      "outlet": "ynet",
+      "verified_figure": "Established urologic literature: delay >12 weeks to radical cystectomy is associated with worse survival in muscle-invasive bladder cancer (e.g. Sanchez-Ortiz et al. J Urol 2003; Lee et al. J Urol 2006; Gore et al. Cancer 2009)",
+      "verdict": "accurate",
+      "note": "Expert's hedged paraphrase ('עלול') matches the literature. Applies mainly to muscle-invasive disease. Verified from well-known literature, not from a source cited in the article."
+    },
+    {
+      "claim_text": "בגלאוקומה דחייה של אבחנה או טיפול יכולים להוביל לאבדן ראייה לא הפיך (in glaucoma, delayed diagnosis/treatment can lead to irreversible vision loss)",
+      "outlet": "ynet",
+      "verified_figure": "Standard clinical consensus: glaucomatous optic-nerve damage is irreversible and progresses untreated",
+      "verdict": "accurate",
+      "note": "General medical fact, not a survey claim."
+    }
+  ],
+  "status": "done",
+  "note": "Sponsored content ('בשיתוף הפניקס') promoting a Phoenix product, built on a Midgam survey co-commissioned by Phoenix and ynet. No primary report or methodology was found, so every survey figure is source_not_found. One secondary report (Bizportal) matches the 52%/27%/34% figures but describes the 27% as 'gave up OR postponed'. Worst verdict: overstated (headline generalizes specialist-visit forgoing into 'medical treatment'). No red-flag verdicts."
 }

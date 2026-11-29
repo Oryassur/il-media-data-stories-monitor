@@ -9,8 +9,82 @@
       "url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-372c74d89dde1a1027.htm"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_fetched": {
+    "n12": {
+      "body_ok": 1,
+      "note": "Direct curl returned 403 (bot block); body read via WebFetch rendering. Byline: Eshed Lin, republished from the Davidson Institute of Science Education; published 27.11.26 07:12, updated 28.11.26 17:50. Article cites PubMed ID 41949036. The phrase 'אם עשיתם את זה' appears only in the headline, not in the body.",
+      "extracted_claims": [
+        "Study covered >62 million adults aged 30+, SEER registry data from 12 US states, 2015-2022",
+        ">4.2 million new cancer cases identified",
+        "Compared never-married with ever-married (married, divorced, separated, widowed)",
+        "Cancer incidence higher in never-married: gap ~68% in men, ~85% in women",
+        "Gap rises with age, peaks at 70-74: almost 2x in men, up to 2.2x in women; more moderate at 30-54",
+        "Anal cancer ~5x higher in never-married men; cervical cancer 2.6x in never-married women",
+        "Largest gaps in esophageal, cervical, ovarian, uterine, liver, lung, some colorectal and bladder cancers; smaller for thyroid, melanoma, prostate, testis, kidney, brain",
+        "Breast cancer: gap between married and unmarried women 'נמוך למדי' (fairly low)",
+        "Body caveats: 'המחקר לא מוכיח שנישואים מגינים מפני סרטן'; selection into marriage possible; no data on income, education, smoking, alcohol, etc.; US-only"
+      ]
+    }
+  },
+  "primary_source_search": "found -- Pinheiro PS, Balda AN, Cranford HM, Crane TE, Kobetz EN, Penedo FJ (Sylvester Comprehensive Cancer Center, University of Miami). 'Marriage and Cancer Risk: A Contemporary Population-Based Study Across Demographic Groups and Cancer Types.' Cancer Research Communications 2026;6(4):783-791, doi:10.1158/2767-9764.CRC-25-0814, PMID 41949036, PMC13058905 (cited in the article itself). Abstract read via NCBI E-utilities (PubMed web page cookie-blocked); full text read from PMC XML. Design: ecological/registry incidence study, SEER 12 states, ACS denominators, 2015-2022, age >=30; negative binomial IRRs never-married vs ever-married, adjusted only for 5-year age group, sex, race/ethnicity. >500M person-years, annual population >62M; Table 1 cases sum to 4,240,413. Headline IRRs: men 1.68 (1.53-1.84), women 1.85 (1.68-2.03); age peak 70-74: men 1.99, women 2.23; age 30-54: 1.49, >=55: 1.99. Site IRRs: anal 5.04 men / 2.5 women; cervical 2.64; esophageal 2.4/2.7; ovarian 2.4; uterine 2.4; HCC 2.3/2.3; bladder 2.3 (F); lung 2.1/2.1; colorectal 2.1 (F); modest: thyroid 1.2/1.6, melanoma 1.4/1.6, prostate 1.5, testis 1.6, kidney 1.6 (M), brain 1.6 (M); female breast 1.7. Authors: marital status at diagnosis only; no individual data on income, education, parity, behaviors; selection into marriage may explain part; descriptive association study, no causal estimate.",
+  "claims": [
+    {
+      "claim_text": "אם עשיתם את זה - הסיכוי לחלות בסרטן יורד (headline: if you did this [married], your chance of getting cancer drops)",
+      "outlet": "n12",
+      "verified_figure": "Cancer Res Commun 2026;6(4):783-791 (PMID 41949036): observational IRR never-married vs ever-married 1.68 (men) / 1.85 (women), adjusted only for age, sex, race/ethnicity; no causal estimate; authors note selection into marriage may contribute",
+      "verdict": "misinterpreted",
+      "note": "Headline turns a cross-sectional registry association into an actionable causal claim ('do this and your risk drops'). The study does not estimate the effect of getting married on an individual's risk, and the article's own body says 'המחקר לא מוכיח שנישואים מגינים מפני סרטן'. Headline and body diverge, so the headline is verdicted separately. 'Ever-married' also includes divorced and widowed people."
+    },
+    {
+      "claim_text": "המחקר סקר נתונים על יותר מ-62 מיליון מבוגרים בני 30 ומעלה ... זוהו מעל ל-4.2 מיליוני חולי סרטן חדשים (SEER, 12 US states, 2015-2022)",
+      "outlet": "n12",
+      "verified_figure": "Annual population >62 million aged >=30 (>500M person-years); cases in Table 1: 383,679 + 1,763,209 (men) + 395,036 + 1,698,489 (women) = 4,240,413; SEER 12 states, 2015-2022",
+      "verdict": "accurate",
+      "note": "62M is an average annual population, not a followed cohort, but the article's wording does not misstate it."
+    },
+    {
+      "claim_text": "הפער אצל גברים עמד על כ-68 אחוז, ואצל נשים ... 85 אחוז (cancer incidence ~68% higher in never-married men, 85% in women)",
+      "outlet": "n12",
+      "verified_figure": "IRR 1.68 (95% CI 1.53-1.84) men; 1.85 (95% CI 1.68-2.03) women, never- vs ever-married",
+      "verdict": "accurate",
+      "note": "Correct conversion of IRRs to percent excess incidence."
+    },
+    {
+      "claim_text": "הפער עולה עם הגיל ומגיע לשיאו בגילי 74-70: כמעט פי 2 אצל גברים, ואצל נשים עד פי 2.2; מתון יותר בגילי 30-54",
+      "outlet": "n12",
+      "verified_figure": "Age 70-74 IRR 1.99 (1.97-2.01) men, 2.23 (2.21-2.25) women; age 30-54 IRR 1.49 vs >=55 IRR 1.99; gap narrows at 75+",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_text": "סרטן פי הטבעת גבוה פי חמישה אצל גברים שלא נישאו; סרטן צוואר הרחם גבוה פי 2.6 אצל נשים",
+      "outlet": "n12",
+      "verified_figure": "Anal cancer IRR 5.04 (men); cervical IRR 2.64 (women)",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_text": "הפערים הגדולים ביותר בסרטן הוושט, צוואר הרחם, השחלות, הרחם, הכבד, הריאות ובחלק מסרטני המעי הגס ושלפוחית השתן; קטנים יותר בבלוטת התריס, מלנומה, ערמונית, אשכים, כליה ומוח",
+      "outlet": "n12",
+      "verified_figure": "Strongest: anal 5/2.5, esophageal 2.4/2.7, cervical 2.6, ovarian 2.4, uterine 2.4, HCC 2.3/2.3, bladder 2.3 (F), lung 2.1/2.1, colorectal 2.1 (F). Modest: thyroid 1.2/1.6, melanoma 1.4/1.6, prostate 1.5, testis 1.6, kidney 1.6 (M), brain 1.6 (M)",
+      "verdict": "accurate",
+      "note": "Matches the paper's site ranking. 'Smaller' still means 20-60% higher incidence among never-married."
+    },
+    {
+      "claim_text": "גם בסרטן השד הפער בין הנשואות ללא-נשואות היה נמוך למדי (breast cancer gap was fairly low)",
+      "outlet": "n12",
+      "verified_figure": "Female breast IRR 1.7 (by race 1.67-1.79), vs 1.85 for all cancers in women",
+      "verdict": "imprecise",
+      "note": "The paper calls breast cancer differences 'smaller' and 'weaker' relative to other sites, but an IRR of 1.7 (about 70% higher incidence) is not 'fairly low' in absolute terms. Also, the comparison is never-married vs ever-married, not married vs unmarried."
+    },
+    {
+      "claim_text": "חסרים נתונים על הכנסה, השכלה, עישון, אלכוהול, תזונה ... המצב המשפחתי נרשם רק בעת האבחנה; ייתכן שחלק מהקשר נובע מברירה לנישואים",
+      "outlet": "n12",
+      "verified_figure": "Paper limitations: marital status at diagnosis only; no individual-level income, education, parity, health behaviors; models adjusted only for age, sex, race/ethnicity; selection into marriage acknowledged",
+      "verdict": "accurate",
+      "note": "The body's caveats faithfully reflect the paper. The authors frame the missing behavioral variables as likely mediators rather than confounders."
+    }
+  ],
+  "status": "done",
+  "note": "One red-flag verdict: the headline (misinterpreted, association turned into causation). The body reports the study's figures accurately and includes the authors' caveats. One imprecise characterization (breast cancer IRR 1.7 described as 'fairly low')."
 }

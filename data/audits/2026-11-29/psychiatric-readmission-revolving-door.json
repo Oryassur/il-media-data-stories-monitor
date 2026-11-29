@@ -9,8 +9,24 @@
       "url": "https://www.ynet.co.il/health/article/rjpdaahyme"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
+  "body_fetched": {
+    "ynet": {
+      "body_ok": 1,
+      "note": "full body readable; byline Or Hadar; cites Ministry of Health National Program for Quality Indicators report (דוח התוכנית הלאומית למדדי איכות), published the week of the article, data year 2025",
+      "extracted_claims": [
+        "15.6% of psychiatric discharges readmitted within a month (2025); ministry target 15%",
+        "Over the last two years the rate has been approaching the target",
+        "Psychiatric hospitals: readmission fell from 16.9% (2024) to 15.4% (2025)",
+        "General-hospital psychiatric wards: rose slightly from 8.6% to 9%",
+        "Highest: Abarbanel 21.3%, Shaar Menashe 19.3%, Be'er Sheva MHC 18.8%",
+        "Six institutions exceeded the target, all psychiatric hospitals",
+        "Lowest psychiatric hospitals: Shalvata 7.5% ('half the target'), Geha 8.2%, Herzog 10.9%",
+        "General wards range from 2.5% (English Hospital, Nazareth) to 14.4% (Sheba)",
+        "About 60 balancing houses vs. original vision of 110; 8 Headspace centers; Shalvata 139 beds"
+      ]
+    }
+  },
+  "primary_source_search": "in progress",
   "claims": [],
   "status": "pending"
 }

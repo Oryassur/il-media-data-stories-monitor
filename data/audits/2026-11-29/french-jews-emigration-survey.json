@@ -9,8 +9,67 @@
       "url": "https://news.walla.co.il/news/world/383963391"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_fetched": {
+    "walla": {
+      "body_ok": 1,
+      "note": "news.walla.co.il URL 301-redirects to the homepage; body fetched via www.walla.co.il/news/world/383963391 (live title: 'מורידים מזוזות, מסתירים יהדות ושוקלים לעזוב: הסקר שמטלטל את צרפת', by Yoav Etiel, 28/11/2026)",
+      "extracted_claims": [
+        "Survey 'Radiographie de l'antisémitisme en France - Édition 2027', commissioned by AJC, conducted by IFOP with Fondapol; samples 2,000 general population, 500 Muslims, 500 Jews; fieldwork July-September 2026",
+        "About two-thirds of French Jews are considering leaving France (body also cites 64%)",
+        "29% of French Jews removed their mezuzah, +10 points vs 2024 (headline: 'a third')",
+        "66% say France is no longer a safe country for Jews",
+        "82% experienced an antisemitic incident; 80% fear attack; 69% changed behaviour since 7 Oct 2023; 48% stopped wearing Jewish symbols; 79% feel abandoned",
+        "69% of French Jews would consider leaving if Melenchon were elected, 31% if Le Pen",
+        "Aliyah from France 23.9.2025-3.9.2026: 4,364 olim, second only to Russia (Aliyah Ministry + Jewish Agency)",
+        "Aliyah files opened in France: 7,033 vs 5,349 the previous year (+31.5%)"
+      ]
+    }
+  },
+  "primary_source_search": "found -- Primary survey located and read: AJC France page 'Radiographie de l'antisémitisme en France - Édition 2027' (ajcfrance.com) and IFOP's own release 'Radiographie de l'antisémitisme en 2026' (ifopgroup.com): 64% of French Jews envisage leaving France (+12 pts vs 2024), 29% removed their mezuzah (+10 pts vs 2024), 66% say France is not a safe country for Jews; Jewish sample n=500 self-declared Jews drawn from a cumulative pool of 34,500, online self-administered, fieldwork 29 Jul-28 Sep 2026, published 16 Nov 2026. The full AJC PDF exceeded the fetch size limit (not read directly); secondary French coverage (CNews, Décideurs, JForum, Fdesouche) agrees on 64% / 29% / 82% / 48% (+4) / 69% Melenchon vs 31% Le Pen. Aliyah figures: Ministry of Aliyah and Absorption + Jewish Agency release as reported by ynet (Tashpav 23.9.2025-3.9.2026: 4,364 olim from France, 2nd after Russia 5,685; files opened 7,033 vs 5,349, +31.5%; total aliyah ~20k vs ~25k in Tashpah) and the ministry's pre-Aliyah-Day release (Walla 383962492: France 1.1-22.11.2026 4,350 olim vs 3,014 same period 2025, +43%). No ministry/JA original document was read directly; figures are consistent across outlets.",
+  "claims": [
+    {
+      "claim_text": "כשני שלישים מיהודי צרפת שוקלים לעזוב (about two-thirds of French Jews are considering leaving)",
+      "outlet": "walla",
+      "verified_figure": "64% of French Jews 'envisagent de quitter la France' (+12 pts vs 2024) -- AJC/IFOP/Fondapol, n=500, Jul-Sep 2026",
+      "verdict": "accurate",
+      "note": "64% rendered as 'about two-thirds' (66.7%) with an approximator -- within normal rounding. The body cites 64% correctly. 'Considering' matches 'envisagent' (stated intention, not planned departure). Not to be confused with the separate 66% 'France is not a safe country for Jews' figure."
+    },
+    {
+      "claim_text": "ושליש כבר הסירו את המזוזה מדלת ביתם (and a third have already removed the mezuzah from their door)",
+      "outlet": "walla",
+      "verified_figure": "29% removed their mezuzah (+10 pts vs 19% in 2024) -- AJC/IFOP/Fondapol 2026",
+      "verdict": "overstated",
+      "note": "Headline-only divergence: the headline says 'a third' with no approximator, while the source and Walla's own body give 29%. Rounding 29% up to 33% inflates the figure by about 4 points. The direction and the +10-point rise are correct. Mild, not a red flag."
+    },
+    {
+      "claim_text": "נתוני העלייה מזנקים (aliyah numbers are surging) -- body: 4,364 olim from France 23.9.2025-3.9.2026, second only to Russia; files opened 7,033 vs 5,349 (+31.5%)",
+      "outlet": "walla",
+      "verified_figure": "Ministry of Aliyah + Jewish Agency: 4,364 olim from France in Tashpav (2nd after Russia 5,685); files opened 7,033 vs 5,349 (+31.5%); calendar YTD to 22.11.2026: 4,350 vs 3,014 (+43%)",
+      "verdict": "accurate",
+      "note": "All figures match the official release as reported. 'Surging' is supported for France specifically (+43% olim YTD, +31.5% files) even though total aliyah to Israel fell (~25k to ~20k). The article does not give a prior-year figure for olim from France in Tashpav terms; the +43% comparison comes from the ministry's calendar-year release."
+    },
+    {
+      "claim_text": "הסקר נערך עבור AJC על ידי IFOP בשיתוף Fondapol; 2,000 מהציבור הכללי, 500 מוסלמים, 500 יהודים; יולי-ספטמבר 2026 (survey provenance, samples, fieldwork)",
+      "outlet": "walla",
+      "verified_figure": "AJC-commissioned, IFOP-conducted, Fondapol partner; n=2,000 general / 500 Muslims / 500 Jews; Jewish-sample fieldwork 29 Jul-28 Sep 2026, online",
+      "verdict": "accurate",
+      "note": "Matches the AJC and IFOP releases. The article also correctly notes that the survey measures attitudes and experiences, not incident counts. The Jewish sample is self-declared and drawn from an online access pool, so the margin of error is about ±4-5 pts. The article does not state this."
+    },
+    {
+      "claim_text": "82% חוו אירוע אנטישמי; 48% הפסיקו לענוד סמלים יהודיים; 66% אומרים שצרפת אינה מקום בטוח ליהודים (82% experienced antisemitism; 48% stopped wearing Jewish symbols; 66% France not safe)",
+      "outlet": "walla",
+      "verified_figure": "82% victims of antisemitism at some point; 48% renounced wearing religious signs (+4 pts); 66% France not a safe country for Jews",
+      "verdict": "accurate",
+      "note": "All three match the AJC/IFOP release and French coverage. The other body figures (80% fear attack, 69% changed behaviour, 79% feel abandoned, 22% file complaints) were not individually checked against the full PDF, which was too large to fetch."
+    },
+    {
+      "claim_text": "69% מיהודי צרפת ישקלו לעזוב אם מלאנשון ייבחר, 31% אם לה פן (69% would consider leaving if Melenchon elected, 31% if Le Pen)",
+      "outlet": "walla",
+      "verified_figure": "69% (Melenchon) / 31% (Le Pen) -- AJC/IFOP 2026",
+      "verdict": "accurate",
+      "note": "An attitudes question with a hypothetical scenario, not a vote-intention poll, so it is in scope. The figures match. They describe a hypothetical intention, not observed behaviour."
+    }
+  ],
+  "note": "No red-flag verdicts. Worst verdict: overstated (headline 'a third' for 29% mezuzah removal; the body gives 29% correctly). The primary survey and the aliyah figures are both well corroborated. The full AJC PDF (>10MB) was not read directly; the key figures were verified on the AJC and IFOP web releases.",
+  "status": "done"
 }
