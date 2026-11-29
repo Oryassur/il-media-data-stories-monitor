@@ -10,8 +10,66 @@
       "note": "sponsored/branded content, in partnership with 'ארגון נפגעי פעולות איבה' (terror-attack victims organization)"
     }
   ],
-  "body_fetched": {},
-  "primary_source_search": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_fetched": {
+    "ynet": {
+      "body_ok": 1,
+      "note": "readable, not paywalled. Labeled 'בשיתוף ארגון נפגעי פעולות איבה'. The NGO and its Acting Deputy Director Adv. Inbar Chen-Meiri are the only attributed sources; the national totals are not tied to a named source in the text (they match National Insurance Institute figures). The '500%' figure appears only in the headline, not in the body. Publication is around 2026-11-25/27; no explicit date on the page.",
+      "extracted_claims": [
+        "קרוב ל-100 אלף אזרחים נמנים היום בישראל כנפגעי פעולות איבה (close to 100,000 civilians are counted as hostile-action victims today)",
+        "ערב 7 באוקטובר עמד מספרם על כ-16 אלף (on the eve of Oct 7 the number was about 16,000)",
+        "Headline: כ-500% יותר נפגעי פעולות איבה, בתוך 3 שנים (about 500% more victims, within 3 years)",
+        "לכ-49 אלף מכלל הנפגעים כיום נקבעה דרגת נכות (about 49,000 of all victims have been assigned a disability rating)",
+        "מאז 7 באוקטובר נוספו למעלה מ-25,000 ילדים ובני נוער למעגל הפגיעה והשכול (over 25,000 children and teens added to the circle of injury and bereavement since Oct 7)",
+        "ב-3 השנים האחרונות גדל מספר החברים בארגון מכ-3,000 ליותר מ-23 אלף (NGO membership grew from about 3,000 to over 23,000 in the last 3 years)",
+        "Non-numeric/structural: IDF wounded are handled by the MoD rehabilitation division, terror victims by National Insurance; the NGO has no fixed state budget; 7 rehabilitation complexes opened with NII funds (advocacy/descriptive, out of audit scope)"
+      ]
+    }
+  },
+  "primary_source_search": "done -- Primary: National Insurance Institute (btl.gov.il) press releases, searched in Hebrew and English. Memorial Day release of 16.04.2026 (MemorialDay-2026-notice): 'מספר נפגעי פעולות האיבה האזרחיים בישראל עומד כיום על 99,156 אזרחים', of whom 49,113 are recognized as disabled at various degrees. Third Oct-7 anniversary release of 04.10.2026 (Oct7-info2026): 87,286 additional hostile-action victims handled since Oct 7 (>70,000 recognized for Oct 7 itself, 12,832 added during the war); 43,004 disability claims, 40,404 already assigned a rating. 1,000-days-of-war data (NII via ice.co.il, 2026-07-01): before the war, NII handled 16,044 civilians recognized as hostile-action victims, 10,143 of them recognized as disabled; 86,047 new victims since Oct 7. NII children release (Feb 2026, hodaaitonotpgiaakids2026): more than 25,000 children recognized as hostile-action victims since Oct 7. Cross-check: Memorial Day 2025 release gave 89,712 total, 75,995 since Oct 7. Caveat: the NII 'total disabled' figures are not consistent across releases (49,113 in April 2026 vs 38,759 reported in July 2026), likely because temporary and permanent ratings are defined differently. NGO membership (3,000 -> 23,000) has no published source; the only independent figure found is Walla 2015 (~2,800 member households).",
+  "claims": [
+    {
+      "claim_text": "ערב 7 באוקטובר עמד מספרם על כ-16 אלף (about 16,000 hostile-action victims on the eve of Oct 7)",
+      "outlet": "ynet",
+      "verified_figure": "NII: 16,044 civilians recognized as hostile-action victims before the war (1,000-days release, July 2026)",
+      "verdict": "accurate",
+      "note": "Matches the NII pre-war registry count. The implied pre-war stock from the Memorial Day 2025 release (89,712 - 75,995 = 13,717) is lower, but that difference reflects deaths and attrition since 2023, not a conflict over the baseline."
+    },
+    {
+      "claim_text": "קרוב ל-100 אלף אזרחים נמנים היום בישראל כנפגעי פעולות איבה (close to 100,000 civilians are hostile-action victims today)",
+      "outlet": "ynet",
+      "verified_figure": "NII: 99,156 civilian hostile-action victims (16.04.2026); 16,044 pre-war + 87,286 since Oct 7 (04.10.2026) = ~103,300 (summed by auditor, not stated by NII)",
+      "verdict": "accurate",
+      "note": "Matches the NII April 2026 total almost exactly. The October 2026 data suggests the current figure is slightly above 100,000, so 'close to 100,000' is if anything conservative."
+    },
+    {
+      "claim_text": "כ-500% יותר נפגעי פעולות איבה ... בתוך 3 שנים (about 500% more victims within 3 years; headline only)",
+      "outlet": "ynet",
+      "verified_figure": "16,044 -> 99,156 = +518% (x6.18); 16,044 -> ~103,330 = +544%; period Oct 2023 - Apr/Oct 2026, about 2.5-3 years",
+      "verdict": "accurate",
+      "note": "The arithmetic holds: the increase is about 520-545%, so 'about 500%' rounds slightly down. The period is just under 3 years to the NII snapshots and about 3 years 1.5 months to publication. Context: most of the increase is a one-time step. More than 70,000 people were recognized for the Oct 7 attack itself and about 12,800 during the rest of the war, so the change was not a steady 3-year trend. The headline does not claim a trend, so this does not change the verdict."
+    },
+    {
+      "claim_text": "לכ-49 אלף מכלל הנפגעים כיום נקבעה דרגת נכות (about 49,000 of all victims have a disability rating)",
+      "outlet": "ynet",
+      "verified_figure": "NII 16.04.2026: 49,113 recognized as disabled at various degrees; NII 04.10.2026: 40,404 post-Oct-7 ratings + 10,143 pre-war disabled = ~50,500 (auditor sum)",
+      "verdict": "accurate",
+      "note": "Matches the NII April 2026 figure. Caveat: another NII release (July 2026, via ice.co.il) reported 38,759 'נכי איבה', so NII's own disabled totals vary with definition, for example whether temporary ratings are included. The article's figure matches NII's broadest published count."
+    },
+    {
+      "claim_text": "מאז 7 באוקטובר נוספו למעלה מ-25,000 ילדים ובני נוער למעגל הפגיעה והשכול (over 25,000 children and teens added to the circle of injury and bereavement since Oct 7)",
+      "outlet": "ynet",
+      "verified_figure": "NII (Feb 2026, data to end of 2025): more than 25,000 children recognized as hostile-action victims since Oct 7",
+      "verdict": "accurate",
+      "note": "Matches the NII figure. NII counts children recognized as victims. The article's wording 'injury and bereavement' is slightly broader, and bereaved children are counted separately by NII, so the true combined figure would be at least 25,000."
+    },
+    {
+      "claim_text": "ב-3 השנים האחרונות גדל מספר החברים בארגון נפגעי פעולות איבה מכ-3,000 ליותר מ-23 אלף (NGO membership grew from ~3,000 to >23,000 in 3 years)",
+      "outlet": "ynet",
+      "verified_figure": "none published; only independent data point: Walla 2015, ~2,800 member households",
+      "verdict": "source_not_found",
+      "note": "This is the NGO's own membership figure, presented in the NGO's own sponsored content. The ~3,000 baseline is consistent with the 2015 figure, but no source for the current 23,000 was found. The figure is plausible against NII's ~87,000 new victims."
+    }
+  ],
+  "status": "done",
+  "note": "No red-flag verdicts. Although the piece is sponsored content from an advocacy NGO, every national figure (16k pre-war, ~100k now, 49k disabled, 25k children) matches National Insurance Institute publications, and the headline's '~500%' is a slight round-down of the actual +518-544%. Context worth noting: the jump is mostly a one-time step from the Oct 7 attack (>70k recognitions), not a gradual 3-year rise. Only the NGO's own membership growth could not be checked against a source."
 }
