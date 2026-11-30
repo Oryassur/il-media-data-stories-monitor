@@ -10,6 +10,16 @@
   ],
   "body_ok": 0,
   "body_fetch_error": "HTTP 403 Forbidden",
-  "primary_source_search_status": "pending",
-  "claims": []
+  "primary_source_search_status": "found_secondary_attribution",
+  "primary_source_url": "https://finance.walla.co.il/item/3877985",
+  "primary_source_note": "Primary source is Shva (שב\"א), Israel's national charge-card payment system operator. No Shva-hosted release URL was found; the URL above is a Walla Finance report quoting Shva's data directly. Same figures carried by INN, Maariv, Reganews, JBizNews, NEWSru.",
+  "claims": [
+    {
+      "claim_he": "הציבור הוציא יותר מ-1.649 מיליארד ש\"ח בבלאק פריידיי",
+      "claim_source": "headline",
+      "verified_figure": "למעלה מ-1.649 מיליארד ש\"ח ברכישות בכרטיסי חיוב ביום 27.11.2026 (נתוני שב\"א); עלייה של 7.8% (7.71% בנתונים מלאים) לעומת 1.531 מיליארד ש\"ח ב-2025; מתוכם 812.36 מיליון ש\"ח ברכישות מקוונות",
+      "verdict": "accurate",
+      "note_he": "הנתון בכותרת זהה במדויק לנתוני שב\"א כפי שדווחו בוואלה כסף ובכלי תקשורת נוספים. הסתייגות היקף: מדובר ברכישות בכרטיסי חיוב שעברו דרך מערכת שב\"א ביום אחד בלבד, ולא בכלל הוצאות הציבור (מזומן ואמצעי תשלום אחרים אינם כלולים). הניסוח 'הציבור הוציא' אינו מציין זאת, אך זו מסגרת מקובלת ואינה משנה את הנתון. גוף הכתבה לא היה נגיש (403), ולכן לא נבדק אם הכתבה מייחסת את הנתון לשב\"א."
+    }
+  ]
 }
