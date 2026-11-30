@@ -40,6 +40,55 @@
       "verified_figure": "Abstract: '~783,000 episodic-memory assessments from ~219,000 individuals in five longitudinal studies followed for up to 30 years'.",
       "verdict": "accurate",
       "note_he": "כל ארבעת המספרים (783 אלף הערכות, 219 אלף משתתפים, 5 מחקרים, עד 30 שנה) תואמים את תקציר המאמר."
+    },
+    {
+      "claim_he": "היתרון המשולב שנמצא גדול מספיק, להערכת החוקרים, כדי להסביר באופן סביר את הירידה המדווחת בשיעור מקרי הדמנציה החדשים באירופה ובארצות הברית, המוערכת בכ-13% בכל עשור",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'The combined advantage is large enough to plausibly account for the reported 13% per-decade decline in dementia incidence'. Its opening sentence names Europe and the United States.",
+      "verdict": "accurate",
+      "note_he": "מדויק, כולל הסייגים: 'להערכת החוקרים', 'באופן סביר' ו'המדווחת'. נתון ה-13% לעשור לקוח מספרות קודמת שהמאמר מצטט, ולא נמדד במחקר עצמו, והכתבה מנסחת זאת נכון."
+    },
+    {
+      "claim_he": "השיפורים התרכזו בקרב מי שחווים את הירידה המהירה ביותר בזיכרון",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'Improvements are concentrated among the fastest decliners'.",
+      "verdict": "accurate",
+      "note_he": "תואם את תקציר המאמר."
+    },
+    {
+      "claim_he": "בדורות שנולדו מאוחר יותר נצפו תקופות ארוכות יותר של יציבות בזיכרון, שיעורים נמוכים יותר של ליקוי קליני וקצב איטי יותר של ניוון ההיפוקמפוס",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'later-born generations show longer periods of stable memory, and their slower decline is mirrored by lower rates of clinical impairment and slower hippocampal atrophy'.",
+      "verdict": "accurate",
+      "note_he": "שלושת הממצאים (יציבות ארוכה יותר, פחות ליקוי קליני, ניוון היפוקמפוס איטי יותר) מופיעים בתקציר."
+    },
+    {
+      "claim_he": "החוקרים העריכו שלא סביר שהפערים נובעים רק משינויים שהתרחשו בתקופת המעקב והשפיעו במקביל על בני כל הדורות",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'Calendar-time trends affecting all generations simultaneously are unlikely to explain these differences.'",
+      "verdict": "accurate",
+      "note_he": "תרגום נאמן של הקביעה בתקציר על השפעות 'זמן קלנדרי'."
+    },
+    {
+      "claim_he": "לפי החוקרים, רמת הזיכרון נבנית בעיקר בתחילת החיים, ואילו קצב הירידה מושפע מהתנאים בבגרות",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'memory level is built mainly in early life whereas the rate of decline is shaped by conditions in adulthood'.",
+      "verdict": "accurate",
+      "note_he": "תואם את מסקנת התקציר. זו פרשנות של החוקרים, והכתבה מייחסת אותה להם."
+    },
+    {
+      "claim_he": "המחקר אינו קובע בוודאות מה גרם להבדלים",
+      "claim_source": "body",
+      "verified_figure": "Press coverage of the paper (News-Medical, 2026-11-17): the study cannot determine the main cause with certainty. The paper is an observational cohort analysis.",
+      "verdict": "accurate",
+      "note_he": "סייג נכון, שתואם את אופי המחקר כמחקר תצפיתי. הוא גם מראה שהכותרת הראשית ('למה... מחקר חדש מגלה') מרחיקה לכת יותר מגוף הכתבה."
+    },
+    {
+      "claim_he": "עם זאת, המחקר אינו מוכיח בהכרח האטה בתהליכים הביולוגיים והניווניים במוח עצמו",
+      "claim_source": "body",
+      "verified_figure": "Abstract: later-born generations' slower decline 'is mirrored by ... slower hippocampal atrophy', a structural brain measure.",
+      "verdict": "imprecise",
+      "note_he": "זה ציטוט של ד\"ר חוראני. הסייג סביר, כי המחקר תצפיתי ואינו מוכיח מנגנון. אבל המחקר כן דיווח על ניוון איטי יותר של ההיפוקמפוס, מדד מבני-ביולוגי שהכתבה עצמה מביאה פסקה קודם. הכתבה לא מיישבת בין השניים, ולכן הקורא עלול להבין שאין במחקר שום ממצא מוחי."
     }
   ]
 }
