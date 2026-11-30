@@ -9,6 +9,37 @@
     }
   ],
   "body_ok": 1,
-  "primary_source_search_status": "pending",
-  "claims": []
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://www.nature.com/articles/s41591-026-04759-y",
+  "primary_source_citation": "Fjell, A. M. et al. (2026). Generational gains in cognitive capacity and dementia incidence rates in Western countries. Nature Medicine, published 2026-11-17. DOI 10.1038/s41591-026-04759-y",
+  "claims": [
+    {
+      "claim_he": "למה הזיכרון שלנו מחזיק מעמד טוב יותר משל סבא? מחקר חדש מגלה",
+      "claim_source": "headline",
+      "verified_figure": "The abstract reports a cohort (birth-generation) difference: 'later-born generations benefit from a double dividend, with higher memory levels entering old age and slower decline thereafter.' It does not establish a cause: per the press coverage, 'the study cannot determine the main cause with certainty'. The cohorts studied are older adults followed for up to 30 years, not today's younger readers.",
+      "verdict": "overstated",
+      "note_he": "הכיוון נכון (דורות מאוחרים מגיעים לזקנה עם זיכרון טוב יותר ודועכים לאט יותר), אבל הכותרת מבטיחה ש'מחקר חדש מגלה' למה זה קורה, והמחקר לא קבע סיבה. גוף הכתבה עצמו אומר ש'המחקר אינו קובע בוודאות מה גרם להבדלים'. גם 'הזיכרון שלנו' מרחיב את הממצא: הוא נמדד אצל משתתפים מבוגרים שנולדו במאה ה-20, לא אצל הקוראים הצעירים של היום. הכותרת בעמוד הכתבה ('מה השתנה?') מתונה יותר."
+    },
+    {
+      "claim_he": "דורות שנולדו מאוחר יותר שומרים על זיכרונם טוב יותר בגיל מבוגר, לפי מחקר שעשוי להסביר את הירידה במקרי הדמנציה במדינות מערביות",
+      "claim_source": "headline",
+      "verified_figure": "Abstract: 'The combined advantage is large enough to plausibly account for the reported 13% per-decade decline in dementia incidence' (Europe and the United States). Title: 'Generational gains in cognitive capacity and dementia incidence rates in Western countries'.",
+      "verdict": "accurate",
+      "note_he": "זו כותרת המשנה בעמוד הכתבה. הניסוח 'עשוי להסביר' תואם את המילה plausibly בתקציר, ו'מדינות מערביות' תואם את כותרת המאמר."
+    },
+    {
+      "claim_he": "אנשים שנולדו מאוחר יותר מגיעים לגיל מבוגר עם זיכרון טוב יותר מזה של הדורות שקדמו להם, וגם מאבדים אותו בקצב איטי יותר",
+      "claim_source": "body",
+      "verified_figure": "Abstract: 'later-born generations benefit from a double dividend, with higher memory levels entering old age and slower decline thereafter.'",
+      "verdict": "accurate",
+      "note_he": "תואם במדויק את הממצא המרכזי בתקציר המאמר ('דיבידנד כפול')."
+    },
+    {
+      "claim_he": "התבסס על כ-783 אלף הערכות זיכרון בקרב כ-219 אלף אנשים בחמישה מחקרי אורך, עם מעקב של עד 30 שנה",
+      "claim_source": "body",
+      "verified_figure": "Abstract: '~783,000 episodic-memory assessments from ~219,000 individuals in five longitudinal studies followed for up to 30 years'.",
+      "verdict": "accurate",
+      "note_he": "כל ארבעת המספרים (783 אלף הערכות, 219 אלף משתתפים, 5 מחקרים, עד 30 שנה) תואמים את תקציר המאמר."
+    }
+  ]
 }

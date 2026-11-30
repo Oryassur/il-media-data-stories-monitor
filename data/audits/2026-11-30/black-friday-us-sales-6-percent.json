@@ -9,7 +9,73 @@
     }
   ],
   "body_ok": 1,
-  "body_partial": true,
-  "primary_source_search_status": "pending",
-  "claims": []
+  "body_partial": false,
+  "body_note": "Full live-blog item fetched 2026-11-30; not truncated or paywalled (only print/Zen modes are subscriber-locked).",
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-SpendingPulse-Tech-Takes-Center-Stage-This-Black-Friday-as-U-S--Retail-Sales-Rise-5-8-YOY/default.aspx",
+  "primary_source_title": "Mastercard SpendingPulse: Tech Takes Center Stage This Black Friday as U.S. Retail Sales Rise 5.8% YOY (Business Wire, 2026-11-28, preliminary)",
+  "primary_source_alt_urls": [
+    "https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html",
+    "https://www.rttnews.com/3718785/u-s-black-friday-retail-sales-rise-5-8-as-online-spending-jumps-mastercard-spendingpulse.aspx"
+  ],
+  "claims": [
+    {
+      "claim_he": "המכירות בבלאק פריידיי בארה\"ב עלו ב-6%",
+      "claim_source": "headline",
+      "verified_figure": "5.8% YoY (retail sales ex gas & autos, Black Friday 2026 vs 2025, preliminary, not inflation-adjusted)",
+      "verdict": "imprecise",
+      "note_he": "מאסטרקארד דיווחה על עלייה של 5.8%, וגוף הכתבה עצמו מביא את הנתון הזה. הכותרת עיגלה אותו ל-6%. הפער הוא 0.2 נקודת אחוז (כ-3% יחסית), והוא לא משנה את כיוון הממצא או את סדר הגודל שלו. לכן קבעתי 'לא מדויק' ולא 'מוגזם'. ובכל זאת, זה עיגול כלפי מעלה של נתון ראשוני, כשהנתון המדויק עמד לרשות המערכת ונכתב בגוף הכתבה. הכותרת גם לא מציינת שמדובר בנתון נומינלי שלא מנוכה ממנו אינפלציה."
+    },
+    {
+      "claim_he": "העלייה הייתה הודות למוצרי אלקטרוניקה ו-GTA",
+      "claim_source": "headline",
+      "verified_figure": "Electronics & software +7.9% on Black Friday (vs +5.8% overall); release ties GTA VI to spikes of +37.9% on Nov 18 and +43.5% on Nov 19 (launch week), not to Black Friday; e-commerce +13.4% was the largest reported gain",
+      "verdict": "overstated",
+      "note_he": "המסגור 'Tech takes center stage' מופיע בהודעה של מאסטרקארד, ואלקטרוניקה ותוכנה אכן צמחו מהר מהממוצע (7.9% לעומת 5.8%). אבל ההודעה קושרת את GTA VI לזינוקים בשבוע ההשקה, ב-18 וב-19 בנובמבר, ולא לבלאק פריידיי עצמו. היא גם לא מציגה פירוק של תרומת הקטגוריות לצמיחה הכוללת. הכותרת הופכת את זה להסבר סיבתי לכל הצמיחה ('הודות ל...'), ולכן היא חזקה ממה שהנתונים מראים. הכותרת גם משמיטה את הגורם הבולט יותר בהודעה: זינוק של 13.4% במסחר המקוון."
+    },
+    {
+      "claim_he": "המכירות בבלאק פריידיי עלו ב-5.8% לעומת השנה שעברה",
+      "claim_source": "body",
+      "verified_figure": "5.8% YoY",
+      "verdict": "accurate",
+      "note_he": "הנתון זהה לנתון שבהודעה של מאסטרקארד SpendingPulse מ-28.11.2026. כדאי לשים לב שהנתון ראשוני ועשוי להתעדכן."
+    },
+    {
+      "claim_he": "מכירות האלקטרוניקה והתוכנה עלו ב-7.9%, בקשר להשקת GTA VI ב-19 בנובמבר",
+      "claim_source": "body",
+      "verified_figure": "Electronics & software +7.9% YoY on Black Friday; +37.9% Nov 18, +43.5% Nov 19 (GTA VI launch week); +19.2% Thanksgiving",
+      "verdict": "accurate",
+      "note_he": "הנתון 7.9% תואם את ההודעה, וגם הקשר ל-GTA VI מופיע בה. ההודעה מייחסת ל-GTA בעיקר את הזינוקים של 18 ו-19 בנובמבר (37.9% ו-43.5%), ולא ישירות את 7.9% של בלאק פריידיי. בגוף הכתבה הניסוח זהיר יותר מבכותרת, ולכן הוא סביר."
+    },
+    {
+      "claim_he": "מכירות ההלבשה, שהייתה חלשה בחודש כולו, עלו ב-4.4% בבלאק פריידיי",
+      "claim_source": "body",
+      "verified_figure": "Apparel +4.4% YoY on Black Friday (after +7.4% on Thanksgiving)",
+      "verdict": "accurate",
+      "note_he": "הנתון 4.4% לבלאק פריידיי בלבד תואם את ההודעה. ההודעה לא מתארת את ההלבשה כחלשה בחודש כולו, אלא מדברת באופן כללי על 'פתיחה רכה יותר לעונה'. לכן התיאור 'חודש חלש' הוא פרשנות של הכתבה ולא נתון מהמקור. הכתבה גם משמיטה את העלייה של 7.4% בחג ההודיה. אלה הערות שוליים שלא משנות את נכונות הנתון."
+    },
+    {
+      "claim_he": "מכירות התכשיטים עלו ב-4.6%",
+      "claim_source": "body",
+      "verified_figure": "Jewelry +4.6% YoY on Black Friday",
+      "verdict": "accurate",
+      "note_he": "הנתון תואם את ההודעה של מאסטרקארד, ואת הסיקור ב-InStore וב-RTTNews."
+    },
+    {
+      "claim_he": "הנתונים אינם מנוכי אינפלציה ואינם כוללים דלק ורכב",
+      "claim_source": "body",
+      "verified_figure": "Release: 'retail sales excluding gas and autos', 'not adjusted for inflation'",
+      "verdict": "accurate",
+      "note_he": "שתי ההסתייגויות מופיעות במפורש בהודעה. הן מופיעות בגוף הכתבה אבל לא בכותרת."
+    },
+    {
+      "claim_he": "נרשמה עלייה הן בחנויות הפיזיות והן ברכישות המקוונות",
+      "claim_source": "body",
+      "verified_figure": "In-store +3.8% (best Black Friday in-store since 2022 per coverage); e-commerce +13.4%",
+      "verdict": "accurate",
+      "note_he": "הטענה נכונה מבחינת הכיוון: שני הערוצים עלו. הכתבה לא מביאה את המספרים. הפער בין הערוצים גדול (13.4% במקוון לעומת 3.8% בחנויות), והוא אולי הממצא הבולט בהודעה."
+    }
+  ],
+  "worst_verdict": "overstated",
+  "summary_note": "Headline diverges from body: headline rounds 5.8% to 6% (imprecise) and attributes the growth causally to electronics and GTA (overstated). The release ties GTA to the Nov 18-19 launch-week spikes, and online growth of +13.4% was the larger driver. All body figures match Mastercard SpendingPulse's 2026-11-28 preliminary release."
 }
