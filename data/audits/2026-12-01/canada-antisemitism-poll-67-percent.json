@@ -10,7 +10,19 @@
   ],
   "body_ok": 0,
   "body_fetch_error": "HTTP 301 redirect to https://www.walla.co.il/ (homepage) for both /news/world/383963697 and /item/383963697; article body not retrievable",
-  "primary_source_search_status": "in_progress",
-  "claims": [],
-  "status": "pending"
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://www.canada.ca/en/canadian-heritage/services/canada-holocaust/antisemitism/campus-antisemitism-student-experiences-2.html",
+  "primary_source_title": "Campus Antisemitism and Student Experiences II (CASE II) — Government of Canada / Canadian Heritage, November 2026",
+  "primary_source_note": "דוח CASE II, בהזמנת ממשלת קנדה (Canadian Heritage), שהפיקו Association for Canadian Studies ו-Metropolis Institute (ג'ק ג'דוואב, פול הולי). סקר מקוון של Léger (ובחלקו Dynata) בקרב 755 סטודנטים במוסדות על-תיכוניים בקנדה שאינם מזדהים כיהודים, בגיל 17 ומעלה. העבודה בשטח נערכה בין 9 ל-21 בדצמבר 2025, והתוצאות שוקללו לפי גיל, מגדר, אזור, שפת אם, השכלה וילדים במשק הבית. לא דווח מרווח טעות כי זה פאנל מקוון, לא מדגם הסתברותי. לפי הממצא (תקציר מנהלים, סעיף 2.2, איור 2.B), 67% אמרו ש-\"calling for Israel to cease to exist as a state\" אינה אנטישמית. נוסח השאלה המלא ואפשרויות התשובה לא פורסמו בעמוד. לא ברור אם היו קטגוריות 'לא יודע' בתוך ה-67% או מחוצה לו: הדוח מציג רק 'לא אנטישמי' מול 'אנטישמי'. להשוואה: בסקר Léger/ACS לכלל הציבור הקנדי (1,518 נשאלים, 5-7 ביוני 2026) 39% אמרו שקריאה לכך שישראל תחדל להתקיים היא אנטישמית, 28% חלקו על כך ו-33% לא היו בטוחים.",
+  "claims": [
+    {
+      "outlet": "walla",
+      "claim_he": "קנדה: 67% מנשאלים לא רואים בקריאה לחיסול ישראל אנטישמיות",
+      "claim_source": "headline",
+      "verified_figure": "67% מתוך 755 סטודנטים לא-יהודים במוסדות על-תיכוניים בקנדה (CASE II, Léger, דצמבר 2025) אמרו ש-\"calling for Israel to cease to exist as a state\" אינה אנטישמית",
+      "verdict": "imprecise",
+      "note_he": "המספר 67% והפריט שהוא עונה עליו תואמים את המקור הראשי. אבל הכותרת לא מציינת שהנשאלים הם מדגם של 755 סטודנטים לא-יהודים בלבד, והפתיח 'קנדה:' משאיר רושם של סקר בקרב כלל הציבור הקנדי. בסקר Léger לכלל הציבור (יוני 2026) רק 28% אמרו במפורש שקריאה כזו אינה אנטישמית. בנוסף, 'חיסול ישראל' הוא פרפרזה מעט חריפה יותר מהנוסח המקורי, שמדבר על כך שישראל תחדל להתקיים כמדינה. גוף הכתבה לא נשלף, ולכן לא נבדק אם הכתבה עצמה מציינת את אוכלוסיית הסטודנטים."
+    }
+  ],
+  "status": "complete"
 }

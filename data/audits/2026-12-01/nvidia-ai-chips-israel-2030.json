@@ -21,8 +21,44 @@
     }
   ],
   "body_ok": 1,
-  "primary_source_search_status": "searching",
-  "claims": [],
+  "primary_source_search_status": "found",
+  "claims": [
+    {
+      "outlet": "haaretz",
+      "claim_he": "אנבידיה חשפה: יותר מ-200 אלף מעבדי AI ייפרסו בישראל עד 2030",
+      "claim_source": "headline",
+      "verified_figure": "'Together, they will deploy more than 200,000 NVIDIA GPUs', coming online in phases through 2030 (Crusoe, Highrise AI, Nebius, SDS AI)",
+      "verdict": "accurate",
+      "note_he": "תואם להודעת אנבידיה. ראוי לציין שהפריסה היא של ארבע שותפות ולא של אנבידיה עצמה, ושמדובר בתוכנית מוצהרת ולא בהתחייבות מחייבת. גוף הכתבה (מאחורי חומת תשלום) מציין את השותפות במפורש."
+    },
+    {
+      "outlet": "haaretz",
+      "claim_he": "ההשקעה מוערכת בעשרות מיליארדי דולרים בשלוש השנים הקרובות",
+      "claim_source": "body",
+      "verified_figure": "אין נתון השקעה בהודעת אנבידיה; Crusoe לבדה דיווחה (Globes) על השקעות כוללות של כ-10 מיליארד דולר בישראל, לתקופה של 10-15 שנים",
+      "verdict": "unsupported",
+      "note_he": "המקור הראשי זמין ועוסק בנושא, אך אינו כולל סכום השקעה. בפסקה הגלויה לא מצוין מי מעריך את הסכום. נתון ה-10 מיליארד דולר של Crusoe נפרס על פני 10-15 שנים, ולא על שלוש שנים."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "אנבידיה חשפה: יותר מ-200 אלף מעבדי AI ייפרסו בישראל עד 2030",
+      "claim_source": "headline",
+      "verified_figure": "more than 200,000 NVIDIA GPUs by four partners, in phases through 2030",
+      "verdict": "accurate",
+      "note_he": "אותה כתבה כמו בהארץ (סינדיקציה, שגיא כהן). תואם להודעת אנבידיה. הפריסה היא של השותפות, לא של אנבידיה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "ההשקעה מוערכת בעשרות מיליארדי דולרים בשלוש השנים הקרובות",
+      "claim_source": "body",
+      "verified_figure": "אין נתון השקעה בהודעת אנבידיה",
+      "verdict": "unsupported",
+      "note_he": "זהה לכתבה בהארץ: המקור הראשי לא מאשש סכום או מסגרת זמן של שלוש שנים, ובכתבה הגלויה אין ייחוס למעריך."
+    }
+  ],
   "status": "pending",
-  "body_note": "haaretz/themarker: paywalled, only headline+lead+first paragraph readable (same article, Sagi Cohen); ynet: full body readable"
+  "body_note": "haaretz/themarker: paywalled, only headline+lead+first paragraph readable (same article, Sagi Cohen); ynet: full body readable",
+  "primary_source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+  "primary_source_title": "NVIDIA and Partners Power Israel's AI Infrastructure Buildout (NVIDIA Newsroom, 30.11.2026)",
+  "primary_source_note": "הודעה רשמית של אנבידיה מאירוע בתל אביב: ארבע שותפות (Crusoe, Highrise AI, Nebius, SDS AI) 'יחד' יפרסו 'יותר מ-200,000' מעבדי GPU מסוג Blackwell ו-Rubin, שייכנסו לפעולה בשלבים עד 2030. זהו סך מצטבר של תוכניות השותפות (לא פרויקט יחיד ולא הערכה לאומית), ו-200 אלף הוא רף תחתון. ההודעה אינה מפרטת פירוק שמסתכם ל-200 אלף: SDS AI ‏30,240 מעבדי Rubin ב-2027 ועד 100 אלף בשלבים; Crusoe ו-Nebius 'עשרות אלפים' כל אחת; Highrise ללא מספר. אין בהודעה נתוני השקעה בדולרים; נתון החשמל היחיד: ל-Nebius יותר מ-200 מגוואט קיבולת חוזית בישראל."
 }
