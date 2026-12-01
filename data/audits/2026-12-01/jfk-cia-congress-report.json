@@ -65,14 +65,63 @@
       "verified_figure": "דוח צוות המשימה של ועדת הפיקוח של בית הנבחרים (30.11.2026) קובע ש-CIA הסתיר את 'העניין הממושך' שלו באוסוולד וששלושה בכירים מסרו לחוקרים מידע כוזב או מטעה; הדוח מציג זאת כ-'WHAT'S NEW' וקובע שעובדת 180 העמודים אינה מופיעה באף אחת מ-11 הקביעות הרשמיות הקודמות.",
       "verdict": "accurate",
       "note_he": "הכותרת תואמת את ממצאי הדוח. 'חושף' נתמך חלקית בלבד מבחינת חידוש: הדוח עצמו מציין שהחשד לעניין של ה-CIA באוסוולד קיים בקרב חוקרים מאז שנות ה-90, ותיק אוסוולד הוסר מסיווג ב-2023 – אך הדוח הוא הקביעה הרשמית הראשונה בעניין, כך שאין כאן הגזמה מהותית. גוף הכתבה לא אוחזר (הקישור מפנה לדף הבית של וואלה – קישור מת)."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "רצח קנדי: דוח חושף את הטיוח הגדול של ה-CIA ב-4 השנים שקדמו להתנקשות בנשיא ארה\"ב",
+      "claim_source": "headline",
+      "verified_figure": "בדוח, 'ארבע השנים שקדמו לרצח' (נובמבר 1959–נובמבר 1963) הן תקופת איסוף המידע והמעקב אחרי אוסוולד ('collected at least one hundred eighty pages of information about him in the four years before President Kennedy was killed'). הטיוח עצמו – הצגת אוסוולד כ'unknown quantity', הטעיית ועדת וורן (1964) וה-HSCA (1978) – התרחש אחרי ההתנקשות ונמשך עשרות שנים.",
+      "verdict": "misinterpreted",
+      "note_he": "הנתון '4 שנים' מצוטט נכון, אך הוצמד למשמעות הלא נכונה: בדוח אלה שנות המעקב והאיסוף לפני הרצח, ואילו הטיוח הוא ההסתרה וההטעיה שאחרי הרצח. הכותרת יוצרת רושם שהטיוח התרחש לפני ההתנקשות (ואף רומזת לידיעה מוקדמת), דבר שהדוח אינו טוען ואף שולל במפורש מעורבות CIA ידועה ברצח. גוף הכתבה עצמו מנסח זאת נכון ('אספה מידע... בארבע השנים שקדמו להתנקשות – אך לאחריה הטעו בכירים בסוכנות')."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "בארבע השנים שקדמו לרצח צברה סוכנות הביון האמריקנית כ-180 עמודים של מידע מודיעיני על אוסוולד, לרבות מידע שהועבר אליה מגופים ממשלתיים אחרים",
+      "claim_source": "body",
+      "verified_figure": "'at least one hundred eighty pages' בין נובמבר 1959 לנובמבר 1963: משרד החוץ 12 דוחות/28 עמ'; FBI 11 דוחות/111 עמ'; ONI ו-INS 8 עמ'; ה-CIA עצמו הפיק 11 מסמכים/33 עמ' (סה\"כ 180).",
+      "verdict": "accurate",
+      "note_he": "הנתון תואם את הדוח ('כ-180' מול 'לפחות 180' – הבדל זניח), וגוף הכתבה אף מציין נכון שחלק מהמידע הועבר מגופים אחרים. ראוי לציין שרק 33 מתוך 180 העמודים הופקו בידי ה-CIA עצמו; כ-147 עמודים הגיעו ממשרד החוץ, ה-FBI ו-ONI/INS. בפתיח (תת-הכותרת) מופיע הניסוח 'אספה כ-180 עמודי מודיעין' ללא הסייג הזה – זהה לניסוח הדוח ('collected')."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "יותר מ-20 עובדים ובכירים בסוכנות היו מעורבים בכתיבת דוחות מודיעיניים עליו או חתמו עליהם",
+      "claim_source": "body",
+      "verified_figure": "'more than 20 CIA employees or officials drafted or signed for intelligence reports on the ex-Marine defector between 1959 and 1963'.",
+      "verdict": "accurate",
+      "note_he": "תואם את הדוח במדויק, כולל טווח השנים 1959–1963."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "דוח חדש של הקונגרס האמריקני מאשים את ה-CIA... בטיוח שנמשך עשרות שנים",
+      "claim_source": "body",
+      "verified_figure": "הטעיית ועדת וורן (1964) ו-HSCA (1978); עדות אנגלטון ותיק אוסוולד הוסרו מסיווג במלואם רק ב-2023; תיק ג'ואנידס פורסם במלואו ב-2025.",
+      "verdict": "accurate",
+      "note_he": "גוף הכתבה ממקם נכון את הטיוח כמשתרע לאורך עשורים לאחר הרצח – בניגוד לכותרת, שמצמידה אותו ל-4 השנים שלפני הרצח. הנתון נתמך בדוח."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "הדוח... מתבסס על עשרות אלפי עמודים של מסמכים שהיו חסויים במשך עשרות שנים, ושסיווגם הוסר בעקבות צו נשיאותי שעליו חתם... טראמפ בינואר אשתקד",
+      "claim_source": "body",
+      "verified_figure": "לפי הדוח, בעקבות צו נשיאותי 14176 (ינואר 2025) פורסמו 2,709 מסמכים בהיקף של כמעט 100,000 עמודים (כולל פרסום נוסף ב-30.1.2026).",
+      "verdict": "accurate",
+      "note_he": "'עשרות אלפי עמודים' עקבי עם 'כמעט 100,000 עמודים' שבדוח, אם כי מעט ממעיט בהיקף. תאריך הצו (ינואר 2025 – 'אשתקד') נכון."
+    },
+    {
+      "outlet": "ynet",
+      "claim_he": "שלושה בכירים בסוכנות הביון האמריקנית... מסרו לאורך השנים עדויות כוזבות או מטעות לחוקרי ההתנקשות",
+      "claim_source": "body",
+      "verified_figure": "'Three senior CIA officers gave false or misleading accounts to official investigators' – הלמס, אנגלטון וג'ואנידס.",
+      "verdict": "accurate",
+      "note_he": "תואם את ממצא מס' 4 בדוח, כולל שמות הבכירים. הדוח אף מציין שתוכנית HTLINGUAL פעלה נגד אוסוולד מנובמבר 1959 עד מאי 1962, בהתאם לתיאור בכתבה."
     }
   ],
-  "status": "in_progress",
+  "status": "complete",
   "body_fetch_error": {
     "haaretz": "Paywall (.premium): only lead/summary visible, no JSON-LD articleBody",
     "kan": "HTTP 403 (Cloudflare challenge) for both WebFetch and curl",
     "walla": "HTTP 301 redirect to walla.co.il homepage (dead link; /item/383963846 also redirects home)"
   },
   "primary_source_url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf",
-  "primary_source_title": "What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176 (Task Force on the Declassification of Federal Secrets Staff Report, House Committee on Oversight and Government Reform, November 30, 2026)"
+  "primary_source_title": "What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176 (Task Force on the Declassification of Federal Secrets Staff Report, House Committee on Oversight and Government Reform, November 30, 2026)",
+  "primary_source_note": "המקור הראשי הוא דוח סגל של צוות המשימה להסרת סיווג מסמכים פדרליים (בראשות חברת הקונגרס אנה פאולינה לונה) בוועדת הפיקוח והרפורמה הממשלתית של בית הנבחרים (יו\"ר ג'יימס קומר), 'What We Know Now', שפורסם ב-30.11.2026 (73 עמודים). הדוח אותר בחיפוש באנגלית ובעברית (דרך דיווחי CBS, The Hill, NewsNation ו-ABC ודף ההודעה באתר oversight.house.gov), וה-PDF הורד מאתר הוועדה ונקרא במלואו. הנתונים המרכזיים: לפחות 180 עמודי מידע על אוסוולד ב-CIA בנובמבר 1959–נובמבר 1963 (מתוכם 33 שהפיק ה-CIA עצמו), יותר מ-20 עובדי CIA שכתבו עליו דוחות, ושלושה בכירים שהטעו את החוקרים. כתבת הגרדיאן, שחשפה את הדוח לפני פרסומו, לא נבדקה ישירות (הדומיין חסום לכלי האחזור)."
 }
