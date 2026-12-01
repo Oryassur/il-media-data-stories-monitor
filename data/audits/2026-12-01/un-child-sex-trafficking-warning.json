@@ -9,8 +9,21 @@
     }
   ],
   "body_ok": 0,
-  "primary_source_search_status": "in_progress",
-  "claims": [],
-  "status": "pending",
-  "body_fetch_error": "301 redirect to https://www.walla.co.il/ (homepage) for both news.walla.co.il/news/world/383963849 and news.walla.co.il/item/383963849; article body not retrievable"
+  "primary_source_search_status": "found",
+  "claims": [
+    {
+      "outlet": "walla",
+      "claim_he": "זינוק בסחר המיני בקטינות: האזהרה החמורה של האו\"ם",
+      "claim_source": "headline",
+      "verified_figure": "UNODC GLOTIP 2026: global detection rate of girls trafficked for sexual exploitation +12% (2022→2024), +78% (2019→2024); total detected victims flat vs 2022; girls' share of detected sexual-exploitation victims 23%→33% (per wire reports)",
+      "verdict": "accurate",
+      "note_he": "כיוון המגמה ועוצמתה נתמכים: עלייה של 78% מאז 2019 ו-12% בשנתיים האחרונות, בזמן שסך הקורבנות לא השתנה, מצדיקה את התיאור 'זינוק' (גם סוכנויות בינלאומיות השתמשו ב-surge/sharp rise, אף שהאו\"ם עצמו כתב 'increase'). הכותרת מופיעה במדור 'עולם' ואינה מכלילה לישראל; ההיקף הגלובלי אינו מצוין בכותרת אך אינו מטעה. הסתייגות: הנתונים הם על קורבנות שזוהו, לא על היקף התופעה בפועל. גוף הכתבה לא היה נגיש (הפניה לדף הבית), ולכן נבדקה הכותרת בלבד."
+    }
+  ],
+  "status": "complete",
+  "body_fetch_error": "301 redirect to https://www.walla.co.il/ (homepage) for both news.walla.co.il/news/world/383963849 and news.walla.co.il/item/383963849; article body not retrievable",
+  "primary_source_url": "https://news.un.org/en/story/2026/11/1168900",
+  "primary_source_title": "UNODC Global Report on Trafficking in Persons 2026 (launched 30 Nov 2026, Vienna) — via UN News: \"Digital tools fuel a new era of human trafficking, UN report reveals\"",
+  "primary_source_note": "המקור: הדוח העולמי של UNODC (משרד האו\"ם לסמים ולפשיעה) על סחר בבני אדם 2026, שפורסם ב-30.11.2026. לפי UN News: שיעור הזיהוי העולמי של נערות שנסחרו לניצול מיני עלה ב-12% בין 2022 ל-2024 וב-78% בין 2019 ל-2024; המגמה נצפתה ב\"רוב האזורים\" והוגדרה \"מגמה עולמית ארוכת טווח\". המספר הכולל של הקורבנות שזוהו ב-2024 היה דומה לרמת 2022, כלומר העלייה ייחודית לנערות. לפי דיווחי סוכנויות (RTE ואחרות), חלקן של נערות מבין קורבנות הניצול המיני שזוהו עלה מ-23% ל-33%. (סיכום חיפוש אחד ייחס זאת ל-2024 לעומת 2022 בעלייה של 5 נקודות האחוז בלבד; הסתירה לא הוכרעה כי הנוסח המקורי לא אומת.) UN News עצמו משתמש במונח \"increase\" ולא \"surge\"; חלק מהדיווחים בעיתונות (Malay Mail: \"surge\", Particle: \"sharp rise\") משתמשים בניסוח חריף יותר. הנתונים מתייחסים לקורבנות שזוהו (detected), ולכן משקפים גם אכיפה וזיהוי ולא רק את היקף התופעה בפועל. דף ההודעה לעיתונות של UNODC, דף הדוח וקובץ ה-PDF החזירו 404 בזמן הבדיקה, ולכן הנתונים אומתו דרך UN News (ערוץ רשמי של האו\"ם) ודיווחי סוכנויות.",
+  "claims_note": "body_ok=0: only the headline could be audited; no numeric figures from the article body were checked."
 }

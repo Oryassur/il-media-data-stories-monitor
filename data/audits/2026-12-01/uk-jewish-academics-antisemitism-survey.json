@@ -9,7 +9,83 @@
     }
   ],
   "body_ok": 1,
-  "primary_source_search_status": "in_progress",
-  "claims": [],
-  "status": "in_progress"
+  "primary_source_search_status": "found",
+  "claims": [
+    {
+      "outlet": "i24",
+      "claim_he": "Nearly 70% of Jewish academics surveyed report antisemitism at UK universities",
+      "claim_source": "headline",
+      "verified_figure": "69% of 106 respondents (ICPG members) said they had experienced antisemitism at work",
+      "verdict": "accurate",
+      "note_he": "הדוח מציין 69% ('almost seven in ten'), כך ש'כמעט 70%' הוא עיגול תקין. המילה 'surveyed' בכותרת מגבילה נכון את הטענה למשיבי הסקר. עם זאת הכותרת אינה מציינת שמדובר ב-106 משיבים בלבד, חברי ארגון יחיד שבחרו להשתתף."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "Nearly seven in 10 Jewish academics surveyed said they had experienced antisemitism at work",
+      "claim_source": "body",
+      "verified_figure": "69% of 106 respondents",
+      "verdict": "accurate",
+      "note_he": "הנוסח בגוף הכתבה זהה כמעט מילה במילה לניסוח בתקציר המנהלים של הדוח (69%). אין פער בין הכותרת לגוף מבחינת המספר."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "76% said they believed the problem had worsened since the Oct. 7, 2023, attacks",
+      "claim_source": "body",
+      "verified_figure": "76% say antisemitism at universities has increased since 7 October 2023 (50% 'significantly')",
+      "verdict": "accurate",
+      "note_he": "הנתון תואם במדויק את הדוח. מדובר בתפיסה סובייקטיבית של המשיבים לגבי מגמה, ולא במדידה של אירועים, וכך הוא גם מוצג בכתבה ('believed')."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "42% reported antisemitic behavior from colleagues and 28% from students",
+      "claim_source": "body",
+      "verified_figure": "42% from colleagues; 28% targeted by students",
+      "verdict": "accurate",
+      "note_he": "שני הנתונים תואמים את הדוח במדויק. האחוזים מחושבים מכלל 106 המשיבים."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "Some 45% of respondents are considering leaving their jobs or British academia altogether",
+      "claim_source": "body",
+      "verified_figure": "45% said they are considering leaving their current post or UK academia altogether because of antisemitism",
+      "verdict": "accurate",
+      "note_he": "הנתון ותחומו (עזיבת המשרה הנוכחית או האקדמיה הבריטית כולה) תואמים את הדוח, והכתבה מייחסת אותו ל'משיבים'. הכתבה משמיטה שמדובר בכ-48 איש מתוך מדגם של 106, ושהדוח מייחס זאת במפורש לאנטישמיות."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "68% avoided discussing certain topics with colleagues; 42% self-censored in academic or public statements",
+      "claim_source": "body",
+      "verified_figure": "68% avoided topics with colleagues for fear of repercussions; 42% self-censored academic or public commentary",
+      "verdict": "accurate",
+      "note_he": "שני הנתונים תואמים את הדוח במדויק."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "Nearly one in five said antisemitism had led to their exclusion from professional networks or research collaborations",
+      "claim_source": "body",
+      "verified_figure": "19% believed they had been excluded from professional networks and collaborations",
+      "verdict": "accurate",
+      "note_he": "19% בדוח, ולכן 'כמעט אחד מכל חמישה' מדויק. הדוח מנסח זאת כתחושת המשיבים ('believed'), והכתבה מנסחת זאת כדיווח שלהם ('said'), וזה סביר."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "More than half said their well-being had suffered significantly",
+      "claim_source": "body",
+      "verified_figure": "59% reported a considerable or severe impact on personal wellbeing; 5% no impact",
+      "verdict": "accurate",
+      "note_he": "59% דיווחו על השפעה 'ניכרת או חמורה' על רווחתם, כך ש'יותר ממחצית' ו'באופן משמעותי' הם תיאור הוגן של הנתון."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "The report said most respondents were reluctant to report incidents for fear of harming their careers",
+      "claim_source": "body",
+      "verified_figure": "49% believed reporting antisemitism would bring professional repercussions (21% did not); no 'most reluctant to report' figure found in the report",
+      "verdict": "overstated",
+      "note_he": "הדוח מציין ש'כמעט מחצית' (49%) מאמינים שדיווח על אנטישמיות יגרור השלכות מקצועיות. זה פחות מרוב, וזו אמונה לגבי השלכות ולא נתון על הימנעות בפועל מדיווח. לא נמצא בדוח ניסוח שלפיו 'רוב המשיבים נמנעו מלדווח', ולכן הכתבה מנפחת את הנתון ומייחסת אותו לדוח."
+    }
+  ],
+  "status": "complete",
+  "primary_source_url": "https://icpg.org.uk/wp-content/uploads/2026/11/ICPG-Report-Nov2026-Web-version.pdf",
+  "primary_source_title": "Under Threat: The antisemitism crisis faced by Jewish academics in the UK (Intra-Communal Professorial Group, ICPG, November 2026)",
+  "primary_source_note": "שם הארגון ב-i24 נכון (ICPG, בראשות אנתוני ג'וליוס). הדוח מבוסס על סקר מקוון שהופץ במייל ובוואטסאפ לכ-140 חברי ה-ICPG בין יולי לאוקטובר 2026; ענו 106, 68% מהם בתפקידים בכירים (38% פרופסורים). כל האחוזים מחושבים מתוך 106 משיבים, ללא שקלול ומבחני מובהקות. הדוח עצמו מדגיש שהמדגם בחירה-עצמית, לא אקראי, מארגון יחיד, ושאין להכליל את הממצאים על כלל הסגל היהודי באקדמיה הבריטית — הסתייגות שאינה מופיעה בכתבת i24, שגם אינה מציינת את גודל המדגם."
 }

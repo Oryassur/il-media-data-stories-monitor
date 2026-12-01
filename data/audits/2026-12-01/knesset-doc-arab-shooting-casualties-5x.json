@@ -8,8 +8,9 @@
       "url": "https://news.walla.co.il/news/israel/383963772"
     }
   ],
-  "body_ok": null,
-  "primary_source_search_status": "pending",
+  "body_ok": 1,
+  "primary_source_search_status": "in_progress",
   "claims": [],
-  "status": "pending"
+  "status": "pending",
+  "body_fetch_note": "Legacy news.walla.co.il URL 301-redirects to homepage; body retrieved from https://www.walla.co.il/news/israel/383963772 (JSON-LD articleBody), published 2026-11-30T11:35+02:00, author יואב איתיאל"
 }

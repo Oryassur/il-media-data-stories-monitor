@@ -8,8 +8,21 @@
       "url": "https://news.walla.co.il/news/israel/383963700"
     }
   ],
-  "body_ok": null,
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "status": "pending"
+  "body_ok": 0,
+  "body_fetch_error": "HTTP 301 -> https://www.walla.co.il/ (homepage). Every news.walla.co.il article URL tested from this environment (including other items from the same 2026-11-30 archive snapshot and the /item/3839637 form) returns the same 301 to the homepage, so the body could not be retrieved; likely geo/bot redirect, not article removal. Archive snapshot 2026-11-30T10:44:57Z shows byline 'אביחי חיים | 06:15'. A search-engine index lists the same URL under the title 'מציאות עגומה: יותר ממחצית מההורים נפגעו כלכלית במלחמה עם איראן' (i.e. with 'כלכלית'), but the body itself was not read.",
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://www.taubcenter.org.il/wp-content/uploads/2026/11/Routine-collapse-2026-ENG.pdf",
+  "primary_source_title": "When Routine Breaks Down: Perspectives of Parents of Young Children During Wartime (Taub Center Initiative on Early Childhood Development and Inequality; Shay, Caller, Shavit, Blank; November 2026)",
+  "primary_source_note": "סקר של יוזמת מרכז טאוב לגיל הרך, 1,875 הורים לילדים בגילי 2–6, נאסף 15–25 במרץ 2026 בעיצומה של מלחמת ישראל–איראן השנייה (28.2–17.4.2026). דגימת כדור שלג דרך קבוצות וואטסאפ של הורים, גננות ומנהלות מעונות; לפי החוקרים הסקר אינו מבוסס על דגימה הסתברותית ואינו בהכרח מייצג. שאלת המקור: 'האם משפחתכם נפגעה כלכלית בעקבות המלחמה, למשל בשל שיבוש בתעסוקה או בעסק?' — 44.5% לא נפגעו כלל, 29.7% פגיעה קלה, 14.7% בינונית, 11.1% קשה; כלומר 55.5% דיווחו על פגיעה כלכלית בדרגה כלשהי ('more than half of the survey respondents reported experiencing some degree of financial hardship'). פגיעה כלכלית משמעותית (בינונית/קשה) — כ-25.8%. נתונים אלה אומתו גם בדיווח מעריב (article-1393490) על אותו סקר. ממצאים נוספים בדו\"ח: 67%–86% מההורים דיווחו על הידרדרות ברוגע, ריכוז, סבלנות או תפקוד בעבודה — אך הנתון 'יותר ממחצית' בכותרת תואם את מדד הפגיעה הכלכלית.",
+  "claims": [
+    {
+      "outlet": "walla",
+      "claim_he": "יותר ממחצית מההורים נפגעו במלחמה עם איראן",
+      "claim_source": "headline",
+      "verified_figure": "55.5% מ-1,875 הורים לילדים בגילי 2–6 (מדגם כדור שלג, לא מייצג) דיווחו על פגיעה כלכלית כלשהי במשפחה בעקבות המלחמה; 29.7% מתוכם פגיעה קלה; פגיעה בינונית/קשה — 25.8%. מרכז טאוב, מרץ 2026.",
+      "verdict": "overstated",
+      "note_he": "המספר עצמו (יותר ממחצית = 55.5%) נכון, אך כותרת עמוד הבית משמיטה את המילה 'כלכלית' והופכת שאלה צרה על פגיעה כלכלית (כולל 'פגיעה קלה', כמעט מחצית מהמדווחים) ל'נפגעו' כללי; בנוסף 'ההורים' מכליל לכלל ההורים בישראל, בעוד הסקר כולל רק הורים לילדים בני 2–6 במדגם לא מייצג. לפי אינדקס מנוע חיפוש, כותרת הכתבה עצמה בוואלה כוללת 'נפגעו כלכלית' — כלומר הניסוח המדויק קיים בכתבה והקיצור נעשה בכותרת עמוד הבית (גוף הכתבה לא נקרא)."
+    }
+  ],
+  "status": "complete"
 }

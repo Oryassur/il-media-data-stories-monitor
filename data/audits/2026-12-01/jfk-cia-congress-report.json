@@ -26,8 +26,20 @@
       "url": "https://www.ynet.co.il/news/article/rku11vnj1ql"
     }
   ],
-  "body_ok": null,
-  "primary_source_search_status": "pending",
+  "body_ok": {
+    "haaretz": 0,
+    "kan": 0,
+    "walla": 0,
+    "ynet": 1
+  },
+  "primary_source_search_status": "found",
   "claims": [],
-  "status": "pending"
+  "status": "in_progress",
+  "body_fetch_error": {
+    "haaretz": "Paywall (.premium): only lead/summary visible, no JSON-LD articleBody",
+    "kan": "HTTP 403 (Cloudflare challenge) for both WebFetch and curl",
+    "walla": "HTTP 301 redirect to walla.co.il homepage (dead link; /item/383963846 also redirects home)"
+  },
+  "primary_source_url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf",
+  "primary_source_title": "What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176 (Task Force on the Declassification of Federal Secrets Staff Report, House Committee on Oversight and Government Reform, November 30, 2026)"
 }

@@ -20,8 +20,9 @@
       "url": "https://www.ynet.co.il/digital/technews/article/h1g311qjkql"
     }
   ],
-  "body_ok": null,
-  "primary_source_search_status": "pending",
+  "body_ok": 1,
+  "primary_source_search_status": "searching",
   "claims": [],
-  "status": "pending"
+  "status": "pending",
+  "body_note": "haaretz/themarker: paywalled, only headline+lead+first paragraph readable (same article, Sagi Cohen); ynet: full body readable"
 }

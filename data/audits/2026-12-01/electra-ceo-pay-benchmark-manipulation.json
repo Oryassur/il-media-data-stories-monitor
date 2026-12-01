@@ -8,8 +8,9 @@
       "url": "https://www.themarker.com/markets/2026-11-30/ty-article/.premium/000001a2-2cd7-d4e3-a3a6-ffff8f110000"
     }
   ],
-  "body_ok": null,
-  "primary_source_search_status": "pending",
+  "body_ok": 0,
+  "primary_source_search_status": "in_progress",
   "claims": [],
-  "status": "pending"
+  "status": "pending",
+  "body_fetch_error": "paywall (premium) — only headline, 3-line subheadline and first sentence visible"
 }
