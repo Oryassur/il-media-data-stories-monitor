@@ -1,0 +1,33 @@
+{
+  "slug": "jfk-cia-congress-report",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 6,
+      "headline": "דו\"ח שיפרסם הקונגרס צפוי להאשים את ה-CIA בטיוח מתמשך בפרשת רצח קנדי",
+      "url": "https://www.haaretz.co.il/news/world/america/2026-11-30/ty-article/.premium/000001a2-2d46-df92-a1ff-7defa7aa0000"
+    },
+    {
+      "outlet": "kan",
+      "rank": 2,
+      "headline": "דיווח: ה-CIA הסתירה מידע על הרוצח של קנדי במשך עשרות שנים",
+      "url": "https://www.kan.org.il/content/kan-news/global/1124962/"
+    },
+    {
+      "outlet": "walla",
+      "rank": 6,
+      "headline": "דוח בקונגרס חושף: ה-CIA הסתיר מידע על רוצח קנדי",
+      "url": "https://news.walla.co.il/news/world/383963846"
+    },
+    {
+      "outlet": "ynet",
+      "rank": 6,
+      "headline": "רצח קנדי: דוח חושף את הטיוח הגדול של ה-CIA ב-4 השנים שקדמו להתנקשות בנשיא ארה\"ב",
+      "url": "https://www.ynet.co.il/news/article/rku11vnj1ql"
+    }
+  ],
+  "body_ok": null,
+  "primary_source_search_status": "pending",
+  "claims": [],
+  "status": "pending"
+}

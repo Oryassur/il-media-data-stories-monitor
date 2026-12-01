@@ -1,0 +1,27 @@
+{
+  "slug": "nvidia-ai-chips-israel-2030",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 16,
+      "headline": "אנבידיה חשפה: יותר מ–200 אלף מעבדי AI ייפרסו בישראל עד 2030",
+      "url": "https://www.haaretz.co.il/tmr/technation/2026-11-30/ty-article/.highlight/000001a2-2c80-d839-a9bf-2ea8efd70000"
+    },
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "אנבידיה חשפה: יותר מ–200 אלף מעבדי AI ייפרסו בישראל עד 2030",
+      "url": "https://www.themarker.com/technation/2026-11-30/ty-article/.highlight/000001a2-2c80-d839-a9bf-2ea8efd70000"
+    },
+    {
+      "outlet": "ynet",
+      "rank": 9,
+      "headline": "אנבידיה רוצה להפוך את ישראל למעצמת AI. והחשמל?",
+      "url": "https://www.ynet.co.il/digital/technews/article/h1g311qjkql"
+    }
+  ],
+  "body_ok": null,
+  "primary_source_search_status": "pending",
+  "claims": [],
+  "status": "pending"
+}

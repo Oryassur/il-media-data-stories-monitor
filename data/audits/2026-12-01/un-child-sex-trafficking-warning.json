@@ -1,0 +1,16 @@
+{
+  "slug": "un-child-sex-trafficking-warning",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 8,
+      "headline": "זינוק בסחר המיני בקטינות: האזהרה החמורה של האו\"ם",
+      "url": "https://news.walla.co.il/news/world/383963849"
+    }
+  ],
+  "body_ok": 0,
+  "primary_source_search_status": "in_progress",
+  "claims": [],
+  "status": "pending",
+  "body_fetch_error": "301 redirect to https://www.walla.co.il/ (homepage) for both news.walla.co.il/news/world/383963849 and news.walla.co.il/item/383963849; article body not retrievable"
+}

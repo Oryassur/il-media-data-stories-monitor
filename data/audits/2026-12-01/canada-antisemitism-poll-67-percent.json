@@ -1,0 +1,16 @@
+{
+  "slug": "canada-antisemitism-poll-67-percent",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 3,
+      "headline": "קנדה: 67% מנשאלים לא רואים בקריאה לחיסול ישראל אנטישמיות",
+      "url": "https://news.walla.co.il/news/world/383963697"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "HTTP 301 redirect to https://www.walla.co.il/ (homepage) for both /news/world/383963697 and /item/383963697; article body not retrievable",
+  "primary_source_search_status": "in_progress",
+  "claims": [],
+  "status": "pending"
+}
