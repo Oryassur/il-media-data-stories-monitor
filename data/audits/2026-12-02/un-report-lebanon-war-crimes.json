@@ -16,11 +16,65 @@
     }
   ],
   "body_fetch": {
-    "haaretz": {"body_ok": 0, "reason": "403 - paywalled/.premium"},
-    "walla": {"body_ok": 0, "reason": "redirected to homepage on fetch"}
+    "haaretz": {
+      "body_ok": 0,
+      "reason": "403 - paywalled/.premium; only headline available, audited headline-only"
+    },
+    "walla": {
+      "body_ok": 0,
+      "reason": "redirected to homepage on fetch; only headline available, audited headline-only"
+    }
   },
-  "primary_source_search": {"status": "pending"},
-  "claims": [],
-  "summary_he": "",
-  "status": "skeleton"
+  "primary_source_search": {
+    "status": "done",
+    "sources_found": [
+      {
+        "title": "United Nations Human Rights: Lebanon Assessment Report (OHCHR assessment mission, published 2026-12-01, covers 2026-03-02 to 2026-06-15)",
+        "url": "https://www.ohchr.org/en/documents/country-reports/united-nations-human-rights-lebanon-assessment-report",
+        "access": "located via search; direct fetch returned 403, full text not read"
+      },
+      {
+        "title": "OHCHR press release: 'Lebanon: UN Human Rights report charges war crimes and crimes against humanity in Israel's conflict with Hezbollah'",
+        "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+        "access": "title and search snippet only; direct fetch 403"
+      },
+      {
+        "title": "UN Geneva press briefing transcript 2026-12-01 (Türk: 'We have found reasonable grounds to believe that Israel committed war crimes')",
+        "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-01",
+        "access": "read (ASR transcript)"
+      },
+      {
+        "title": "PBS/AP: UN says it has 'reasonable grounds to believe' Israel committed war crimes in Lebanon",
+        "url": "https://www.pbs.org/newshour/world/un-says-it-has-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon",
+        "access": "read (secondary)"
+      },
+      {
+        "title": "France 24: UN report slams likely Israeli 'crimes against humanity' in Lebanon",
+        "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+        "access": "read (secondary)"
+      }
+    ],
+    "sources_not_found": [
+      "Full PDF text of the OHCHR Lebanon Assessment Report (ohchr.org returns 403 to our fetcher)",
+      "No Hebrew-language primary source; Hebrew search surfaced only 2006-war material"
+    ]
+  },
+  "claims": [
+    {
+      "claim_he": "דו\"ח של האו\"ם: ישראל ביצעה פשעי מלחמה בלבנון בזמן המלחמה עם איראן",
+      "outlet": "haaretz",
+      "source_figure": "OHCHR Lebanon Assessment Report (1.12.2026, תקופה 2.3–15.6.2026): \"reasonable grounds to believe that Israel committed war crimes\"; חלק מההתנהלות \"may have amounted to\" פשעים נגד האנושות; גם חיזבאללה ביצע פשעי מלחמה (תקיפות על צפון ישראל)",
+      "verdict": "imprecise",
+      "note_he": "הדו\"ח קיים ואכן קובע ממצא של פשעי מלחמה מצד ישראל, אך ברף הראייתי של ועדות בירור עובדות של האו\"ם – \"יסוד סביר להאמין\" – ולא כקביעה שיפוטית מוחלטת. הכותרת משמיטה את הסייג הזה ומציגה את הממצא כעובדה מוכרעת. תקופת הדו\"ח (מרץ–יוני 2026) חופפת למלחמה האזורית שהחלה בתקיפה האמריקנית-ישראלית על איראן, כך ש'בזמן המלחמה עם איראן' סביר. הכותרת אינה מגזימה במהות (המסמך אכן מאשים בפשעי מלחמה ואף מרחיק לכת עם פשעים נגד האנושות), ולכן 'לא מדויק' ולא 'מוגזם'. השמטת הממצא המקביל נגד חיזבאללה היא סוגיית מסגור שמחוץ לתחום הביקורת. טקסט הדו\"ח המלא לא נקרא (403); הניסוח אומת מתמליל תדריך האו\"ם ומדיווחי AP/France24."
+    },
+    {
+      "claim_he": "חקירת האו\"ם: ישראל ביצעה פשעי מלחמה בלבנון",
+      "outlet": "walla",
+      "source_figure": "OHCHR Lebanon Assessment Report (assessment mission, 1.12.2026): \"reasonable grounds to believe that Israel committed war crimes\"",
+      "verdict": "imprecise",
+      "note_he": "מדובר בדו\"ח של משלחת הערכה של משרד נציב זכויות האדם של האו\"ם (OHCHR) שהתבסס על יותר מ-350 ראיונות – תיאורו כ'חקירה' סביר. הממצא של פשעי מלחמה מצד ישראל אכן מופיע בדו\"ח, אך מנוסח ברף 'יסוד סביר להאמין' שהכותרת משמיטה, ולכן היא מציגה ממצא מסויג כקביעה חלוטה. אין כאן הגזמה מהותית ולא סילוף. גם כאן לא נקרא הטקסט המלא של הדו\"ח (403), והניסוח אומת מתמליל התדריך בז'נבה ומדיווחי סוכנויות."
+    }
+  ],
+  "summary_he": "הדו\"ח שאליו מתייחסות הכותרות קיים: דו\"ח משלחת ההערכה של משרד נציב האו\"ם לזכויות אדם (OHCHR) על לבנון, שפורסם ב-1 בדצמבר 2026 ומכסה את התקופה 2 במרץ–15 ביוני 2026. לפי תמליל תדריך האו\"ם בז'נבה ולפי דיווחי AP ו-France 24, הנציב פולקר טורק אמר כי נמצא \"יסוד סביר להאמין שישראל ביצעה פשעי מלחמה\", וכי חלק מההתנהלות עשויה להגיע לכדי פשעים נגד האנושות (עקירה כפויה, תקיפות אוויריות בלתי חוקיות, הריגת צוותי חירום ועיתונאים). הדו\"ח קבע גם כי תקיפות חיזבאללה על אוכלוסייה אזרחית בצפון ישראל עלו כדי פשעי מלחמה. הכותרות בהארץ ובוואלה מציגות את הממצא כקביעה חלוטה ('ישראל ביצעה'), ומשמיטות את הרף הראייתי 'יסוד סביר להאמין', שהוא הסטנדרט המקובל בגופי בירור עובדות של האו\"ם ואינו הכרעה שיפוטית. זו אינה הגזמה מהותית, כי המסמך אכן מייחס לישראל פשעי מלחמה ואף מעלה חשד לפשעים נגד האנושות, ולכן שתי הכותרות סווגו 'לא מדויק' (imprecise). גוף הכתבות לא היה נגיש (הארץ: חומת תשלום/403, וואלה: הפניה לעמוד הבית), ולכן הבדיקה מתבססת על הכותרות בלבד. גם הטקסט המלא של הדו\"ח לא נקרא, כי אתר OHCHR החזיר 403. הניסוח אומת מתמליל התדריך הרשמי ומדיווחי סוכנויות הידיעות, ולא מהמסמך עצמו.",
+  "status": "done"
 }
