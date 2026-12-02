@@ -10,10 +10,99 @@
     }
   ],
   "body_fetch": {
-    "n12": {"body_ok": 1, "method": "json-ld articleBody"}
+    "n12": {
+      "body_ok": 1,
+      "method": "json-ld articleBody"
+    }
   },
-  "primary_source_search": {"status": "pending"},
-  "claims": [],
-  "summary_he": "",
-  "status": "skeleton"
+  "primary_source_search": {
+    "status": "done",
+    "sources_found": [
+      "WSJ, 'Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz' (Benoit Faucon & Omar Abdel-Baqui, 1-2 Dec 2026) — wsj.com paywalled/unfetchable; full text read via Hindustan Times syndication: https://www.hindustantimes.com/world-news/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-101796181820212.html (aggregated at https://khanlist.com/story/iranian-oil-is-trickling-through-the-us-blockade-of-hormuz-c7668277); canonical https://www.wsj.com/world/middle-east/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-34b7a863",
+      "Secondary relays consistent with WSJ: https://www.israelnationalnews.com/news/437615 ; https://news-usa.today/iran-uses-land-and-sea-routes-to-slip-oil-past-u-s-blockade/",
+      "EIA OPEC revenue fact sheet (July 2025, no 2025 Iran figure): https://www.eia.gov/international/content/analysis/special_topics/OPEC_Revenues_Fact_Sheet ; EIA SHIP Act 2025 report (Iran crude+condensate revenue 2024 = $43B): https://www.eia.gov/international/content/analysis/special_topics/SHIP_Act/SHIP-Act_2025.pdf",
+      "Blockade timeline context: Reuters via https://www.investing.com/news/commodities-news/blockade-succeeds-where-sanctions-failed-as-iran-oil-exports-stall-4884076 (reimposed Jul 14); JPost https://www.jpost.com/middle-east/iran-news/article-911922 (suspension after Jun 17 agreement)",
+      "Earlier CENTCOM figure ($25B, Adm. Cooper): https://www.timesofisrael.com/liveblog_entry/centcom-chief-us-has-blocked-iran-from-exporting-25b-worth-of-oil/"
+    ],
+    "sources_not_found": [
+      "Kpler / Vortexa underlying datasets (proprietary; figures available only as quoted by WSJ)",
+      "EIA publication containing a 2025 Iran crude+condensate export revenue figure of ~$48B",
+      "CENTCOM press release/statement with the >$33B figure (only WSJ relay found)",
+      "OFAC designation record naming tanker Ujala (2024)"
+    ]
+  },
+  "claims": [
+    {
+      "claim_he": "לפי Kpler, במהלך המצור ייצאה איראן יותר מ-180 משלוחים של גז בבקבוקים, מוצרי נפט מזוקקים, ביטומן ופטרוכימיה (כותרת: 'יותר מ-180 משלוחים כבר יצאו')",
+      "outlet": "n12",
+      "source_figure": "WSJ: Kpler data — 'more than 180 cargoes' of bottled gas, refined products, bitumen and petrochemicals during the blockade, mostly to regional ports or China, Pakistan, India",
+      "verdict": "accurate",
+      "note_he": "המספר, הייחוס ל-Kpler ופילוח סוגי המוצרים ויעדי המשלוחים תואמים את דיווח הוול סטריט ג'ורנל (נקרא במלואו דרך הסינדיקציה ב-Hindustan Times). נתוני Kpler עצמם קנייניים ואינם פומביים."
+    },
+    {
+      "claim_he": "ניתוח של הוול סטריט ג'ורנל העריך את שווי המשלוחים בכמיליארד דולר, אם כי מחירי המכירה בפועל עשויים להיות שונים",
+      "outlet": "n12",
+      "source_figure": "WSJ: cargoes 'worth about $1 billion based on a Wall Street Journal analysis' of Argus Media pricing; 'actual sales prices could be different'",
+      "verdict": "accurate",
+      "note_he": "הסכום וההסתייגות הועברו נאמנה. הכותרת ('דיווח בשווי מיליארד דולר') מנוסחת ברישול, ואינה מציינת שמדובר בהערכה של WSJ המבוססת על מחירי Argus, אבל גוף הכתבה מבהיר זאת."
+    },
+    {
+      "claim_he": "לפי Vortexa, לפחות 152 משלוחים של מוצרי נפט איראניים יצאו במהלך תקופת המצור",
+      "outlet": "n12",
+      "source_figure": "WSJ: Vortexa — 'at least 152' Iranian oil-products shipments while the blockade was in place",
+      "verdict": "accurate",
+      "note_he": "הייחוס נכון ונפרד מנתון Kpler. הכתבה לא ערבבה בין 180 (Kpler) ל-152 (Vortexa). אלה שתי חברות מעקב עם מתודולוגיות שונות, והכותרת בחרה בנתון הגבוה יותר, בדיוק כמו WSJ עצמו. לא נמצא שיבוש."
+    },
+    {
+      "claim_he": "לפי Kpler, יותר משליש מהמטענים האיראניים שחמקו מהמצור נפרקו באיחוד האמירויות",
+      "outlet": "n12",
+      "source_figure": "WSJ: 'More than a third of Iranian cargoes that evaded the blockade were offloaded in the U.A.E., according to Kpler data'",
+      "verdict": "accurate",
+      "note_he": "תואם ל-WSJ, וגם הייחוס ל-Kpler נכון."
+    },
+    {
+      "claim_he": "לפחות 71 משלוחים של מוצרים איראניים הגיעו לנמלים באמירויות או למים הטריטוריאליים שלה",
+      "outlet": "n12",
+      "source_figure": "WSJ: at least 71 Iranian product deliveries reached U.A.E. ports or territorial waters, per Kpler",
+      "verdict": "accurate",
+      "note_he": "תואם ל-WSJ. 71 מתוך 180+ הם פחות מ-40%, ולכן זה עקבי עם 'יותר משליש'."
+    },
+    {
+      "claim_he": "לפי הערכות EIA, בשנת 2025 הכניסו מכירות הנפט הגולמי לאיראן כ-48 מיליארד דולר",
+      "outlet": "n12",
+      "source_figure": "WSJ: 'prewar crude and condensate sales brought in $48 billion in 2025' per EIA. EIA primary: no 2025 Iran figure located; EIA SHIP Act 2025 gives $43B for 2024 (crude+condensate, before discounts)",
+      "verdict": "source_not_found",
+      "note_he": "הכתבה מעבירה נאמנה את מה שכתב WSJ (וקיצרה 'נפט גולמי וקונדנסט' ל'נפט גולמי'). עם זאת, לא אותר פרסום של EIA שבו מופיע הנתון 48 מיליארד דולר לשנת 2025. בדוח ה-SHIP Act האחרון שנמצא, EIA העריך 43 מיליארד דולר לשנת 2024, והנתון אינו מנכה את ההנחות שאיראן מעניקה לקונים. ייתכן שקיים עדכון של EIA לשנת 2025 שלא אותר."
+    },
+    {
+      "claim_he": "CENTCOM טוען שמנע מאיראן לייצא נפט בשווי של יותר מ-33 מיליארד דולר, כספים שמשמרות המהפכה היו מממנים בהם טרור",
+      "outlet": "n12",
+      "source_figure": "WSJ: U.S. Central Command says it has blocked more than $33 billion in Iranian oil exports; terror-funding line from a Centcom spokesman. No CENTCOM primary statement found; earlier CENTCOM figure: $25B (Adm. Cooper)",
+      "verdict": "source_not_found",
+      "note_he": "הטענה מיוחסת ל-CENTCOM ומועברת נאמנה מ-WSJ, אבל לא נמצאה הודעה רשמית של CENTCOM עם הנתון 33 מיליארד דולר. קודם לכן מסר מפקד הפיקוד נתון של 25 מיליארד דולר. זו טענה של צד מעורב שהכתבה מציגה כטענה, ולא כעובדה."
+    },
+    {
+      "claim_he": "ציר הזמן: המצור החל באמצע אפריל, הוסר בתחילת הקיץ והוחזר ביולי, לאחר שקרס הסכם ראשוני בין ממשל טראמפ לטהראן",
+      "outlet": "n12",
+      "source_figure": "WSJ: blockade began mid-April, lifted early summer, reinstated in July after a preliminary deal collapsed; Reuters: reimposed Jul 14; JPost: suspension after Jun 17 agreement",
+      "verdict": "accurate",
+      "note_he": "תואם ל-WSJ ולדיווחי Reuters ו-JPost (הוחזר ב-14 ביולי, אחרי השעיה שבאה בעקבות הסכם 17 ביוני)."
+    },
+    {
+      "claim_he": "מתיו לויט, לשעבר בכיר במשרד האוצר האמריקני: משטר הסנקציות מכאיב לאיראן הרבה יותר כעת בשל המצור",
+      "outlet": "n12",
+      "source_figure": "WSJ: Matthew Levitt, former Treasury deputy assistant secretary: 'The sanctions regime right now, being \"max\" pressure, is much more painful because of the blockade.'",
+      "verdict": "accurate",
+      "note_he": "הציטוט והתפקיד מועברים נאמנה. זו הערכה פרשנית ולא נתון."
+    },
+    {
+      "claim_he": "המכלית Ujala, שעליה הוטלו סנקציות ב-2024 בחשד שסייעה לממן את תוכנית הכטב\"מים של משרד ההגנה האיראני, הייתה בין הספינות שהעבירו מטענים",
+      "outlet": "n12",
+      "source_figure": "WSJ: Ujala, 'a vessel sanctioned by the U.S. in 2024 for allegedly helping fund Iran's Defense Ministry's drone program'; per Kpler, 5 naphtha deliveries to UAE's Hamriyah terminal",
+      "verdict": "accurate",
+      "note_he": "תואם ל-WSJ. רשומת OFAC שמזכירה את Ujala לא אותרה בחיפוש עצמאי, וזו טענה פרוצדורלית ולא נתונית. הכתבה השמיטה את הנתון של WSJ על חמש פריקות נפטא בחמריה."
+    }
+  ],
+  "summary_he": "הכתבה של N12/mako היא תרגום נאמן ומדויק של דיווח הוול סטריט ג'ורנל מ-1–2 בדצמבר 2026 (Faucon ו-Abdel-Baqui). המקור נמצא, ולמרות חומת התשלום של wsj.com הוא נקרא במלואו דרך הסינדיקציה ב-Hindustan Times. כל הנתונים המיוחסים ל-WSJ תואמים למקור: יותר מ-180 משלוחים לפי Kpler, הערכת שווי של כמיליארד דולר על בסיס מחירי Argus (כולל ההסתייגות), לפחות 152 משלוחים לפי Vortexa, יותר משליש מהמטענים שנפרקו באמירויות ולפחות 71 משלוחים לאמירויות. החשש שהנתונים של Kpler ו-Vortexa התערבבו לא התממש: כל מספר מיוחס לחברה הנכונה, והכותרת בחרה בנתון הגבוה (Kpler), בדיוק כמו המקור. ציר הזמן של המצור (אפריל, הסרה בתחילת הקיץ, החזרה ביולי) נתמך גם בדיווחי Reuters ו-JPost. שתי טענות לא אומתו במקור הראשוני: הנתון של 48 מיליארד דולר ל-2025, שמיוחס ל-EIA (בפרסום האחרון של EIA שנמצא מופיעים 43 מיליארד דולר לשנת 2024, ולא נמצא נתון ל-2025), וטענת CENTCOM על יותר מ-33 מיליארד דולר (לא נמצאה הודעה רשמית, ונתון קודם של מפקד הפיקוד עמד על 25 מיליארד דולר). בשני המקרים הכתבה מעבירה נאמנה את מה שכתב WSJ. הכותרת ('דיווח בשווי מיליארד דולר') מנוסחת ברישול, אבל אינה מטעה מבחינה מהותית. בסך הכול: אמינות גבוהה. הנתונים של Kpler ו-Vortexa עצמם קנייניים ואינם ניתנים לאימות עצמאי.",
+  "status": "done"
 }

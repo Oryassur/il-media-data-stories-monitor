@@ -10,10 +10,17 @@
     }
   ],
   "body_fetch": {
-    "n12": {"body_ok": 1, "method": "json-ld articleBody"}
+    "n12": {
+      "body_ok": 1,
+      "method": "json-ld articleBody"
+    }
   },
-  "primary_source_search": {"status": "pending"},
+  "primary_source_search": {
+    "status": "in_progress",
+    "sources_found": [],
+    "sources_not_found": []
+  },
   "claims": [],
   "summary_he": "",
-  "status": "skeleton"
+  "status": "in_progress"
 }
