@@ -1,0 +1,19 @@
+{
+  "story_id": "israel-food-waste-40-percent",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "headline": "40% מהמזון המיוצר בישראל מתבזבז. זה הוביל אותה לעסק עם 600 אלף משתמשים",
+      "url": "https://www.themarker.com/magazine/2026-12-01/ty-article/.premium/000001a2-2674-df92-a1ff-77ff3c6b0000",
+      "rank": 18
+    }
+  ],
+  "body_fetch": {
+    "themarker": {"body_ok": 0, "reason": "403 - paywalled/.premium"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

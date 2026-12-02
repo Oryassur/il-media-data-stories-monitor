@@ -1,0 +1,19 @@
+{
+  "story_id": "hiv-aids-diagnosis-gap-2025",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "כ-770 איש בישראל חיים עם HIV ולא יודעים. מי הם?",
+      "url": "https://www.ynet.co.il/health/article/r1iamrj1ml",
+      "rank": 6
+    }
+  ],
+  "body_fetch": {
+    "ynet": {"body_ok": 1, "method": "json-ld articleBody"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

@@ -1,0 +1,19 @@
+{
+  "story_id": "youth-neet-one-in-five",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "headline": "נתון מטריד: אחד מכל חמישה צעירים בישראל לא עובד או לומד",
+      "url": "https://news.walla.co.il/news/israel/383963877",
+      "rank": 19
+    }
+  ],
+  "body_fetch": {
+    "walla": {"body_ok": 0, "reason": "redirected to homepage on fetch"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

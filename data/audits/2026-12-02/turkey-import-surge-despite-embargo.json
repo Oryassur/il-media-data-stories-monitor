@@ -1,0 +1,19 @@
+{
+  "story_id": "turkey-import-surge-despite-embargo",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "headline": "למרות החרם של ארדואן: הזינוק ביבוא מטורקיה לישראל - היבוא הכולל עומד על כ-1.9 מיליארד דולר",
+      "url": "https://www.mako.co.il/news-money/2026_q4/Article-5009d67106d22a1026.htm",
+      "rank": 8
+    }
+  ],
+  "body_fetch": {
+    "n12": {"body_ok": 1, "method": "json-ld articleBody"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

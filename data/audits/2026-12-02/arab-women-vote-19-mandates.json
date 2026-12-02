@@ -1,0 +1,19 @@
+{
+  "story_id": "arab-women-vote-19-mandates",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "kan",
+      "headline": "19 המנדטים: איך הכריעו הנשים בחברה הערבית את הבחירות?",
+      "url": "https://www.kan.org.il/content/kan-news/politic/1124994/",
+      "rank": 6
+    }
+  ],
+  "body_fetch": {
+    "kan": {"body_ok": 0, "reason": "403 - Cloudflare challenge"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

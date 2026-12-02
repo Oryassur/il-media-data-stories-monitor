@@ -1,0 +1,19 @@
+{
+  "story_id": "iran-hormuz-sanctions-busting-exports",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "headline": "דיווח בשווי מיליארד דולר: כך איראן פורצת את המצור בהורמוז - יותר מ-180 משלוחים כבר יצאו",
+      "url": "https://www.mako.co.il/news-world/2026_q4/Article-4d5bfa46a9432a1032.htm",
+      "rank": 2
+    }
+  ],
+  "body_fetch": {
+    "n12": {"body_ok": 1, "method": "json-ld articleBody"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

@@ -1,0 +1,20 @@
+{
+  "story_id": "finq-pension-conservative-risk-95-percent",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "הבדיקה שתחסוך לכם 2,000 שקל בחודש - 95% מהצעירים מפסידים מאות אלפי שקלים בגלל מסלול פנסיה שמרני מדי (בשיתוף FINQ)",
+      "url": "https://www.ynet.co.il/economy/article/rjoag00bkxe",
+      "rank": 8,
+      "note": "sponsored/advertorial content"
+    }
+  ],
+  "body_fetch": {
+    "ynet": {"body_ok": 1, "method": "json-ld articleBody (regex fallback, double-encoded UTF-8)"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}

@@ -1,0 +1,26 @@
+{
+  "story_id": "un-report-lebanon-war-crimes",
+  "date": "2026-12-02",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "headline": "דו\"ח של האו\"ם: ישראל ביצעה פשעי מלחמה בלבנון בזמן המלחמה עם איראן",
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-30df-d4e3-a3a6-f3ff786f0000",
+      "rank": 13
+    },
+    {
+      "outlet": "walla",
+      "headline": "חקירת האו\"ם: ישראל ביצעה פשעי מלחמה בלבנון",
+      "url": "https://news.walla.co.il/news/world/383963951",
+      "rank": 4
+    }
+  ],
+  "body_fetch": {
+    "haaretz": {"body_ok": 0, "reason": "403 - paywalled/.premium"},
+    "walla": {"body_ok": 0, "reason": "redirected to homepage on fetch"}
+  },
+  "primary_source_search": {"status": "pending"},
+  "claims": [],
+  "summary_he": "",
+  "status": "skeleton"
+}
