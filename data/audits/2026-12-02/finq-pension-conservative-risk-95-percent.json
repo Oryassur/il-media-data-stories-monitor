@@ -11,10 +11,22 @@
     }
   ],
   "body_fetch": {
-    "ynet": {"body_ok": 1, "method": "json-ld articleBody (regex fallback, double-encoded UTF-8)"}
+    "ynet": {
+      "body_ok": 1,
+      "method": "json-ld articleBody (regex fallback, double-encoded UTF-8)"
+    }
   },
-  "primary_source_search": {"status": "pending"},
+  "primary_source_search": {
+    "status": "in_progress",
+    "sources_found": [
+      "https://www.calcalist.co.il/article/bjl3qugdgl (another FINQ-sponsored piece, 'בשיתוף FINQ': repeats ~95% as 'על פי ההערכות', no methodology)",
+      "https://www.bizportal.co.il/longtermsavings/news/article/834173 (default-fund tender winners: 1% deposit / 0.22% accumulation)"
+    ],
+    "sources_not_found": [
+      "FINQ published report/whitepaper/methodology for the 95% figure"
+    ]
+  },
   "claims": [],
   "summary_he": "",
-  "status": "skeleton"
+  "status": "in_progress"
 }

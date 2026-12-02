@@ -10,10 +10,51 @@
     }
   ],
   "body_fetch": {
-    "walla": {"body_ok": 0, "reason": "redirected to homepage on fetch"}
+    "walla": {
+      "body_ok": 0,
+      "reason": "redirected to homepage on fetch"
+    }
   },
-  "primary_source_search": {"status": "pending"},
-  "claims": [],
-  "summary_he": "",
-  "status": "skeleton"
+  "primary_source_search": {
+    "status": "done",
+    "sources_found": [
+      {
+        "name": "OECD, Education at a Glance 2026 — Israel country note + chapter 'Transition from education to work: where are today's youth'",
+        "url": "https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/israel_b61ec67f-en.html",
+        "figure": "20% of 18-24 year-olds NEET in Israel in 2025 (up from 17% in 2015); OECD average 13% (16% in 2015) for countries with data in both years; chapter-wide OECD average 14%",
+        "access": "OECD pages returned HTTP 403 to direct fetch; figure confirmed from search-index excerpts of the country note and secondary reporting"
+      },
+      {
+        "name": "Ynetnews: '1 in 5 young Israelis neither working nor studying, OECD report finds'",
+        "url": "https://www.ynetnews.com/business/article/hk7b4s9qme",
+        "figure": "20% of Israelis aged 18-24 NEET in 2025, up from 17% in 2015; OECD avg 13%; source EAG 2026"
+      },
+      {
+        "name": "Maariv: 'הנתון שמדליק נורה אדומה: 1 מכל 5 צעירים בישראל פשוט נשאר מאחור' (Oct 2026)",
+        "url": "https://www.maariv.co.il/economy/israel/article-1373936",
+        "figure": "1 in 5 aged 18-24 (no explicit source attribution for this figure in the article)"
+      },
+      {
+        "name": "Comparison series: World Bank / ILOSTAT, ages 15-24",
+        "url": "https://tradingeconomics.com/israel/share-of-youth-not-in-education-employment-or-training-total-percent-of-youth-population-wb-data.html",
+        "figure": "~15.3% (2024) for ages 15-24 — shows the rate depends on age band"
+      }
+    ],
+    "sources_not_found": [
+      "Walla article body (fetch redirected to homepage) — the specific source Walla cited on 2026-12-01 could not be verified",
+      "A new 2026 CBS (הלמ\"ס) NEET release supporting ~20%",
+      "Taub Center / Myers-JDC-Brookdale 2026 NEET publication supporting ~20%"
+    ]
+  },
+  "claims": [
+    {
+      "claim_he": "אחד מכל חמישה צעירים בישראל לא עובד או לומד",
+      "outlet": "walla",
+      "source_figure": "OECD Education at a Glance 2026: 20% of Israelis aged 18-24 were NEET in 2025 (17% in 2015; OECD average 13%)",
+      "verdict": "accurate",
+      "note_he": "הנתון תואם את דוח ה-OECD 'מבט על החינוך 2026': 20% מבני 18–24 בישראל לא עבדו, לא למדו ולא היו בהכשרה ב-2025 (לעומת 17% ב-2015 וממוצע OECD של 13%). 'אחד מכל חמישה' הוא ניסוח מדויק של 20%. הסתייגות: הכותרת לא מציינת את טווח הגילים — בקבוצת 15–24 (נתוני הבנק העולמי/ILO) השיעור כ-15% בלבד; וגוף הכתבה לא נקרא, כך שלא ניתן לאשר שוואלה ייחס את הנתון ל-OECD ולא למקור אחר."
+    }
+  ],
+  "summary_he": "גוף הכתבה בוואלה לא היה נגיש (השליפה הופנתה לעמוד הבית), ולכן הבדיקה מבוססת על טענת הכותרת בלבד. חיפוש בעברית ובאנגלית איתר מקור ראשוני סביר: דוח ה-OECD 'מבט על החינוך 2026', שלפיו 20% מבני 18–24 בישראל היו NEET (לא עובדים, לא לומדים ולא בהכשרה) ב-2025. מדובר בעלייה מ-17% ב-2015, בעוד ממוצע ה-OECD ירד מ-16% ל-13%, וישראל ממוקמת בין המדינות עם השיעור הגבוה ביותר. הנתון סוקר גם ב-Ynetnews ובמעריב במונחים זהים ('1 מכל 5', גילי 18–24). לכן 'אחד מכל חמישה' תואם במדויק את הנתון, והפסיקה היא accurate. הסתייגויות: הכותרת לא מציינת את טווח הגילים, ובקבוצת 15–24 (בנק עולמי/ILO) השיעור נמוך יותר, כ-15%. אתרי ה-OECD חסמו שליפה ישירה (403), והנתון אומת דרך תקצירי אינדקס החיפוש ודיווחים משניים. כמו כן לא ניתן לוודא שוואלה ייחס את הנתון ל-OECD ולא למקור חדש יותר (למ\"ס, טאוב או ברוקדייל), שלא אותר בחיפוש.",
+  "status": "done"
 }

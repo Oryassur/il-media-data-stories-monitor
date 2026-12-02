@@ -10,10 +10,63 @@
     }
   ],
   "body_fetch": {
-    "kan": {"body_ok": 0, "reason": "403 - Cloudflare challenge"}
+    "kan": {
+      "body_ok": 0,
+      "reason": "403 - Cloudflare challenge"
+    }
   },
-  "primary_source_search": {"status": "pending"},
-  "claims": [],
-  "summary_he": "",
-  "status": "skeleton"
+  "primary_source_search": {
+    "status": "done",
+    "sources_found": [
+      {
+        "name": "Central Elections Committee — certified final results, 26th Knesset (as reported)",
+        "url": "https://www.maariv.co.il/news/politics/article-1384650",
+        "finding": "CEC approved final results after counting 100% incl. double envelopes; blocs 53 (Netanyahu) vs 48 (Eisenkot). Reported via press; CEC results site itself not fetched directly."
+      },
+      {
+        "name": "Israel Democracy Institute — Arab turnout analysis",
+        "url": "https://www.idi.org.il/articles/66809",
+        "finding": "Per search-result summary: Joint List 11 + Ra'am 8 = 19 seats; Arab turnout ~77% based on polling-station data in Arab/Druze localities (excluding mixed cities), vs 53.2% in 2022. No gender breakdown found."
+      },
+      {
+        "name": "Multiple outlets (NPR/KJZZ, Ahram, Swarajya)",
+        "url": "https://www.kjzz.org/npr-top-stories/2026-11-06/israels-arab-led-parties-in-spotlight-after-inconclusive-election",
+        "finding": "Confirm Arab-led parties won 19 of 120 seats (record; previous high 15 in 2020)."
+      },
+      {
+        "name": "Jewish News — 'The quiet revolution behind Israel's record Arab turnout'",
+        "url": "https://www.jewishnews.co.uk/the-quiet-revolution-behind-israels-record-arab-turnout/",
+        "finding": "Describes women-targeted mobilisation (Itach-Maaki, Alnashmiat) and a pre-election anecdotal 'as low as 20%' women's turnout in parts of the Negev; gives NO 2026 gender-disaggregated turnout figure and does not claim women decided the outcome."
+      },
+      {
+        "name": "IDI — women in the 26th Knesset",
+        "url": "https://www.idi.org.il/articles/67085",
+        "finding": "Representation data (33 women MKs, 27.5%); notes gendered delegitimization of Arab women voters; no turnout-by-gender data."
+      }
+    ],
+    "sources_not_found": [
+      "Kan article body (403 Cloudflare challenge) — data basis of the women claim unknown",
+      "Any official (CEC) gender-disaggregated turnout or vote-choice data for Arab society in the 2026 election",
+      "Any survey/exit-poll/academic analysis (IDI, Abraham Initiatives, Statnet, etc.) quantifying Arab women's turnout or vote-choice shift in 2026 and attributing seat outcomes to it",
+      "Any other outlet repeating the claim that Arab women 'decided' the election"
+    ],
+    "scope_determination": "Judged IN SCOPE: the headline is post-election analysis (published ~5 weeks after the 27-Oct-2026 vote) and its '19 mandates' anchor matches the CEC-certified final seat total of the Arab-led lists (Joint List 11 + Ra'am 8), not a pre-election poll projection. The women-specific component cannot come from certified results as no gender-disaggregated official data was found, so it presumably rests on post-election survey/analysis — still an analytical claim about an actual election outcome, not a poll forecast, hence not excluded."
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "claim_text_he": "הנשים בחברה הערבית 'הכריעו' את הבחירות / את 19 המנדטים",
+      "claim_text_en": "Women in Arab society 'decided' the election outcome worth 19 mandates",
+      "claim_type": "inferential/causal",
+      "source_check": {
+        "seat_figure": "19 seats = certified combined Joint List (11) + Ra'am (8) total — accurate.",
+        "causal_attribution": "No primary source located for women-specific turnout or vote-choice data, nor for an attribution of the seat outcome to women's votes. Available data (IDI ~77% overall Arab turnout from polling-station results) is not broken down by gender. Overall turnout surge among all Arab voters is the documented driver; isolating women as 'decisive' requires gender-disaggregated data not found."
+      },
+      "verdict": "unsupported",
+      "verdict_rationale": "The numeric anchor (19 seats) is accurate, but the headline's core analytical claim — that women specifically decided it — could not be traced to any official or survey source; the article body, which may cite one, was inaccessible. Not 'source_not_found' because the seat figure's primary source was found; the gendered causal leap itself is unsupported by any located data. Headline-only audit; verdict should be revisited if the body becomes readable.",
+      "confidence": "low-medium (body unread)"
+    }
+  ],
+  "summary_he": "גוף הכתבה של כאן לא היה נגיש (חסימת Cloudflare, 403), ולכן הביקורת מבוססת על הכותרת בלבד. הוחלט שהסיפור בתחולה: מדובר בניתוח לאחר הבחירות, ו-19 המנדטים תואמים את התוצאות הסופיות שאישרה ועדת הבחירות המרכזית, ולא סקר טרום-בחירות. נתון 19 המנדטים מדויק: הרשימה המשותפת זכתה ב-11 ורע\"ם ב-8, שיא היסטורי לרשימות הערביות. לפי המכון הישראלי לדמוקרטיה, שיעור ההצבעה בחברה הערבית הגיע לכ-77% (לעומת 53.2% ב-2022), על בסיס נתוני קלפיות ביישובים ערביים ודרוזיים. עם זאת, לא נמצא שום נתון רשמי או סקר המפרק את ההצבעה בחברה הערבית לפי מגדר בבחירות 2026, ולא נמצא מחקר שמייחס לנשים דווקא את הכרעת התוצאה. המקורות שנמצאו מתארים רק פעילות לגיוס נשים (למשל בנגב) ונתון אנקדוטלי מלפני הבחירות, ללא מדידה של השפעתן על מספר המנדטים. לכן הטענה הסיבתית שהנשים 'הכריעו' את 19 המנדטים מסווגת כ'לא נתמכת' (unsupported). ייתכן שגוף הכתבה מציג מקור כזה, ולכן כדאי לבחון שוב את הפסיקה אם הכתבה תהיה נגישה.",
+  "status": "done"
 }
