@@ -1,0 +1,19 @@
+{
+  "slug": "israeli-overseas-real-estate-scam-risk-study",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 6,
+      "headline": "עוד לפני העוקץ: כך תמנעו 40% מהסיכוי להסתבך בהשקעה בנדל\"ן בחו\"ל",
+      "url": "https://www.themarker.com/realestate/2026-12-02/ty-article/.premium/000001a2-333d-d445-a3ab-f7bf79520000"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "HTTP 200 but only lead paragraph visible (480 chars) before paywall: lead states the claim rests on \"מחקר חדש\" (a new study) about risk in Israelis' overseas real-estate investments, ahead of 2027 regulatory/tax changes abroad.",
+  "primary_source_search_status": "not_found",
+  "primary_source_url": "",
+  "primary_source_title": "",
+  "primary_source_note": "טיוטה: חיפוש ראשוני בעברית ובאנגלית לא איתר את ה\"מחקר החדש\" או את מקור נתון ה-40%. החיפוש נמשך.",
+  "claims": [],
+  "status": "pending"
+}

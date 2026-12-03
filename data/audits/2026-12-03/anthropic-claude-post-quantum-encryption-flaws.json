@@ -1,0 +1,19 @@
+{
+  "slug": "anthropic-claude-post-quantum-encryption-flaws",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 7,
+      "headline": "\"אין איום מיידי\": קלוד מצא חולשות בהצפנה מתקדמת",
+      "url": "https://www.themarker.com/wallstreet/2026-12-01/ty-article/.premium/000001a2-300a-dd69-a7fb-b1df06340000"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "HTTP 403 (premium paywall); only headline + subheadline visible via fetch: subheadline attributes the news to an Anthropic announcement amid social-media speculation about encryption-breaking research, and mentions a company's stock falling 2% after hours. Byline: Shirin Ghaffary and Elena Eisenstadt, Bloomberg, Dec 1 2026.",
+  "primary_source_search_status": "found",
+  "claims": [],
+  "status": "in_progress",
+  "primary_source_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+  "primary_source_title": "Discovering cryptographic weaknesses with Claude (Anthropic Frontier Red Team, 28.7.2026)",
+  "primary_source_note": "(טיוטה) פוסט של צוות Frontier Red Team של Anthropic מ-28 ביולי 2026: מודל Claude Mythos Preview מצא התקפות משופרות על HAWK – סכמת חתימה דיגיטלית פוסט-קוונטית, מועמדת בסבב השלישי של קריאת NIST לחתימות נוספות (לא תקן סופי) – שמקטינה פי שניים את גודל המפתח האפקטיבי (שחזור מפתח מלא ל-HAWK-256 בעלות 2^38 במקום 2^64 המשוערת), ועל גרסה מוחלשת של AES-128 בת 7 מתוך 10 סבבים (התקפה מהירה פי 200–800 מהקודמת אך \"בלתי מעשית לחלוטין\"). Anthropic כותבת: \"אלה התקדמויות מחקריות משמעותיות, אך הן אינן משפיעות כיום על אף מערכת בייצור\". בדיקה מול תאריך הכתבה (1.12.2026) בעיצומה."
+}

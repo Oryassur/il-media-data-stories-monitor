@@ -1,0 +1,28 @@
+{
+  "slug": "buffett-1965-berkshire-millionaire-return",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 4,
+      "headline": "אם רק הייתם מקשיבים לבאפט ב–1965, הייתם היום מיליונרים — בדולרים",
+      "url": "https://www.themarker.com/markets/2026-12-02/ty-article/.premium/000001a2-3526-d839-a9bf-372eca750000"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "HTTP 403 (premium paywall); only headline + unrelated column teaser visible, no figures accessible. Claim audited is the headline claim only (body inaccessible).",
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://www.berkshirehathaway.com/letters/2025ltr.pdf",
+  "primary_source_title": "Berkshire Hathaway Inc. — Letter to Shareholders 2025 (Feb 2026), table \"Berkshire's Performance vs. the S&P 500\" (cross-checked against the 2024 letter, https://www.berkshirehathaway.com/letters/2024ltr.pdf)",
+  "primary_source_note": "לפי טבלת הביצועים הרשמית במכתב לבעלי המניות של ברקשייר לשנת 2025 (פורסם בפברואר 2026), שווי השוק של מניית ברקשייר צמח בשיעור שנתי מצטבר של 19.7% בשנים 1965-2025 (מדד S&P 500 כולל דיבידנדים: 10.5%). התשואה הכוללת לשנים 1964-2025 היא 6,099,294%, כלומר פי 61 אלף בקירוב (S&P 500: 46,061%, פי 462 בקירוב). במכתב לשנת 2024 הנתונים היו 19.9% שנתי ו-5,502,284% מצטבר (1964-2024). המשמעות: דולר אחד שהושקע בסוף 1964 הפך ל-61 אלף דולר בקירוב בסוף 2025. כדי להגיע ל-1 מיליון דולר בסוף 2025 היה צריך להשקיע כ-16.4 דולר בלבד. מחיר הבסיס הגלום בטבלה הוא כ-12.4 דולר למניה, ומניית A של ברקשייר מעולם לא פוצלה. לפי מחירי שוק משניים ולא רשמיים, מניית A נסחרה בסוף נובמבר 2026 סביב 870 אלף דולר. לכן מניה אחת שנקנתה ב-1965 (במחיר של 12-19 דולר בערך) שווה היום כ-0.87 מיליון דולר, מעט מתחת למיליון. כבר שתי מניות (כ-25-40 דולר דאז) שוות יותר ממיליון דולר. השקעה של 1,000 דולר הייתה שווה היום עשרות מיליוני דולרים. החישוב נומינלי, לפני מסים ולפני התאמה לאינפלציה.",
+  "claims": [
+    {
+      "outlet": "themarker",
+      "claim_he": "אם רק הייתם מקשיבים לבאפט ב-1965, הייתם היום מיליונרים — בדולרים",
+      "claim_source": "headline",
+      "verified_figure": "Berkshire market value per share: 19.7% compounded annual gain 1965-2025, overall gain 6,099,294% 1964-2025 (≈61,000x); ~$16.4 invested at end-1964 → $1M at end-2025. One 1965 share ≈ $0.87M at late-Nov-2026 prices (~$870k, secondary quote); two shares (≈$25-40 in 1965) > $1M.",
+      "verdict": "accurate",
+      "note_he": "הכותרת לא מציינת סכום השקעה, אבל הטענה עומדת כמעט בכל קריאה סבירה. לפי הנתונים הרשמיים של ברקשייר, די בהשקעה של כ-15-25 דולר ב-1965, כלומר מניה וחצי עד שתי מניות, כדי להחזיק היום ביותר ממיליון דולר. הניסוח \"מיליונרים\" הוא אפילו צנוע: השקעה של כמה מאות או אלפי דולרים הייתה מגיעה לעשרות מיליונים. רק מי שקנה מניה אחת בדיוק נשאר מעט מתחת למיליון (כ-870 אלף דולר). הסכום נומינלי, לפני מסים ולא מותאם לאינפלציה, וההסתייגות \"בדולרים\" עקבית עם זה. גוף הכתבה חסום (חומת תשלום), ולכן טענות שבגוף הכתבה, כגון סכום מסוים, תקופה או השוואה ל-S&P 500, לא נבדקו."
+    }
+  ],
+  "status": "complete"
+}
