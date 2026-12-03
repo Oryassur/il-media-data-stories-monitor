@@ -10,7 +10,43 @@
   ],
   "body_ok": 0,
   "body_fetch_error": "HTTP 403 (premium paywall); only lead visible: names the model \"GPT-6.2 Astra\", claims it solved in just over 5 hours a cyber challenge the UK AI Security Institute (AISI) spent 5 months designing, calling it AISI's hardest cyber task so far. No benchmark table or named report visible in the accessible text.",
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "status": "pending"
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+  "primary_source_title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (UK AISI blog, 2026-12-01; companion research page: https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra)",
+  "primary_source_note": "המקור הראשוני הוא פוסט בבלוג של מכון בטיחות הבינה המלאכותית הבריטי (AISI) מ-1 בדצמבר 2026, על טווח הסייבר המדומה Zero Energy, שתוכנן כ\"קשה ביותר שנבנה ב-AISI עד היום\" ובנייתו ארכה 5 חודשים (\"to design, build, and secure\"). GPT-6.2 Astra פתר את הטווח בכל 12 הריצות, ו-GPT-6 Astra פתר 11 ריצות (הריצה ה-12 נקטעה בשל תקלת תשתית). GPT-5.6 Sol נכשל בכל הניסיונות. הפתרון המהיר ביותר של GPT-6.2 Astra ארך 5 שעות ו-18 דקות ועלה כ-50 דולר. העלות החציונית לפתרון הייתה 168 דולר (לעומת 429 דולר ל-GPT-6 Astra). הפוסט אינו מציין זמן פתרון חציוני. לפי AISI, המודלים ביצעו \"מחקר אבטחה מקורי וניסיוני\", התנהגות שלא נצפתה קודם בטווחים שלו, אך הפוסט אינו מתאר \"טכניקת פריצה חדשה\" ספציפית. AISI מציין שהטווח \"נפתר בפעם הראשונה שהשתמשנו בו\", ושייתכן ש\"אנו נכנסים לפרדיגמה חדשה באופן שבו אנו בונים הערכות לסייבר\". במקביל הוא מונה הסתייגויות מהותיות: אמצעי ההגנה של המודלים כובו, אין בטווח צוות הגנה פעיל, אין בו ענן או משתמשים אמיתיים, ותצורה שגויה העניקה למודלים גישה פנימית רבה מהמתוכנן כבר בתחילת הטווח. בפוסט אין ציטוט מיוחס בנוסח \"עבר את זה כמו כלום\", ואין ניסוח הדומה ל\"כל מה שידענו לא רלוונטי\".",
+  "claims": [
+    {
+      "outlet": "themarker",
+      "claim_he": "המודל פתר תוך קצת יותר מ-5 שעות אתגר סייבר ש-AISI השקיע 5 חודשים בתכנונו",
+      "claim_source": "body",
+      "verified_figure": "הפתרון המהיר ביותר מבין 12 ריצות: 5 שעות ו-18 דקות (כ-50 דולר); זמן חציוני לא פורסם; 5 חודשים ל-design, build, and secure",
+      "verdict": "imprecise",
+      "note_he": "שני המספרים מופיעים במקור, אבל 5 שעות ו-18 דקות הוא זמן הריצה המהירה ביותר מתוך 12, ולא הזמן הטיפוסי (AISI לא פרסם חציון זמן). חמשת החודשים כוללים תכנון, בנייה ואבטחה, ולא רק תכנון. ההשוואה בין שני המספרים נכונה בעיקרה, אך המסגור מציג את התוצאה הטובה ביותר כאילו היא התוצאה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "האתגר הוא משימת הסייבר הקשה ביותר ש-AISI הציב עד כה",
+      "claim_source": "body",
+      "verified_figure": "\"AISI's hardest cyber range to date\"; \"the most difficult built by AISI to date\"",
+      "verdict": "accurate",
+      "note_he": "תואם את לשון המקור. AISI עצמו מסייג שאינו יכול לכמת במדויק את הפער בקושי לעומת הטווח הקודם (TLO)."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "המודל פיתח טכניקת פריצה חדשה וניסיונית; \"עבר את זה כמו כלום, בפעם הראשונה שבדקנו\"",
+      "claim_source": "body",
+      "verified_figure": "\"original and experimental security research\"; \"solved the first time we used it\"; אין ציטוט מיוחס לאדם בשם",
+      "verdict": "imprecise",
+      "note_he": "AISI מתאר מחקר אבטחה מקורי וניסיוני ובניית כלים עצמאית, אך לא טכניקת פריצה חדשה מוגדרת. הקביעה שהטווח נפתר בשימוש הראשון בו נתמכת במקור, אבל הנוסח \"כמו כלום\" אינו מופיע בו. ההסתייגויות שבמקור (אמצעי הגנה מכובים ותצורה שגויה שהעניקה גישה עודפת) אינן מופיעות בחלק הגלוי של הכתבה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "המודל הציג יכולות שהופכות את כל מה שידענו ללא רלוונטי",
+      "claim_source": "headline",
+      "verified_figure": "AISI: \"a substantial advance in cyber capability\"; \"we may be entering a new paradigm in how we build evaluations\"; התוצאות הן \"a floor, not a ceiling\", לצד הסתייגויות על סביבה מדומה ללא צוות הגנה",
+      "verdict": "overstated",
+      "note_he": "AISI אכן משתמש בלשון חזקה: התקדמות מהירה מהתחזיות, \"פרדיגמה חדשה\" בבניית הערכות, וטווחים שעלולים להיות רוויים כבר בזמן בנייתם. אבל הטענה המרחיקת ביותר שלו נוגעת לשיטות ההערכה של המכון, לא לכל הידע הקיים. המקור גם מדגיש שהתוצאות אינן מראות יכולת להתחמק מזיהוי או לגרום נזק ברשת חיה. \"כל מה שידענו לא רלוונטי\" היא העצמה עריכתית."
+    }
+  ],
+  "status": "complete"
 }
