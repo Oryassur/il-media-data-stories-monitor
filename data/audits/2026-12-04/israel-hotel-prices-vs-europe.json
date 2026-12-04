@@ -12,7 +12,24 @@
   "primary_source_search_status": "in_progress",
   "primary_source_url": "",
   "primary_source_title": "",
-  "primary_source_note": "Knesset RIC PDF not yet located via web search (he+en). Independent secondary coverage found: Maariv 03.12.2026 (article-1394993) attributes same figures to a RIC review by economist Bat Chen Rotenberg, prepared for the Finance Committee's 1 Dec 2026 session on extending hotel-construction grants to end-2027; confirms 'last year' = 2025.",
-  "claims": [],
+  "primary_source_note": "The Knesset RIC review was not located (Hebrew and English web searches, plus searches of fs.knesset.gov.il/MMM). Per Maariv 03.12.2026 (article-1394993) it was written by economist Bat Chen Rotenberg for the Finance Committee's 1 Dec 2026 session on extending hotel-construction grants to end-2027, and 'last year' = 2025. Claims 1, 2, 4 and 5 were checked independently against CBS data: the CPI API (items 140625 and 120010) and the Tourism & Hotel Services Quarterly, vol. 53 no. 4 (Feb 2026), tables 21 and 32.",
+  "claims": [
+    {
+      "outlet": "n12",
+      "claim_he": "מחירי המלונות ובתי ההארחה עלו ב-97.8% בין 2015 ל-2026",
+      "claim_source": "body",
+      "verified_figure": "סעיף מדד המחירים לצרכן של הלמ\"ס 'בתי מלון ובתי הבראה' (קוד 140625), שרשור שינויים חודשיים: ינואר 2015 ← אוקטובר 2026 = +97.2% (תואם כמעט במדויק). אך השוואת חודש לאותו חודש נותנת כ-46%–55% בלבד (אוק' 2015←אוק' 2026: +51.9%; ינו' 2015←ינו' 2026: +49.4%; דצ' 2015←דצ' 2025: +46.2%), וממוצע שנתי 2015←2025: +61.8%.",
+      "verdict": "imprecise",
+      "note_he": "הנתון משתחזר רק כשנקודת המוצא היא ינואר (עונה מתה) ונקודת הסיום היא אוקטובר 2026 (חודש חגי תשרי) — הסעיף עונתי מאוד, וכך כמחצית מה'זינוק' נובעת מבחירת החודשים. הכתבה אינה מציינת את החודשים, ובכך משתנה משמעות המספר. ההתאמה של המדד הכללי (21.3% באותו חלון) מחזקת את ההסקה שאלו נקודות הקצה. מעריב, המצטט את אותה סקירה, מדווח גם על עלייה ריאלית של כ-32%, שאינה מתיישבת עם 97.8% מול 21% (הפער הזה נותן כ-63% ריאלי). מסמך הממ\"מ עצמו לא אותר, ולכן ייתכן שהוא משתמש בסדרה אחרת."
+    },
+    {
+      "outlet": "n12",
+      "claim_he": "מדד המחירים לצרכן עלה ב-21% באותה תקופה",
+      "claim_source": "body",
+      "verified_figure": "מדד המחירים לצרכן הכללי (הלמ\"ס, קוד 120010): ינואר 2015 ← אוקטובר 2026 = +21.3%; ממוצע שנתי 2015←2025 = +18.5%.",
+      "verdict": "accurate",
+      "note_he": "תואם את נתוני הלמ\"ס בעיגול רגיל."
+    }
+  ],
   "status": "in_progress"
 }
