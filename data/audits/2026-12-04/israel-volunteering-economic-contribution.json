@@ -1,0 +1,19 @@
+{
+  "slug": "israel-volunteering-economic-contribution",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 14,
+      "headline": "כמעט כל ישראלי רביעי מתנדב: התרומה למשק - 5 מיליארד שקל",
+      "url": "https://news.walla.co.il/news/israel/383964217"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "WebFetch repeatedly 301-redirected to the walla.co.il homepage instead of the article; body unreachable.",
+  "primary_source_search_status": "pending",
+  "primary_source_url": "",
+  "primary_source_title": "",
+  "primary_source_note": "",
+  "claims": [],
+  "status": "pending"
+}

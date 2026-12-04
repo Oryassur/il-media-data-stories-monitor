@@ -1,0 +1,19 @@
+{
+  "slug": "bus-drivers-black-market-income",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 7,
+      "headline": "\"100 מיליון שקל בשנה\": נהגי אוטובוס עוברים לעבוד ב\"שוק השחור\"",
+      "url": "https://www.themarker.com/news/transport/2026-12-02/ty-article/.premium/000001a2-318e-d4e3-a3a6-f3afa4d30000"
+    }
+  ],
+  "body_ok": 0,
+  "body_fetch_error": "Paywalled past lead paragraph; the headline's NIS 100M/year figure does not appear in the visible text.",
+  "primary_source_search_status": "pending",
+  "primary_source_url": "",
+  "primary_source_title": "",
+  "primary_source_note": "",
+  "claims": [],
+  "status": "pending"
+}
