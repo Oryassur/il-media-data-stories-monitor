@@ -9,10 +9,10 @@
     }
   ],
   "body_ok": 1,
-  "primary_source_search_status": "pending",
+  "primary_source_search_status": "in_progress",
   "primary_source_url": "",
   "primary_source_title": "",
-  "primary_source_note": "",
+  "primary_source_note": "Knesset RIC PDF not yet located via web search (he+en). Independent secondary coverage found: Maariv 03.12.2026 (article-1394993) attributes same figures to a RIC review by economist Bat Chen Rotenberg, prepared for the Finance Committee's 1 Dec 2026 session on extending hotel-construction grants to end-2027; confirms 'last year' = 2025.",
   "claims": [],
-  "status": "pending"
+  "status": "in_progress"
 }

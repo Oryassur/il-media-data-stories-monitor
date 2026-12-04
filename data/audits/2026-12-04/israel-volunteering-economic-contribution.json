@@ -8,12 +8,13 @@
       "url": "https://news.walla.co.il/news/israel/383964217"
     }
   ],
-  "body_ok": 0,
-  "body_fetch_error": "WebFetch repeatedly 301-redirected to the walla.co.il homepage instead of the article; body unreachable.",
-  "primary_source_search_status": "pending",
+  "body_ok": 1,
+  "body_fetch_error": "news.walla.co.il URL 301-redirects to the homepage; body retrieved on 2026-12-04 via https://www.walla.co.il/news/israel/383964217 instead.",
+  "body_excerpt": "Article dated 03/12/2026 06:00. Attributes data to the Israeli Volunteering Council (המועצה הישראלית להתנדבות), compiled ahead of International Volunteer Day (5 Dec). ~1.65M Israelis aged 20+ volunteered in the past year; 24.5% of 20+ volunteer; rate jumped to 45.2% after Oct 7, fell to 28.7% ~6 weeks later, then back to annual average; ~141M volunteer hours = ~72,000 full-time jobs; value 'at least' NIS 5 billion. No survey name, year or valuation method given.",
+  "primary_source_search_status": "in_progress",
   "primary_source_url": "",
   "primary_source_title": "",
   "primary_source_note": "",
   "claims": [],
-  "status": "pending"
+  "status": "in_progress"
 }
