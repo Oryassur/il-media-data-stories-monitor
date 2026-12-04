@@ -9,11 +9,11 @@
     }
   ],
   "body_ok": 0,
-  "body_fetch_error": "Paywalled past lead paragraph; only lead + subtitle figures visible.",
+  "body_fetch_error": "Re-fetched 2026-12-04: still paywalled after the lead; the page shows 'טוען...' for the body. Only the lead and subheads are visible (the page title differs slightly: 'דו\"ח עתיד התעסוקה: הבינה המלאכותית מוחקת ויוצרת משרות באותו קצב — והתואר האקדמי מאבד מערכו').",
   "primary_source_search_status": "found",
   "primary_source_url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
   "primary_source_title": "World Economic Forum, Future of Jobs Report 2027 (Insight Report, December 2026; published 3 Dec 2026)",
-  "primary_source_note": "",
+  "primary_source_note": "The WEF 'Future of Jobs Report 2027' is real. It was published 3 Dec 2026, earlier than the usual January cycle, and covers the horizon to 2032. Its survey (Future of Jobs Survey 2026) covered 1,500+ employers in 55 economies and 28 industries. Verified via the WEF release text, CNBC, PeopleMatters, testbook and fairplaytalks, plus search-index excerpts of the PDF. Direct fetches of the WEF PDF and pages failed (504/403), so the Israel profile figure (44% vs 40% global) rests on an indexed excerpt and should be re-checked. The TheMarker article body was still paywalled on a re-fetch (lead + subheads only).",
   "claims": [
     {
       "outlet": "themarker",
@@ -30,7 +30,39 @@
       "verified_figure": "WEF release (3 Dec 2026): 'Employers anticipate the creation of 217 million jobs and the displacement of 128 million by 2032 – a net gain of 89 million' (~6% of current employment). Corroborated by CNBC, Quartz, fairplaytalks, testbook.",
       "verdict": "accurate",
       "note_he": "המספרים תואמים במדויק. יש לציין שמדובר בתחזיות מעסיקים (סקר ציפיות), לא בתחזית מודל."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "רק 23% מהמעסיקים בעולם עדיין מעריכים תואר אקדמי",
+      "claim_source": "body",
+      "verified_figure": "WEF FoJ 2027: 23% of employers see university degrees as among the most relevant skill-assessment mechanisms in hiring (by 2032), down from 45% (2023) and 43% (2025). CNBC: 'Just 23% of employers expect university degrees to remain among the most relevant ways to assess skills in hiring by 2032'.",
+      "verdict": "imprecise",
+      "note_he": "המספר נכון, אבל המדד צר יותר מהניסוח: לפי WEF, 23% מהמעסיקים מונים את התואר בין הדרכים הרלוונטיות ביותר להערכת מיומנויות בגיוס, ולא 'מעריכים תואר' באופן כללי. הניסוח בכתבה רומז ש-77% אינם מייחסים לתואר ערך כלל, ומסקנה כזאת לא עולה מהמקור. המגמה עצמה (ירידה מ-45% ב-2023) נכונה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "מעסיקים בישראל מעריכים ש-44% ממיומנויות העובדים יתיישנו עד 2032",
+      "claim_source": "body",
+      "verified_figure": "Israel economy profile, WEF FoJ 2027 (from a search-index excerpt of the report PDF): employers surveyed in Israel expect 44% of today's core skills to change by 2032, vs 40% globally. The PDF itself could not be opened (CloudFront 504; weforum.org 403).",
+      "verdict": "imprecise",
+      "note_he": "הנתון לגבי ישראל אכן מופיע בפרופיל הכלכלה של ישראל בדוח של WEF, ואין כאן ערבוב עם סקר מקומי. ניסוח המדד שונה: לפי WEF, 44% מהמיומנויות המרכזיות 'ישתנו' (כולל השתנות והתעדכנות), ולא בהכרח 'יתיישנו'. כדאי להשוות לממוצע העולמי של 40%. האימות נעשה מתוך קטע של הדוח שהופיע באינדקס החיפוש, כי קובץ ה-PDF לא נפתח, ולכן מומלץ לבדוק שוב ישירות. אין לבלבל עם ה-44% העולמי בדוח 2023 (מדד אחר, אופק 2027) או עם ה-44% בדוח 2027 שמתייחס למקצועות הקרובים למקצוע דועך."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "בין המשרות הדועכות: מפתחי אתרים ובודקי תוכנה",
+      "claim_source": "body",
+      "verified_figure": "WEF FoJ 2027 declining roles: web developers -22%, software testers -16% by 2032 (CNBC, PeopleMatters, testbook, fairplaytalks). The largest absolute declines are cashiers (-11M), stock-keeping clerks (~-5M) and administrative assistants (~-5M).",
+      "verdict": "accurate",
+      "note_he": "שני התפקידים מופיעים ברשימת המקצועות הדועכים בשיעור חד: 22% ו-16%. הירידות הגדולות ביותר במספרים מוחלטים הן של קופאים, פקידי מלאי ועוזרים אדמיניסטרטיביים. הבחירה במקצועות טכנולוגיים מתאימה לקהל הישראלי, אבל אינה מייצגת את התמונה הכוללת."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "שוק העבודה על סף טלטלה חסרת תקדים",
+      "claim_source": "headline",
+      "verified_figure": "WEF does not describe the projected churn as unprecedented. Churn = (217M+128M) / current employment (89M = ~6% implies a base of ~1.48B) ≈ 23%. Prior editions: 22% (FoJ 2025, to 2030) and 23% (FoJ 2023, to 2027). The word 'unprecedented' appears only in a WEF official's quote that 'technology is changing the labour market at unprecedented speed'.",
+      "verdict": "overstated",
+      "note_he": "שיעור התחלופה המבנית הצפוי (משרות שנוצרות ועוד משרות שנעלמות, ביחס לתעסוקה) הוא כ-23%. זהו חישוב שלנו מנתוני WEF, והוא דומה ל-22% בדוח 2025 ול-23% בדוח 2023. במקור אין השוואה שמציגה את הטלטלה כחסרת תקדים. המילה מופיעה רק בציטוט של איש WEF על קצב השינוי הטכנולוגי. המספרים המוחלטים אכן גבוהים מבעבר (217/128 מיליון לעומת 170/92 מיליון), אבל זה בעיקר בגלל בסיס תעסוקה גדול יותר ואופק ארוך יותר."
     }
   ],
-  "status": "in_progress"
+  "status": "complete"
 }
