@@ -10,11 +10,28 @@
   ],
   "body_ok": 1,
   "body_fetch_error": "news.walla.co.il URL 301-redirects to the homepage; body retrieved on 2026-12-04 via https://www.walla.co.il/news/israel/383964217 instead.",
-  "body_excerpt": "Article dated 03/12/2026 06:00. Attributes data to the Israeli Volunteering Council (המועצה הישראלית להתנדבות), compiled ahead of International Volunteer Day (5 Dec). ~1.65M Israelis aged 20+ volunteered in the past year; 24.5% of 20+ volunteer; rate jumped to 45.2% after Oct 7, fell to 28.7% ~6 weeks later, then back to annual average; ~141M volunteer hours = ~72,000 full-time jobs; value 'at least' NIS 5 billion. No survey name, year or valuation method given.",
-  "primary_source_search_status": "in_progress",
-  "primary_source_url": "",
-  "primary_source_title": "",
-  "primary_source_note": "",
-  "claims": [],
-  "status": "in_progress"
+  "body_excerpt": "Article dated 03/12/2026 06:00. Attributes data to the Israeli Volunteering Council (המועצה הישראלית להתנדבות), compiled ahead of International Volunteer Day (5 Dec). ~1.65M Israelis aged 20+ volunteered in the past year; 24.5% of 20+ volunteer; rate jumped to 45.2% after Oct 7, fell to 28.7% ~6 weeks later, then back to annual average; ~141M volunteer hours = ~72,000 full-time jobs; value 'at least' NIS 5 billion; 40% volunteer via organizations, 43% privately, 17% both. No survey name, reference year or valuation method given.",
+  "primary_source_search_status": "partial",
+  "primary_source_url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1985/h_print.pdf",
+  "primary_source_title": "הלשכה המרכזית לסטטיסטיקה — הסקר החברתי 2024 (פרק 11: התנדבות)",
+  "primary_source_note": "The figures are attributed by Walla to the Israeli Volunteering Council (ivolunteer.org.il). Hebrew and English searches found no Council report, press release or data page with 24.5%, 1.65M, 141M hours, 72,000 FTE or NIS 5bn; only re-reports of the same article. The closest official primary source is the CBS Social Survey 2024: ~1.892M Israelis, ~30% of those aged 20+, volunteered in 2024 (definition: unpaid help in the past 12 months, privately or through an organization, excl. donations and help to family/friends; 36% via organizations, 46% privately, 18% both). CBS Social Survey 2023 (via Maariv, Dec 2024): ~1.643M, ~27% of 20+; 23% pre-Oct 7 and ~33% after. Walla's 1.65M closely matches the CBS 2023 count, which CBS put at 27%, not 24.5%. CBS volunteering data from the Social Survey 2025 had not been found published as of 2026-12-04. HUJI/Council 'Great Volunteering Survey 2021' (online, n=500, 18+) gave 28%. NIS 5bn: no published methodology; arithmetic check (auditor's own, not from the source): NIS 5bn / 141M h ≈ NIS 35/hour, roughly the Israeli minimum wage, consistent with a minimum-wage replacement-cost floor ('at least'); 141M h / 72,000 FTE ≈ 1,960 h/FTE/year.",
+  "claims": [
+    {
+      "outlet": "walla",
+      "claim_he": "כמעט כל ישראלי רביעי מתנדב (24.5% מבני 20 ומעלה; כ-1.65 מיליון בשנה האחרונה)",
+      "claim_source": "headline",
+      "verified_figure": "CBS Social Survey 2024: ~30% of aged 20+ (~1.892M) volunteered in 2024; CBS 2023: ~27% (~1.643M). No primary source found for 24.5%.",
+      "verdict": "imprecise",
+      "note_he": "הכתבה מייחסת את הנתון למועצה הישראלית להתנדבות, אך לא נמצא פרסום ראשוני של המועצה עם 24.5%. הנתון הרשמי העדכני ביותר שפורסם (הסקר החברתי של הלמ\"ס 2024) הוא כ-30% מבני 20 ומעלה (1.892 מיליון), וב-2023 כ-27% (1.643 מיליון). מספר 1.65 מיליון שבכתבה תואם כמעט בדיוק את ספירת הלמ\"ס ל-2023, שהלמ\"ס עצמה העמידה על 27% ולא על 24.5%. 'כרבע' נמצא בטווח הסדרה הרשמית (23%–33%), אך הניסוח 'כמעט כל רביעי' נמוך מהנתון הרשמי האחרון ואינו עקבי עם ספירת המתנדבים שבכתבה עצמה. ייתכן שהמועצה מסתמכת על נתוני הסקר החברתי 2025, שטרם נמצאו מפורסמים."
+    },
+    {
+      "outlet": "walla",
+      "claim_he": "התרומה של המתנדבים למשק מוערכת בלפחות 5 מיליארד שקל (כ-141 מיליון שעות, שוות ערך לכ-72 אלף משרות מלאות)",
+      "claim_source": "headline",
+      "verified_figure": "No primary source found. Auditor arithmetic: NIS 5bn / 141M h ≈ NIS 35/h (≈ minimum wage), consistent with a replacement-cost floor; not verified against any published report.",
+      "verdict": "source_not_found",
+      "note_he": "הסכום הוא הערכה של המועצה הישראלית להתנדבות כפי שדווחה בוואלה; לא נמצא דוח, מתודולוגיה או מקור ראשוני שבו מופיעים 5 מיליארד ש\"ח, 141 מיליון שעות או 72 אלף משרות. לפי חישוב עצמאי, 5 מיליארד חלקי 141 מיליון שעות הם כ-35 ש\"ח לשעה, בערך שכר המינימום, מה שמתיישב עם שיטת עלות חלופית מינימלית ועם המילה 'לפחות', אך זו הסקה ולא נתון מאומת. לשם השוואה, הלמ\"ס העריכה בחשבונות המלכ\"רים כ-4 מיליארד ש\"ח לערך עבודת מתנדבים בארגונים בלבד (2020), וביקורת מבקר המדינה העריכה 8.56 מיליארד ש\"ח לעבודת מתנדבים בשלושת חודשי המלחמה הראשונים; אלה מדדים שונים שאינם מאמתים את הנתון."
+    }
+  ],
+  "status": "complete"
 }

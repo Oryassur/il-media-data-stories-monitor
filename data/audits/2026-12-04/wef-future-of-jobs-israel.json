@@ -10,10 +10,27 @@
   ],
   "body_ok": 0,
   "body_fetch_error": "Paywalled past lead paragraph; only lead + subtitle figures visible.",
-  "primary_source_search_status": "pending",
-  "primary_source_url": "",
-  "primary_source_title": "",
+  "primary_source_search_status": "found",
+  "primary_source_url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+  "primary_source_title": "World Economic Forum, Future of Jobs Report 2027 (Insight Report, December 2026; published 3 Dec 2026)",
   "primary_source_note": "",
-  "claims": [],
-  "status": "pending"
+  "claims": [
+    {
+      "outlet": "themarker",
+      "claim_he": "הדוח מבוסס על סקר של יותר מ-1,500 מעסיקים גדולים ב-55 מדינות ו-28 מגזרים (דו\"ח עתיד התעסוקה 2027 של הפורום הכלכלי העולמי)",
+      "claim_source": "body",
+      "verified_figure": "Future of Jobs Survey 2026: 1,500+ employers, 55 economies, 28 industries (WEF report page/PDF listing; testbook, magica, search-surfaced WEF text); report titled 'Future of Jobs Report 2027', published 3 Dec 2026.",
+      "verdict": "accurate",
+      "note_he": "הדוח קיים ושמו נכון: WEF פרסם את 'Future of Jobs Report 2027' ב-3 בדצמבר 2026 (מוקדם מהמחזור הקודם של ינואר). היקף הסקר תואם. הערה קלה: WEF מדבר על 55 'כלכלות' ו-28 'תעשיות' ולא 'מדינות'/'מגזרים'."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "עד 2032 ייווצרו 217 מיליון משרות חדשות ו-128 מיליון ייעלמו — תוספת נטו של 89 מיליון",
+      "claim_source": "body",
+      "verified_figure": "WEF release (3 Dec 2026): 'Employers anticipate the creation of 217 million jobs and the displacement of 128 million by 2032 – a net gain of 89 million' (~6% of current employment). Corroborated by CNBC, Quartz, fairplaytalks, testbook.",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים במדויק. יש לציין שמדובר בתחזיות מעסיקים (סקר ציפיות), לא בתחזית מודל."
+    }
+  ],
+  "status": "in_progress"
 }

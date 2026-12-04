@@ -9,10 +9,59 @@
     }
   ],
   "body_ok": 1,
-  "primary_source_search_status": "pending",
-  "primary_source_url": "",
-  "primary_source_title": "",
-  "primary_source_note": "",
-  "claims": [],
-  "status": "pending"
+  "primary_source_search_status": "in_progress",
+  "primary_source_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "primary_source_title": "ESA: Gaia unveils two-billion-star map of our Galaxy and beyond (Gaia DR4, 2 December 2026)",
+  "primary_source_note": "בתהליך: הודעת ESA על Gaia DR4 ועמודי cosmos.esa.int (dr4, dr4-black-holes, dr4-exoplanets) אותרו ונקראו.",
+  "claims": [
+    {
+      "outlet": "i24",
+      "claim_he": "נתוני Gaia משתרעים על כ-5.5 שנות תצפית, כ-1.5 טריליון מדידות, יותר מ-2 מיליארד כוכבים ועצמים, וכ-450 מדענים ברחבי העולם היו מעורבים בפרסום.",
+      "claim_source": "body",
+      "verified_figure": "לפי ESA: 66 חודשי תצפית (25.7.2014 עד 20.1.2020), 1.5 טריליון תצפיות, 2.8 מיליארד מקורות (כ-2 מיליארד בטבלה הראשית gaia_source), וקונסורציום DPAC של כ-450 איש.",
+      "verdict": "accurate",
+      "note_he": "כל הנתונים תואמים את הודעת ESA. דקות: לפי ESA, 450 הוא גודל קונסורציום עיבוד הנתונים (DPAC), לא מספר המדענים שהשתתפו בפרסום הזה בפרט. ההבדל קטן ואינו משנה את התמונה."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "בפרסום הנתונים הזה נמצאו 23 חורים שחורים רדומים חדשים.",
+      "claim_source": "headline",
+      "verified_figure": "23 חורים שחורים רדומים חדשים במערכות כפולות, ועוד 111 מועמדים: 100 ממערכות כפולות ו-11 ממיקרו-עדשות כבידתיות.",
+      "verdict": "accurate",
+      "note_he": "תואם בדיוק את ESA (הודעה לעיתונות ועמוד dr4-black-holes). הכותרת מנסחת זאת כ'החור השחור הקרוב ביותר ועוד 22', כלומר 23 בסך הכול, וזה עקבי."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "החור השחור הכבד ביותר שהתגלה מסתו 37 מסות שמש, והוא נמצא במרחק של כ-9,000 שנות אור.",
+      "claim_source": "body",
+      "verified_figure": "Gaia BH15: כ-37.4 מסות שמש, במרחק של כ-9,000 שנות אור (מחזור מסלול של בן הלוויה: 7.2 שנים).",
+      "verdict": "accurate",
+      "note_he": "תואם את עמוד dr4-black-holes של ESA. בפרסום הזה ESA גם עדכנה את מסת Gaia BH3 מ-33 ל-31 מסות שמש, ולכן BH15 הוא כעת הכבד ביותר מסוגו."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "החור השחור החדש הקרוב ביותר נמצא במרחק של כ-650 שנות אור, והוא החור השחור הקרוב ביותר לכדור הארץ שידוע כיום.",
+      "claim_source": "headline",
+      "verified_figure": "Gaia BH21: כ-650 שנות אור (כ-200 פארסק), כ-10 מסות שמש. ESA מגדירה אותו 'the new closest known black hole to Earth'.",
+      "verdict": "accurate",
+      "note_he": "טענת השיא נתמכת ישירות בניסוח של ESA. עד כה החזיק בשיא Gaia BH1, במרחק של כ-1,560 שנות אור. המילה 'ידוע' חשובה: ייתכן שקיימים חורים שחורים קרובים יותר שטרם התגלו. הכותרת משמיטה את 'הידוע', אבל זה הניסוח המקובל."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "לפני הפרסום היו ידועים רק 3 חורים שחורים מהסוג הזה (רדומים, שהתגלו באסטרומטריה); כעת יש 26 בסך הכול.",
+      "claim_source": "body",
+      "verified_figure": "לפי ESA: Gaia BH1, BH2 ו-BH3 התגלו קודם לכן, ו-23 חדשים מביאים את הסך ל-26 חורים שחורים רדומים בעלי מסה כוכבית שהתגלו על ידי Gaia.",
+      "verdict": "accurate",
+      "note_he": "נכון במסגרת שהוגדרה (חורים שחורים שהתגלו על ידי Gaia או באסטרומטריה). הסתייגות: חורים שחורים רדומים אחרים זוהו בשיטות אחרות, למשל ספקטרוסקופיה במערכות כפולות בצבירים כדוריים ובענן המגלני. לכן 'רק 3 ידועים' נכון רק בהגדרה המצומצמת."
+    },
+    {
+      "outlet": "i24",
+      "claim_he": "Gaia שוגר ב-2013, והפרסום הזה כולל רק כמחצית מכלל התצפיות שלו.",
+      "claim_source": "body",
+      "verified_figure": "לפי ESA, Gaia שוגר בדצמבר 2013. DR4 כולל 'מחצית מהתצפיות שנאספו במהלך 11 שנות המשימה'. DR5 יכסה 10.5 שנות תצפית מדעית.",
+      "verdict": "accurate",
+      "note_he": "תואם את ESA. דקות: איסוף התצפיות המדעיות הסתיים כבר, כך שהביטוי 'עד כה' מתאר מחצית מכלל תצפיות המשימה."
+    }
+  ],
+  "status": "in_progress"
 }
