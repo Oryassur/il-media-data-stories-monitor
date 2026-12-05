@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "slug": "shrinking-friendships-study",
+  "status": "complete",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 1,
+      "headline": "עם יד על הלב, כמה חברים יש לכם? פחות ממה שהייתם חושבים",
+      "url": "https://www.haaretz.co.il/magazine/2026-12-03/ty-article-magazine/.highlight/000001a2-36f8-d4e3-a3a6-f7fb07e10000",
+      "body_ok": 0,
+      "fetch_note": "Paywalled - only opening visible (~2 paragraphs, magazine personal essay): author describes his own circumstances (moved abroad, late 30s, young child), says 'more and more data' show social circles shrinking, and asserts most of us have fewer friends today. No study, sample, country, institution or numeric figure named in the accessible portion; text cuts off at a loading placeholder."
+    }
+  ],
+  "primary_source_search": {
+    "status": "done",
+    "article_recovery": [
+      "Direct WebFetch of the Haaretz URL (2026-12-05): only the opening is accessible; the author cites unspecified 'עוד ועוד נתונים' (more and more data) with no source, figure or percentage.",
+      "Web search for the exact Hebrew headline phrases ('כמה חברים יש לכם' + 'פחות ממה שהייתם חושבים' + הארץ): no syndicated, cached or quoted copy found.",
+      "Web search by author name (Hebrew and English transliteration) + friends/loneliness/Haaretz: no copy, English Haaretz version, or secondary coverage quoting the deeper text found.",
+      "Wayback Machine availability API: no archived snapshot of the URL."
+    ],
+    "background_research_found": [
+      {
+        "source": "Survey Center on American Life, 'The State of American Friendship' (American Perspectives Survey, May 2021, n=2,019; 1990 baseline from Gallup)",
+        "url": "https://www.americansurveycenter.org/research/the-state-of-american-friendship/",
+        "key_figures": "Adults reporting no close friends: 3% (1990) -> 12% (2021); 10+ close friends: 33% -> 13%; men with no close friends 3% -> 15%; having a 'best friend' 75% -> 59%.",
+        "relevance": "The most commonly cited dataset behind 'we have fewer friends than before' pieces; US-only. Cannot confirm the Haaretz article uses it, since no source is visible."
+      },
+      {
+        "source": "Survey Center on American Life, 'Men's Social Circles are Shrinking'",
+        "url": "https://www.americansurveycenter.org/why-mens-social-circles-are-shrinking",
+        "relevance": "Gender breakdown of the same 2021 data (men with 6+ close friends 55% -> 27%)."
+      }
+    ],
+    "conclusion": "No specific cited study or numeric figure could be recovered from the article. Plausible underlying research exists (e.g. Survey Center on American Life 2021), but attributing it to the article would be speculation."
+  },
+  "extracted_claims_draft": [
+    "Headline/lede claim: people have fewer friends than they think / fewer friends than before - no specific number, study or population given in the accessible text"
+  ],
+  "claims": [],
+  "note": "No judgable empirical claim: the accessible text is a personal essay with a vague comparative assertion ('fewer friends than you'd think' / 'more and more data') and no identifiable study, population or figure; per spec, stories with zero judgable claims get claims: [] and no verdict.",
+  "summary_he": "הכתבה במגזין הארץ, 'עם יד על הלב, כמה חברים יש לכם? פחות ממה שהייתם חושבים', נעולה מאחורי חומת תשלום, והחלק הפתוח שלה הוא מסה אישית של הכותב. בחלק הנגיש נטען באופן כללי ש'עוד ועוד נתונים' מראים שמעגלי החברים שלנו מצטמצמים, אבל לא מוזכרים בו מחקר, מדינה, מדגם או מספר מסוים. ניסינו לשחזר את המשך הכתבה דרך חיפוש ביטויים מדויקים, חיפוש לפי שם הכותב וארכיון האינטרנט, ולא מצאנו עותק נוסף. מחקר רקע רלוונטי קיים: לפי סקר אמריקאי של Survey Center on American Life מ-2021, שיעור המבוגרים בארה\"ב שמדווחים שאין להם אף חבר קרוב עלה מ-3% ב-1990 ל-12% ב-2021. עם זאת, אין לנו דרך לדעת אם הכתבה נשענת על מחקר זה. מאחר שבחלק הנגיש אין טענה עובדתית מספרית שאפשר לבדוק, לא ניתן לכתבה זו ציון אמינות. זו תוצאה תקינה של תהליך הבדיקה, ולא קביעה שהכתבה מטעה."
+}

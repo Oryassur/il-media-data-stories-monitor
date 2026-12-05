@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-05",
+  "slug": "slow-breathing-stress-study",
+  "status": "complete",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 6,
+      "headline": "מחקר: אפילו 30 שניות של נשימה איטית עשויות להפחית סטרס",
+      "url": "https://www.haaretz.co.il/health/2026-11-30/ty-article-magazine/.premium/000001a2-11c5-d0d9-a3aa-3bff5b330000",
+      "body_ok": 0,
+      "fetch_note": "Paywalled (.premium) - only lede/caption visible: slow breathing may reduce brain-arousal measures in stressful situations after 30-second practice segments; a separate study found 5 minutes of practice reduced anxiety. No researchers/journal/sample size visible. Byline Zohar Fishman Schwartz, published 2026-11-30."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "sources": [
+      {
+        "name": "Box breathing and prolonged exhalation reduces markers of physiological stress reactivity in response to a virtual Trier Social Stress Test",
+        "detail": "University-student study (n=66). Participants did a guided breath (box breathing, or a 3s inhale/6s pursed-lip exhale for the prolonged-exhalation group) once every 30 seconds, breathing normally in between, during a simulated high-pressure public-speaking stress test. Measured PHYSIOLOGICAL stress-reactivity markers (heart rate / autonomic measures), not brain activity.",
+        "match": "This is the source of the '30 seconds' cadence detail."
+      },
+      {
+        "name": "Cyclic sighing trial (Stanford, published in Cell Reports Medicine, 2023; covered by Stanford Medicine news)",
+        "detail": "n=111 healthy volunteers, each practiced an assigned breathwork technique (cyclic sighing, box breathing, or mindfulness meditation) for 5 minutes PER DAY over about a month. Cyclic sighing showed the strongest improvement in mood and reduction in anxiety/physiological arousal (respiratory rate, heart rate, HRV) among the techniques tested. The researchers noted brain-level (fMRI) measurement of the mechanism is still pending future work.",
+        "match": "This is the likely source of the '5 minutes reduces anxiety' claim."
+      }
+    ],
+    "note": "Haaretz article itself remains paywalled beyond the lede/caption (body_ok=0), so we cannot confirm Haaretz's exact framing in the full text - verdicts below are based on comparing the visible lede/caption text against these primary sources."
+  },
+  "extracted_claims_draft": [
+    "Headline claim: even 30 seconds of slow breathing may reduce stress",
+    "30-second practice segments were enough to produce measurable changes in brain-arousal measures",
+    "A separate study: 5 minutes of breathing practice reduced anxiety levels"
+  ],
+  "claims": [
+    {
+      "outlet": "haaretz",
+      "claim_text": "Caption: changes in 'brain arousal' (עוררות מוחית) measures were recorded after 30-second practice segments",
+      "verified_source_figure": "The matching 30-second-cadence study (box breathing / prolonged exhalation vs. Trier Social Stress Test, n=66) measured physiological stress-reactivity markers (heart rate/autonomic), not brain activity or EEG-based arousal. No brain-arousal measure was found tied to a 30-second protocol.",
+      "verdict": "misinterpreted",
+      "note": "The underlying 30-second-breathing finding is real, but 'brain arousal' conflates a physiological stress measure with a neural/brain measure the matching study did not take. The core 'even 30 seconds helps' direction is supported; the specific mechanism label is not."
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text": "A separate study found that 5 minutes of breathing practice reduced anxiety levels",
+      "verified_source_figure": "Stanford cyclic-sighing trial (Cell Reports Medicine, 2023, n=111): 5 minutes of practice PER DAY over about a month reduced anxiety and improved mood, most strongly for the cyclic-sighing technique; effect was cumulative over the month, not from a single 5-minute session.",
+      "verdict": "imprecise",
+      "note": "Direction and duration-per-session (5 minutes) are accurate, but the lede as summarized omits that the anxiety reduction came from sustained daily practice over roughly a month, not a one-off five-minute session - a meaningful omission for a 'this one thing helps' framing."
+    }
+  ],
+  "note": "Haaretz article body remains paywalled (body_ok=0); verdicts rest on the accessible lede/caption only. If the full article's methodology description differs from what we could see, these verdicts should be revisited once the full text is available.",
+  "summary_he": "כתבת הארץ 'מחקר: אפילו 30 שניות של נשימה איטית עשויות להפחית סטרס' נעולה מאחורי חומת תשלום, ונוכל לבדוק רק את התקציר והכיתוב הנגישים. איתרנו שני מחקרים רלוונטיים: מחקר על נבדקים אוניברסיטאיים (66 משתתפים) שבו תרגיל נשימה מודרך אחת ל-30 שניות הפחית סמנים פיזיולוגיים של לחץ במבחן לחץ מדומה - וזהו ככל הנראה מקור פרט ה'30 השניות'. עם זאת, הכיתוב בהארץ מתאר את הממצא כשינוי ב'עוררות מוחית', בעוד שהמחקר התואם מדד סמנים פיזיולוגיים (כגון קצב לב) ולא פעילות מוחית - בלבול בין רמת המדידה הגופנית לרמה המוחית, ולכן הציון לטענה הזו הוא 'פרשנות שגויה'. הממצא השני, לפיו 'מחקר נפרד' מצא שחמש דקות תרגול הפחיתו חרדה, מתאים כנראה למחקר של אוניברסיטת סטנפורד (Cell Reports Medicine, 2023) שבו 111 מתנדבים תרגלו 'סייחוח מחזורי' חמש דקות ביום במשך כחודש - אך הכיתוב בהארץ לא מציין שההשפעה נמדדה לאחר תרגול יומי מתמשך ולא מתרגול חד-פעמי של חמש דקות, ולכן הציון לטענה זו הוא 'לא מדויק'. בשני המקרים הכיוון הכללי (נשימה איטית מפחיתה לחץ וחרדה) נתמך במחקר אמיתי, אך הניסוח בהארץ משנה את מה שבאמת נמדד או את תנאי המדידה. לא ניתן לאשר או להכחיש את הממצאים מול הטקסט המלא של הכתבה, שחסום מאחורי מנוי."
+}

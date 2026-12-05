@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "slug": "oecd-nvidia-effect-growth",
+  "status": "in_progress",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 5,
+      "headline": "אפקט אנבידיה הגיע לדו\"חות OECD: ישראל תצמח ב-3.1% בלעדיה",
+      "url": "https://www.themarker.com/news/2026-12-04/ty-article/000001a2-4119-df29-afbb-7fdd922e0000",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search": {
+    "status": "in_progress",
+    "sources": [
+      {
+        "institution": "OECD",
+        "document": "OECD Economic Outlook, Volume 2026 Issue 2 (No. 120), Preliminary version, Dec 2026 - Israel country note pp.197-199",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf",
+        "status": "found_and_read"
+      }
+    ]
+  },
+  "extracted_claims_draft": [
+    "OECD (2026-12-04 forecast): Israel GDP growth 2026 = 5.9% with Nvidia effect, 3.1% without",
+    "OECD: 2027 growth = 5.9% with Nvidia effect, 5.0% without",
+    "OECD: 2028 growth = 4.6% with and without Nvidia effect (no Nvidia-attributable gap)",
+    "Comparison claim: CBS (Central Bureau of Statistics) Q3 2026 annualized growth = 8% with Nvidia, 4% without",
+    "Comparison claim: Bank of Israel (late Oct 2026 forecast): 2026 = 5.6% with / 3.4% without; 2027 = 7.5% with / 5.1% without",
+    "Framing claim: OECD's with-Nvidia forecast is more moderate than Bank of Israel's for 2026-2027; OECD's without-Nvidia forecast is higher than Bank of Israel's for both years",
+    "Framing claim: OECD now treats Nvidia-linked growth as a separate macro factor, same as Bank of Israel and CBS already do"
+  ],
+  "claims": [],
+  "note": "Single-outlet story but multiple independently-checkable institutional figures (OECD, CBS, Bank of Israel) - verify each forecast against its own primary publication separately."
+}

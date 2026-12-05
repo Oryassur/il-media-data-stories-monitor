@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "slug": "us-survey-israel-perception",
+  "status": "skeleton",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 9,
+      "headline": "יותר מאיימת מצפון קוריאה: מחצית מצעירי ארה\"ב רואים בישראל \"מדינת אויב\"",
+      "url": "https://www.ynet.co.il/news/article/rjcqua1gql",
+      "body_ok": 1
+    },
+    {
+      "outlet": "kan",
+      "rank": 2,
+      "headline": "סקר מדאיג בארה\"ב: כמחצית מהצעירים רואים בישראל \"מדינת אויב\"",
+      "url": "https://www.kan.org.il/content/kan-news/global/1126421/",
+      "body_ok": 0,
+      "fetch_note": "HTTP 403 on fetch; headline-only"
+    },
+    {
+      "outlet": "i24",
+      "rank": 1,
+      "headline": "New survey finds just 58% of Americans see Israel as an ally, down from 80% in 2018, with half of young adults viewing it as an enemy",
+      "url": "https://www.i24news.tv/en/news/international/americas/artc-58-of-americans-see-israel-as-an-ally-down-from-80-in-2018-half-of-young-adults-see-it-as-an-enemy-survey",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search": {
+    "status": "pending",
+    "hint": "Ronald Reagan Presidential Foundation and Institute (RRPFI) national survey, ~2,508 US adults, fielded Nov 4-12 (year unstated in article, likely 2026), published early Dec 2026. Search English 'Reagan Institute national survey 2026 Israel ally enemy' and Hebrew equivalents."
+  },
+  "extracted_claims_draft": [
+    "Overall: 58% of Americans see Israel as an ally, 32% as an enemy",
+    "Ally share down from 80% in 2018 (and 72% in Nov 2024)",
+    "Ages 18-29: 50% see Israel as enemy (27% 'strong enemy'), 37% as ally",
+    "Ages 18-29: 60% oppose US arms sales to Israel vs 35% support (first time opposition > support since institute began asking in 2024)",
+    "Ages 65+: 79% ally, 15% enemy",
+    "Ages 45-64: 62% ally",
+    "Ages 30-44: ~50% ally",
+    "College degree holders: 66% ally vs 53% without degree",
+    "10% of 18-29 name Israel as America's single greatest threat vs 3% of ages 45-64",
+    "Open-ended 'greatest threat': 5% named Israel overall, up from 2% last year, <1% in 2024",
+    "61% say Israel's security matters to US security, down from 71% in June (prior year)",
+    "ynet/kan headline framing: 'more threatening than North Korea' - North Korea named by 3% in greatest-threat question (vs 5% for Israel, or ~10% among under-30s) - check whether this NK comparison is in the actual survey or an outlet-added framing"
+  ],
+  "claims": [],
+  "note": "Cross-outlet cluster (ynet, kan, i24). kan body fetch failed (403) - audit kan's claim from headline text only. ynet and i24 bodies fetched successfully."
+}

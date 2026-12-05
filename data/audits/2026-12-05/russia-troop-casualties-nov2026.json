@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "slug": "russia-troop-casualties-nov2026",
+  "status": "complete",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "rank": 3,
+      "headline": "Report: Nearly 70,000 Russian troops killed or seriously wounded in November. Western assessment projects 500,000 Russian troops killed or seriously wounded in 2026; replacing losses may require broader mobilization.",
+      "url": "https://www.i24news.tv/en/news/international/ukraine-russia-war/artc-report-nearly-70-000-russian-troops-killed-or-seriously-wounded-in-november",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search": {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/russia-suffers-record-military-losses-as-ukraine-regains-ground",
+    "status": "found_paywalled",
+    "title": "Russia Reports Record Military Casualties as Ukraine Recaptures Territory (Bloomberg, 2026-12-04)",
+    "access_note": "Bloomberg article located but returned HTTP 403 (paywall); full text not read directly. Content verified via Bloomberg's own headline, search-indexed summary of the article, a post by the Bloomberg reporter (x.com/alexwickham/status/2128896976750018951: 'Almost 70,000 Russian soldiers were killed or seriously injured in November, a monthly record ... according to a Western government assessment that corroborates Ukrainian data. It puts Russia on track for ... 500,000'), and secondary relays (charter97.org 2026-12-04 [403], finexus relay). The underlying Western government assessment itself is not public; no named government is identified.",
+    "corroborating_sources": [
+      {
+        "url": "https://x.com/alexwickham/status/2128896976750018951",
+        "status": "snippet_only",
+        "note": "Bloomberg reporter's summary of the report"
+      },
+      {
+        "url": "https://united24media.com/war-in-ukraine/russias-troop-losses-hit-record-68104-in-november-the-equivalent-of-a-regiment-a-day-24845",
+        "status": "read",
+        "note": "Ukrainian General Staff: 68,104 Russian personnel losses in Nov 2026 (war record); previous record Oct 2026 = 54,400. Independent Ukrainian count, not the Western assessment."
+      },
+      {
+        "url": "https://x.com/TheStudyofWar/status/2127967258475425921",
+        "status": "snippet_only",
+        "note": "ISW: November 2026 highest monthly Russian casualty rate of the war; >40,000/month since July 2026"
+      },
+      {
+        "url": "https://api.finexus.net/api/news/events/5fa0613f-6340-4557-b23d-3614fc43b769/html",
+        "status": "read",
+        "note": "Relay of Bloomberg: close to 70,000; highest since invasion; ~500,000 projection for 2026; caveat that Bloomberg could not independently verify Ukrainian figures"
+      }
+    ],
+    "uk_mod_check": "No UK MoD Defence Intelligence update with November 2026 figures found in search."
+  },
+  "extracted_claims_draft": [
+    "Nearly 70,000 Russian soldiers killed or seriously wounded in November [2026] - highest monthly figure since the Feb 2022 full-scale invasion",
+    "2026 full-year projection: ~500,000 Russian troops killed or seriously wounded",
+    "Replacing November-rate losses may require broader Russian mobilization (attributed to a Western official)",
+    "Separate Ukrainian claim (not part of the Western casualty assessment): Ukrainian Airborne Assault Forces recaptured 875 sq km and 37 settlements since Operation Whale began in January [2026] - Bloomberg said it could not independently verify this territorial figure"
+  ],
+  "claims": [
+    {
+      "outlet": "i24",
+      "claim_text": "Nearly 70,000 Russian troops killed or seriously wounded in November [2026], the highest monthly toll since the 2022 full-scale invasion (per Bloomberg, citing a Western government assessment).",
+      "verified_source_figure": "Bloomberg (2026-12-04), citing a Western government assessment: 'almost 70,000' killed or seriously wounded in November 2026, a monthly record for the war. Ukrainian General Staff, independently: 68,104 (previous record Oct 2026: 54,400).",
+      "verdict": "accurate",
+      "note": "Number, definition ('killed or seriously wounded') and record framing match Bloomberg, and i24 attributes them correctly. The Bloomberg body text is paywalled, so the check rests on Bloomberg's headline, its reporter's post and relays. The underlying Western assessment is not public. Note that i24 does not mention that the figure is an intelligence estimate, not an official Russian count."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Western assessment projects 500,000 Russian troops killed or seriously wounded in 2026.",
+      "verified_source_figure": "Bloomberg: the assessment projects Russian military deaths and serious injuries 'could reach about 500,000' over 2026 ('on track for' per the Bloomberg reporter).",
+      "verdict": "accurate",
+      "note": "Correctly presented as a projection. The headline drops 'about'/'could', but the article body keeps the conditional wording. This is a minor compression, not a distortion."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Replacing losses may require broader mobilization (attributed to a Western official).",
+      "verified_source_figure": "Bloomberg: a Western official said some Western governments and Ukraine believe Moscow would need broader mobilization to replace troops at that rate.",
+      "verdict": "accurate",
+      "note": "Attribution and hedged wording ('may require') are kept. This is analytic commentary, not data. i24 presents it as an assessment, not as fact."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Ukrainian Airborne Assault Forces recaptured 875 sq km and 37 settlements since Operation Whale began in January [2026].",
+      "verified_source_figure": "Bloomberg attributes the figure to Oleh Apostol, commander of Ukraine's Airborne Assault Forces, and states it could not independently verify the territorial figures.",
+      "verdict": "accurate",
+      "note": "Scope rule: the claim was not independently verified. Judged only on whether i24 represented it correctly. i24 attributes the figure to the Ukrainian commander and repeats Bloomberg's caveat that it could not be independently verified. i24 does not present it as established fact."
+    }
+  ],
+  "note": "Single-outlet (i24) story. Note the article itself flags the Ukrainian territorial claim as unverified by Bloomberg - that caveat should inform the verdict, not be treated as a separate unsupported claim by i24.",
+  "summary_he": "הדיווח של i24 על אבדות הצבא הרוסי בנובמבר 2026 נמצא תואם למקור: כל ארבע הטענות שנבדקו קיבלו את הציון 'מדויק'. המקור הראשוני הוא כתבה של בלומברג מ-4 בדצמבר 2026, המצטטת הערכה של ממשלה מערבית שלפיה כמעט 70,000 חיילים רוסים נהרגו או נפצעו קשה בנובמבר. לפי ההערכה, זהו השיא החודשי מאז הפלישה בפברואר 2022. נתוני המטה הכללי האוקראיני, שפורסמו בנפרד, תומכים במגמה: 68,104 אבדות בנובמבר, לעומת שיא קודם של 54,400 באוקטובר. גם התחזית של כ-500,000 הרוגים ופצועים קשה ב-2026 מוצגת ב-i24 כתחזית ולא כנתון סופי, כמו במקור. הטענה על הצורך בגיוס רחב יותר יוחסה כראוי לגורם מערבי, בניסוח זהיר. את טענת אוקראינה על שחרור 875 קמ\"ר ו-37 יישובים ייחסה i24 למפקד כוחות הסער האוויריים האוקראיניים, והביאה את הסתייגות בלומברג שלא הצליחה לאמת אותה באופן עצמאי. הסתייגות חשובה לבדיקה: הכתבה המלאה של בלומברג נמצאת מאחורי חומת תשלום. התוכן אומת דרך כותרת הכתבה, פרסום של כתב בלומברג ודיווחים משניים. ההערכה המערבית עצמה לא פורסמה, והממשלה שעומדת מאחוריה לא נחשפה. מדובר בהערכות מודיעיניות ולא בספירה רשמית, ולכן יש להתייחס למספרים בהתאם."
+}
