@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "slug": "oecd-nvidia-effect-growth",
-  "status": "in_progress",
+  "status": "complete",
   "cluster": [
     {
       "outlet": "themarker",
@@ -12,13 +12,28 @@
     }
   ],
   "primary_source_search": {
-    "status": "in_progress",
+    "status": "complete",
     "sources": [
       {
         "institution": "OECD",
-        "document": "OECD Economic Outlook, Volume 2026 Issue 2 (No. 120), Preliminary version, Dec 2026 - Israel country note pp.197-199",
+        "document": "OECD Economic Outlook, Volume 2026 Issue 2 (No. 120), Preliminary version, December 2026 - Israel country note pp.197-199 and GDP table",
         "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf",
-        "status": "found_and_read"
+        "status": "found_and_read",
+        "finding": "OECD itself publishes excluding-production-abroad figures 3.1/5.0/4.6 (body text says 5.1 for 2027 - internal inconsistency); does not name Nvidia"
+      },
+      {
+        "institution": "Bank of Israel",
+        "document": "התחזית המקרו-כלכלית של חטיבת המחקר, אוקטובר 2026 (21.10.2026)",
+        "url": "https://www.boi.org.il/publications/pressreleases/21-10-26a/",
+        "status": "found_and_read",
+        "finding": "Excl. production abroad 3.4% (2026), 5.1% (2027) verbatim; contribution of production abroad 2.2pp/2.4pp; total-GDP figures in image table (5.6/7.5 implied and widely reported)"
+      },
+      {
+        "institution": "CBS (הלמ\"ס)",
+        "document": "First estimate of national accounts, Q3 2026 (16.11.2026)",
+        "url": "https://www.cbs.gov.il/he/mediarelease/Pages/default.aspx",
+        "status": "release_not_retrieved_figures_corroborated",
+        "finding": "CBS release PDF not located; 8% / 4% SAAR corroborated by OECD EO primary text and multiple reports (JNS, Trading Economics, ynet/Calcalist)"
       }
     ]
   },
@@ -31,6 +46,71 @@
     "Framing claim: OECD's with-Nvidia forecast is more moderate than Bank of Israel's for 2026-2027; OECD's without-Nvidia forecast is higher than Bank of Israel's for both years",
     "Framing claim: OECD now treats Nvidia-linked growth as a separate macro factor, same as Bank of Israel and CBS already do"
   ],
-  "claims": [],
-  "note": "Single-outlet story but multiple independently-checkable institutional figures (OECD, CBS, Bank of Israel) - verify each forecast against its own primary publication separately."
+  "claims": [
+    {
+      "outlet": "themarker",
+      "claim_text": "כותרת: \"ישראל תצמח ב-3.1% בלעדיה [בלי אנבידיה]\" — תחזית OECD ל-2026: 5.9% כולל, 3.1% בלי אנבידיה",
+      "verified_source_figure": "OECD Economic Outlook Vol. 2026/2 (No. 120, preliminary), Israel note pp.197-199: \"growth is projected to reach 5.9% in 2026 ... Excluding production abroad, activity is projected to expand by 3.1% in 2026\"",
+      "verdict": "accurate",
+      "note": "OECD itself publishes the excluding figure (3.1%) explicitly in its Israel country note; it is not TheMarker's own subtraction. OECD's label is 'excluding production abroad [based on technologies developed in Israel]', not 'Nvidia' - TheMarker's Nvidia shorthand is addressed in the separate-factor claim below."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "OECD: צמיחה ב-2027 של 5.9% עם אנבידיה ו-5% בלעדיה",
+      "verified_source_figure": "OECD Economic Outlook Vol. 2026/2 (No. 120, preliminary), Israel note pp.197-199: summary paragraph '5.9% in 2026 and 2027' / excluding production abroad '5.0% in 2027'; BUT the body section 'Investment is set to support strong growth' says '5.1% in 2027' excluding production abroad",
+      "verdict": "accurate",
+      "note": "Matches OECD's summary paragraph. Note: OECD's own text is internally inconsistent (5.0% in the summary vs 5.1% in the body, preliminary version). TheMarker used the summary figure, which is defensible; it does not flag the discrepancy."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "OECD: צמיחה ב-2028 של 4.6% עם ובלי אנבידיה",
+      "verified_source_figure": "OECD Economic Outlook Vol. 2026/2 (No. 120, preliminary), Israel note pp.197-199: '4.6% in 2028' on both full-GDP and excluding-production-abroad basis; GDP table row 2028 = 4.6",
+      "verdict": "accurate",
+      "note": "Both series equal 4.6% in 2028 per OECD."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "למ\"ס, רבעון שלישי 2026 במונחים שנתיים: צמיחה של 8% עם אנבידיה ו-4% בלעדיה",
+      "verified_source_figure": "CBS first estimate Q3 2026 (16 Nov 2026): GDP +8.0% SAAR (1.9% q/q), +4.0% SAAR (1.0% q/q) excluding production abroad - as restated in OECD EO 2026/2 Israel note ('8% in ... third quarter ... 4% when excluding production abroad') and wire reports (JNS, Trading Economics, ynet/Calcalist). CBS release PDF itself not retrieved.",
+      "verdict": "accurate",
+      "note": "Figures match. The CBS primary release was not opened directly (not located on cbs.gov.il listing); verification rests on OECD's primary restatement plus multiple consistent reports. Wording 'הצמיחה ... הייתה 8% ב-2026' could be misread as full-year growth; it is a single-quarter annualised rate and a preliminary estimate (revision due 16 Dec 2026)."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "בנק ישראל (תחזית סוף אוקטובר 2026): 2026 — 5.6% עם אנבידיה, 3.4% בלעדיה",
+      "verified_source_figure": "BoI Research Dept. macro forecast, 21 Oct 2026: 'התוצר ללא ייצור בחו\"ל צפוי לצמוח ב־3.4% בשנת 2026'; production abroad contributes ~2.2pp in 2026 (implies ~5.6% total; total shown in Table 1, image)",
+      "verdict": "accurate",
+      "note": "3.4% verbatim from BoI; 5.6% consistent with BoI's stated 2.2pp contribution and with widespread coverage of Table 1. BoI does not name Nvidia."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "בנק ישראל: 2027 — 7.5% עם אנבידיה, 5.1% בלעדיה",
+      "verified_source_figure": "BoI 21 Oct 2026: excluding production abroad 5.1% in 2027; production abroad contributes ~2.4pp (implies ~7.5% total)",
+      "verdict": "accurate",
+      "note": "Consistent with BoI primary text."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "\"תחזית הצמיחה של OECD גבוהה יותר מזו שפרסם בנק ישראל בסוף אוקטובר\" (ללא סייג שנה/סדרה)",
+      "verified_source_figure": "OECD vs BoI: 2026 with 5.9 vs 5.6 (OECD higher); 2026 without 3.1 vs 3.4 (OECD lower); 2027 with 5.9 vs 7.5 (OECD lower); 2027 without 5.0 vs 5.1 (OECD lower)",
+      "verdict": "contradicted",
+      "note": "The unqualified 'higher' statement holds for only 1 of the 4 comparable figure pairs that the article itself prints - the 2026 headline figure. OECD is lower than BoI in 2026 excluding production abroad and in both 2027 series (markedly so for 2027 with Nvidia: 5.9% vs 7.5%). The article does not note this. (The skeleton's draft paraphrase of this claim did not match the article text and was replaced.)"
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "\"תחזית הצמיחה ש-OECD פירסם היום מתונה יותר מנתוני הצמיחה שפירסם למ\"ס עבור הרבעון השלישי במונחים שנתיים\"",
+      "verified_source_figure": "OECD full-year 2026: 5.9% / 3.1%; CBS Q3 2026 SAAR: 8% / 4%",
+      "verdict": "imprecise",
+      "note": "Numerically true, but compares a full-year forecast with a single quarter's annualised rate - a quarter that followed a war-driven contraction and a 17% Q2 rebound. Not a like-for-like comparison; 'more moderate' implies a difference in outlook that the data cannot show."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "OECD \"מצביע על נתוני הצמיחה של אנבידיה כגורם מקרו כלכלי במשק הישראלי, שיש להציג בנפרד\"",
+      "verified_source_figure": "OECD Economic Outlook Vol. 2026/2 (No. 120, preliminary), Israel note pp.197-199: presents GDP 'excluding production abroad' alongside full GDP, attributing the gap to 'AI demand boosting production abroad based on technologies developed in Israel'. The word Nvidia does not appear in the Israel note.",
+      "verdict": "imprecise",
+      "note": "Substance correct: OECD does break out the series separately, as BoI does. But OECD never names Nvidia; 'Nvidia' is TheMarker's (common, reasonable) shorthand for production abroad. The article also says OECD did not explain the reason, whereas the note does give one (AI demand for production abroad based on Israeli technology)."
+    }
+  ],
+  "note": "Single-outlet story but multiple independently-checkable institutional figures (OECD, CBS, Bank of Israel) - verify each forecast against its own primary publication separately.",
+  "summary_he": "הממצא המרכזי: הטענה של TheMarker ש\"תחזית הצמיחה של OECD גבוהה יותר מזו של בנק ישראל\" נכונה רק לאחד מארבעת צמדי הנתונים שהכתבה עצמה מציגה - תחזית 2026 הכוללת (5.9% מול 5.6%). בשלושת האחרים OECD נמוך יותר: 2026 בלי ייצור בחו\"ל (3.1% מול 3.4%), 2027 הכוללת (5.9% מול 7.5%) ו-2027 בלי ייצור בחו\"ל (5.0% מול 5.1%), ולכן סווגה הטענה כ\"נסתרת מהנתונים\". לעומת זאת, נתון הכותרת - צמיחה של 3.1% ב-2026 בלי אפקט אנבידיה - מדויק: OECD עצמו פרסם אותו במפורש בפרק על ישראל בתחזית הכלכלית של דצמבר 2026, והוא אינו חישוב עצמאי של העיתון. גם נתוני OECD ל-2027 ול-2028 (5.9% ו-4.6% כוללים; 5.0% ו-4.6% בלי ייצור בחו\"ל) תואמים את המקור, אם כי בגוף הדו\"ח של OECD מופיע לשנת 2027 נתון של 5.1% - חוסר עקביות פנימי שהכתבה לא ציינה. OECD אינו מזכיר את אנבידיה בשמה: הוא מדבר על \"ייצור בחו\"ל המבוסס על טכנולוגיות שפותחו בישראל\", ולכן התיאור כאילו OECD \"מצביע על אנבידיה\" מדויק בתוכנו אך לא בניסוחו. נתוני בנק ישראל (5.6% ו-3.4% ל-2026; 7.5% ו-5.1% ל-2027) תואמים את פרסום חטיבת המחקר מ-21 באוקטובר 2026. נתוני הלמ\"ס לרבעון השלישי (8% ו-4% במונחים שנתיים) נמצאו תואמים באמצעות דו\"ח OECD ודיווחים נוספים, אף שהודעת הלמ\"ס עצמה לא אותרה. ההשוואה בין תחזית שנתית של OECD לבין קצב רבעוני במונחים שנתיים של הלמ\"ס אינה השוואה של נתונים זהים, ולכן סווגה כ\"לא מדויקת\"."
 }

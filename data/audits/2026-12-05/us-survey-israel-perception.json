@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "slug": "us-survey-israel-perception",
-  "status": "skeleton",
+  "status": "complete",
   "cluster": [
     {
       "outlet": "ynet",
@@ -27,8 +27,26 @@
     }
   ],
   "primary_source_search": {
-    "status": "pending",
-    "hint": "Ronald Reagan Presidential Foundation and Institute (RRPFI) national survey, ~2,508 US adults, fielded Nov 4-12 (year unstated in article, likely 2026), published early Dec 2026. Search English 'Reagan Institute national survey 2026 Israel ally enemy' and Hebrew equivalents."
+    "status": "found",
+    "url": "https://www.reaganfoundation.org/reagan-institute/centers/peace-through-strength/survey/2026-reagan-national-defense-survey",
+    "documents": {
+      "toplines": "https://www.reaganfoundation.org/cms/assets/1796145689-2026-reagan-national-defense-survey-toplines.pdf",
+      "long_memo": "https://www.reaganfoundation.org/cms/assets/1796145689-2026-reagan-national-defense-survey-long-memo.pdf",
+      "slides": "https://www.reaganfoundation.org/cms/assets/1796145689-2026-reagan-national-defense-survey-slides.pdf",
+      "press_release": "https://www.reaganfoundation.org/reagan-institute/press-releases/reagan-national-defense-survey-finds-majority-backs-us-global-leadership-and-incr"
+    },
+    "survey": "2026 Reagan National Defense Survey (RRPFI), Beacon Research + Shaw & Company, n=2,508 US adults, fielded Nov 4-12 2026, MoE +/-1.96 (full sample), released Dec 4 2026",
+    "key_figures": {
+      "Q40_israel_ally_enemy_overall": "Nov 2026: 58% ally (29 strong / 29 somewhat), 32% enemy (17 somewhat / 15 strong), 10% DK. Trend ally: 2018 80%, 2019 78%, Feb2021 70%, Nov2021 66%, 2023 71%, 2024 72%, 2025 66%. Strong enemy 2018: 4%; enemy 2018: 13%",
+      "israel_by_age": "<30: 37% ally / 50% enemy (27% strong enemy); 30-44: 50/42; 45-64: 62/27; 65+: 79/15",
+      "israel_by_education": "Noncollege 53/36; College grad 66/26",
+      "israel_by_party": "Dem 49/39; Ind 49/40; Rep 72/21; MAGA Rep 78/15",
+      "Q91_weapons_to_israel": "Nov 2026: 44% support / 50% oppose (first time oppose>support since asked May 2024: 56/35). Ages 18-29: 35 support / 60 oppose",
+      "Q36_greatest_threat_open_ended_single_country": "China 36, Russia 21, Iran 13, USA/ourselves 8, Israel 5 (2025: 2, 2024: <0.5), North Korea 3 (2025: 4, 2024: 9, 2018: 18). Israel by age: 18-29 10%, 30-44 6%, 45-64 3%",
+      "north_korea_ally_enemy": "North Korea is NOT in the 2026 ally/enemy battery - no enemy-perception figure exists to compare Israel's 'enemy' share against",
+      "Q55_israel_security_matters": "Nov 2026 61% (June 2026 65%, June 2025 71%); ages 18-29: 43% matters / ~50% not much or not at all",
+      "china_iran_enemy_under30": "China 60% enemy, Iran 70% enemy among <30"
+    }
   },
   "extracted_claims_draft": [
     "Overall: 58% of Americans see Israel as an ally, 32% as an enemy",
@@ -44,6 +62,218 @@
     "61% say Israel's security matters to US security, down from 71% in June (prior year)",
     "ynet/kan headline framing: 'more threatening than North Korea' - North Korea named by 3% in greatest-threat question (vs 5% for Israel, or ~10% among under-30s) - check whether this NK comparison is in the actual survey or an outlet-added framing"
   ],
-  "claims": [],
-  "note": "Cross-outlet cluster (ynet, kan, i24). kan body fetch failed (403) - audit kan's claim from headline text only. ynet and i24 bodies fetched successfully."
+  "claims": [
+    {
+      "outlet": "ynet",
+      "claim_text": "Headline: 'יותר מאיימת מצפון קוריאה: מחצית מצעירי ארה\"ב רואים בישראל \"מדינת אויב\"' (more threatening than North Korea) - the North Korea comparison",
+      "verified_source_figure": "Q36 open-ended 'which country is the single greatest threat': Israel 5% vs North Korea 3% (all adults). North Korea not included in the 2026 ally/enemy question at all.",
+      "verdict": "misinterpreted",
+      "note": "The headline joins a 5%-vs-3% gap from an open-ended 'single greatest threat' question (all adults; gap of 2 pts against ±1.96 MoE) to the 50%-of-under-30s 'enemy' figure from a different question (ally/enemy battery), where North Korea was not asked. It reads as if Americans, or young Americans, rate Israel as more threatening than North Korea in general. The data shows only that slightly more respondents spontaneously named Israel than North Korea as the one top threat. North Korea's share on that question has fallen from 18% (2018) to 3% as attention moved to China, Russia and Iran. The ynet body states the 5% vs 3% comparison correctly."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Headline: half of US young adults see Israel as an 'enemy state'",
+      "verified_source_figure": "18-29: 50% enemy (27% strong enemy), 37% ally",
+      "verdict": "accurate",
+      "note": "'מדינת אויב' renders the survey's 'enemy' category; figure matches."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Subtitle: 1 in 10 Americans under 30 see Israel as the greatest threat to their country",
+      "verified_source_figure": "18-29: 10% name Israel on Q36",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Subtitle: ~80% of those 65+ still see Israel as an ally",
+      "verified_source_figure": "65+: 79% ally, 15% enemy",
+      "verdict": "accurate",
+      "note": "Rounded 79% -> ~80%; body gives exact 79/15."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "First time more oppose than support arms supply to Israel (since asking began in 2024); May 2024 56% support / 35% oppose; now half oppose, 44% support",
+      "verified_source_figure": "Q91: Nov 2026 44/50; May 2024 56/35; first asked May 2024",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Under 30: six in ten oppose arms shipments",
+      "verified_source_figure": "18-29: 60% oppose, 35% support",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Only 37% of young see Israel as ally; more than a quarter (27%) define it a strong enemy; among the young, enemy share exceeds ally share",
+      "verified_source_figure": "18-29: 37% ally, 50% enemy, 27% strong enemy",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "65+: 79% ally, 15% enemy; 45-64: 62% ally; 30-44: only half",
+      "verified_source_figure": "65+ 79/15; 45-64 62/27; 30-44 50/42",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Degree holders 66% ally vs 53% non-degree; more than a third of non-degree see Israel as enemy",
+      "verified_source_figure": "College grad 66/26; Noncollege 53/36",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Greatest threat: 5% named Israel overall vs 2% last year and under 1% in 2024; only 3% named North Korea",
+      "verified_source_figure": "Q36: Israel 5 (2025: 2; 2024: * = <0.5); North Korea 3",
+      "verdict": "accurate",
+      "note": "Body figures are correct. The problem is the headline's inference from them (see the headline claim)."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Among the young: half see Israel as enemy, 60% China, 70% Iran; gap vs China only 10%",
+      "verified_source_figure": "<30 enemy: Israel 50, China 60, Iran 70",
+      "verdict": "imprecise",
+      "note": "Figures correct; the 10-point gap is written as '10%' when it is 10 percentage points."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "First survey 8 years ago: 80% ally, 13% enemy; today 58% and 32%",
+      "verified_source_figure": "Nov 2018 80/13; Nov 2026 58/32",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Nov 2024: 72% ally; 'within two years the figure plunged by 14%'",
+      "verified_source_figure": "Nov 2024 72% -> Nov 2026 58% = -14 points (relative decline ~19%)",
+      "verdict": "imprecise",
+      "note": "A 14-percentage-point drop is presented as '14%'."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Strong-enemy share nearly quadrupled since 2018, from 4% to 15%",
+      "verified_source_figure": "Strong enemy: 2018 4%, 2026 15% (x3.75)",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Republicans 72% ally, 21% enemy; MAGA 15% enemy; Democrats and independents below half ally",
+      "verified_source_figure": "Rep 72/21; MAGA Rep 78/15; Dem 49/39; Ind 49/40",
+      "verdict": "accurate",
+      "note": "Dem/Ind ally share is 49%, just under half."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Half of young say Israel's security matters little/not at all; overall 61% still attach importance vs 71% last June",
+      "verified_source_figure": "18-29: ~50% not much/not at all vs 43% matters; overall 61% (June 2025 71%, June 2026 65%)",
+      "verdict": "accurate",
+      "note": "ynet compares with June 2025 ('last June'), which is correct; the intervening June 2026 reading (65%) is not mentioned."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Under-30s show highest support for post-war security guarantees for Ukraine: 64% vs 54% among 65+",
+      "verified_source_figure": "18-29 64%, 30-44 58%, 45-64 57%, 65+ 54%",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Half oppose US military actions against Iran this year vs 45% support; 58% attach great importance to ending conflict quickly",
+      "verified_source_figure": "Disapprove 50 / approve 45; ending conflict quickly 58%",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Trump favorable 37% vs 51% two years ago; 61% unfavorable incl. 48% very; Biden 44%, Obama 60%",
+      "verified_source_figure": "Trump Nov 2026 37/61 (48 very unfav), Nov 2024 51%; Biden 44; Obama 60",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "27% of under-30s blamed Israel mainly for the Iran war vs 15% Iran; >8 in 10 say war raised cost of living (73% of Republicans) - attributed by ynet to a separate September IGA survey",
+      "verified_source_figure": "Not part of the Reagan survey; ynet explicitly attributes it to the Institute for Global Affairs (Sept)",
+      "verdict": "source_not_found",
+      "note": "Outside this audit's primary source (Reagan survey). A targeted search found IGA's April-May 2026 Iran-war poll (blame: US 30%, Iran 28%, Israel 24%, no matching under-30 breakdown) but not the September release ynet cites. Unverified, not shown wrong."
+    },
+    {
+      "outlet": "kan",
+      "claim_text": "Headline (body unavailable, HTTP 403): 'סקר מדאיג בארה\"ב: כמחצית מהצעירים רואים בישראל \"מדינת אויב\"' - about half of young people see Israel as an 'enemy state'",
+      "verified_source_figure": "18-29: 50% enemy (27% strong enemy), 37% ally",
+      "verdict": "accurate",
+      "note": "'כמחצית' matches 50%. 'סקר מדאיג' (worrying survey) is editorial framing and is not judged. kan's headline makes NO North Korea comparison (the audit brief assumed it did). Only the headline was audited because the body fetch failed."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Headline: 58% of Americans see Israel as an ally, down from 80% in 2018",
+      "verified_source_figure": "Q40: Nov 2026 58% ally; Nov 2018 80%",
+      "verdict": "accurate",
+      "note": "'just' is framing, not judged."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Headline: half of young adults view Israel as an enemy",
+      "verified_source_figure": "18-29: 50% enemy",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "58% ally, 32% enemy; ally share down 22 points since 2018 incl. an eight-point decline since last year",
+      "verified_source_figure": "58/32; 80->58 (-22); 2025 66% (-8)",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Ages 18-29: 50% enemy incl. 27% strong enemy; just 37% ally",
+      "verified_source_figure": "18-29: 50 / 27 strong / 37 ally",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "60% of young adults oppose sending US weapons to Israel, 35% support",
+      "verified_source_figure": "18-29 Q91: 60 oppose / 35 support",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "One in ten young adults names Israel as America's single greatest threat, vs 3% of ages 45-64",
+      "verified_source_figure": "Q36 by age: 18-29 10%, 30-44 6%, 45-64 3%",
+      "verdict": "accurate",
+      "note": "Matches the Institute memo's own comparison; the 30-44 figure (6%) is omitted."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "China top perceived threat at 36%, then Russia 21%, Iran 13%",
+      "verified_source_figure": "Q36: China 36, Russia 21, Iran 13",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "73% say preventing a nuclear Iran matters to US security; 65% prioritize keeping oil flowing through Hormuz",
+      "verified_source_figure": "Memo: 73% nuclear Iran; 65% Strait of Hormuz",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Share viewing five allies (UK, Canada, Japan, Israel, Poland) as allies down by almost ten points on average since 2025",
+      "verified_source_figure": "Memo: average decrease of almost ten points across the five countries",
+      "verdict": "accurate",
+      "note": ""
+    }
+  ],
+  "note": "Cross-outlet cluster (ynet, kan, i24). kan body fetch failed (403) - audit kan's claim from headline text only. ynet and i24 bodies fetched successfully. | Audit: kan headline contains no North Korea claim (only ynet's does).",
+  "summary_he": "הממצא הבעייתי ביותר באשכול הוא כותרת ynet \"יותר מאיימת מצפון קוריאה\". היא מצמידה השוואה בין שתי שאלות שונות בסקר מכון רייגן: בשאלה הפתוחה \"איזו מדינה היא האיום הגדול ביותר על ארה\"ב\" נקבו 5% מכלל המבוגרים בישראל ו-3% בצפון קוריאה, פער של 2 נקודות בלבד, בסביבת טווח הטעות (±1.96). לעומת זאת, הנתון \"מחצית מהצעירים רואים בישראל אויב\" לקוח משאלת בעלת ברית/אויב, שבה צפון קוריאה כלל לא נכללה ב-2026. הכותרת יוצרת רושם שהאמריקנים, או הצעירים, תופסים את ישראל באופן כללי כמאיימת יותר מצפון קוריאה, ואת זה הנתונים אינם מראים (סיווג: פרשנות שגויה של הנתונים). גוף הכתבה ב-ynet מציג את ההשוואה 5% מול 3% נכון. שאר הנתונים בכתבת ynet תואמים למקור: 58% רואים בישראל בעלת ברית לעומת 80% ב-2018, 50% מבני 18–29 רואים בה אויב, 60% מהצעירים מתנגדים למשלוחי נשק, ו-10% מהם רואים בה את האיום הגדול ביותר. שני אי-דיוקים קלים: ירידה של 14 נקודות אחוז (מ-72% ל-58%) ופער של 10 נקודות מול סין מוצגים כ\"14%\" ו\"10%\". נתוני האחריות למלחמה עם איראן ויוקר המחיה מיוחסים בכתבה לסקר אחר (IGA, ספטמבר) שלא אותר. כותרת תאגיד השידור כאן (\"כמחצית מהצעירים רואים בישראל 'מדינת אויב'\") מדויקת ואינה כוללת השוואה לצפון קוריאה. גוף הכתבה לא היה נגיש ולכן לא נבדק. כתבת i24 מדויקת לחלוטין בכל הנתונים שנבדקו, כולל הכותרת. המקור הראשי: סקר ההגנה הלאומי של מכון רונלד רייגן לשנת 2026 (2,508 נשאלים, 4–12 בנובמבר), כולל טבלאות התוצאות והמזכר המפורט שפורסמו באתר המכון."
 }
