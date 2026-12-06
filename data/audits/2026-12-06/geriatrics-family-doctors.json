@@ -11,8 +11,66 @@
     }
   ],
   "claim_source_type_guess": "מבקר המדינה / בנק ישראל",
-  "primary_source_search_status": "pending",
-  "claims": [],
+  "primary_source_search_status": "found",
+  "claims": [
+    {
+      "claim_text": "כמעט אחד מכל שישה מומחים בגריאטריה עובד כרופא משפחה: ב-2023 הועסקו בקופות 89 רופאים שהתמחותם האחרונה גריאטריה כרופאי משפחה, מתוך 546 מומחים (כ-16%)",
+      "claim_location": "headline",
+      "outlet": "ynet",
+      "verified_source_figure": "State Comptroller special report 'היערכות מערכת הבריאות בישראל להזדקנות האוכלוסייה' (June 2026), p.48: 'בשנת 2023 העסיקו קופות החולים 89 רופאים, שהתמחותם האחרונה הייתה בגריאטריה, כרופאי משפחה ולא בתחום מומחיותם, מתוך 546 רופאים מומחים בגריאטריה (כ-16%)'. 89/546 = 16.3%; 1/6 = 16.7%.",
+      "verdict": "accurate",
+      "note": "Both 89 and 546 appear verbatim in the Comptroller report, and the arithmetic holds: 16.3% is 'almost 1 in 6'. One caveat: the base is 2023 specialists. The same report gives 607 specialists in 2024 (476 in 2020), and the article's other headcount, 520 'active' geriatricians in 2025, is a different measure. The 89 also cover doctors whose LAST specialization was geriatrics, so some may hold a family-medicine specialization as well; the report does not break this down.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "מומחים בגריאטריה עובדים כרופאי משפחה 'כי זה משתלם יותר' (מחקר בנק ישראל 'מלפני כמה שנים' מצא ששכר הגריאטרים נמוך משכר רופאי המשפחה)",
+      "claim_location": "headline",
+      "outlet": "ynet",
+      "verified_source_figure": "The Comptroller's p.48 and footnotes 185-186 cite the Bank of Israel study 'התפתחויות בשכר ובתעסוקה של רופאים בישראל בעקבות הסכם שכר 2011' (2025). Median geriatrician pay in 2019 was 585,698 NIS vs 595,800 NIS for family physicians, a gap of about 1.7%. Wording: 'מצב המביא לכך שחלק מהרופאים להם מומחיות בגריאטריה בוחרים לעבוד כרופאי משפחה'. The 89/546 figure is a separate finding of the audit and is not linked to pay in the data.",
+      "verdict": "overstated",
+      "note": "The pay gap is real, and the Comptroller says it is why 'some' geriatricians choose family medicine. The headline turns this into the cause for the whole 1-in-6 group ('כי זה משתלם יותר'), but no source measures why those 89 work as family doctors. The gap is also small: about 1.7% in median annual pay in 2019. The article calls the study one 'from several years ago', but it was published in 2025 using 2019 data. The Comptroller report itself is from June 2026 and is not named in the article.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "מספר הגריאטרים ל-1,000 בני 75+: 1.07 (2020), 1.05 (2024), אומדן 0.96 ב-2030; לבני 65-74 עלה מ-0.72 ל-0.86",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Comptroller report p.46: 75+: 1.07 (2020) to 1.05 (2024), projected 0.96 (2030) and 0.99 (2040). 65-74: 0.72 (2020) to 0.86 (2024), projected 0.99 and 1.12. The Ministry of Health response forecasts +259 active specialists in 2026-2031 and 1.36 per 1,000 aged 75+.",
+      "verdict": "accurate",
+      "note": "All of the figures the article quotes match the report. The article leaves out that the Comptroller's own projection rises again to 0.99 by 2040, and that the Ministry disputes the trend with a forecast of 1.36. These are omissions, not misstatements. The projections are the Comptroller's linear regression and exclude the effects of the 'Yatziv' reform.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "ב-2023 היו בישראל כ-55 מיטות אשפוז גריאטרי לכל 1,000 בני 75 ומעלה; ירידה של 16% מאז 2020 (מכ-65 לכ-55)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Comptroller report p.53 (chart 27): the geriatric inpatient bed rate per 1,000 aged 75+ fell 16% in 2020-2023, from about 65 to about 55. This covers all geriatric departments, chronic and active, per MoH 'מיטות אשפוז ועמדות ברישוי' (2023). Absolute geriatric beds rose 8%, from 25,312 to 27,300.",
+      "verdict": "accurate",
+      "note": "The figures match the report: 65 to 55 is -15.4%, which the Comptroller itself rounds to 16%. The decline is per capita. The absolute number of geriatric beds grew 8% in the same period, a point the article does not make. The 55 rate covers all geriatric beds, including chronic and nursing beds, not only acute or rehab beds.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "בקצב הנוכחי: כ-41 מיטות לכל 1,000 בני 75+ ב-2030 וכ-36 ב-2040",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Comptroller report p.53: 'ל-41 מיטות אשפוז גריאטרי ל-1,000 איש בני 75 ומעלה בשנת 2030, ול-36 מיטות בשנת 2040' (linear-regression estimate).",
+      "verdict": "accurate",
+      "note": "This is reported exactly as the report states it. It is a regression projection of the current pace and does not account for the new-construction plans the Ministry described in its response.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "פרופ' נדב דוידוביץ': אם המגמה תימשך, צפויה ירידה מצטברת של 45% בזמינות המיטות עד 2040",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Derived from the Comptroller's figures: from about 65 beds per 1,000 aged 75+ (2020) to about 36 (2040) is -44.6%, about 45%. From the 2023 level (55) to 36 is about -35%.",
+      "verdict": "imprecise",
+      "note": "The 45% is consistent with the Comptroller's data only if the baseline is 2020. The article gives no baseline, and next to the 2023 figure of 55 it reads as a decline from today, which would be about 35%. The direction is correct but the baseline is undefined.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    }
+  ],
   "summary_he": null,
-  "audit_status": "pending"
+  "audit_status": "pending",
+  "primary_source_urls": [
+    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+  ]
 }

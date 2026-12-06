@@ -12,23 +12,47 @@
   ],
   "claim_source_type_guess": "אומדן כלכלי (אין גוף מצוטט בשם)",
   "body_ok": "partial",
+  "body_note": "WebFetch returned the intro and the Eran Yaakov interview passages (exact sentences: 'האומדנים בישראל נעים בין 13% ל-22% מהתוצר - תלוי איך בודקים'; 'אם מתרגמים את זה למונחים כספיים מדובר על מאות מיליארדי שקלים'). The AI-related section was not retrieved. No publication date visible in the fetched text.",
   "primary_source_search_status": "partial",
   "primary_source_urls": [
     "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.01-74A/2024-74A-202-Tax-Investigations-Taktzir.pdf",
+    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2014-65a-101-Hon.pdf",
     "https://www.taubcenter.org.il/en/research/the-non-observed-economy-in-israel/",
-    "https://www.imf.org/-/media/Files/Publications/WP/2018/wp1817.ashx"
+    "https://www.imf.org/-/media/Files/Publications/WP/2018/wp1817.ashx",
+    "https://en.globes.co.il/en/article-oecd-israels-black-economy-66-of-gdp-1000947267"
   ],
   "claims": [
     {
-      "claim_text": "היקף הכלכלה הלא-מדווחת בישראל נאמד ב-13%-22% מהתוצר (לפי 'אומדנים', ללא מקור בשם)",
+      "claim_text": "מאות מיליארדים מחוץ לקופה (כותרת). בפתיח: אלה 'מאות מיליארדים' שהמדינה אינה גובה",
+      "claim_location": "headline",
+      "outlet": "ynet",
+      "verified_source_figure": "Uncollected TAX estimates are tens of billions, not hundreds: Tax Authority (Jan 2013, cited by State Comptroller report 65a, 2014) estimated the tax potential of unreported activity at up to ~NIS 50bn/yr, and in another estimate ~NIS 10bn/yr. The State Comptroller (report 74A, Jan 2024) describes the volume of unreported activity itself as 'tens of billions of NIS'. Taub Center (Shami, Sept 2020) puts the tax-evasion component at only ~1% of GDP in 2018. 'Hundreds of billions' is roughly the size of the unreported ACTIVITY (13-22% of ~NIS 2 trillion GDP = ~NIS 260-460bn), not the revenue the state fails to collect.",
+      "verdict": "misinterpreted",
+      "note": "The headline ('מחוץ לקופה' = outside the state coffers) and the intro attach the shekel value of the unreported economy (a GDP share) to the meaning of uncollected state revenue. Even at the top of the range, uncollected tax would be a fraction (the tax share) of that activity, and the only official tax-potential estimate found is up to ~NIS 50bn/yr. In the interview body Yaakov converts the GDP share into shekels, which is the correct reading; the headline gives it the wrong meaning.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2014-65a-101-Hon.pdf"
+    },
+    {
+      "claim_text": "האומדנים בישראל נעים בין 13% ל-22% מהתוצר - תלוי איך בודקים (וגם ערן יעקב: בערך 12%-20% לפי 'מחקרים שונים')",
       "claim_location": "body",
       "outlet": "ynet",
-      "verified_source_figure": "IN PROGRESS: 22% — World Bank (Schneider, Buehn & Montenegro 2010), avg 1999-2007, cited by State Comptroller report 74A (Jan 2024); ~12% — IMF WP/18/17 (Medina & Schneider 2018) as cited in press; 10% (2018) / 14% (1996) / 18% peak 2008 — Taub Center (Shami, currency-demand); 19% — OECD 2015 MIMIC; 6.6% — OECD NOE 2008/2012",
-      "verdict": "pending",
-      "note": "in progress",
+      "verified_source_figure": "22%: World Bank study (Schneider, Buehn & Montenegro, 2010), average for 1999-2007, cited by the State Comptroller (report 74A, Jan 2024); the Arbeli committee/2014 Comptroller report cites the same World Bank estimate as ~23%. ~12%: IMF WP/18/17 (Medina & Schneider 2018), as cited in the press (not confirmed directly in the paper). 19%: OECD 2015, MIMIC method. 10% in 2018 (14% in 1996, 18% peak in 2008): Taub Center, Shami 2020, currency-demand method. 6.6%: OECD non-observed economy survey (2008, excluding illegal production). No source found that gives 13% as a shadow-economy estimate for Israel.",
+      "verdict": "imprecise",
+      "note": "The range is broadly in line with published estimates (about 10-23%, depending on method), but the article names no study, year or method. The 22% upper bound is a World Bank estimate covering 1999-2007, nearly 20 years old. The most recent Israel-specific estimate found (Taub, 10% for 2018) is below the article's 13% floor, and the 13% figure itself was not found in any source. The article presents old and method-dependent numbers as a current range without saying what they measure or when.",
       "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.01-74A/2024-74A-202-Tax-Investigations-Taktzir.pdf"
+    },
+    {
+      "claim_text": "אם מתרגמים את זה [13%-22% מהתוצר] למונחים כספיים מדובר על מאות מיליארדי שקלים (ערן יעקב)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Arithmetic check: Israel's nominal GDP is about NIS 2 trillion (2024-2025), so 13-22% is about NIS 260-460bn of unreported activity. The Taub 2018 estimate (10%) equals ~NIS 134bn.",
+      "verdict": "accurate",
+      "note": "As a conversion of the GDP-share range into the shekel size of the activity, 'hundreds of billions' holds within rounding, given the range is accepted. It holds only as the size of the activity, not as lost revenue (see the headline claim).",
+      "primary_source_url": "https://www.taubcenter.org.il/en/research/the-non-observed-economy-in-israel/"
     }
   ],
-  "summary_he": null,
-  "audit_status": "in_progress"
+  "out_of_scope": [
+    "ערן יעקב: ישראל 'בין המדינות המובילות' בהתמודדות עם התופעה; מעבר לבדיקת חשבוניות בזמן אמת ככלי 'מתקדם מאוד' (הערכה איכותנית, ללא נתון)"
+  ],
+  "summary_he": "הטעות המשמעותית ביותר בכתבה היא בכותרת: 'מאות מיליארדים מחוץ לקופה' מציגה את היקף הפעילות הכלכלית הלא-מדווחת כאילו הוא הכסף שהמדינה מפסידה. אלה שני מדדים שונים. 13%-22% מתוצר של כשני טריליון ש\"ח הם אכן כ-260-460 מיליארד ש\"ח של פעילות, אבל המס שלא נגבה הוא רק חלק ממנה. רשות המסים העריכה ב-2013 פוטנציאל מס של עד כ-50 מיליארד ש\"ח בשנה, ובהערכה אחרת כ-10 מיליארד בלבד (דוח מבקר המדינה, 2014). לכן הכותרת מקבלת את הפסיקה 'misinterpreted'. הטווח 13%-22% מהתוצר מופיע ללא שם של מחקר, שנה או שיטה. הגבול העליון (22%) לקוח ממחקר של הבנק העולמי מ-2010 שבחן את השנים 1999-2007, ומבקר המדינה ציטט אותו ב-2024. את הנתון 13% לא מצאנו באף מקור. האומדן העדכני ביותר שמצאנו, של מרכז טאוב (ד\"ר לביב שאמי, 2020), עומד על כ-10% מהתוצר ב-2018, כלומר מתחת לרצפת הטווח שבכתבה. לכן הטווח מקבל את הפסיקה 'imprecise'. בגוף הכתבה, ההמרה של ערן יעקב של אחוזי התוצר ל'מאות מיליארדי שקלים' נכונה חשבונית, כל עוד מדובר בהיקף הפעילות ולא בהכנסות שאבדו. דבריו על מעמדה של ישראל בהתמודדות עם התופעה הם הערכה איכותנית, ולכן לא נבדקו.",
+  "audit_status": "completed"
 }

@@ -11,8 +11,34 @@
     }
   ],
   "claim_source_type_guess": "פורום מיכל סלה / תיקי משטרה",
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "partial — forum's own published figures found for hotline volume (monthly averages, Maariv op-ed by forum, 14/03/2026) and for lives saved through Aug 2024 (msf-global.org); no published source found for '7,500/year' or '57' as stated",
+  "primary_source_urls": [
+    "https://www.maariv.co.il/news/opinions/article-1295627",
+    "https://www.msf-global.org/post/defense-program-study",
+    "https://msf-global.org/sayeret",
+    "https://www.michalsela.org.il/"
+  ],
+  "scope_note": "The headline '36 complaints, 0 indictments' and the 'about 10 complaints' / '1,000 NIS fine' details are individual first-person testimony (out of scope). Full-text fetch confirmed the article cites NO national complaint-to-indictment rate; the only aggregate framing is 'the painful reality of thousands of women' (no source, no figure beyond the forum's 7,500). The Israel Police response contains no figures. National closure/indictment data does exist (e.g. Knesset RIC documents, police FOI answers 2022-2024) but the article does not draw on it.",
+  "claims": [
+    {
+      "claim_text": "פורום מיכל סלה: \"אנחנו מקבלות כ-7,500 פניות בשנה של נשים שנמצאות בדיוק בסיטואציה כזו\"",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "The forum's own published hotline figures (Maariv op-ed, 14/03/2026): ~312 requests/month before 7 Oct 2023 (~3,700/yr); ~680/month after the return to routine (~8,200/yr annualized), with dips of 37% and 22% during war operations. No published annual total of 7,500 found.",
+      "verdict": "imprecise",
+      "note": "7,500/yr falls within the range implied by the forum's own monthly averages (~3,700-8,200/yr) and is plausible as a rounded recent-year figure, but no source states it, the reporting year is undefined, and the forum's hotline counts are all inquiries, not only women 'in exactly this situation' (separated, still threatened). Self-reported organizational figure, not independently audited.",
+      "primary_source_url": "https://www.maariv.co.il/news/opinions/article-1295627"
+    },
+    {
+      "claim_text": "\"עד היום היו 57 מקרים שסיירים של חברת האבטחה הצילו חיים\" (סיירת מיכל)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Forum's latest published cumulative figure: 20 'real incidents in which the protection programs prevented murders and saved lives' (Michal's Watch + Michal Sela Canines combined, June 2020 - Aug 2024). Forum-reported 2025 impact: real-time life-saving instances up 40% (no absolute number). No published '57' found.",
+      "verdict": "unsupported",
+      "note": "Cumulative ('to date'), not annual — confirmed from article text. The forum's reachable sources do not corroborate 57; the last absolute count is 20 (both programs, to Aug 2024). Growth to 57 by late 2026 is not impossible given reported program expansion, so not 'contradicted', but it is an uncorroborated self-reported count with an undefined definition of 'saved lives'.",
+      "primary_source_url": "https://www.msf-global.org/post/defense-program-study"
+    }
+  ],
+  "summary_he": "הכותרת \"36 תלונות, 0 כתבי אישום\" והפרטים על ת' (כעשר תלונות, קנס של 1,000 ש\"ח) הם עדות אישית של נשים על התיקים שלהן, ולכן אינם נכללים בביקורת הנתונים. מקריאת הכתבה המלאה עולה שהיא אינה מביאה שום שיעור ארצי של תלונות מול כתבי אישום באלימות במשפחה. גם תגובת המשטרה אינה כוללת מספרים. נתונים ארציים כאלה קיימים, למשל במסמכי הכנסת ובתשובות חופש מידע של המשטרה, אבל הכתבה לא נשענת עליהם. נבדקו שתי טענות מוסדיות של פורום מיכל סלה. הטענה על \"כ-7,500 פניות בשנה\" סווגה כ'לא מדויק' (imprecise): הנתונים שהפורום עצמו פרסם במרץ 2026 מדברים על כ-312 פניות בחודש לפני 7 באוקטובר וכ-680 בחודש לאחר מכן, כלומר בין כ-3,700 לכ-8,200 בשנה. 7,500 נופל בטווח הזה, אבל שנת הדיווח לא מוגדרת. בנוסף, הקו החם סופר את כל הפניות, ולא רק פניות של נשים שנפרדו מבן הזוג. הטענה ש\"סיירת מיכל\" הצילה חיים ב-57 מקרים (נתון מצטבר) סווגה כ'לא נתמך' (unsupported): הנתון המוחלט האחרון שהפורום פרסם הוא 20 מקרים של הצלת חיים בשתי התוכניות יחד, עד אוגוסט 2024. לגבי 2025 פורסמה רק עלייה של 40% בלי מספר מוחלט. מספר 57 אינו מופיע באף מקור פתוח. שני הנתונים מדווחים על ידי הארגון עצמו ולא נבדקו על ידי גורם חיצוני.",
+  "audit_status": "completed"
 }
