@@ -10,9 +10,27 @@
       "url": "https://www.kan.org.il/content/kan-news/local/1126739/"
     }
   ],
-  "claim_source_type_guess": "לא ידוע (body_ok=0)",
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "body_ok": 0,
+  "body_fetch_note": "WebFetch returned HTTP 403 on both https://www.kan.org.il/content/kan-news/local/1126739/ and the URL without the trailing slash. Kan body text was not read. The figures below come from a secondary relay (ice.co.il, 2026-12-05 21:33, crediting Kan reporter Roi Yanovsky and National Insurance data), not from the Kan body.",
+  "referent": "A disability certificate (תעודת נכה) from the National Insurance Institute (ביטוח לאומי) that carries the 'פטור מהמתנה בתור' exemption, issued under the Equal Rights for Persons with Disabilities (Service Accessibility Adjustments) Regulations. Eligibility was widened by a regulation amendment published 16.3.2022, with National Insurance given until 16.6.2022 to prepare. Per National Insurance circular 2024/22, about 300,000 more insured people became eligible. This is not the separate 'פטור מתור' card for senior citizens aged 80+ (277,684 cards issued in 2020), and not a Ministry of Health medical-queue permit.",
+  "claim_source_type_guess": "ביטוח לאומי data obtained by כאן חדשות (not a published report); relayed by ice.co.il",
+  "primary_source_search_status": "partial: the holder counts (about 160,000 until 2022 and 707,802 today) are attributed to unpublished National Insurance data obtained by Kan, and no public National Insurance table with 707,802 was found. The regulatory context is confirmed by the National Insurance circular.",
+  "primary_source_urls": [
+    "https://www.btl.gov.il/benefits/HozrimGimlaot/Hozrim/תעודת%20נכה-הרחבת%20אוכלוסיית%20הזכאים%20לפטור%20מתור%20ופטור%20מתשלום%20עבור%20מלווה.pdf",
+    "https://www.ice.co.il/local-news/news/article/1140288",
+    "https://www.ynet.co.il/economy/article/bydtlenpt"
+  ],
+  "claims": [
+    {
+      "claim_text": "מספר מחזיקי \"פטור מתור\" זינק פי 4.5 תוך 4 שנים",
+      "claim_location": "headline",
+      "outlet": "kan",
+      "verified_source_figure": "About 160,000 holders 'until 2022' (before the eligibility expansion) and 707,802 holders now (December 2026), per National Insurance data as relayed by ice.co.il. 707,802 / 160,000 = 4.42. The expansion took the count to about 480,000 'within a single day'. Since then the count has grown only by a factor of about 1.47 (480,000 to 707,802). The expansion took effect between March and June 2022, so the period to December 2026 is about 4.5 years. ynet gives the expansion as about 160,000 + about 300,000, and the National Insurance circular says about 300,000 newly eligible.",
+      "verdict": "imprecise",
+      "note": "The direction and the order of magnitude are right. Problems: (1) The actual ratio is 4.42, which rounds to 4.4, not 4.5. The ice relay itself writes 'about fourfold'. (2) The baseline date is vague ('until 2022'). (3) Most of the 'jump' (160,000 to about 480,000, in one day) was a regulation change that redefined who is eligible, not organic growth. Comparing across that change inflates the impression of a surge. This is close to cherry_picked, but the Kan body is unread and may explain the regulation change, as the relay does, so the headline is marked imprecise only. The figures are unpublished National Insurance data obtained by Kan and could not be checked against a public table.",
+      "primary_source_url": "https://www.btl.gov.il/benefits/HozrimGimlaot/Hozrim/תעודת%20נכה-הרחבת%20אוכלוסיית%20הזכאים%20לפטור%20מתור%20ופטור%20מתשלום%20עבור%20מלווה.pdf"
+    }
+  ],
+  "summary_he": "\"פטור מתור\" בכתבת כאן הוא תעודת נכה של הביטוח הלאומי שבה מופיע \"פטור מהמתנה בתור\". התעודה ניתנת לפי תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות). זה לא כרטיס ה\"פטור מתור\" לבני 80 ומעלה, ולא היתר של משרד הבריאות. לא הצלחנו לקרוא את גוף הכתבה באתר כאן, כי שתי גרסאות הכתובת החזירו שגיאה 403, ולכן body_ok=0. לפי ממסר משני (ice, 5.12.2026), שמייחס את הנתונים לכאן חדשות ולביטוח הלאומי, היו כ-160 אלף מחזיקים עד 2022, ויש כיום 707,802. היחס בפועל הוא 4.42, כלומר בערך פי 4.4 ולא פי 4.5, ו-ice עצמו כותב \"פי 4 בערך\". חלון של כ-4 שנים סביר: תיקון התקנות פורסם ב-16.3.2022 ונכנס לתוקף עד יוני 2022. עם זאת, רוב ה\"זינוק\" נבע מהרחבת הזכאות בתקנות. חוזר ביטוח לאומי 2024/22 מדבר על כ-300 אלף זכאים חדשים, והמספר עלה לכ-480 אלף ביום אחד. מאז ההרחבה הגידול הוא רק פי 1.47 בערך. לכן הכותרת סווגה imprecise: הכיוון נכון, אבל המכפיל מעוגל כלפי מעלה, ובסיס ההשוואה מעורפל וחוצה שינוי הגדרה. הנתון 707,802 לא נמצא בפרסום ציבורי של הביטוח הלאומי, ונראה שהוא נמסר לכאן ישירות.",
+  "audit_status": "completed"
 }

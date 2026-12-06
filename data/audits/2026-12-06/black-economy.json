@@ -11,8 +11,24 @@
     }
   ],
   "claim_source_type_guess": "אומדן כלכלי (אין גוף מצוטט בשם)",
-  "primary_source_search_status": "pending",
-  "claims": [],
+  "body_ok": "partial",
+  "primary_source_search_status": "partial",
+  "primary_source_urls": [
+    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.01-74A/2024-74A-202-Tax-Investigations-Taktzir.pdf",
+    "https://www.taubcenter.org.il/en/research/the-non-observed-economy-in-israel/",
+    "https://www.imf.org/-/media/Files/Publications/WP/2018/wp1817.ashx"
+  ],
+  "claims": [
+    {
+      "claim_text": "היקף הכלכלה הלא-מדווחת בישראל נאמד ב-13%-22% מהתוצר (לפי 'אומדנים', ללא מקור בשם)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "IN PROGRESS: 22% — World Bank (Schneider, Buehn & Montenegro 2010), avg 1999-2007, cited by State Comptroller report 74A (Jan 2024); ~12% — IMF WP/18/17 (Medina & Schneider 2018) as cited in press; 10% (2018) / 14% (1996) / 18% peak 2008 — Taub Center (Shami, currency-demand); 19% — OECD 2015 MIMIC; 6.6% — OECD NOE 2008/2012",
+      "verdict": "pending",
+      "note": "in progress",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.01-74A/2024-74A-202-Tax-Investigations-Taktzir.pdf"
+    }
+  ],
   "summary_he": null,
-  "audit_status": "pending"
+  "audit_status": "in_progress"
 }

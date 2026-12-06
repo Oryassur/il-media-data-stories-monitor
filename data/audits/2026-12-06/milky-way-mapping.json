@@ -11,8 +11,62 @@
     }
   ],
   "claim_source_type_guess": "משימת החלל גאיה (ESA)",
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "primary_source_urls": [
+    "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet",
+    "https://www.cosmos.esa.int/web/gaia/dr4-black-holes",
+    "https://www.cosmos.esa.int/web/gaia/data-release-4",
+    "https://newspaceeconomy.ca/2026/12/02/esa-gaia-dr4-release-2-8-billion-sources/"
+  ],
+  "primary_source_note": "Release = Gaia Data Release 4 (DR4), published by ESA on 2 Dec 2026. Haaretz article is paywalled; only the opening paragraphs could be read, so claims below are limited to that visible text.",
+  "claims": [
+    {
+      "claim_text": "שני מיליארד כוכבים (כותרת) / כשני מיליארד כוכבים בשביל החלב ובגלקסיות שכנות (גוף)",
+      "claim_location": "headline",
+      "outlet": "haaretz",
+      "verified_source_figure": "ESA: 'around 2 billion stars and other celestial objects'. The full DR4 catalogue has about 2.8 billion sources, including Solar System objects, galaxies and quasar candidates. About 2 billion of them have high-quality astrometry, photometry and classification.",
+      "verdict": "accurate",
+      "note": "This matches ESA's own headline figure. The headline says 'two billion' and the body says 'about two billion', which agree, so there is no real discrepancy. (An English machine summary rendered the headline as 'more than two billion'; that also fits, given 2.8 billion total sources.) The 2.8 billion figure that some foreign outlets use counts every catalogued source, not just stars.",
+      "primary_source_url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    },
+    {
+      "claim_text": "יותר מטריליון וחצי תצפיות",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verified_source_figure": "ESA: DR4 contains '1.5 trillion observations'",
+      "verdict": "accurate",
+      "note": "Matches within rounding. ESA writes '1.5 trillion'; Haaretz adds 'more than', which is a negligible framing difference.",
+      "primary_source_url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    },
+    {
+      "claim_text": "המחצית הראשונה של עבודת התיעוד שביצע טלסקופ החלל גאיה במשך 11 שנים",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verified_source_figure": "DR4 covers 66 months of observations (about 5.5 years, from July 2014 to January 2020). Gaia launched in December 2013, made its last observations on 15 January 2025 and was switched off in March 2025, so its lifetime was about 11 years. The rest of the data is slated for DR5, around the end of the decade.",
+      "verdict": "accurate",
+      "note": "'The first half' is correct: 66 of roughly 126 months of science observations. '11 years' is the spacecraft's lifetime from launch to shutdown; science observations lasted about 10.5 years. That is within rounding.",
+      "primary_source_url": "https://newspaceeconomy.ca/2026/12/02/esa-gaia-dr4-release-2-8-billion-sources/"
+    },
+    {
+      "claim_text": "חושפת קבוצה של חורים שחורים רדומים הקשורים כבידתית לכוכבים נלווים",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verified_source_figure": "ESA: Gaia finds 23 new dormant black holes in binary systems, for 26 confirmed in total with the 3 found earlier, plus 111 candidates. They include Gaia BH21, the closest known black hole at about 650 light-years, with a white dwarf companion, and Gaia BH15, the heaviest stellar black hole known in the Milky Way at about 37.4 solar masses.",
+      "verdict": "accurate",
+      "note": "The description is qualitative and correct: the black holes are dormant and were detected through their gravitational pull on companion stars. The visible text gives no count, so there is no number to check.",
+      "primary_source_url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+    },
+    {
+      "claim_text": "המיפוי המקיף ביותר של שביל החלב (עד כה)",
+      "claim_location": "headline",
+      "outlet": "haaretz",
+      "verified_source_figure": "DR4 has about 2.8 billion sources from 66 months of observations. DR3 (June 2022) had about 1.81 billion sources from 34 months. DR2 (2018) had about 1.69 billion sources from 22 months, and DR1 (2016) about 1.14 billion from 14 months. ESA itself calls DR4 'Gaia's biggest data release yet'.",
+      "verdict": "accurate",
+      "note": "This was checked because Gaia has had earlier releases. DR4 is clearly larger than DR3: about 1.5 times as many sources, nearly double the observing time, and new data products such as epoch astrometry and a large black-hole and exoplanet census. The superlative is supported and does not overstate novelty. Caveats: the DR3 and earlier source counts come from ESA's published figures for those releases as background knowledge, and the DR3 figure was not re-fetched in this audit.",
+      "primary_source_url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    }
+  ],
+  "summary_he": "הכתבה של הארץ (5.12.2026, על בסיס AFP ורויטרס) מדווחת על פרסום הנתונים הרביעי של משימת גאיה (Gaia DR4), שסוכנות החלל האירופית פרסמה ב-2 בדצמבר 2026. הכתבה חסומה בחומת תשלום, ולכן נבדקו רק הפסקאות הפתוחות. הנתון 'כשני מיליארד כוכבים' תואם את ניסוח ESA ('כ-2 מיליארד כוכבים ועצמים שמימיים אחרים'). הקטלוג המלא כולל כ-2.8 מיליארד מקורות, ומכאן המספר הגבוה יותר בחלק מהדיווחים בעולם. אין סתירה אמיתית בין הכותרת לגוף הכתבה. 'יותר מטריליון וחצי תצפיות' תואם את הנתון של ESA (1.5 טריליון). 'המחצית הראשונה' של עבודת 11 השנים נכונה: DR4 מכסה 66 חודשי תצפית מתוך כ-10.5 שנות תצפית, והמשימה כולה, מהשיגור בדצמבר 2013 ועד הכיבוי במרץ 2025, נמשכה כ-11 שנים. גם הטענה על חורים שחורים רדומים הקשורים לכוכבים נלווים נכונה: ESA מדווחת על 23 חורים שחורים רדומים חדשים, בהם הקרוב ביותר לכדור הארץ והכבד ביותר בגלקסיה, אף שהכתבה אינה מציינת את המספר בחלק הגלוי. התואר 'המיפוי המקיף ביותר' מוצדק, ואינו מנפח את החידוש: DR4 גדול בבירור מ-DR3 משנת 2022 (כ-1.8 מיליארד מקורות מ-34 חודשים), ו-ESA עצמה מכנה אותו 'פרסום הנתונים הגדול ביותר של גאיה'. כל חמש הטענות שנבדקו סווגו כמדויקות (accurate).",
+  "audit_status": "completed",
+  "audit_note": "Full article paywalled; audit covers only the visible opening paragraphs."
 }

@@ -11,8 +11,79 @@
     }
   ],
   "claim_source_type_guess": "נתוני הלמ\"ס / מרכז המחקר והמידע של הכנסת",
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "claims": [
+    {
+      "claim_text": "בשנת הלימודים תשפ\"ד היו הערבים כ־9.7% ממתחילי לימודי הרפואה, לעומת 21% באוכלוסייה",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report p.2 and p.13: in תשפ\"ד, 9.7% of students starting general medicine in year 1 were Arab (CBS); 7.3% in תשפ\"ג. Arab share of the population is 21% (p.8, citing מל\"ג Oct 2024). CBS, April 2025: about 2.1M Arabs, 20.9% of the population.",
+      "verdict": "accurate",
+      "note": "Both figures match the report exactly, and 21% matches CBS (20.9%). The article leaves out that the share rose from 7.3% the year before, a jump that cuts against the article's framing. That is a context gap, not a wrong figure.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "[חלקם של הערבים] באוכלוסייה שעומד על 22%",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "The Knesset report gives 21% for the Arab share of the population (p.8). CBS gives 20.9%. In the report, 22.0% is a different figure: the Arab share of bachelor's-degree students in תשפ\"ד (CBS, p.8, fn.16).",
+      "verdict": "imprecise",
+      "note": "The article contradicts its own summary, which says 21%. The correct figure is 21% (20.9% per CBS), so 22% does not hold even with rounding. It most likely comes from the 22.0% share of Arabs among bachelor's students, which sits in the same paragraph of the Knesset report. The 1-point gap does not change the conclusion that Arabs are under-represented in medicine (9.7%).",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "39.8% מהנרשמים הערבים התקבלו, לעומת 46.6% מהיהודים",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report Chart 2 (CBS data run, 31 Dec 2024): share of year-1 medicine registrants who were 'admitted and studying' (מתקבלים ולומדים) in תשפ\"ד. Arabs 39.8%, Jews and others 46.6%. Earlier years: Arabs 16.0, 18.8, 22.4, 22.3; Jews 31.5, 31.7, 33.8, 38.9.",
+      "verdict": "accurate",
+      "note": "The numbers match. Minor slips: the CBS metric is 'admitted and studying', not just 'admitted', and the comparison group is 'Jews and others', not 'Jews'. The article also leaves out that the gap shrank sharply, from 16.6 percentage points in תשפ\"ג to 6.8 in תשפ\"ד, which is relevant context for its argument.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "באוניברסיטה העברית 11 מקומות בשנה בשני ערוצים: שישה לראויים לקידום וחמישה במקרה דיקן",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report p.23, from Hebrew University's own answer: 6 places for 'ראויים לקידום' plus 5 for 'מקרה דיקן', 11 a year in total, 100% filled.",
+      "verdict": "accurate",
+      "note": "Matches the university's answer as quoted in the Knesset report. Within the dean's-case channel, at most 2 places go to Haredi applicants and at most 2 to Ethiopian-Israeli applicants. Neither channel is reserved for Arabs.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "בתשפ\"ה התקבלו דרך שני ערוצי הקבלה האלה ביחד שני מועמדים מהחברה הערבית, מתוך 14 סטודנטים ערבים שהתקבלו",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report pp.24-25: in תשפ\"ה, 120 students started the six-year program at Hebrew University. 7 of them came from diversity groups via the special channels (2 Arab, 2 Ethiopian-Israeli, 3 Haredi), and 4 non-diversity applicants also came in through those channels. Total target-population admits: 26, of whom 14 were Arab.",
+      "verdict": "accurate",
+      "note": "2 of 14 is correct. The 11 places were split 2 Arab, 2 Ethiopian-Israeli, 3 Haredi and 4 others.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "מסלול ראויים לקידום ברפואה פתוח רק באוניברסיטת תל אביב, העברית ובן גוריון, בכפוף לסף נקודות",
+      "claim_location": "body",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report p.15: six-year medicine applicants can use 'ראויים לקידום' at only three universities (Tel Aviv, Hebrew University, Ben-Gurion), and only with 30 points or more.",
+      "verdict": "accurate",
+      "note": "Matches the report. The article gives no point threshold; the report sets it at 30 points.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    },
+    {
+      "claim_text": "אין העדפה מתקנת לערבים בקבלה ללימודי רפואה (טענת טיבי – 'נכון'); בן גוריון: 'אין מסלולי קבלה חלופיים'",
+      "claim_location": "headline",
+      "outlet": "globes",
+      "verified_source_figure": "Knesset report p.2: 'רק באוניברסיטת בן גוריון מצאנו שיש מנגנון כזה עבור מועמדים ללימודי הרפואה מהחברה הערבית, והוא ייעודי לבדואים תושבי הנגב בלבד'. The mechanism is the 'שער לאקדמיה' program (part of the CHE's 'רואד' program). A pre-academic program average of 90 opens the medical-school screening without the psychometric threshold, and it has 1 interview instead of 2 (p.27).",
+      "verdict": "overstated",
+      "note": "The conclusion is broadly correct: there is no system-wide or quota-based affirmative action for Arabs, and the main channels are not Arab-specific. But the Knesset report the article relies on identifies one dedicated mechanism for Arab applicants, for Negev Bedouin at Ben-Gurion University. The article leaves it out and quotes Ben-Gurion's statement that it has no alternative tracks. A blanket 'none at all' rated 'נכון' overstates the source's finding, which is 'almost none, apart from a narrow Bedouin track'.",
+      "primary_source_url": "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf"
+    }
+  ],
+  "summary_he": "הבעיה המשמעותית ביותר אינה במספרים אלא במסקנה: דוח מרכז המחקר והמידע של הכנסת (ינואר 2025), שעליו נשענת המשרוקית, מציין במפורש שבאוניברסיטת בן גוריון קיים מנגנון קבלה בתנאים מקילים לרפואה המיועד לבדואים תושבי הנגב (תוכנית \"שער לאקדמיה\"). הכתבה משמיטה אותו ומצטטת את בן גוריון שלפיה \"אין מסלולי קבלה חלופיים\", ולכן הדירוג \"נכון\" לטענה שאין העדפה מתקנת כלל מוגזם (overstated). הסתירה הפנימית בין 21% ל-22% אינה עיגול תמים: דוח הכנסת משתמש ב-21% ונתוני הלמ\"ס עומדים על 20.9%. ה-22% נראה כבלבול עם נתון אחר באותה פסקה בדוח, שיעור הערבים בקרב הסטודנטים לתואר ראשון (22.0%). לכן הנתון 22% מסווג imprecise, והנתון 21% מדויק. השיעור 9.7% מקרב מתחילי לימודי הרפואה בתשפ\"ד מאומת. פער שיעורי הקבלה, 39.8% אצל ערבים לעומת 46.6% אצל יהודים, מאומת גם הוא, אם כי מדובר ב\"מתקבלים ולומדים\" וב\"יהודים ואחרים\". הכתבה משמיטה הקשר מהותי: חלקם של הערבים קפץ מ-7.3% בתשפ\"ג ל-9.7%, והפער בשיעורי הקבלה הצטמצם מכ-16.6 נקודות אחוז ל-6.8. נתוני האוניברסיטה העברית מאומתים: 11 מקומות מוקצים (6 ראויים לקידום ו-5 מקרה דיקן), ניצול של 100%, ורק 2 מהם הלכו למועמדים ערבים מתוך 14 ערבים שהתקבלו. גם הקביעה שמסלול ראויים לקידום ברפואה פתוח רק בתל אביב, בעברית ובבן גוריון מאומתת, וסף הנקודות הוא 30.",
+  "audit_status": "completed",
+  "body_ok": true,
+  "primary_source_urls": [
+    "https://fs.knesset.gov.il/globaldocs/MMM/134b7550-37ab-ef11-a855-005056aa9911/2_134b7550-37ab-ef11-a855-005056aa9911_11_20992.pdf",
+    "https://www.timesofisrael.com/israeli-population-tops-10-million-for-1st-time/"
+  ],
+  "primary_source_note": "Knesset Research and Information Center (מרכז המחקר והמידע של הכנסת), 'בחינת קיומה של מדיניות העדפה מתקנת בקבלה ללימודי רפואה', by Rinat Benita, 9 Jan 2025, 40 pp. Its figures come from CBS (a data run for the Knesset, 31 Dec 2024), the Council for Higher Education (מל\"ג) and the universities' own answers. The article itself fetched fine (HTTP 200) on retry.",
+  "audit_note": "Article body fetched successfully. All figures were checked against the primary Knesset report (Jan 2025) and CBS."
 }
