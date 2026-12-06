@@ -66,11 +66,52 @@
       "verdict": "imprecise",
       "note": "The 45% is consistent with the Comptroller's data only if the baseline is 2020. The article gives no baseline, and next to the 2023 figure of 55 it reads as a decline from today, which would be about 35%. The direction is correct but the baseline is undefined.",
       "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
+    },
+    {
+      "claim_text": "בסוף 2024 חיו בישראל כ-1.3 מיליון בני 65 ומעלה (כ-13%); עד 2050 צפוי מספרם להגיע לכ-2 מיליון (כ-15%)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Comptroller report, intro (2026-Population-Aging-101): 'בסוף 2024 חיו בישראל כ-1.3 מיליון בני 65 ומעלה, שהם כ-13% מהאוכלוסייה; בשנת 2050 צפויים לחיות בישראל כ-2 מיליון אזרחים ותיקים' (about 15%).",
+      "verdict": "accurate",
+      "note": "This matches the Comptroller's wording almost verbatim. The Comptroller's projection is based on the Myers-JDC-Brookdale yearbook. Other projections, including CBS medium scenarios, run somewhat higher for 2050, but the article reports its source accurately.",
+      "primary_source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-101.docx"
+    },
+    {
+      "claim_text": "בישראל חיים כ-101 אלף אנשים עם דמנציה (Alzheimer Europe, דוח 2025), ומספרם צפוי להכפיל את עצמו בתוך כ-25 שנה",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "Alzheimer Europe, 'The Prevalence of Dementia in Europe 2025' (published Jan 2026), Israel table: 100,990 people with dementia in 2025 (37,715 men, 63,275 women; 1.06% of population) and 203,720 in 2050 (1.56%).",
+      "verdict": "accurate",
+      "note": "100,990 rounds to about 101,000, and 203,720 by 2050 is a 2.02x increase over 25 years, so 'doubling' is correct. These are model estimates that apply European age-specific prevalence rates to UN population projections, not an Israeli registry count.",
+      "primary_source_url": "https://zenodo.org/records/18339752"
+    },
+    {
+      "claim_text": "ב-2025 היו בישראל 520 גריאטרים פעילים; הוועדה המייעצת לתכנון כוח אדם ממליצה על 1,010 עד 2035 (8.3 ל-100 אלף תושבים); אף מחוז לא הגיע לשיעור זה ב-2025",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "The Ministry of Health advisory committee (formed Jan 2025, recommendations Oct 2025) document itself was not retrieved. An earlier ynet report on the publication (hkiad7rofe) gives 'בגריאטריה מכ-520 מומחים לכ-1,010', and Globes lists geriatrics in the most aggressive growth tier. Consistency check: 1,010 / 8.3 per 100k implies a 2035 population of about 12.2M, in line with CBS projections.",
+      "verdict": "accurate",
+      "note": "Only partly verified. 520 and 1,010 are corroborated by secondary reporting of the Ministry's publication (same outlet, earlier article), and 8.3/100k is internally consistent. Neither the primary PDF nor the 'no district' claim was verified. The 520 'active' figure uses a different base from the Comptroller's 546 specialists (2023) and 607 (2024), so readers comparing the article's numbers may be confused.",
+      "primary_source_url": "https://www.ynet.co.il/health/article/hkiad7rofe"
+    },
+    {
+      "claim_text": "משרד הבריאות: בגריאטריה הכרונית יש כ-20 אלף מיטות ובגריאטריה הפעילה כ-5,000 מיטות",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verified_source_figure": "MoH 'מיטות אשפוז ועמדות ברישוי' (Dec 2025): 27,269 geriatric beds at end-2025, of which 21,788 (80%) are long-term/chronic (nursing and frail-of-mind) and 5,481 (20%) are active geriatrics.",
+      "verdict": "imprecise",
+      "note": "The split is directionally right (about 80/20), but both figures are rounded down: 21,788 is closer to 22,000 than 20,000, and 5,481 is closer to 5,500. This is minor. The same MoH data also shows that the Comptroller's '55 beds per 1,000 aged 75+' covers all 27,000+ geriatric beds, most of them chronic, not only the 5,000 active beds the article discusses in the rehab context.",
+      "primary_source_url": "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf"
     }
   ],
-  "summary_he": null,
-  "audit_status": "pending",
+  "summary_he": "הנתון המרכזי בכותרת מדויק: לפי דוח מבקר המדינה המיוחד 'היערכות מערכת הבריאות בישראל להזדקנות האוכלוסייה' (יוני 2026), ב-2023 הועסקו בקופות 89 רופאים שהתמחותם האחרונה גריאטריה כרופאי משפחה, מתוך 546 מומחים. היחס הוא 16.3%, כלומר 'כמעט אחד משישה'. הבעיה המשמעותית ביותר היא ההסבר הסיבתי 'כי זה משתלם יותר', שהכותרת מייחסת לכל הקבוצה. המבקר מציין שפער השכר מביא רק 'חלק' מהרופאים לבחור ברפואת משפחה. לפי מחקר בנק ישראל (2025, נתוני 2019) הפער קטן: שכר חציוני של 585,698 ש\"ח לגריאטר לעומת 595,800 ש\"ח לרופא משפחה, כ-1.7%. אין נתון שמסביר מדוע דווקא 89 הרופאים האלה עובדים כרופאי משפחה, ולכן סווג הדבר כ'מוגזם' (overstated). נתוני המבקר על שיעור הגריאטרים (1.07 ירד ל-1.05 ובאומדן 0.96 ב-2030) ועל מיטות האשפוז הגריאטרי (65 ירדו ל-55 לכל 1,000 בני 75+, ובאומדן 41 ב-2030 ו-36 ב-2040) מדווחים נכון. עם זאת, הכתבה לא מציינת שמספר המיטות במספרים מוחלטים דווקא עלה ב-8%, ושהנתון כולל בעיקר מיטות כרוניות. הירידה המצטברת של 45% עד 2040 שמצוטטת מפי פרופ' דוידוביץ' נכונה רק ביחס לשנת 2020. ביחס לנתון של 2023 שמופיע לצדה, הירידה היא כ-35%. נתוני הדמוגרפיה (1.3 מיליון בני 65+, וכ-2 מיליון ב-2050) ונתון הדמנציה (100,990 חולים לפי Alzheimer Europe, והכפלה ל-203,720 עד 2050) תואמים את המקורות. הנתון של משרד הבריאות על כ-20 אלף מיטות כרוניות וכ-5,000 פעילות מעוגל כלפי מטה: לפי נתוני המשרד יש 21,788 ו-5,481 בהתאמה. בסך הכול, השרשרת עבדה היטב והנתונים עצמם נאמנים למקור, אבל הכותרת מציגה קשר סיבתי חזק יותר ממה שהמקור תומך בו.",
+  "audit_status": "completed",
   "primary_source_urls": [
-    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf"
-  ]
+    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf",
+    "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-101.docx",
+    "https://zenodo.org/records/18339752",
+    "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf",
+    "https://www.ynet.co.il/health/article/hkiad7rofe"
+  ],
+  "audit_note": "Primary source: State Comptroller special report 'היערכות מערכת הבריאות בישראל להזדקנות האוכלוסייה' (June 2026). The article says only 'published last June' and does not name it. Most figures were checked against the report's PDF text. Verified elsewhere: the Alzheimer Europe 2025 prevalence report (Israel table) and MoH licensed beds Dec 2025. Only partly verified: the 520 -> 1,010 workforce committee targets (secondary reporting only, no primary MoH PDF). Not judged or not verified: the 2023 master plan (20 new geriatric institutions is corroborated for national outline plan TAMA 20/1, the ~40 expansions are not); 'expected 15% shift of activity to the community'; Reut's 1-in-5 to 1-in-10 acceptance rate (institutional anecdote); the MoH official's '500 vs 300 geriatricians' (anecdotal timeframe, though 500 is consistent with 520 active); individual patient anecdotes (8-month wait, Rishon LeZion wards). Confirmed in passing: the Comptroller says MoH declared geriatrics a 'מקצוע במצוקה' in 2011."
 }
