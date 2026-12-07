@@ -39,5 +39,20 @@
   ],
   "stories_cap": 12,
   "cap_reached": false,
-  "cap_note": "Only 4 genuine data stories found in this 2-day window after the Eisenkot-formation news cycle crowded out most coverage; well under the 12-story cap, so no cross-outlet/rank-based culling was needed."
+  "cap_note": "Only 4 genuine data stories found in this 2-day window after the Eisenkot-formation news cycle crowded out most coverage; well under the 12-story cap, so no cross-outlet/rank-based culling was needed.",
+  "verdict_distribution": {
+    "accurate": 21,
+    "imprecise": 6,
+    "overstated": 0,
+    "cherry_picked": 0,
+    "misinterpreted": 1,
+    "unsupported": 1,
+    "contradicted": 0,
+    "source_not_found": 0,
+    "source_unreadable": 0,
+    "total_claims": 29
+  },
+  "red_flag_stories": ["water-sanitation-crisis", "police-trust-survey"],
+  "report_artifact_url": "https://claude.ai/artifact/PPyHtKPnRhuRsQk3tjLbQ9",
+  "audited_urls_appended": 193
 }
