@@ -8,11 +8,102 @@
       "headline": "אולי יבוא שוטר, כנראה לא: האמון במשטרה בשפל חסר תקדים",
       "url": "https://www.haaretz.co.il/news/numofweek/2026-12-06/ty-article/.premium/000001a2-381d-df92-a1ff-79ff3fbb0000",
       "body_ok": 0,
-      "body_fetch_note": "Paywalled (.premium); only lead paragraph and subhead visible. Author: Yehoshua (Josh) Breiner, published 2026-12-06 06:00. Visible figures: overall trust 30% (record low), 32% Jews / 23% Arabs; right-wing trust fell 55%->40% in two years; center 33%->22%; left 20%->12.5% (up from 6% the prior year). Headline bias claim (majority sees police as politically biased) not visible in snippet."
+      "body_fetch_note": "Re-fetched 2026-12-07: still paywalled (.premium); only headline, subhead, lead and summary visible. Search-index title variant: 'האמון במשטרה בשפל חסר תקדים, ורוב הישראלים סבורים שהיא מוטה פוליטית'. Author: Yehoshua (Josh) Breiner, published 2026-12-06 06:00. Visible figures: overall trust 30% (record low), 32% Jews / 23% Arabs; right-wing trust fell 55%->40% in two years; center 33%->22%; left 20%->12.5% (up from 6% the prior year). Figure behind the bias claim not visible."
     }
   ],
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "primary_sources": [
+    {
+      "name": "סקר מיוחד: משטרה וביטחון פנים בראי החברה הישראלית לשנת 2026 (Policing & Internal Security program, Viterbi Center; with the Center for National Security and Democracy). Fieldwork 12-25 Aug 2026, n=766 (606 Hebrew, 160 Arabic), max error +/-3.54%.",
+      "url": "https://www.idi.org.il/articles/67399",
+      "publisher": "Israel Democracy Institute (המכון הישראלי לדמוקרטיה)",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "סקר מיוחד: המשטרה וביטחון פנים בראי החברה הישראלית לשנת 2025 (prior-year edition; fieldwork Oct-Nov 2025, n=750)",
+      "url": "https://www.idi.org.il/articles/62283",
+      "publisher": "Israel Democracy Institute",
+      "date": "2025-11-25"
+    },
+    {
+      "name": "סקר עמדות הציבור בשאלות משטרה וביטחון פנים 2024 (edition from two years earlier; fieldwork 7-13 Oct 2024, n=750)",
+      "url": "https://www.idi.org.il/articles/57165",
+      "publisher": "Israel Democracy Institute",
+      "date": "2024-11-19"
+    },
+    {
+      "name": "The Israeli Democracy Index 2024 (long-run 2003-2024 trust-in-police series, Fig. 4.21; police political neutrality, Fig. 4.25)",
+      "url": "https://en.idi.org.il/media/27509/israel-democracy-index-2024-e_for_web_17-2-2025.pdf",
+      "publisher": "Israel Democracy Institute",
+      "date": "2025-02"
+    }
+  ],
+  "claims": [
+    {
+      "claim_text": "האמון במשטרה בשפל חסר תקדים (trust in police at an unprecedented low)",
+      "claim_location": "headline",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "IDI 2026 subtitle: 'שפל היסטורי באמון הציבור במשטרה: רק 30% מהישראלים נותנים בה אמון, השיעור הנמוך ביותר מאז תחילת המדידה ב-2003'",
+      "note": "Matches the IDI's own framing. Caveats the headline omits: the 'since 2003' series joins the Democracy Index series with the separate policing survey (different fieldwork and sample); the previous low (Democracy Index June 2023: Jews 35%, Arabs 17%) is only a few points away, within roughly the +/-3.54% margin; and the low comes from Jewish respondents. Arab trust (23% per Haaretz) is above 2025 (19%) and June 2023 (17%)."
+    },
+    {
+      "claim_text": "רוב הישראלים סבורים שהמשטרה מוטה פוליטית (a majority of Israelis believe the police are politically biased)",
+      "claim_location": "headline",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "68% think officers' field decisions are mainly shaped by their political and personal views (76% Arabs, 66% Jews); only 31% see the police as politically neutral, the lowest of the 5 bodies tested.",
+      "note": "A majority is supported. The 68% item mixes 'political and personal' views, so it doesn't measure political bias alone. The headline pairs this with 'unprecedented low', but perceived bias isn't at a peak: the police-neutral share was 29% in 2024 and 36% in 2025 (31% now), and 74% cited political pressure in 2025 (differently worded item)."
+    },
+    {
+      "claim_text": "30% מהישראלים הביעו אמון במשטרה — שיא שלילי (30% of Israelis trust the police, a record low)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "30% trust; 69% no trust (48% little trust, 21% none); 'הנמוך ביותר מאז תחילת המדידה ב-2003'",
+      "note": "Exact match to the IDI 2026 release."
+    },
+    {
+      "claim_text": "32% מהיהודים ו-23% מהערבים נותנים אמון במשטרה (32% of Jews, 23% of Arabs)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "unsupported",
+      "source_figure": null,
+      "note": "The IDI 2026 page text doesn't give trust by Jewish/Arab sample. It gives only 'no trust at all': 17% of Jews, 39% of Arabs (Chart 1). The 32/23 split fits the 30% total arithmetically and may come from chart images I couldn't read, so it is uncorroborated rather than contradicted. If it is right, Arab trust rose from 19% in 2025, which cuts against the 'record low' framing for Arabs."
+    },
+    {
+      "claim_text": "בקרב אנשי ימין האמון ירד מ-55% לפני שנתיים ל-40% (right-wing trust fell from 55% two years ago to 40%)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "imprecise",
+      "source_figure": "IDI 2026 release: Jews by camp, Right 55% (2024) -> 40% (2026); 2025 edition: Right 43.5%. IDI's own 2024 publication (Oct 2024 fieldwork) reported Right trust at 50%.",
+      "note": "Faithfully copies the 2026 release, but that release's 2024 baseline (55%) doesn't match the trust figure IDI published in 2024 (50%). It is unclear which 2024 survey or measure the baseline comes from. Against the originally published baseline the two-year drop is 10 points, not 15."
+    },
+    {
+      "claim_text": "בקרב אנשי מרכז האמון ירד מ-33% ל-22% בשנתיים (center trust fell from 33% to 22% over two years)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "imprecise",
+      "source_figure": "IDI 2026 release: Center 33% (2024) -> 22% (2026); 2025 edition: Center 27%. IDI's 2024 publication: Center trust 25% (in 2024, 33% was the Center figure for perceived FAIRNESS, not trust).",
+      "note": "Matches the 2026 release, but the 2024 baseline conflicts with IDI's originally published 2024 trust figure (25%). The 33% matches the 2024 fairness item, which may mean measures were mixed. Against the original baseline the drop is 3 points, not 11, which changes the story substantially."
+    },
+    {
+      "claim_text": "בקרב אנשי שמאל האמון ירד מ-20% ל-12.5% בשנתיים, אך עלה לעומת 6% בשנה שעברה (left trust fell 20% -> 12.5% over two years, up from 6% last year)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "imprecise",
+      "source_figure": "IDI 2026 release: Left 20% (2024) -> 12% (2026, text; 12.5% likely the chart value); 2025 edition: Left 6%. IDI's 2024 publication: Left trust 15%.",
+      "note": "The 2026 figure and the 2025 figure (6%) are confirmed, and Haaretz properly discloses the rise from last year. The 20% baseline conflicts with the originally published 2024 figure (15%), so the two-year drop is overstated (2.5 vs 7.5 points)."
+    },
+    {
+      "claim_text": "הנתונים מהסקר השנתי של המכון הישראלי לדמוקרטיה (figures are from IDI's annual survey)",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "IDI annual 'Police and Internal Security in Israeli Society 2026' special survey, published 2026-12-06 (fieldwork 12-25 Aug 2026).",
+      "note": "Correct attribution. The source is IDI's annual policing survey, not the Democracy Index. Haaretz omits that fieldwork was in August 2026, four months before publication."
+    }
+  ],
+  "summary_he": "המקור הראשי אותר: סקר מיוחד של המכון הישראלי לדמוקרטיה, \"משטרה וביטחון פנים בראי החברה הישראלית לשנת 2026\", שפורסם ב-6.12.2026 (שדה: אוגוסט 2026, 766 משיבים). אין מדובר במדד הדמוקרטיה. כתבת הארץ חסומה מאחורי חומת תשלום (body_ok=0), והבדיקה נשענת על הקטע הגלוי. הנתון המרכזי, 30% אמון במשטרה וטענת השפל מאז 2003, תואם את המכון במדויק. עם זאת, השפל צר: ביוני 2023 עמד האמון על 35% בקרב יהודים ו-17% בקרב ערבים, והשוואה זו מחברת שתי סדרות סקרים שונות. טענת הכותרת שרוב הציבור רואה במשטרה גוף מוטה פוליטית נתמכת: 68% סבורים שהחלטות שוטרים מושפעות בעיקר מעמדותיהם הפוליטיות והאישיות, ורק 31% רואים במשטרה גוף ניטרלי. אבל מדד זה אינו בשיא: ב-2024 רק 29% ראו בה גוף ניטרלי. הבעיה המשמעותית היא בנתוני המגמה לפי מחנה פוליטי. ערכי הבסיס ל-2024 (ימין 55%, מרכז 33%, שמאל 20%) הועתקו נאמנה מפרסום המכון ב-2026, אך הם סותרים את מה שהמכון עצמו פרסם בנובמבר 2024: ימין 50%, מרכז 25%, שמאל 15%. מול הבסיס המקורי, הירידה במרכז היא 3 נקודות ולא 11, ובימין 10 ולא 15. נראה שבחלק מהמקרים נתוני \"הוגנות\" ערבבו עם נתוני \"אמון\". הפילוח 32% יהודים / 23% ערבים לא נמצא בטקסט של המכון (מופיעים רק שיעורי \"אין אמון כלל\": 17% ו-39%). אם הוא נכון, האמון בקרב ערבים דווקא עלה מ-19% ב-2025, כך שה\"שפל\" נובע מהציבור היהודי בלבד.",
+  "audit_status": "complete"
 }

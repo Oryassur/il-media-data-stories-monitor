@@ -8,11 +8,68 @@
       "headline": "נוף הגליל היא העיר המעורבת ביותר בישראל, אבל בהפרדה",
       "url": "https://www.haaretz.co.il/news/education/2026-12-06/ty-article-magazine/.premium/000001a2-3737-d445-a3ab-f7bfbdb00000",
       "body_ok": 0,
-      "body_fetch_note": "Paywalled (.premium); only lead/snippet visible. Author: Adi Hashmonai, published 2026-12-06. Visible figures: 42% of Nof HaGalil residents are Arab (source not named in snippet); claim that Nof HaGalil's Arab share has surpassed Jerusalem's 40.5% (per 'most recent data', source not named in snippet); expert quoted: Dr. Merik Stern, Van Leer Institute."
+      "body_fetch_note": "Re-fetched 2026-12-07: still paywalled (.premium); only lead + opening section visible. Author: Adi Hashmonai, published 2026-12-06. Visible figures: Arabs are 42% ('nearing 42%') of Nof HaGalil residents (no source named); Jerusalem Arab share 40.5% 'according to the most recent data' (no source named); Dr. Merik Stern (Van Leer Institute) quoted that in the last year Nof HaGalil became the most mixed city in Israel and its Arab share 'even passed Jerusalem'. No data year or official source named in the visible text."
     }
   ],
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "primary_sources": [
+    {
+      "name": "קובץ יישובים 2025 (Localities file 2025) - population by locality: total, Israelis, Jews and others, Arabs, foreigners",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2025.xlsx",
+      "publisher": "Central Bureau of Statistics (CBS / הלשכה המרכזית לסטטיסטיקה)",
+      "date": "2026 (population as of end-2025)"
+    },
+    {
+      "name": "קובץ יישובים 2024 (Localities file 2024)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2024.xlsx",
+      "publisher": "Central Bureau of Statistics (CBS / הלשכה המרכזית לסטטיסטיקה)",
+      "date": "2025 (population as of end-2024)"
+    },
+    {
+      "name": "Statistical Abstract of Israel 2025, Table 2.17 - Localities, population and density, by metropolitan area and selected localities (31.12.2024)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/2.ShnatonPopulation/st02_17.pdf",
+      "publisher": "Central Bureau of Statistics (CBS / הלשכה המרכזית לסטטיסטיקה)",
+      "date": "2025 (data end-2024)"
+    },
+    {
+      "name": "CBS Jerusalem Day 2026 release (end-2025: 56.6% Jews and others, 38.4% Arabs, 4.9% foreigners) - as reported by JNS/TPS; CBS release itself not retrieved",
+      "url": "https://www.jns.org/news/israel-news/jerusalem-has-1-063-million-residents",
+      "publisher": "Central Bureau of Statistics (via JNS/TPS)",
+      "date": "2026-05-15"
+    },
+    {
+      "name": "Localities file 2022 (for trend: Nof HaGalil 32.3% Arab, Jerusalem 39.2%, end-2022)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2022.xlsx",
+      "publisher": "Central Bureau of Statistics (CBS / הלשכה המרכזית לסטטיסטיקה)",
+      "date": "2023 (data end-2022)"
+    }
+  ],
+  "claims": [
+    {
+      "claim_text": "42% מתושבי נוף הגליל הם ערבים (\"מתקרב ל-42%\")",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "CBS localities file 2025 (end-2025): Nof HaGalil 19,069 Arabs of 45,533 Israeli residents = 41.9% (41.5% of 45,992 total incl. 459 foreigners). End-2024: 40.4%; end-2022: 32.3%.",
+      "note": "Matches CBS within rounding ('nearing 42%' = 41.9%). Article names no source or data year in the visible text, but the figure corresponds to the latest CBS localities file."
+    },
+    {
+      "claim_text": "שיעור הערבים בירושלים עומד על 40.5% לפי הנתונים העדכניים",
+      "claim_location": "body",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "CBS localities file 2025 (end-2025): Jerusalem 410,539 Arabs of 1,013,153 Israeli residents = 40.5%. Of total population incl. 53,373 foreigners (1,066,526) = 38.5%; CBS's Jerusalem Day 2026 release headline figure is 38.4% (with foreigners counted).",
+      "note": "Exact match on the 'Israelis' denominator (excluding foreigners, whom CBS has counted in population estimates since 2023). CBS's own headline Jerusalem figure is 38.4% because it includes foreigners; the article does not state its denominator, but it uses the same basis for both cities, so the comparison is like-for-like."
+    },
+    {
+      "claim_text": "נוף הגליל היא העיר המעורבת ביותר בישראל; בשנה האחרונה שיעור הערבים בה עבר אפילו את ירושלים (ד\"ר מריק שטרן, מכון ון ליר)",
+      "claim_location": "headline",
+      "outlet": "haaretz",
+      "verdict": "accurate",
+      "source_figure": "CBS localities file 2025 (end-2025), all localities with city status: Nof HaGalil 41.9% Arab, Jerusalem 40.5%, Akko 35.5%, Lod 28.9%, Ramla 26.1%, Ma'alot-Tarshiha 25.4%, Haifa 14.3%, Tel Aviv-Yafo 5.9%; no city has an Arab share between 42% and 90%. End-2024: Nof HaGalil 40.4% vs Jerusalem 40.2% (Israelis basis) / 40.1% vs 38.2% (total basis).",
+      "note": "Checked against all Israeli cities, not only Jerusalem: with every mixed city below 50%, Nof HaGalil's 41.9% is both the highest Arab share and the closest to an even split, so 'most mixed' by population composition holds on either reading. Caveats: (1) 'mixed city' has no official CBS threshold (the State Comptroller notes this); (2) on timing, Nof HaGalil was already marginally ahead in end-2024 data (0.2 pt), so the crossing is narrow and roughly a year older than 'in the last year' suggests; the gap widened to 1.4 pt in 2025. (3) Framing note (no verdict, out of scope): 'mixed' is a demographic fact, while 'בהפרדה' (in segregation) is an editorial characterization about institutions (schools, culture budgets). Stern's own Van Leer study (reported by Maariv, 25.7.2026) gives Nof HaGalil a residential dissimilarity index of 0.29 vs 0.96 in Jerusalem, i.e. the city is residentially far less segregated, so the headline's 'segregation' must refer to institutional separation, not residential patterns."
+    }
+  ],
+  "summary_he": "שלושת הנתונים המספריים בכתבת הארץ על נוף הגליל נבדקו מול קובץ היישובים של הלמ\"ס, ונמצאו מדויקים. לפי נתוני סוף 2025, 41.9% מהתושבים הישראלים בנוף הגליל הם ערבים (19,069 מתוך 45,533), בהתאם ל\"קרוב ל-42%\" שבכתבה. נתון ה-40.5% לירושלים תואם בדיוק את חלק הערבים מבין התושבים הישראלים בעיר. יש לשים לב שהלמ\"ס עצמה מפרסמת לירושלים 38.4% עד 38.5%, משום שהיא כוללת במכנה גם כ-53 אלף זרים. הכתבה לא מציינת את המכנה ולא את המקור, אבל משתמשת באותו בסיס לשתי הערים, ולכן ההשוואה הוגנת. הטענה שנוף הגליל היא \"העיר המעורבת ביותר בישראל\" נבדקה מול כל הערים בישראל ומתקיימת: אף עיר אחרת אינה קרובה יותר לחלוקה שווה בין יהודים לערבים (עכו 35.5%, לוד 28.9%, רמלה 26.1%, חיפה 14.3%). ההסתייגות העיקרית נוגעת לתזמון: לפי הנתונים נוף הגליל עקפה את ירושלים כבר בסוף 2024, בפער זעום (40.4% מול 40.2%), ולא רק \"בשנה האחרונה\". מעבר לכך, למונח \"עיר מעורבת\" אין סף רשמי. המילה \"בהפרדה\" בכותרת היא אפיון עריכתי ולא נבדקה. עם זאת, המחקר של ד\"ר שטרן עצמו מראה שבנוף הגליל ההפרדה בין שכונות נמוכה (מדד אי-דמיון 0.29, לעומת 0.96 בירושלים), ולכן ה\"הפרדה\" בכותרת מתייחסת למוסדות כמו חינוך ותרבות ולא לאופן המגורים.",
+  "audit_status": "complete"
 }
