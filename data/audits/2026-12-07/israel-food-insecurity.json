@@ -7,12 +7,99 @@
       "rank": 13,
       "headline": "2.9 מיליון ישראלים חיו באי-ביטחון תזונתי, בהם כמיליון ילדים",
       "url": "https://news.walla.co.il/news/israel/383964749",
-      "body_ok": 0,
-      "body_fetch_note": "Article URL redirects to homepage (301 -> walla.co.il); no Wayback snapshot available. Audited headline claim only."
+      "body_ok": 1,
+      "body_fetch_note": "news.walla.co.il URL 301-redirects to the homepage, but the same article is live at https://www.walla.co.il/news/israel/383964749 (byline אביחי חיים, 06/12/2026 12:57); body recovered from there on 2026-12-07."
     }
   ],
-  "primary_source_search_status": "pending",
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "primary_sources": [
+    {
+      "name": "דו\"ח הביטחון התזונתי של הביטוח הלאומי: 2.9 מיליון ישראלים חיו באי ביטחון תזונתי בשנת 2025, בהם כמעט מיליון ילדים (press release, Food Security Report 2025)",
+      "url": "https://www.btl.gov.il/About/newspapers/Pages/FoodSecurityReport2025.aspx",
+      "publisher": "המוסד לביטוח לאומי (National Insurance Institute of Israel)",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Food Security Report 2024 (prior-year baseline: 27.1% of households, ~968k households, ~2.8M persons)",
+      "url": "https://www.btl.gov.il/English%20Homepage/About/News/Pages/hodaaitonotbitahontzonati2024.aspx",
+      "publisher": "המוסד לביטוח לאומי (National Insurance Institute of Israel)",
+      "date": "2025-11-13"
+    }
+  ],
+  "claims": [
+    {
+      "claim_text": "2.9 מיליון ישראלים חיו באי-ביטחון תזונתי, בהם כמיליון ילדים",
+      "claim_location": "headline",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII press-release title: \"2.9 מיליון ישראלים חיו באי ביטחון תזונתי בשנת 2025, בהם כמעט מיליון ילדים\"",
+      "note": "Matches the NII 2025 report. The NII says 'almost a million' (כמעט מיליון) where the headline says 'about a million' (כמיליון), which is within normal rounding (the body says ~975k). The headline gives no year, but the past tense 'חיו' and the body make clear it refers to 2025."
+    },
+    {
+      "claim_text": "כ-2.9 מיליון בני אדם בישראל, בהם כ-975 אלף ילדים, חיו באי-ביטחון תזונתי בשנת 2025",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: 2.9 million persons, 'almost a million children'; 30.9% of children lived in food-insecure households in 2025",
+      "note": "The exact 975k figure is not in the NII press release, which says only 'almost a million'. It fits the published 30.9% child rate applied to Israel's roughly 3.1-3.2M children, and probably comes from the full report or a press briefing. Walla did not confuse it with the separate 962k figure, which counts children in households lacking access to healthy food."
+    },
+    {
+      "claim_text": "כ-990 אלף משקי בית התקשו להבטיח גישה סדירה למזון מספק (לעומת כ-968 אלף ב-2024); שיעור משקי הבית באי-ביטחון תזונתי עלה מ-27.1% ל-29.6%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: \"כ־990 אלף משקי בית בישראל התקשו להבטיח גישה סדירה לכמות מספקת של מזון\"; 29.6% in 2025 vs 27.1% in 2024 (~968k households)",
+      "note": "Exact match."
+    },
+    {
+      "claim_text": "שיעור משקי הבית בביטחון תזונתי נמוך מאוד עלה מ-9.9% ל-11%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: very low food security 9.9% (2024) to 11% (2025), ~370k households incl. ~310k children",
+      "note": "Exact match."
+    },
+    {
+      "claim_text": "שיעור הילדים במשקי בית באי-ביטחון תזונתי ירד מ-31.7% ל-30.9%; בקרב ילדים במשקי בית שלא פונו מבתיהם נרשמה עלייה מ-30.3% ל-31.2%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: children 31.7% to 30.9%; \"בקרב ילדים במשקי בית שלא פונו מבתיהם עלה השיעור מ־30.3% ל־31.2%\"",
+      "note": "Exact match. Walla also reports the evacuee caveat, so the drop in the overall child rate does not read as an improvement."
+    },
+    {
+      "claim_text": "מחוז חיפה: עלייה מ-23.4% ל-36.9%; מחוז הדרום: עלייה מ-25.9% ל-34.8%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: Haifa district 23.4% to 36.9%; Southern district 25.9% to 34.8%",
+      "note": "Exact match."
+    },
+    {
+      "claim_text": "בחברה הערבית חיו 59.4% ממשקי הבית באי-ביטחון תזונתי, ובקרב 25.9% מכלל משקי הבית בחברה הערבית רמת הביטחון התזונתי הייתה נמוכה מאוד",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: \"בחברה הערבית חיו 59.4% ממשקי הבית באי־ביטחון תזונתי, וב־25.9% מכלל משקי הבית רמת הביטחון התזונתי הייתה נמוכה מאוד\"",
+      "note": "On its face the NII wording ('25.9% of all households') could mean all households in Israel. That reading is impossible, because the national very-low rate is 11%. Walla's version ('of all households in Arab society') is the correct reading."
+    },
+    {
+      "claim_text": "משקי בית חרדיים: עלייה מ-25% ל-28%; משקי בית יהודיים לא-חרדיים: עלייה מ-19.1% ל-22.3%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: Haredi 25% to 28%; non-Haredi Jewish 19.1% to 22.3%",
+      "note": "Exact match."
+    },
+    {
+      "claim_text": "כ-906 אלף משקי בית (27.8%, לעומת 27%) דיווחו שהמזון שביכולתם לרכוש עלול לפגוע בבריאותם — כ-2.7 מיליון בני אדם, בהם כ-962 אלף ילדים; מחסור חמור בגישה למזון בריא עלה מ-6.1% ל-8.6%",
+      "claim_location": "body",
+      "outlet": "walla",
+      "verdict": "accurate",
+      "source_figure": "NII: ~906k households (27.8% vs 27% in 2024); \"במשקי הבית האלה חיו כ־2.7 מיליון בני אדם, בהם כ־962 אלף ילדים\"; very low healthy-food access 6.1% to 8.6%",
+      "note": "Exact match, and correctly kept apart from the overall food-insecurity count."
+    }
+  ],
+  "summary_he": "הכותרת של וואלה (\"2.9 מיליון ישראלים חיו באי-ביטחון תזונתי, בהם כמיליון ילדים\") נבדקה מול המקור הראשוני: הודעת המוסד לביטוח לאומי על דו\"ח הביטחון התזונתי לשנת 2025, שפורסמה ב-6.12.2026. הנתונים תואמים את המקור. הביטוח הלאומי מציין 2.9 מיליון נפשות ו\"כמעט מיליון ילדים\", ו\"כמיליון\" שבכותרת הוא עיגול סביר. גוף הכתבה, ששוחזר מכתובת www.walla.co.il לאחר שכתובת news.walla הפנתה לדף הבית, מדויק בכל הנתונים שנבדקו: כ-990 אלף משקי בית, עלייה מ-27.1% ל-29.6%, ביטחון תזונתי נמוך מאוד מ-9.9% ל-11%, מחוזות חיפה והדרום, החברה הערבית, החרדים והיהודים הלא-חרדים, ונתוני הגישה למזון בריא. הנתון \"975 אלף ילדים\" אינו מופיע בהודעה לעיתונות, שבה כתוב רק \"כמעט מיליון\", אך הוא עקבי עם שיעור הילדים שפורסם (30.9%). וואלה אף שמרה על הסייג החשוב: הירידה בשיעור הילדים באי-ביטחון תזונתי (מ-31.7% ל-30.9%) נובעת מתמיכה במשפחות שפונו, ובקרב ילדים שלא פונו השיעור עלה (מ-30.3% ל-31.2%). בנוסף, הכתבה מנסחת בבהירות נתון שבהודעה המקורית נוסח באופן דו-משמעי: 25.9% ביטחון תזונתי נמוך מאוד מתייחס למשקי הבית בחברה הערבית ולא לכלל משקי הבית בישראל. כמו כן, הכתבה לא בלבלה בין 962 אלף הילדים במדד הגישה למזון בריא לבין מספר הילדים באי-ביטחון תזונתי. לא נמצאו טעויות מהותיות או פרשנויות שגויות.",
+  "audit_status": "complete"
 }

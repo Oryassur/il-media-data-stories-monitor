@@ -10,9 +10,137 @@
       "body_ok": 1
     }
   ],
-  "primary_source_search_status": "partial",
-  "primary_sources": [],
-  "claims": [],
-  "summary_he": null,
-  "audit_status": "pending"
+  "primary_source_search_status": "found",
+  "primary_sources": [
+    {
+      "name": "Progress on household drinking water, sanitation and hygiene 2000-2024: Special focus on inequalities (JMP 2025)",
+      "url": "https://data.unicef.org/resources/jmp-report-2025/",
+      "publisher": "WHO/UNICEF Joint Monitoring Programme",
+      "date": "2025-08-26"
+    },
+    {
+      "name": "1 in 4 people globally still lack access to safe drinking water - WHO, UNICEF (press release)",
+      "url": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef",
+      "publisher": "WHO",
+      "date": "2025-08-26"
+    },
+    {
+      "name": "Global Water Bankruptcy: Living Beyond Our Hydrological Means in the Post-Crisis Era",
+      "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy",
+      "publisher": "United Nations University Institute for Water, Environment and Health (UNU-INWEH)",
+      "date": "2026-01-20"
+    },
+    {
+      "name": "UN World Water Development Report 2017: Wastewater, the Untapped Resource",
+      "url": "https://webarchive.unesco.org/web/20170505210423/http://unesdoc.unesco.org/images/0024/002475/247553e.pdf",
+      "publisher": "UNESCO / WWAP",
+      "date": "2017-03-22"
+    },
+    {
+      "name": "SDG Extended Report 2026, Goal 6 (indicator 6.3.1 household wastewater safely treated)",
+      "url": "https://unstats.un.org/sdgs/report/2026/extended-report/Extended-Report-2026_Goal-6.pdf",
+      "publisher": "UN DESA Statistics Division (data: WHO/UN-Habitat)",
+      "date": "2026"
+    },
+    {
+      "name": "Country-level and gridded estimates of wastewater production, collection, treatment and reuse (Jones et al.)",
+      "url": "https://essd.copernicus.org/articles/13/237/2021/",
+      "publisher": "Earth System Science Data",
+      "date": "2021-02-05"
+    },
+    {
+      "name": "Israel's sustainable water management plans (IPAC Policies in Practice)",
+      "url": "https://www.oecd.org/en/publications/2021/09/ipac-policies-in-practice_1a65968e/israel-s-sustainable-water-management-plans_41895f7a.html",
+      "publisher": "OECD",
+      "date": "2021-09"
+    },
+    {
+      "name": "From Water Stressed to Water Secure - Lessons from Israel's Water Reuse Approach",
+      "url": "https://www.epa.gov/system/files/documents/2023-03/From%20Water%20Stressed%20to%20Water%20Secure%20-%20Lessons%20from%20Israel's%20Water%20Reuse%20Approach.pdf",
+      "publisher": "US EPA",
+      "date": "2023-03"
+    },
+    {
+      "name": "OECD Environmental Outlook to 2030 - Freshwater chapter",
+      "url": "https://oecd-ilibrary.org/environment/oecd-environmental-outlook-to-2030/freshwater_9789264040519-12-en",
+      "publisher": "OECD",
+      "date": "2008"
+    }
+  ],
+  "claims": [
+    {
+      "claim_text": "ל-400 מיליון איש אין שירותים (headline, stated as flat fact without 'about')",
+      "claim_location": "headline",
+      "outlet": "ynet",
+      "verdict": "imprecise",
+      "source_figure": "JMP 2025 (2024 data): \"3.4 billion people still lack safely managed sanitation, including 354 million who practice open defecation.\" (Earlier JMP 2023 report, 2022 data: ~419 million.)",
+      "note": "The body ties the 400M to people who defecate in the open because they have no toilet. The current JMP figure is 354M, about 12% lower, so 400M is a stale round number. The headline also drops the body's 'about' and leaves 'אין שירותים' ambiguous between 'no toilet' and 'no sanitation services'. Read as 'no sanitation services', it would understate the 3.4B who lack safely managed sanitation by roughly 8x."
+    },
+    {
+      "claim_text": "עדיין יש כ־400 מיליון אנשים בעולם שעושים את הצרכים שלהם בחוץ מכיוון שאין שירותים באזור המגורים שלהם",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "imprecise",
+      "source_figure": "JMP 2025: 354 million practise open defecation (2024); down from 784 million in 2015.",
+      "note": "Open defecation is the right metric and 'about' is used, but the number is out of date. The latest JMP release (Aug 2025) gives 354M, which is not 'about 400M'. The article gives no year or source, and it hides a fall of about 430M since 2015."
+    },
+    {
+      "claim_text": "לאחד מכל ארבעה אין מים בטוחים לשתייה (headline, flat fact)",
+      "claim_location": "headline",
+      "outlet": "ynet",
+      "verdict": "accurate",
+      "source_figure": "WHO/UNICEF JMP 2025: \"1 in 4 - or 2.1 billion people globally - still lack access to safely managed drinking water\" (2024 data).",
+      "note": "Matches the JMP headline figure. The JMP threshold is 'safely managed' drinking water, a high bar. Lacking safely managed water does not mean having no water at all, but 'safe drinking water' is a fair shorthand."
+    },
+    {
+      "claim_text": "כיום, לפי המחקרים, לאחד מכל ארבעה אנשים בעולם אין גישה למים בטוחים לשתייה בגלל משבר האקלים והגידול באוכלוסיה",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "misinterpreted",
+      "source_figure": "JMP 2025: 2.1 billion (1 in 4) lack safely managed drinking water; coverage rose from 68% (2015) to 74% (2024). The release puts the gaps down to inequality: low-income and fragile countries, rural areas, minority groups. It does not mention climate change or population growth.",
+      "note": "The figure is correct but credited only to 'studies'. The article also gives it a causal reason ('because of the climate crisis and population growth') that the JMP source does not give. The JMP shows a long-standing gap in infrastructure and services that is slowly shrinking, not a deficit caused by climate change and population growth."
+    },
+    {
+      "claim_text": "ב־2026 קבע דוח של האו\"ם שהעולם עבר את שלב משבר המים ונמצא במצב של 'פשיטת רגל מימית'",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "accurate",
+      "source_figure": "UNU-INWEH flagship report 'Global Water Bankruptcy: Living Beyond Our Hydrological Means in the Post-Crisis Era' (20 Jan 2026): the world has entered an 'era of global water bankruptcy', moving beyond temporary 'crisis' into a post-crisis state.",
+      "note": "The report exists, dates from 2026 and makes this claim. One caveat: it comes from the UN University, the UN's academic think tank (lead author Kaveh Madani). It is not a decision by member states, so 'the UN determined' is a slightly strong way to describe a scholarly framing."
+    },
+    {
+      "claim_text": "3.4 מיליארד אנשים חיים בלי שירותי תברואה בטוחים",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "accurate",
+      "source_figure": "JMP 2025: \"3.4 billion people still lack safely managed sanitation\" (2024 data).",
+      "note": "Exact match with the latest JMP figure. This is the only figure in the article that matches its source exactly, yet the headline chose the stale 400M figure."
+    },
+    {
+      "claim_text": "80% מהשפכים בעולם חוזרים לסביבה בלי טיפול או שהם מטופלים ללא שימוש חוזר",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "imprecise",
+      "source_figure": "WWDR 2017: 'globally, it is likely that over 80% of wastewater is released to the environment without adequate treatment' (described there as an often-cited approximation). Jones et al. 2021: 48% released untreated, 'substantially lower than previous estimates of ~80%'; only ~11% reused. UN SDG 6.3.1 (2026 Extended Report): 56% of household wastewater safely treated in 2024.",
+      "note": "This is the old WWDR 2017 estimate of 80% untreated, which later UN and peer-reviewed data revised down to about 44-48% untreated. The article adds 'or treated without reuse', which changes what the number means. Under that wider definition the share would be even higher than 80% (only ~11% is reused). The 80% figure supports neither version cleanly, and nothing in the article tells the reader the untreated share is actually about half."
+    },
+    {
+      "claim_text": "בישראל כ־90% מהשפכים מטוהרים לרמה שאפשר להשקות איתם שטחים חקלאיים",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "accurate",
+      "source_figure": "OECD: ~94% of wastewater is collected and treated, ~87% reused (mainly for agriculture). US EPA (2023): 'nearly 90 percent of Israel's treated wastewater is reused for irrigation'. Water Authority: 86% of effluent used, with a 90% target.",
+      "note": "'About 90%' is within normal rounding of the 86-87% measured reuse rate. Israeli Water Authority material also presents 90% as a target."
+    },
+    {
+      "claim_text": "בעבר טענו שב־2030 חצי מאוכלוסיית העולם תסבול ממצוקת מים חמורה (interviewer's premise)",
+      "claim_location": "body",
+      "outlet": "ynet",
+      "verdict": "accurate",
+      "source_figure": "OECD Environmental Outlook to 2030 (2008): 'more than 3.9 billion people (47% of the world population) are expected to live in areas with severe water stress by 2030'.",
+      "note": "Rounding 47% to 'half' is acceptable, and the article presents it as a past projection. Later OECD work (Outlook to 2050) projects over 40% by 2050."
+    }
+  ],
+  "summary_he": "הבעיה המשמעותית ביותר בכתבה היא נתון הכותרת: '400 מיליון איש אין שירותים' הוא מספר ישן ועגול. לפי דוח ה-JMP של ארגון הבריאות העולמי ויוניסף (אוגוסט 2025), מספר האנשים שעושים את צרכיהם בחוץ הוא 354 מיליון, ירידה של כ-430 מיליון מאז 2015. הכתבה לא מציינת שנה או מקור, ואת המגמה החיובית היא מסתירה. הכותרת גם משמיטה את ה'כ-' שבגוף הכתבה, והביטוי 'אין שירותים' עמום: הוא יכול להתפרש כ'אין שירותי תברואה', ואז הוא מקטין פי שמונה את 3.4 מיליארד האנשים שאין להם תברואה בטוחה. נתון 'אחד מכל ארבעה בלי מים בטוחים' מדויק (2.1 מיליארד לפי ה-JMP), אבל הכתבה מייחסת אותו ל'מחקרים' כלליים ומסבירה אותו במשבר האקלים ובגידול האוכלוסייה, סיבתיות שהמקור לא טוען לה. המקור מתאר פער ותיק בתשתיות ובאי-שוויון, והכיסוי עלה מ-68% ל-74% בין 2015 ל-2024. הנתון ש-80% מהשפכים בעולם חוזרים לסביבה בלי טיפול לקוח מהערכה של אונסק\"ו מ-2017. מחקרים מאוחרים יותר ונתוני האו\"ם העדכניים מראים שכ-44%-48% מהשפכים אינם מטופלים, והתוספת 'או מטופלים ללא שימוש חוזר' משנה את משמעות המספר. שאר הנתונים נבדקו ונמצאו תקינים: 3.4 מיליארד בלי תברואה בטוחה, דוח 'פשיטת הרגל המימית' של אוניברסיטת האו\"ם מינואר 2026, כ-90% שימוש חוזר בשפכים בישראל (בפועל 86%-87%), והתחזית הישנה של ה-OECD ל-47% במצוקת מים חמורה ב-2030.",
+  "audit_status": "complete"
 }
