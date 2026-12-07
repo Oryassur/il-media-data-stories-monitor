@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "slug": "police-trust-survey",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 5,
+      "headline": "אולי יבוא שוטר, כנראה לא: האמון במשטרה בשפל חסר תקדים",
+      "url": "https://www.haaretz.co.il/news/numofweek/2026-12-06/ty-article/.premium/000001a2-381d-df92-a1ff-79ff3fbb0000",
+      "body_ok": 0,
+      "body_fetch_note": "Paywalled (.premium); only lead paragraph and subhead visible. Author: Yehoshua (Josh) Breiner, published 2026-12-06 06:00. Visible figures: overall trust 30% (record low), 32% Jews / 23% Arabs; right-wing trust fell 55%->40% in two years; center 33%->22%; left 20%->12.5% (up from 6% the prior year). Headline bias claim (majority sees police as politically biased) not visible in snippet."
+    }
+  ],
+  "primary_source_search_status": "pending",
+  "claims": [],
+  "summary_he": null,
+  "audit_status": "pending"
+}

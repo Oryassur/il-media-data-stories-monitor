@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "window_days": ["2026-12-06", "2026-12-07"],
+  "headlines_scanned_unique": 193,
+  "headlines_scanned_note": "Unique (outlet,url) top-20 items per outlet after dedup, across last 2 raw-data days, minus URLs already in audited_urls.txt. Raw totals exclude israelhayom/ch14/makorrishon/calcalist (0 candidates — known-blocked per CLAUDE.md, ok=0 in raw archive) and globes (1 candidate, non-data).",
+  "dominant_non_data_cluster": "Gadi Eisenkot government-formation announcement (pure political event, excluded from detect — no citable study/report, not an empirical claim about data) — accounted for the large majority of the 193 candidates across all 8 outlets that had items.",
+  "flagged_for_review": 98,
+  "flagged_for_review_note": "Keyword/digit heuristic pre-filter, then manually triaged against the detect-exclusions list (official registry/factual tally, event measurement incl. weather readings and casualty counts, stock/market/rates data incl. company valuations and single-firm price changes, election polls).",
+  "excluded_examples": [
+    {"outlet": "n12", "headline": "פתיחת החורף הגשומה ב-35 שנה: זאת שיאנית המשקעים", "reason": "event measurement — weather reading, explicitly excluded"},
+    {"outlet": "haaretz", "headline": "הגשמים נמשכים: בשפלה ובמישור החוף הדרומי ירדה כמחצית מהכמות השנתית", "reason": "event measurement — weather reading"},
+    {"outlet": "haaretz", "headline": "מתקפה של שלושה ימים בניגריה: לפחות 72 נהרגו ויותר מאלף בתים נהרסו", "reason": "event measurement — casualty count from single incident"},
+    {"outlet": "themarker", "headline": "אקזיט בתנובה? ברייטפוד רוצה למכור נתח לפי שווי של 12 מיליארד שקל", "reason": "stock/market/rates data — company valuation"},
+    {"outlet": "themarker", "headline": "החל מינואר: טבע תעלה את מחיר תחליף החלב נוטרילון ב-9%", "reason": "single-firm pricing announcement, no study to misread"},
+    {"outlet": "themarker", "headline": "וול סטריט עוברת לפעול 23 שעות ביממה", "reason": "stock/market/rates data — market structure"},
+    {"outlet": "kan", "headline": "הכי נמוך מזה שנתיים: מה קרה לביטקוין?", "reason": "stock/market/rates data — crypto price"},
+    {"outlet": "haaretz", "headline": "מערכת הביטחון הפיצה 3 טענות לאחר התקרית בסוריה. שלושתן לא מדויקות", "reason": "contested claims about a single military incident (event measurement), not a study/report that could be misread"},
+    {"outlet": "i24", "headline": "CIA chief: US knows exactly where Iran's enriched uranium is", "reason": "official's rhetorical claim, no citable study/report"},
+    {"outlet": "n12", "headline": "רשות החברות הממשלתיות תעבור ממשרד האוצר למשרד הכלכלה", "reason": "administrative/machinery-of-government fact, not a data claim"}
+  ],
+  "candidate_data_stories": 5,
+  "stories_dropped_fetch_failed": [
+    {
+      "outlet": "kan",
+      "rank": 5,
+      "headline": "תור לפטור מתור: המספרים מאחורי התופעה הנרחבת",
+      "url": "https://www.kan.org.il/content/kan-news/local/1127096/",
+      "triage_label": "maybe",
+      "excluded": false,
+      "reason": "body_ok=0 — kan.org.il returned HTTP 403 to both WebFetch and a direct fetch; no JSON-LD/articleBody retrievable. Dropped from the day's 12-story cap for lack of any readable content to audit, not because it was judged out of scope."
+    }
+  ],
+  "stories_sent_to_audit": 4,
+  "stories_sent_to_audit_slugs": [
+    "water-sanitation-crisis",
+    "israel-food-insecurity",
+    "police-trust-survey",
+    "nof-hagalil-mixed-city"
+  ],
+  "stories_cap": 12,
+  "cap_reached": false,
+  "cap_note": "Only 4 genuine data stories found in this 2-day window after the Eisenkot-formation news cycle crowded out most coverage; well under the 12-story cap, so no cross-outlet/rank-based culling was needed."
+}

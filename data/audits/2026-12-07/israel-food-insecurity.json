@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "slug": "israel-food-insecurity",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 13,
+      "headline": "2.9 מיליון ישראלים חיו באי-ביטחון תזונתי, בהם כמיליון ילדים",
+      "url": "https://news.walla.co.il/news/israel/383964749",
+      "body_ok": 0,
+      "body_fetch_note": "Article URL redirects to homepage (301 -> walla.co.il); no Wayback snapshot available. Audited headline claim only."
+    }
+  ],
+  "primary_source_search_status": "pending",
+  "claims": [],
+  "summary_he": null,
+  "audit_status": "pending"
+}
