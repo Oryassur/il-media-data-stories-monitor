@@ -1,0 +1,54 @@
+{
+ "slug": "cannabis-smoking-cancer-warning",
+ "topic_summary": "Alert claiming a 'global warning' that cannabis smoking causes cancer; no source or body text available (one-line alert format).",
+ "items": [
+  {
+   "outlet": "n12",
+   "url": "https://www.mako.co.il/news-shorts/2026-m12_w02/shorts-7c4734f06da42a1026.htm",
+   "rank": 16,
+   "headline": "עכשיו אזהרה עולמית - עישון קנאביס מסרטן",
+   "body_ok": 0,
+   "body_text": null,
+   "body_source": "webfetch: page is a 'shorts' one-line alert with no body, byline, or linked full article; headline text only"
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.swissinfo.ch/eng/smoking-cannabis-probably-causes-cancer,-who-agency-says-in-new-review/92487385",
+  "title": "IARC Monographs Meeting 143 — Carcinogenicity of cannabis smoking (summary in The Lancet Oncology, Samet et al., 4 Dec 2026)",
+  "publisher": "International Agency for Research on Cancer (IARC/WHO); summary in The Lancet Oncology",
+  "date": "2026-12-04",
+  "key_figures": {
+   "classification": "Group 2A — 'probably carcinogenic to humans' (IARC's second-highest category, not Group 1 'carcinogenic to humans')",
+   "human_evidence": "limited — testicular germ cell tumours only",
+   "animal_evidence": "reported as limited/inadequate (secondary sources)",
+   "mechanistic_evidence": "strong (cancer-associated biological changes from cannabis smoke)",
+   "lung_cancer": "not cited as a site with sufficient or limited human evidence in coverage reviewed",
+   "scope": "combusted dried herbal cannabis and resin (joints, pipes, water pipes); excludes edibles, oils/extracts, non-combusted vapes, synthetic cannabinoids",
+   "cannabis_with_tobacco": "Group 1 (because tobacco smoke is Group 1)",
+   "risk_quantification": "hazard identification only — does not estimate likelihood of cancer or dose-response",
+   "full_monograph": "IARC Monographs Vol. 143, expected in 12–16 months",
+   "panel": "20 experts from 10 countries, Lyon, 3–10 Nov 2026"
+  },
+  "search_notes": "The mako/N12 'shorts' item has no body, byline, or source attribution; the source was identified by searching (Hebrew + English) for the matching event: IARC's 4 Dec 2026 Group 2A classification of cannabis smoking, reported by Reuters (via swissinfo, CTV, Star-Advertiser, Deccan Herald), Bloomberg, and ynet in Hebrew. The Lancet Oncology summary itself and an IARC press release were not fetched directly (the IARC Vol. 143 page fetched still showed the pre-meeting announcement); figures are taken from consistent wire coverage quoting IARC. The identification is inferred from timing and topic, since the alert names no source."
+ },
+ "claims": [
+  {
+   "outlet": "n12",
+   "source_loc": "headline",
+   "claim_text": "עישון קנאביס מסרטן (smoking cannabis causes cancer)",
+   "source_figure": "IARC Group 2A — 'probably carcinogenic to humans'; limited human evidence (testicular germ cell tumours only), strong mechanistic evidence; no risk magnitude estimated",
+   "verdict": "overstated",
+   "note": "The headline drops IARC's 'probably' and presents a definitive causal finding ('מסרטן'). The agency's own category is the second-highest level, below Group 1 ('carcinogenic to humans'), and rests on limited human evidence for one cancer type. The headline also does not mention that the finding covers only combusted cannabis, not edibles, oils or vapes. The underlying finding is real; the certainty is inflated."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "headline",
+   "claim_text": "עכשיו אזהרה עולמית (now a global warning)",
+   "source_figure": "IARC (WHO's cancer agency) hazard classification published 4 Dec 2026",
+   "verdict": "imprecise",
+   "note": "There is a real international (WHO-agency) finding behind it, so 'global' is directionally fair. But the alert names no body, and an IARC classification is a hazard assessment, not a public-health warning or a risk estimate. Readers cannot identify the source or its evidence level from the alert."
+  }
+ ],
+ "status": "complete"
+}

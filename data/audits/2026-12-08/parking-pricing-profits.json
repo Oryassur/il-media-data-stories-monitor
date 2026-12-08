@@ -1,0 +1,50 @@
+{
+ "slug": "parking-pricing-profits",
+ "topic_summary": "Kan investigative segment ('Stories of the edition') on who profits from a parking pricing method, implying it isn't drivers.",
+ "items": [
+  {
+   "outlet": "kan",
+   "url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s1/1127141/",
+   "rank": 14,
+   "headline": "מי מרוויח משיטת התמחור של החניונים? רמז: לא הנהגים",
+   "body_ok": 0,
+   "body_text": null,
+   "body_source": "webfetch failed: HTTP 403 Forbidden; headline claim only"
+  }
+ ],
+ "primary_source": {
+  "found": false,
+  "url": null,
+  "title": null,
+  "publisher": null,
+  "date": null,
+  "key_figures": {},
+  "candidate_related_source": {
+   "url": "https://fs.knesset.gov.il/globaldocs/MMM/2d123f47-dcdf-f011-a866-005056aa9911/2_2d123f47-dcdf-f011-a866-005056aa9911_11_21415.pdf",
+   "title": "השפעת המעבר לגבייה לפי דקה על מחירי החנייה בחניונים ציבוריים",
+   "publisher": "הכנסת – מרכז המחקר והמידע (לירן קוסמן)",
+   "date": "2026-01-27",
+   "key_figures": {
+    "sample": "~90 lots with online prices, non-random, not representative",
+    "first_hour": "~70% of lots raised price, avg +30%",
+    "second_hour": "~60% of lots raised price, avg +30%",
+    "daily_rate": "~40% of lots raised price, avg +7% (daily rate not covered by the amendment)",
+    "break_even": "on average drivers parking <46 min pay less than before the amendment; >46 min pay more",
+    "context": "22 local authorities raised street-parking rates in 2025 (Bat Yam +90%, Jerusalem +88%, Rehovot +40%); input costs (wages, arnona +5.3%, electricity +3.5%, VAT 17->18%) rose less than ~30%"
+   },
+   "relation": "Most prominent public data source on who gains or loses from the per-minute parking pricing method. NOT confirmed as the basis of the Kan segment."
+  },
+  "search_notes": "Kan article (kan.org.il .../p-963853/s1/1127141/) and Kan tag pages return HTTP 403 to fetch; Hebrew and English web searches did not surface the segment's text, teaser, or any source it cites. A Knesset MMM review (Jan 2026) on the per-minute billing amendment was located and read in full as a plausible related source, but it can't be tied to this segment, which may rest on Kan's own reporting or on newer data."
+ },
+ "claims": [
+  {
+   "outlet": "kan",
+   "source_loc": "headline",
+   "claim_text": "מי מרוויח משיטת התמחור של החניונים? רמז: לא הנהגים",
+   "source_figure": "Segment's source not identified. Related context (Knesset MMM, 27 Jan 2026; not confirmed as the segment's basis): ~70% of lots raised first-hour price by ~30% on average; on average drivers parking under 46 min pay LESS than before the amendment, over 46 min pay more.",
+   "verdict": "source_not_found",
+   "note": "The headline implies an empirical allocation claim (pricing benefits operators, not drivers), but the segment body was inaccessible (403) and no source behind it was found. Caveat if the segment rests on the Knesset MMM data: that review shows short-stay drivers (<46 min) do gain on average. A blanket 'not the drivers' would then be at most overstated, not contradicted. Not adjudicated because the link can't be confirmed."
+  }
+ ],
+ "status": "complete"
+}

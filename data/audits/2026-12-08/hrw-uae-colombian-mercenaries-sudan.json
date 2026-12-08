@@ -1,0 +1,136 @@
+{
+ "slug": "hrw-uae-colombian-mercenaries-sudan",
+ "topic_summary": "Human Rights Watch report alleging UAE trained Colombian mercenaries and RSF fighters for the Sudan war, with command given via encrypted app.",
+ "items": [
+  {
+   "outlet": "i24",
+   "url": "https://www.i24news.tv/en/news/international/artc-uae-trained-colombian-mercenaries-and-rsf-fighters-for-sudan-war-gave-orders-via-encrypted-app-hrw-says",
+   "rank": 3,
+   "headline": "UAE trained Colombian mercenaries and RSF fighters for Sudan war, gave orders via encrypted app, HRW says",
+   "body_ok": 1,
+   "body_source": "webfetch extraction (summarized)",
+   "body_text": "Based on a new HRW report (exact title/date not stated on page). Findings from interviews with 7 Colombian fighters and 11 former RSF officers (10 defected to Sudanese Armed Forces/SAF; ranks captain to major general, incl. 3 intelligence officers). 4 Colombian fighters + 6 RSF defectors say they trained at UAE bases with apparent Emirati officers. Colombians trained on Turkish Bayraktar TB2 drones at Ghiyathi military base, Abu Dhabi. One RSF defector flew Nyala->UAE via Libya, May 2025, cargo plane w/ 40+ other Sudanese nationals, no immigration check. 3 Colombians say Alvaro Andres Quijano Becerra (ex-Colombian army colonel, Dubai-based) coordinated w/ apparent Emirati officers; Quijano is UN/US/UK/EU-sanctioned for recruiting Colombians for Sudan. Sources named an Emirati figure known only as 'Sultan' allegedly giving orders. Colombian fighters present in El Fasher when RSF seized city late Oct 2025 after an 18-month siege. HRW urges pressure on UAE to halt RSF support, suspend arms sales, sanction UAE-based Global Security Services Group (GSSG, alleged hirer of Colombians) and CEO Mohamed Hamdan al-Zaabi. UAE has not responded."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+  "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters",
+  "publisher": "Human Rights Watch",
+  "date": "2026-12-07",
+  "key_figures": {
+   "rsf_officers_interviewed": 11,
+   "rsf_defected_to_saf": 10,
+   "rsf_ranks": "captain to major general, incl. 3 intelligence officers",
+   "colombian_fighters_interviewed": "7 (2 remotely in 2025; 5 remotely/in person in Colombia Aug-Nov 2026)",
+   "trained_at_uae_bases_per": "4 Colombian fighters + 6 RSF defectors",
+   "drone_training": "3 Colombians said drone training; Turkish-made Bayraktar TB2 at Ghiyathi base (Al Dhafra, Abu Dhabi)",
+   "nyala_flight": "one RSF defector: group of 40+ Sudanese flew Nyala->UAE via Libya in cargo planes, no immigration; trained at Ghiyathi May 2025 (flight date not stated exactly)",
+   "quijano": "UAE-based ex-Colombian military; sanctioned by UN, US, UK, EU; 3 Colombians said he worked with Emiratis to give instructions via encrypted app",
+   "sultan": "Emirati known as 'Sultan' led Colombians' operations late 2024-early 2025 (2 Colombians); 4 people said crucial role in RSF instructions",
+   "el_fasher": "RSF siege from May 2024, 18 months; city captured late Oct 2025",
+   "recommendations": "stop arms sales to UAE; investigate with a view to sanctions UAE-based entities incl. GSSG and CEO Mohamed Hamdan al-Zaabi",
+   "uae_response": "HRW wrote Dec 3, no response"
+  },
+  "search_notes": "English + Hebrew searches. Primary source is the 2026-12-07 HRW news release (fetched directly from hrw.org). It builds on HRW's 2026-05-25 83-page report 'From Bogota to El Fasher', which documents GSSG hiring hundreds of Colombian contractors since 2024. Middle East Eye and The New Arab coverage cross-checked."
+ },
+ "claims": [
+  {
+   "outlet": "i24",
+   "source_loc": "headline",
+   "claim_text": "UAE trained Colombian mercenaries and RSF fighters for Sudan war, gave orders via encrypted app, HRW says",
+   "source_figure": "HRW title: 'UAE Trained, Instructed Colombian and RSF Fighters'; instructions via encrypted chat app per 3 Colombians + 3 former RSF officers",
+   "verdict": "accurate",
+   "note": "Headline correctly attributes the claims to HRW and matches its title and findings. Allegations are HRW's, based on interviews. The UAE did not respond."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "Interviews with 7 Colombian fighters and 11 former RSF officers",
+   "source_figure": "7 Colombian fighters (2 in 2025 + 5 in Aug-Nov 2026); 11 former RSF officers",
+   "verdict": "accurate",
+   "note": "Exact match."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "10 of the RSF officers defected to SAF; ranks captain to major general, including 3 intelligence officers",
+   "source_figure": "10 defected to Sudanese military; captain to major general; 3 intelligence officers",
+   "verdict": "accurate",
+   "note": "Exact match."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "4 Colombian fighters + 6 RSF defectors say they trained at UAE bases with apparent Emirati officers",
+   "source_figure": "'according to four Colombian fighters and six RSF defectors'",
+   "verdict": "accurate",
+   "note": "Exact match."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "Colombians trained on Turkish Bayraktar TB2 drones at Ghiyathi military base, Abu Dhabi",
+   "source_figure": "Turkish-made Bayraktar TB2 drones at the Ghiyathi military base (Al Dhafra region, Abu Dhabi); 3 Colombians reported drone training",
+   "verdict": "accurate",
+   "note": "Matches. i24 says 'Colombians' without giving the number of witnesses (3 reported drone training), a minor omission."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "One RSF defector flew Nyala->UAE via Libya, May 2025, cargo plane with 40+ other Sudanese nationals, no immigration check",
+   "source_figure": "Nyala->UAE via Libya in cargo planes; 40+ other Sudanese; no immigration; group trained at Ghiyathi in May 2025",
+   "verdict": "accurate",
+   "note": "Figures match. HRW dates the Ghiyathi training to May 2025 rather than the flight itself. Close enough to fall within normal paraphrase."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "Alvaro Andres Quijano Becerra (ex-Colombian army colonel, Dubai-based) coordinated with apparent Emirati officers, per 3 Colombians",
+   "source_figure": "'UAE-based', formerly of the Colombian military; 3 Colombians said he worked with Emirati individuals to give instructions via the app",
+   "verdict": "accurate",
+   "note": "The count (3) and role match. HRW says 'UAE-based', not specifically Dubai. A minor geographic detail that changes no figure."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "Quijano is UN/US/UK/EU-sanctioned for recruiting Colombians for Sudan",
+   "source_figure": "'sanctioned by the United Nations, United States, United Kingdom, and the European Union'",
+   "verdict": "accurate",
+   "note": "All four sanctioning bodies match."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "Sources named an Emirati figure known only as 'Sultan' allegedly giving orders",
+   "source_figure": "Emirati nicknamed 'Sultan' led Colombians' operations late 2024-early 2025 (2 Colombians); 4 people said crucial role in RSF instructions",
+   "verdict": "accurate",
+   "note": "Consistent with HRW. i24 leaves out HRW's time window and witness counts."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "RSF seized El Fasher late Oct 2025 after an 18-month siege",
+   "source_figure": "siege began May 2024, 18 months; capture late October 2025",
+   "verdict": "accurate",
+   "note": "Exact match."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "HRW urges suspending arms sales and sanctioning UAE-based GSSG (alleged hirer of Colombians) and CEO Mohamed Hamdan al-Zaabi",
+   "source_figure": "HRW: stop arms sales to UAE; investigate 'with a view to' sanctions UAE-based entities 'includes GSSG and its CEO, Mohamed Hamdan al-Zaabi'. The GSSG hiring finding comes from HRW's May 2026 report",
+   "verdict": "imprecise",
+   "note": "HRW calls for investigating GSSG and al-Zaabi 'with a view to' sanctions. i24 shortens that to a direct call to sanction them, dropping the investigation step. The names and the arms-sales demand are accurate."
+  },
+  {
+   "outlet": "i24",
+   "source_loc": "body",
+   "claim_text": "UAE has not responded",
+   "source_figure": "HRW wrote to UAE authorities Dec 3; 'They have not responded'",
+   "verdict": "accurate",
+   "note": "Matches. The UAE has previously denied any military support to the RSF."
+  }
+ ],
+ "status": "complete"
+}

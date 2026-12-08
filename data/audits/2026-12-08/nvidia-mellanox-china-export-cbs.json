@@ -1,0 +1,77 @@
+{
+ "slug": "nvidia-mellanox-china-export-cbs",
+ "topic_summary": "CBS News investigation reportedly finds Nvidia signed a secret 2020 deal with Chinese regulators over the Mellanox acquisition, and that Mellanox tech helped Chinese firms bypass US export restrictions and build advanced AI systems.",
+ "items": [
+  {
+   "outlet": "themarker",
+   "url": "https://www.themarker.com/wallstreet/2026-12-07/ty-article/.premium/000001a2-51df-d276-abae-dbdff22d0000",
+   "rank": 7,
+   "headline": "דיווח: אנבידיה סייעה לסינים לעקוף מגבלות יצוא עם הטכנולוגיה של מלאנוקס",
+   "body_ok": 0,
+   "body_source": "webfetch partial (paywalled past lead)",
+   "body_text": "Source cited: a CBS (News) investigation ('תחקיר CBS'). Claim: in 2020 Nvidia signed a confidential agreement with the Chinese government, as one of two secret conditions set by Chinese regulators for approving Nvidia's $6.9 billion acquisition of Mellanox (subject to Chinese regulatory approval given Mellanox's China business). Under the deal, Nvidia reportedly committed not to transfer critical Mellanox technology to the United States. Core claim: Mellanox technology reportedly helped Chinese companies overcome US export restrictions and develop advanced AI systems. No named companies, products, timeline, or Nvidia response visible before paywall."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+  "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+  "publisher": "CBS News (Investigative Unit, Josh Boswell)",
+  "date": "2026-12-07",
+  "key_figures": {
+   "mellanox_deal_value": "$6.9 billion (per Nvidia SEC filing)",
+   "mellanox_2019_china_revenue": "$372M of $1.3B total revenue",
+   "samr_conditions": "7 conditions imposed April 2020; the last 2 kept confidential",
+   "confidential_clause": "Nvidia promised 'not to onshore critical technology to the United States' (Teter: Nvidia already planned to keep Mellanox ops in Israel)",
+   "disclosure": "Nvidia did not tell investors for 3+ years; disclosed to Congress via GC Tim Teter testimony; 'secret agreement' is Rep. Moolenaar's term, Huang called it 'non-public'",
+   "circumvention_evidence": "Chinese state-linked firms (Shanghai Century Litong: hundreds of H800s + Mellanox, >=$18M, signed Sep 2023, delivered after Nov 2023 ban; Greattown: ~1,000 H800 cluster May 2024; Hangjin Technology 2024 framework) linked lower-tier Nvidia chips with Mellanox networking; CBS says it is unclear whether chips were bought before or after the H800 ban, i.e. legality undetermined",
+   "advanced_ai": "CBS: used 'to train advanced Chinese AI models'; DeepSeek Dec-2024 technical report cites lower-grade Nvidia chips networked with Mellanox tech",
+   "nvidia_response": "Did not respond to CBS; says it always complied with export regulations and denies compromising national security"
+  },
+  "search_notes": "Initial searches surfaced the Dec 3 Reuters report (Rep. Moolenaar disclosing the clause from Teter's closed-door interview; TNW reprint, deal valued ~$7bn, 7 conditions/2 confidential). Extended search located the CBS News investigation of Dec 7, 2026 that TheMarker cites; fetched directly. CBS sources: Chinese corporate/government filings, SAMR publications, Nvidia SEC filings/proxy, Teter testimony readout, DeepSeek arXiv paper."
+ },
+ "claims": [
+  {
+   "outlet": "themarker",
+   "source_loc": "body",
+   "claim_text": "עסקת רכישת מלאנוקס בהיקף 6.9 מיליארד דולר (lead)",
+   "source_figure": "$6.9 billion per Nvidia SEC filing (CBS); Reuters/TNW round to ~$7bn",
+   "verdict": "accurate",
+   "note": "Matches CBS figure exactly."
+  },
+  {
+   "outlet": "themarker",
+   "source_loc": "body",
+   "claim_text": "In 2020 Nvidia signed a confidential agreement with the Chinese government, as one of two secret conditions set by Chinese regulators for approving the Mellanox deal",
+   "source_figure": "SAMR imposed 7 conditions in April 2020, published 5, kept the last 2 confidential; the confidential clause is the onshoring promise",
+   "verdict": "accurate",
+   "note": "Consistent with CBS. Note Reuters (Dec 3) could not confirm the clause was one of the two confidential conditions; CBS presents it as such. 'Secret' is Moolenaar's characterization; Huang called it 'non-public'."
+  },
+  {
+   "outlet": "themarker",
+   "source_loc": "body",
+   "claim_text": "Nvidia committed not to transfer critical Mellanox technology to the United States",
+   "source_figure": "'not to onshore critical technology to the United States' (CBS quoting the clause)",
+   "verdict": "accurate",
+   "note": "Faithful paraphrase of the clause wording."
+  },
+  {
+   "outlet": "themarker",
+   "source_loc": "headline",
+   "claim_text": "דיווח: אנבידיה סייעה לסינים לעקוף מגבלות יצוא עם הטכנולוגיה של מלאנוקס",
+   "source_figure": "CBS lede: the 2020 agreement 'helped state-controlled companies circumvent U.S. export controls'; evidence is Chinese firms networking H800s with Mellanox gear; CBS says legality of the chip purchases is unclear; Nvidia denies wrongdoing",
+   "verdict": "accurate",
+   "note": "Headline is flagged as a report ('דיווח') and tracks CBS's own lede. Nuance lost in the headline: CBS attributes the help to the agreement and the circumvention acts to Chinese buyers, states it is unclear whether the H800 purchases were before or after the Nov-2023 ban, and notes Nvidia denies the allegations. Whether the visible (paywalled) body includes the denial could not be checked."
+  },
+  {
+   "outlet": "themarker",
+   "source_loc": "body",
+   "claim_text": "Mellanox technology helped Chinese companies overcome US export restrictions and develop advanced AI systems",
+   "source_figure": "CBS: used 'to train advanced Chinese AI models... And it worked'; DeepSeek's Dec-2024 report cites lower-grade Nvidia chips networked with Mellanox",
+   "verdict": "accurate",
+   "note": "Matches CBS reporting; the AI-capability claim rests largely on DeepSeek's self-report as cited by CBS."
+  }
+ ],
+ "status": "complete",
+ "scope_note": "Investigative-report story rather than classic statistics; audited claims limited to figures/facts attributed to the CBS source visible in headline+lead (body_ok=0, paywalled past lead). No independent check of underlying Chinese filings."
+}

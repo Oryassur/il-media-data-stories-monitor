@@ -1,0 +1,98 @@
+{
+ "slug": "cbs-gender-gap-education",
+ "topic_summary": "Israeli Central Bureau of Statistics (הלמ\"ס) report on widening gender gaps in academic education: women advancing, men nearly stagnant.",
+ "items": [
+  {
+   "outlet": "walla",
+   "url": "https://news.walla.co.il/news/israel/383964964",
+   "rank": 16,
+   "headline": "הלמ\"ס: הנשים מתקדמות, הגברים כמעט עומדים במקום והפערים בהשכלה האקדמית מתרחבים",
+   "body_ok": 0,
+   "body_text": null,
+   "body_source": "webfetch failed: walla.co.il returns 301 redirect to homepage for this article URL (likely anti-bot); headline claim only",
+   "auditor_body_note": "Body later retrieved by the auditor via WebFetch at alternate URL https://www.walla.co.il/news/israel/383964964 (article dated 07/12/2026); key sentences quoted verbatim, rest summarized. Original body_ok=0 from the fetch stage left unchanged."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.cbs.gov.il/he/mediarelease/Pages/2026/רמת-ההשכלה-של-בני-66-25-נתונים-מתוך-מרשם-ההשכלה-של-הלמס-2024-2009.aspx",
+  "title": "רמת ההשכלה של בני 66-25: נתונים מתוך מרשם ההשכלה של הלמ\"ס, 2024-2009",
+  "publisher": "הלשכה המרכזית לסטטיסטיקה (CBS Israel)",
+  "date": "2026-12-07 (approx.; per Walla, published on Monday; release page shows no date)",
+  "readable": "partial",
+  "corroborating_primary_sources": [
+   {
+    "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/282/11_26_282b.pdf",
+    "title": "ישראל במספרים ערב ראש השנה תשפ\"ז (09/09/2026) — education level by 2024 education register, ages 25-66"
+   },
+   {
+    "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2025/040/06_25_040b.pdf",
+    "title": "הודעה 040/2025 (05/02/2025): רמת ההשכלה של בני 66-25 לפי מרשם ההשכלה, 2022-2009 — previous edition of the same series"
+   }
+  ],
+  "key_figures": {
+   "2024_ages_25_66_academic_total": "35.4% (= PhD 0.9% + MA 12.6% + BA 21.9%) — verified, Israel in Figures 2026",
+   "2024_BA": "21.9% — verified",
+   "2024_MA": "12.6% — verified",
+   "2024_PhD": "0.9% — verified",
+   "2024_post_secondary_non_academic": "7.6% — verified",
+   "2009_academic_total": "29.6% in the 2025 edition (Walla cites 29.7%, likely revised in the 2026 edition)",
+   "2009_BA_MA": "BA 20.0%, MA 8.9% (2025 edition)",
+   "2009_to_2022_women": "+8.0 percentage points, to 39.5% (so 2009 = 31.5%) — 2025 edition",
+   "2009_to_2022_men": "+1.2 percentage points only, to 28.8% (so 2009 ≈ 27.6%) — 2025 edition",
+   "2024_by_sex": "women 41.1%, men 29.6% per Walla — NOT read directly from the 2026 release (page JS-rendered, PDF not located); internally consistent with verified 35.4% total and with the 2009 women baseline of 31.5% (41.1 − 9.6)"
+  },
+  "search_notes": "Hebrew+English searches; located the 2026 release title/URL via the CBS media-release index, but its page is JS-rendered (WebFetch returned only title) and the PDF path could not be found (guessed DocLib paths 404; direct curl to cbs.gov.il blocked from the container). Verified totals from the CBS Sept-2026 'Israel in Figures' PDF and the trend methodology from the Feb-2025 edition of the same release series (2009-2022). Haredi/Arab/cluster figures could not be checked."
+ },
+ "claims": [
+  {
+   "outlet": "walla",
+   "source_loc": "headline",
+   "claim_text": "הלמ\"ס: הנשים מתקדמות, הגברים כמעט עומדים במקום והפערים בהשכלה האקדמית מתרחבים",
+   "source_figure": "CBS 2025 edition: women +8.0 pp (31.5%→39.5%) vs men +1.2 pp (→28.8%), 2009–2022; per article 2024: women 41.1% vs men 29.6% (women +9.6 pp, men +1.8 pp since 2009) — gap ~3.9 pp in 2009 → ~11.5 pp in 2024",
+   "verdict": "accurate",
+   "note": "The direction and the 'near-stagnation' of men (+1.2 pp over 13 years in CBS's own previous edition, framed by CBS as 'only') are supported; the gap has indeed widened. 2024 by-sex figures not read directly from the 2026 release but consistent with the verified 35.4% total."
+  },
+  {
+   "outlet": "walla",
+   "source_loc": "body",
+   "claim_text": "אצל הנשים המשכילות אקדמית ניתן לראות עלייה של 9.6% בתוך 15 שנים, בקרב הגברים הסתכמה העלייה ב-1.8 נקודות אחוז בלבד",
+   "source_figure": "Women 31.5% (2009) → 41.1% (2024) = +9.6 percentage points (≈ +30% relative); CBS reports this series in percentage points (2025 edition: +8.0 pp women, +1.2 pp men)",
+   "verdict": "misinterpreted",
+   "note": "Unit conflation: the women's figure is a percentage-point change labeled '%', set against the men's figure in percentage points in the same sentence. Read literally ('a 9.6% rise') it UNDERSTATES women's relative growth (~30%); the comparison itself is directionally right. Minor labeling slip, not an inflation."
+  },
+  {
+   "outlet": "walla",
+   "source_loc": "body",
+   "claim_text": "41.1% מהנשים בישראל בעלות השכלה אקדמית, לעומת 29.6% מהגברים",
+   "source_figure": "Not readable in the 2026 release; overall 35.4% verified (consistent with a ~50/50 average of 41.1 and 29.6)",
+   "verdict": "source_unreadable",
+   "note": "Primary release located but its content could not be extracted; figure is plausible and internally consistent, but not directly verified."
+  },
+  {
+   "outlet": "walla",
+   "source_loc": "body",
+   "claim_text": "שיעור האקדמאים בקרב בני 25–66 הגיע ל-35.4% ב-2024, לעומת 29.7% ב-2009",
+   "source_figure": "35.4% (2024) verified — CBS Israel in Figures 2026; 2009 = 29.6% in the 2025 edition",
+   "verdict": "accurate",
+   "note": "0.1 pp difference on the 2009 base is within normal revision/rounding."
+  },
+  {
+   "outlet": "walla",
+   "source_loc": "body",
+   "claim_text": "בעלי תואר שני עלו מ-8.9% (2009) ל-12.6% (2024); בעלי תואר ראשון מ-20.1% ל-21.9%",
+   "source_figure": "2024: MA 12.6%, BA 21.9% (verified); 2009: MA 8.9%, BA 20.0% (2025 edition)",
+   "verdict": "accurate",
+   "note": "Matches within rounding/revision."
+  },
+  {
+   "outlet": "walla",
+   "source_loc": "body",
+   "claim_text": "חרדים: 20.7% מהנשים לעומת 6% מהגברים בעלי השכלה אקדמית; ערבים: 23.9% מהנשים לעומת 15% מהגברים; אשכול 10: 65.2% לעומת 12% באשכול 1",
+   "source_figure": "Not readable in the 2026 release",
+   "verdict": "source_unreadable",
+   "note": "Subgroup figures could not be checked; the 2022 edition showed Arab women 20.4% vs men 13.0%, directionally consistent."
+  }
+ ],
+ "status": "complete"
+}

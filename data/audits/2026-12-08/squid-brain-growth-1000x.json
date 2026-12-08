@@ -1,0 +1,64 @@
+{
+  "slug": "squid-brain-growth-1000x",
+  "topic_summary": "NYT-sourced science piece on squid/octopus (cephalopod) brain growing ~1000-fold after hatching via an unusual extra-brain organ generating neurons.",
+  "items": [
+    {
+      "outlet": "haaretz",
+      "url": "https://www.haaretz.co.il/science/biology/2026-12-07/ty-article-magazine/.premium/000001a2-5023-dee8-a5be-f4af1fe00000",
+      "rank": 7,
+      "headline": "מכפיל מוח: כיצד מוחם של דיונונים גדל עד פי אלף לאחר הבקיעה?",
+      "body_ok": 0,
+      "body_source": "webfetch partial (paywalled past lead)",
+      "body_text": "Headline/lead claim: octopus/squid brain is tiny at hatching and grows more than 1000-fold (\"פי אלף\") as it matures; same for other cephalopods. Piece is byline Alexa Robles-Gil with NYT credit (appears to be translated NYT piece). Mentions an unusual mechanism for generating neurons in an organ outside the brain (\"anterior chamber organ\" / איבר החדר הקדמי), previously believed to produce only blood cells; quote: \"to the best of my knowledge, this is the first example of a dedicated organ like this.\" No specific study/journal name visible before paywall."
+    }
+  ],
+  "primary_source": {
+    "found": true,
+    "url": "https://doi.org/10.1126/science.aee8374",
+    "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system (Stock, Albertin, Goff et al.)",
+    "publisher": "Science (AAAS); press releases: Johns Hopkins Medicine / EurekAlert 1153506",
+    "date": "2026-12-03",
+    "key_figures": {
+      "growth_factor": "Brain mass and neuron number increase 'more than 1,000-fold within weeks or months' in some cephalopods (EurekAlert/AAAS release); ScienceAlert: 'more than a thousandfold in some species in just a few months'. Press reports bobtail squid going ~200,000 -> ~200 million neurons (~1000x). FT coverage gives a different metric: brain size expands ~200-fold within a few weeks of hatching.",
+      "species_studied": "Hummingbird bobtail squid (Euprymna berryi), lab-reared, single species traced post-hatching; ScienceAlert says similar 'neural fountains' were identified in several other squid and octopus species, but function in octopus/cuttlefish not tested.",
+      "organ": "Anterior chamber organ (ACO), paired tissue beside the eye outside the CNS, renamed 'fontes neurales' (neural fountains); stem-cell reservoir sending two neuron streams to the supraesophageal mass and optic lobe. Described since the 1950s, function previously unknown/'a mystery' per press coverage.",
+      "novelty_quotes": "Goff: showed 'for the first time' that new neurons arise from organs outside the brain; Albertin: 'unlike any of the well-studied examples'."
+    },
+    "search_notes": "Haaretz item body_ok=0: paywalled past the lead; only headline + partial lead (as paraphrased in stories.json) were checked; nothing behind the paywall was assumed. The original NYT article was not located by search. The Science paper (DOI 10.1126/science.aee8374) was identified but returned HTTP 403, and the Johns Hopkins release also returned 403; figures come from EurekAlert/AAAS release, ScienceAlert, Nature World News, FT (via tovima.com) and search snippets of Live Science/Martin CID. Hebrew search found no other Hebrew coverage."
+  },
+  "claims": [
+    {
+      "outlet": "haaretz",
+      "source_loc": "headline",
+      "claim_text": "מוחם של דיונונים גדל עד פי אלף לאחר הבקיעה",
+      "source_figure": "Brain mass and neuron number grow 'more than 1,000-fold within weeks or months' in some cephalopods (Science/AAAS release); bobtail squid ~200k -> ~200M neurons. FT cites ~200-fold for brain size.",
+      "verdict": "accurate",
+      "note": "Matches the source's framing in order of magnitude (source says 'more than' 1000x, headline says 'up to'). Caveat: the ~1000x refers to mass/neuron count; volume-based reports cite ~200x. The headline leaves the metric undefined, but this does not change the headline's meaning enough to downgrade."
+    },
+    {
+      "outlet": "haaretz",
+      "source_loc": "body",
+      "claim_text": "Lead: the brain grows more than 1000-fold as the animal matures, and the same holds for other cephalopods",
+      "source_figure": "Paper/release frames the >1000x growth as occurring 'in some cephalopods'; the ACO mechanism was traced in one species (Euprymna berryi), with ACO-like structures seen in other squid/octopus species but untested in them.",
+      "verdict": "accurate",
+      "note": "The growth-scale generalization to cephalopods comes from the source itself ('some' species). Checked only against the paraphrased lead; whether the paywalled body extends the ACO mechanism itself to all cephalopods could not be checked."
+    },
+    {
+      "outlet": "haaretz",
+      "source_loc": "body",
+      "claim_text": "The neurons come from an organ outside the brain (anterior chamber organ) previously believed to produce only blood cells",
+      "source_figure": "Accessible coverage says the ACO's function was unknown/'a mystery' since the 1950s; none of it mentions blood cells. The primary paper could not be read (HTTP 403).",
+      "verdict": "source_unreadable",
+      "note": "The 'outside the brain / anterior chamber organ' part matches the source. The 'previously thought to make blood cells' detail is not in any reachable secondary source and may mix the ACO up with the cephalopod white body (a blood-forming organ), but this cannot be settled without the paper's full text. Not marked unsupported because the primary source was not read."
+    },
+    {
+      "outlet": "haaretz",
+      "source_loc": "body",
+      "claim_text": "Researcher quote: 'to the best of my knowledge, this is the first example of a dedicated organ like this'",
+      "source_figure": "Goff (release): showed 'for the first time' that new neurons arise from a collection of organs outside the brain; Albertin: 'unlike any of the well-studied examples'.",
+      "verdict": "accurate",
+      "note": "An attributed, hedged novelty claim that matches the authors' own framing in the press materials. The exact quote's speaker was not verified (NYT original not located)."
+    }
+  ],
+  "status": "complete"
+}

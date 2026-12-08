@@ -1,0 +1,87 @@
+{
+  "slug": "naza-documentary-idf-dispute",
+  "topic_summary": "Guardian-published documentary 'NAZA' (Yuval Abraham, Rachel Szor) alleges AI-assisted IDF strike targeting in Gaza caused heavy civilian casualties; IDF disputes the casualty ratios and AI-autonomy claims.",
+  "items": [
+    {
+      "outlet": "i24",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-idf-disputes-allegations-in-documentary-naza-as-it-becomes-available-to-watch-online-for-free",
+      "rank": 6,
+      "headline": "IDF disputes allegations in documentary NAZA as it becomes available to watch online for free",
+      "body_ok": 1,
+      "body_source": "webfetch extraction (summarized)",
+      "body_text": "Documentary NAZA (dir. Yuval Abraham, Rachel Szor) examines IDF Gaza strikes and target selection; draws on 24 anonymous testimonies incl. military personnel; argues AI tools helped facilitate strikes causing heavy civilian casualties. Title from a military acronym for estimated civilian-casualty count a strike could cause. Guardian says some interviewees took part in multiple process stages incl. final strike approval, and checked testimony against leaked classified documents, individual-strike investigations, and other confidential sources. Screened Venice Film Festival (Sept); Guardian published free online Monday Dec 7; 70,000 views in first 3 hours. IDF response: rejects allegations, disputes the civilian-to-combatant casualty ratios the film cites; says it never planned/authorized a strike expected to kill 'anywhere near 500 civilians'; says AI tools never autonomously selected targets, commanders decide; says interviews focus mainly on early intelligence gathering and reveal little about the approval process (which involves legal advisers/specialists limiting civilian harm). IDF has not released its own figures on civilians/combatants killed in the strikes at issue, nor on how often officers overrode AI tool recommendations."
+    }
+  ],
+  "primary_source": {
+    "found": true,
+    "url": "https://www.ynetnews.com/article/byqvpfj5me",
+    "title": "IDF Spokesperson's Unit public response to the NAZA documentary (as reported by Ynetnews); film: NAZA (dir. Yuval Abraham, Rachel Szor; co-produced by The Guardian)",
+    "publisher": "IDF Spokesperson's Unit (via Ynetnews / JNS / Jewish News); film co-produced by The Guardian",
+    "date": "2026-10-01 (IDF statement); film free on Guardian site from 2026-12-07",
+    "key_figures": {
+      "testimonies": "24 Israeli military/intelligence personnel interviewed (film descriptions: BFI/La Biennale/NPR/Ynetnews coverage)",
+      "idf_on_500": "IDF: 'has never planned, approved or carried out any strike in Gaza in which 500 civilians' were expected to be killed",
+      "idf_on_ai": "IDF: 'Artificial intelligence has never independently selected targets to strike in the IDF'; Lavender described as an analyst-assisting database, not a list of approved targets",
+      "idf_on_interviewees": "IDF: interviewees 'usually refer to only limited, initial stages dealing with intelligence'; planning/approval done by operational bodies, legal advisers, commanders",
+      "idf_on_thresholds": "IDF: binding directives 'have never granted automatic authorization' for strikes risking a set number of civilians (e.g. 20 for a junior operative, 200 for a senior commander); no general ratio figures released",
+      "views_first_3h": "no public source found"
+    },
+    "search_notes": "English searches (Guardian/NAZA/Abraham/Szor; IDF response 500 civilians AI; exact phrase '70,000 views') + i24 article re-fetch. The Guardian's own film page was not retrieved directly; film-side figures cross-checked via BFI, La Biennale, NPR, Ynetnews coverage. The underlying war-conduct dispute (the film's casualty-estimate allegations vs IDF denials) rests on anonymous testimony and unpublished IDF data and was NOT adjudicated; only i24's attribution of each side's position and its own figures were checked."
+  },
+  "claims": [
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "The film ... draws on 24 anonymous testimonies, including military personnel",
+      "source_figure": "Film descriptions (BFI, La Biennale, NPR, Ynetnews): 24 Israeli military/intelligence personnel interviewed, identities obscured",
+      "verdict": "accurate",
+      "note": "The count matches the film's published descriptions."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "The film garnered 70,000 views in its first 3 hours of being uploaded.",
+      "source_figure": "No published source found for a first-3-hours view count (Guardian, filmmakers or other outlets)",
+      "verdict": "source_not_found",
+      "note": "i24 does not say where the figure comes from. Targeted searches found no matching statement from the Guardian or the filmmakers. Not called unsupported, because no primary source for viewership could be located at all."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "[IDF] says it has never planned or authorized a strike in Gaza expected to kill anywhere near 500 civilians.",
+      "source_figure": "IDF statement: 'has never planned, approved or carried out any strike in Gaza in which 500 civilians' were expected to be killed",
+      "verdict": "accurate",
+      "note": "Faithful attribution of the IDF's public statement. This checks only i24's report of the IDF position. The underlying factual dispute with the film's testimony was not adjudicated: neither side's underlying data is public."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "The IDF disputes the civilian-to-combatant casualty ratios cited in the film",
+      "source_figure": "IDF statement disputes the film's alleged fixed per-target civilian thresholds (e.g. 20 for a junior operative, 200 for a senior commander), saying directives never granted 'automatic authorization'. It publishes no ratio figures of its own.",
+      "verdict": "accurate",
+      "note": "Broadly matches the IDF statement. The IDF framed its rebuttal around 'automatic authorization' thresholds rather than ratios as such. The film's figures and the IDF's denial both rest on non-public data and were not adjudicated."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "[IDF] says AI tools never autonomously selected targets; commanders decide",
+      "source_figure": "IDF: 'Artificial intelligence has never independently selected targets to strike in the IDF'; operational commanders decide whether to strike",
+      "verdict": "accurate",
+      "note": "Faithful attribution of the IDF statement. Whether AI tools actually played that role was not adjudicated."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "[IDF] says the interviews focus mainly on early intelligence gathering and reveal little about the approval process",
+      "source_figure": "IDF: interviewees 'usually refer to only limited, initial stages dealing with intelligence'; approval is done by operational bodies, legal advisers and commanders",
+      "verdict": "accurate",
+      "note": "Faithful paraphrase of the IDF statement."
+    }
+  ],
+  "status": "complete",
+  "excluded_by_scope": [
+    "Venice screening (Sept) and Guardian free release on Monday Dec 7: event logistics",
+    "'IDF has not released its own figures...': framing observation with no figure of its own",
+    "The film's underlying casualty allegations vs the IDF denial: an unresolvable dispute over non-public data, not adjudicated"
+  ]
+}

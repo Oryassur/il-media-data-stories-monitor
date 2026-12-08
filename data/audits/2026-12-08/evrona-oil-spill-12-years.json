@@ -1,0 +1,125 @@
+{
+ "slug": "evrona-oil-spill-12-years",
+ "topic_summary": "12 years after the 2014 Kazaa (EAPC) pipeline oil spill in Evrona nature reserve, environmental group Tzalul says required safety valves were never installed; cites Ministry of Environmental Protection reports on corrosion defects.",
+ "items": [
+  {
+   "outlet": "n12",
+   "url": "https://www.mako.co.il/news-science/2026_q4/Article-99215e0a2ca42a1026.htm",
+   "rank": 12,
+   "headline": "12 שנים לאסון עברונה: הליקויים שלא טופלו - והחשש",
+   "body_ok": 1,
+   "body_source": "webfetch extraction (summarized)",
+   "body_text": "Topic: 2014 oil spill from Kazaa's (EAPC, קצא\"א) pipeline in Evrona nature reserve, not a bus crash. Main claim (source: environmental group Tzalul/צלול): safety measures required after the spill - additional shut-off valves (מגופי ניתוק) to limit damage from a future leak - still not installed 12 years later. Ministry of Environmental Protection reports cited for thousands of internal corrosion defects found over the years. Incident facts: Dec 3 2014, engineering failure during pipeline-lowering work near Be'er Ora; ~5 million liters crude oil spilled, ~144 dunams damaged. Recent Negev/Arava floods exposed sections of the ~58-year-old pipeline. Oct 2018 Ministry of Environmental Protection report valued damage at 281 million NIS (65M restoration + 216M ecological damage); estimated 657.7 million NIS without restoration. Kazaa agreed to ~100 million NIS class-action settlement. Jan 2024: Kazaa convicted under plea deal, fined 1.562 million NIS; former deputy CEO fined 35,000 NIS; field manager not convicted, fined 30,000 NIS + 360 hrs community service. Other incidents listed: Nahal Tzin (2011), Tirat Carmel (2008), Moshav Mashan (2021), Eilat coral damage. DHV economic estimate: comparable spill at Eilat marine terminal could cost 9-11 billion NIS; Kazaa has pursued expanded Eilat-Ashkelon oil shipments since Oct 2020. Tzalul demands: replace defective pipe sections, increase oversight, install additional valves, halt oil transport until done. Kazaa response: accepts responsibility, says spill caused by contractor work for Ramon airport project, says line fully compliant with international standards, says working with ministries on valve solutions. Nature and Parks Authority opposes operating pipeline without additional valves; proposed mediation solution Kazaa rejected; now with external mediator. Ministry of Environmental Protection response not yet published at time of writing."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.jpost.com/israel-news/ministry-israeli-2014-oil-spill-caused-nis-281-million-worth-of-damage-570775",
+  "title": "Ministry: Israeli 2014 oil spill caused NIS 281 million worth of damage (Reuters/JPost, reporting MoEP valuation); plus Beersheba Magistrates' Court plea/sentencing coverage and DHVMED 'אומדן עלויות שפך נפט בים התיכון ובמפרץ אילת' (2024)",
+  "publisher": "Multiple: Ministry of Environmental Protection (via Reuters/JPost, ynetnews, Times of Israel FR, 31 Oct-1 Nov 2018); Bizportal/ICE 8 Feb 2024 (plea conviction); Calcalist, Maariv, Times of Israel 15-16 Jan 2025 (sentencing); DHVMED for Eilat municipality & environmental coalition incl. Tzalul (Jun 2024)",
+  "date": "2018-10-31 / 2024-02-08 / 2025-01-15 / 2024-06",
+  "key_figures": {
+   "spill": "3 Dec 2014, ~5 million liters crude, ~144 dunams (Maariv/ICE; ToI says ~145)",
+   "moep_2018_valuation": "NIS 281M total = 65M restoration (already paid by EAPC) + 216M ecological compensation; announced 31 Oct 2018",
+   "657.7M_without_restoration": "not located in any reachable source",
+   "class_action": "~NIS 100M settlement (Nov 2019)",
+   "plea_conviction": "8 Feb 2024 - Beersheba Magistrates' Court convicted EAPC under plea deal; agreed fine NIS 1,562,000 + equal undertaking; at that stage field manager terms were NIS 20,000 + 180 hrs",
+   "sentencing": "15 Jan 2025 - EAPC fined ~NIS 1.56M; VP operations Shlomi Levi NIS 35,000 (convicted); field ops manager Haim Bar Sela NIS 30,000 + 360 hrs community service, conviction cancelled",
+   "corrosion": "MoEP inspection-based report: tens of thousands of defects in EAPC pipes, wall loss up to ~80% at points (via Tzalul/Shomrim/ynet)",
+   "dhv_eilat_estimate": "Eilat Gulf medium spill (~5,000 m3): NIS 7.9-10.9bn, stated as '8-11 מיליארד' (another section: 11-12.7bn)"
+  },
+  "search_notes": "Hebrew+English searches. Tzalul's own 2026 statement on valves and the Nature & Parks Authority mediation position were not located online; MoEP 2018 original release not found on gov.il but figures consistent across Reuters/JPost/ynet/ToI. 657.7M figure not found in any source. Note: article body was a webfetch summary, so some figures may reflect extraction paraphrase."
+ },
+ "claims": [
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Spill on 3 Dec 2014, ~5 million liters of crude oil, ~144 dunams damaged",
+   "source_figure": "3 Dec 2014; ~5M liters; ~144 dunams (Maariv, ICE); ToI ~145",
+   "verdict": "accurate",
+   "note": "Matches court-case coverage and ToI."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Oct 2018 MoEP report valued damage at NIS 281M (65M restoration + 216M ecological damage)",
+   "source_figure": "NIS 281M = 65M + 216M, announced 31 Oct 2018",
+   "verdict": "accurate",
+   "note": "Matches Reuters/JPost, ynetnews, ToI-FR."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Estimated NIS 657.7M damage without restoration",
+   "source_figure": "No source located",
+   "verdict": "source_not_found",
+   "note": "Not in any of the 2018 coverage of the MoEP valuation nor in later reporting; may be in the unpublished valuation expert opinion, but could not be verified."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Kazaa agreed to ~NIS 100M class-action settlement",
+   "source_figure": "~NIS 100M (2019 settlement, MoEP joined)",
+   "verdict": "accurate",
+   "note": ""
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Jan 2024: Kazaa convicted under plea deal, fined NIS 1.562 million",
+   "source_figure": "Conviction under plea deal: 8 Feb 2024; sentence (fine ~NIS 1.562M + equal undertaking) imposed 15 Jan 2025",
+   "verdict": "imprecise",
+   "note": "Fine amount correct, but date conflates two events: conviction was Feb 2024 and the fine was imposed Jan 2025, not Jan 2024."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Former deputy CEO fined NIS 35,000",
+   "source_figure": "Shlomi Levi, VP/deputy director of operations at the time: NIS 35,000 + 70,000 undertaking, convicted",
+   "verdict": "accurate",
+   "note": "Title rendered loosely ('deputy CEO' vs VP operations) but the figure matches."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Field manager not convicted, fined NIS 30,000 + 360 hours community service",
+   "source_figure": "Jan 2025 sentence: NIS 30,000 + 360 hrs, conviction cancelled (Feb 2024 agreed terms had been 20,000 + 180 hrs)",
+   "verdict": "accurate",
+   "note": "Matches final Jan 2025 sentence; inconsistent only with the article's 'Jan 2024' dating (see previous claim)."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "MoEP reports found thousands of internal corrosion defects over the years",
+   "source_figure": "MoEP inspection report: tens of thousands of defects, wall loss up to ~80%",
+   "verdict": "accurate",
+   "note": "'Thousands' is conservative relative to source ('tens of thousands')."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Required additional shut-off valves still not installed 12 years after the spill (per Tzalul)",
+   "source_figure": "Tzalul statement not located; article's own Kazaa response says it is 'working with ministries on valve solutions'",
+   "verdict": "source_not_found",
+   "note": "Attributed advocacy claim; no primary document found online. Kazaa's quoted response is consistent with valves not yet installed."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Pipeline is ~58 years old",
+   "source_figure": "EAPC founded 1968 (ToI); build year of specific line not found",
+   "verdict": "source_not_found",
+   "note": "Consistent with the 1968 founding (58 years in 2026), but the specific line's construction year was not verified."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "DHV economic estimate: comparable spill at Eilat marine terminal could cost NIS 9-11 billion",
+   "source_figure": "DHVMED 2024 report: Eilat Gulf medium spill NIS 7.9-10.9bn ('8-11 מיליארד'); another section cites 11-12.7bn",
+   "verdict": "imprecise",
+   "note": "Upper bound matches; lower bound shifted from ~8 to 9bn. Report was commissioned by Eilat municipality and an environmental coalition including Tzalul, which the article does not note. Possibly an extraction paraphrase."
+  }
+ ],
+ "status": "complete",
+ "excluded_note": "Flood exposure of pipe sections (event observation), Kazaa/NPA responses and mediation status (logistics/quotes), and list of other incidents (no figures) excluded per scope rule."
+}

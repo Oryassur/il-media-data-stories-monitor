@@ -1,0 +1,90 @@
+{
+ "slug": "iran-women-motorcycle-license",
+ "topic_summary": "Iran launches a program letting women obtain motorcycle licenses for the first time, framed by state-affiliated media as a historic first; BBC-sourced context on post-2022-protest trends.",
+ "items": [
+  {
+   "outlet": "n12",
+   "url": "https://www.mako.co.il/news-world/2026_q4/Article-284f2c1537f42a1026.htm",
+   "rank": 7,
+   "headline": "לראשונה אי-פעם: איראן באישור מיוחד וחדש לנשים \"מרגישה מועצמת\": זה התנאי המרכזי למהפכה החדשה",
+   "body_ok": 1,
+   "body_source": "webfetch extraction (summarized)",
+   "body_text": "Byline Tomer Almagor, Dec 7 2026. 'First time' framing is attributed only to Iranian state-affiliated media, which reported an anonymous hijab-wearing woman as the first to receive a license after passing her practical test; article cites no independent outside source for the 'first' claim itself. Iran launched an official program letting women obtain motorcycle licenses for the first time (announced Sunday night). Women restricted in engine size, must wear hijab while riding. Iran's police chief: safety requirements + hijab rules are 'key conditions'; 'most women' limited to engines up to 70cc (article notes many urban motorcycles/scooters sold in Iran have larger engines). Licenses begin issuing Dec 22 (per traffic police chief). Under current law women cannot get a motorcycle license and must wear hijab driving a car. Article links reform to 2022 protests after Mahsa Amini's death; cites BBC reporting that women riding motorcycles (some without hijab) grew after the protests. President Pezeshkian's government approved the transport reform earlier in the year; conservative lawmakers criticized it. A 21-year-old Iranian woman told BBC she isn't rushing to apply, calling rights granted 'בחוסר רצון' ('unwillingly') that 'were supposed to be ours anyway.' Anonymous woman interviewed by state media said she feels 'מועצמת' (empowered)."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://www.dawn.com/news/2049442/iranian-authorities-says-women-can-apply-for-motorcycle-licences-must-wear-hijab",
+  "title": "Iranian authorities say women can apply for motorcycle licences, must wear hijab (AFP, citing police chief via IRNA)",
+  "publisher": "AFP via Dawn (police chief remarks reported by IRNA); corroborated by RFE/RL 6 Dec 2026 (citing Tehran Times) and ynetnews",
+  "date": "2026-12-06",
+  "key_figures": {
+   "process_opened": "Sunday 6 Dec 2026 (AFP, RFE/RL); first licence after practical test attended by police chief Ahmad-Reza Radan; Reuters caption names Marzieh Rahmati",
+   "general_issuance_start": "22 Dec 2026 per head of traffic police (ynetnews); Radan quoted by RFE/RL as 'issuing licenses to women begins today'",
+   "engine_limit": "'most women' limited to <=70cc, attributed to Radan (ynetnews only; not in AFP/RFE/RL; cabinet resolution had no engine limit)",
+   "hijab": "hijab compliance a condition (AFP/IRNA; Radan per ynetnews)",
+   "legal_background": "Law never explicitly banned women; Note to Art. 20 of 2010 traffic-violations law assigns motorcycle licensing 'for men' to police; de facto refusal. Cabinet resolution approved 2026-01-28 (1404/11/08), signed by First VP Aref Feb 2026",
+   "prior_cases": "Pre-1979 women were permitted to ride motorbikes (Iran International, 2024); 2019 Administrative Justice Court ruling ordered a licence for Isfahan plaintiff Fatemeh Eftekhari (individual case; later reported overturned; sources disagree whether a licence was physically issued)"
+  },
+  "search_notes": "Searched EN/FA/HE: AFP/Dawn, RFE/RL (Dec 2026 and 2025), ynetnews, Al-Monitor Feb 2026, Iran International 2024, CHRI 2019, Persian outlets (asriran, tabnak, tejaratnews). IRNA/Tasnim original text not directly fetched. The BBC piece the article cites was not located. No source confirms or rules out pre-1979 licensing of women; independent outlets (AFP, RFE/RL) frame it as first licences after decades of post-1979 refusal / first under new policy, not 'first ever'."
+ },
+ "claims": [
+  {
+   "outlet": "n12",
+   "source_loc": "headline",
+   "claim_text": "לראשונה אי-פעם: איראן באישור מיוחד וחדש לנשים (first-ever motorcycle licences for women in Iran)",
+   "source_figure": "Independent reporting (AFP, RFE/RL) frames it as first licences under the 2026 policy after decades of post-1979 de facto refusal; women rode legally pre-1979; a 2019 court ruling ordered a licence for one Isfahan woman. 'First' framing originates in Iranian state media.",
+   "verdict": "overstated",
+   "note": "Headline states 'first-ever' as fact, while the article body itself attributes the 'first' framing only to Iranian state-affiliated media with no independent corroboration. Independent sources support 'first under the new program / since the revolution', not 'first ever'; pre-1979 history and the 2019 court-ordered case make the absolute ordinal unsupported by evidence. Headline inflates novelty beyond what the body and sources support."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Iran launched an official program letting women obtain motorcycle licenses for the first time; first-licensee framing attributed to state media",
+   "source_figure": "Process opened Sun 6 Dec 2026; first licence after practical test attended by police chief Radan (AFP/IRNA, RFE/RL/Tehran Times)",
+   "verdict": "accurate",
+   "note": "Body correctly attributes the 'first' framing to state media and describes the first official program; matches AFP and RFE/RL."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "'Most women' limited to engines up to 70cc",
+   "source_figure": "Attributed to police chief Radan in ynetnews only; absent from AFP/RFE/RL; the cabinet resolution contained no engine restriction",
+   "verdict": "source_not_found",
+   "note": "Primary Iranian statement (IRNA/police) with the 70cc figure was not located; only one secondary outlet carries it. Not contradicted, but unverified at source."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Licences begin issuing December 22 (per traffic police chief)",
+   "source_figure": "Head of traffic police: general issuance from 22 Dec (ynetnews); Radan per RFE/RL: 'issuing licenses to women begins today' (6 Dec), details to be announced later",
+   "verdict": "accurate",
+   "note": "Correctly attributed; note first licences were already issued 6 Dec, so 22 Dec is general issuance."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Women must wear hijab while riding; hijab and safety rules are key conditions",
+   "source_figure": "Hijab compliance a condition (police chief via IRNA/AFP)",
+   "verdict": "accurate",
+   "note": "Matches AFP/IRNA and RFE/RL coverage."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Under current law women cannot get a motorcycle licence",
+   "source_figure": "Law never explicitly prohibited women; Note to Art. 20 (2010) mentions only men; refusal was de facto; Feb 2026 cabinet resolution ordered police to license women",
+   "verdict": "imprecise",
+   "note": "Directionally right about practice, but there was no explicit legal ban (AFP: law 'had not explicitly prohibited'), and the 2026 resolution had already changed the framework before this launch."
+  },
+  {
+   "outlet": "n12",
+   "source_loc": "body",
+   "claim_text": "Per BBC, women riding motorcycles (some without hijab) increased after the 2022 protests",
+   "source_figure": "Trend reported by AP (Nov 2025) and Al-Monitor (Dec 2025); BBC original not located",
+   "verdict": "accurate",
+   "note": "Qualitative trend corroborated by independent outlets; cited BBC piece itself not found, no figure asserted."
+  }
+ ],
+ "status": "complete"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "microsoft-dutch-privacy-complaint",
+  "topic_summary": "Advocacy groups Ekō and The Rights Forum file Dutch DPA complaint against Microsoft over alleged facilitation of Israeli surveillance of Palestinians via its Netherlands data center, based on a whistleblower.",
+  "items": [
+    {
+      "outlet": "i24",
+      "url": "https://www.i24news.tv/en/news/international/europe/artc-microsoft-faces-dutch-privacy-complaint-over-alleged-israeli-surveillance-of-palestinians",
+      "rank": 6,
+      "headline": "Microsoft faces Dutch privacy complaint over alleged Israeli surveillance of Palestinians",
+      "body_ok": 1,
+      "body_source": "webfetch extraction (summarized)",
+      "body_text": "Complainants: Ekō (corporate watchdog) and The Rights Forum (Dutch human rights group), filed with Dutch Data Protection Authority on a Monday. Allegation: Microsoft helps facilitate surveillance in Palestinian territories by processing Palestinians' personal data at its Netherlands (Middenmeer) data center; described as 'large-scale privacy violations.' Evidence: a whistleblower inside Microsoft; Politico reported internal Microsoft documents submitted by that whistleblower. Documents allegedly link data at Middenmeer to a smartphone app operated by the Israeli government and used by Palestinians. Groups ask regulator to investigate Microsoft's data processing and take enforcement action if EU privacy law violated. Potential penalty cited: fines up to 4% of global annual turnover."
+    }
+  ],
+  "primary_source": {
+    "found": true,
+    "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+    "title": "Microsoft enabling 'large-scale' surveillance of Palestinians (Politico Europe)",
+    "publisher": "POLITICO Europe",
+    "date": "2026-12-07",
+    "key_figures": {
+      "complainants": "Ekō + The Rights Forum",
+      "regulator": "Dutch Data Protection Authority (Autoriteit Persoonsgegevens)",
+      "data_center": "Microsoft Middenmeer, Netherlands",
+      "evidence": "internal Microsoft documents supplied by a whistleblower (not independently verified)",
+      "app": "Al Munasseq ('The Coordinator'), Israeli government (COGAT) permit app for Palestinians entering East Jerusalem/Israel",
+      "fine_cap": "GDPR Art. 83(5): up to EUR 20m or 4% of total worldwide annual turnover of the preceding financial year, whichever is higher — a ceiling, not an imposed fine",
+      "complaint_text_public": false
+    },
+    "search_notes": "Politico article located but direct fetch blocked (politico.eu refused); its content verified via multiple relays quoting it (lb.ua 2026-12-07, newscord.org 5-outlet comparison, piqmarkets, others). The complaint filing itself was not found published by Ekō/The Rights Forum or the Dutch AP (Dutch and English searches). GDPR cap verified against Art. 83 text (gdpr-info.eu, legislation.gov.uk). Related precedent: Dec 2025 ICCL+Ekō complaint to the Irish DPC over the same app hosted in Dublin. Scope note: this story carries no study/statistics claims; the only numeric claim is the statutory fine ceiling, and the remaining items are sourcing/attribution claims audited at the orchestrator's request."
+  },
+  "claims": [
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "The complaint alleges Microsoft processes Palestinians' personal data at a data center in the Netherlands (Microsoft's facility in Middenmeer).",
+      "source_figure": "Politico (via relays): documents link data at Microsoft's Middenmeer data center to the Al Munasseq app.",
+      "verdict": "accurate",
+      "note": "Matches Politico as relayed by several outlets; presented by i24 as the groups' allegation, not as established fact."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "The complaint draws on evidence from a whistleblower inside Microsoft; Politico reported the groups submitted internal Microsoft documents supplied by the whistleblower.",
+      "source_figure": "Ekō and The Rights Forum told Politico they relied on internal Microsoft documents from a whistleblower.",
+      "verdict": "accurate",
+      "note": "Attribution correct. The documents have not been independently verified, and neither i24 nor the relays claim they were. Politico original could not be fetched directly."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "Documents link data at Middenmeer to a smartphone app operated by the Israeli government and used by Palestinians.",
+      "source_figure": "Al Munasseq ('The Coordinator') app, run by COGAT (Israeli Defense Ministry), used by Palestinians to apply for entry permits; per Politico, data at the Dutch center is directly linked to it.",
+      "verdict": "accurate",
+      "note": "Correct, though i24 leaves out the app's name and purpose (permit applications, GPS-tagged selfies). COGAT's response (app is voluntary and complies with Israeli privacy rules) appears in other coverage but not in i24's extracted body."
+    },
+    {
+      "outlet": "i24",
+      "source_loc": "body",
+      "claim_text": "Regulators can impose fines of up to 4% of a company's annual global turnover for certain violations.",
+      "source_figure": "GDPR Art. 83(5): up to EUR 20m or 4% of total worldwide annual turnover of the preceding financial year, whichever is higher.",
+      "verdict": "accurate",
+      "note": "Correctly framed as a maximum ('up to', 'for certain violations') and not as a fine imposed or expected. It leaves out the EUR 20m alternative and the preceding-year basis, which does not matter at Microsoft's scale."
+    }
+  ],
+  "status": "complete"
+}

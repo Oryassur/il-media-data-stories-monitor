@@ -1,0 +1,119 @@
+{
+ "slug": "gaza-tent-city-worlds-largest",
+ "topic_summary": "Haaretz feature claiming Gaza's tent encampments form the world's largest tent city, compared against the UN-documented Rohingya camps in Bangladesh (Cox's Bazar), using satellite imagery analysis.",
+ "items": [
+  {
+   "outlet": "haaretz",
+   "url": "https://www.haaretz.co.il/news/security/2026-12-07/ty-article-magazine/000001a2-0238-d9ff-a7b6-93be6fee0000",
+   "rank": 1,
+   "headline": "עיר האוהלים הגדולה בעולם שוכנת שעה נסיעה מתל אביב",
+   "body_ok": 1,
+   "body_source": "webfetch extraction (summarized, article itself not paywalled)",
+   "body_text": "Headline claims Gaza tent encampment is the world's largest tent city. Comparison made to Rohingya refugee camp in Bangladesh, described by the article as 'considered the largest in the world according to UN records' - both said to host roughly 1 million people. Article treats dispersed Gaza tents as one 'city' though spread across the Strip. Key figures: ~1.4 million Gazans live in ~250,000 tents/makeshift shelters; ~1 million in tents in southern half alone. UN Satellite Centre's updated tent count (August) = 233,000 tents; three independent sources cited: a researcher collective with Oxford and Goldsmiths, Prof. Adi Ben Nun (Hebrew University), and the UN. Density: avg 6 people/tent; ~70% of residents live in tents. Gaza Strip area 365 sq km; residents confined to ~35% of it. ~150,000 tents concentrated in Al-Mawasi (south); stretch 3+ km east-west there, 13km along coast. UN says >80% of buildings damaged/destroyed. Satellite imagery: Planet Labs PBC; ML mapping by Real Good Research and the Algorithmic Governance Foundation, with Haaretz doing manual mapping."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://unitar.org/about/news-stories/stories/united-nations-satellite-centre-guiding-winterization-response-hundreds-thousands-displaced-people",
+  "title": "The United Nations Satellite Centre guiding winterization response for hundreds of thousands of displaced people in Gaza (UNOSAT shelter/tent count)",
+  "publisher": "UNITAR / UNOSAT (with UNHCR data portal for the Cox's Bazar baseline and OCHA for Gaza displacement)",
+  "date": "2026-01-11 (imagery/count date)",
+  "key_figures": {
+   "unosat_shelters_and_tents_gaza_2026-01-11": 283566,
+   "unosat_khan_younis": 148648,
+   "unosat_deir_al_balah": 81921,
+   "unosat_gaza_governorate": 32204,
+   "unosat_structures_damaged_or_destroyed": "82% (as of 16 Jun 2026, cited in OCHA snapshots)",
+   "ocha_people_in_tents_makeshift_shelters_nov_2026": "~1.36 million, ~65% of population (Al Jazeera citing OCHA, Nov 2026); ~1.5 million in ~1,000 displacement sites (OCHA, Feb 2026)",
+   "gaza_area_restricted_by_israeli_forces": "~64.9% (OCHA via Al Jazeera, Jun 2026) -> ~35% left to residents",
+   "unhcr_rohingya_refugees_bangladesh_mar_2026": 1189213,
+   "unicef_rohingya_sep_2026": "~1.2 million (Cox's Bazar + Bhasan Char)",
+   "coxs_bazar_camps": "33 camps, ~23.6 sq km, ~45,000 people/sq km (UNHCR/GoB, Mar 2025); UNHCR calls it the world's largest refugee settlement",
+   "unosat_august_2026_count_233000": "not found in any public UNOSAT/UNITAR/OCHA product"
+  },
+  "search_notes": "English+Hebrew searches of UNOSAT/UNITAR, OCHA situation reports and snapshots, UNHCR Bangladesh data portal, UNICEF sitreps. The only public UNOSAT tent/shelter count found is 283,566 (11 Jan 2026); no August 2026 UNOSAT update (or a 233,000 figure) located. Academic collaborator side: found Real Good Research's TentNetFA repo (CNN tent detection on Planet imagery, labels from Forensic Architecture/Goldsmiths) — no published Oxford/Goldsmiths tent-count report found. Haaretz article fetched directly to confirm claim wording. Not checked (omitted, not verdicted): UNICEF 'displaced 8 times on average', site-level stats (1,721 sites, 84%/92%/60%, 100k chronic patients, 60k pregnant/nursing), '150k tents waiting outside Gaza'."
+ },
+ "claims": [
+  {
+   "outlet": "haaretz",
+   "source_loc": "headline",
+   "claim_text": "עיר האוהלים הגדולה בעולם שוכנת שעה נסיעה מתל אביב",
+   "source_figure": "Gaza: ~1.36-1.4M people in tents/makeshift shelters (OCHA, 2026), spread over 1,000+ sites across the Strip. Cox's Bazar: ~1.19M Rohingya (UNHCR, Mar 2026) in 33 contiguous camps on ~24 sq km, bamboo/tarpaulin shelters rather than tents.",
+   "verdict": "imprecise",
+   "note": "By population the ranking holds directionally (Gaza's tent population exceeds Cox's Bazar's, and the body notes ~1M in the contiguous southern concentration alone). But 'largest tent city' compares a Strip-wide aggregate of dispersed sites against a single refugee settlement, and 'tent city' vs 'refugee camp' are different categories; the comparison metric (population? area? tent count?) is not defined. No UN source designates Gaza as the 'world's largest tent city' — this is the outlet's own derived ranking."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "במחנה הפליטים של בני הרוהינגה בבנגלדש, הנחשב הגדול בעולם על פי רישומי האו\"ם, חיים כמיליון בני אדם",
+   "source_figure": "UNHCR: 1,189,213 Rohingya refugees (Mar 2026); UNICEF: ~1.2M (Sep 2026). UNHCR does describe the Cox's Bazar settlement as the world's largest refugee camp.",
+   "verdict": "imprecise",
+   "note": "The 'largest per UN' attribution is accurate, but 'about 1 million' understates the current UNHCR figure by ~15-20% (population grew by ~179k in the past year with new arrivals). The understated baseline widens the apparent gap with Gaza's 1.4M; using 1.19M, Gaza still comes out larger but by a smaller margin."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "1.4 מיליון עזתים חיים ברבע מיליון אוהלים ומחסות מאולתרים המפוזרים ברחבי הרצועה",
+   "source_figure": "OCHA: ~1.36M in tents/makeshift shelters (Nov 2026); UNOSAT: 283,566 shelters and tents (Jan 2026); Gaza media office: ~270,000 tents (Sep 2026)",
+   "verdict": "accurate",
+   "note": "Within normal rounding of available UN figures."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "על פי הספירה המעודכנת לחודש אוגוסט [של מרכז הלוויינות של האו\"ם] המספר הוא 233,000 אוהלים",
+   "source_figure": "Only public UNOSAT count found: 283,566 shelters and tents as of 11 Jan 2026. No August 2026 UNOSAT tent count located in UNOSAT/UNITAR/OCHA publications.",
+   "verdict": "unsupported",
+   "note": "UNOSAT's published products are reachable and on-topic but none corroborates 233,000 or an August update; the article also describes the UN check as done 'at the beginning of the year', which matches the January count of 283,566, not 233,000. Possibly an unpublished figure shared directly with Haaretz — cannot be verified from public sources."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "בכל אחד מהם חיות בממוצע שש נפשות",
+   "source_figure": "1.4M / 233,000 = 6.0; 1.4M / 250,000 = 5.6; 1.36M / 283,566 = 4.8",
+   "verdict": "imprecise",
+   "note": "An arithmetic derivation, not a sourced figure; holds only with the unverified 233,000 denominator. Against UNOSAT's published 283,566 the average is ~4.8."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "כמעט 70% מתושבי הרצועה חיים כיום באוהלים",
+   "source_figure": "OCHA (via Al Jazeera, Nov 2026): ~1.36M, ~65% of population, in tents and makeshift shelters",
+   "verdict": "accurate",
+   "note": "1.4M of ~2.1M = ~67%; consistent with OCHA's ~65%."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "שטח רצועת עזה הוא 365 קמ\"ר, אך העזתים נאלצים להסתפק ב־35% ממנו",
+   "source_figure": "Area restricted by Israeli forces: 64.9% (OCHA, Jun 2026); ~65% (Oct 2026)",
+   "verdict": "accurate",
+   "note": "35% remaining is consistent with the ~65% restricted-area figure; Strip area 365 sq km is the standard figure."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "הריכוז הגדול ביותר של אוהלים – כ־150 אלף מהם – הוקם בדרום הרצועה, באזור הידוע בשם המואסי",
+   "source_figure": "UNOSAT (Jan 2026): 148,648 shelters/tents in all of Khan Younis Governorate",
+   "verdict": "imprecise",
+   "note": "Matches UNOSAT's Khan Younis governorate total almost exactly, but that figure covers the whole governorate (and includes non-tent shelters), not Al-Mawasi alone; the Al-Mawasi zone also extends into Deir al-Balah. Attributed to the article's own mapping — no sub-governorate public figure found."
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "על פי מעקב האו\"ם יותר מ־80% מהמבנים נפגעו או נהרסו כליל",
+   "source_figure": "UNOSAT: 82% of structures destroyed or damaged (as of 16 Jun 2026)",
+   "verdict": "accurate",
+   "note": ""
+  },
+  {
+   "outlet": "haaretz",
+   "source_loc": "body",
+   "claim_text": "שלושה מקורות בלתי תלויים: קבוצת חוקרים עם אוקספורד וגולדסמית'ס, פרופ' עדי בן נון והאו\"ם; מיפוי למידת מכונה של Real Good Research ו-Algorithmic Governance Foundation על תמונות Planet Labs",
+   "source_figure": "Real Good Research 'TentNetFA' repo: CNN tent detection on Planet imagery, trained on Forensic Architecture (Goldsmiths) labels. No published Oxford/Goldsmiths tent-count report or Ben Nun figure located.",
+   "verdict": "source_not_found",
+   "note": "The method described exists (open-source repo), but no published output with the counts was found, so the independent cross-validation cannot be checked."
+  }
+ ],
+ "status": "complete"
+}

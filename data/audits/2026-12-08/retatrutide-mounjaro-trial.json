@@ -1,0 +1,135 @@
+{
+ "slug": "retatrutide-mounjaro-trial",
+ "topic_summary": "Eli Lilly TRIUMPH-5 head-to-head clinical trial: retatrutide vs Mounjaro (tirzepatide) weight-loss injections, % body weight lost.",
+ "items": [
+  {
+   "outlet": "ynet",
+   "url": "https://www.ynet.co.il/health/article/bkr8iyegxg",
+   "rank": 5,
+   "headline": "זריקות הרזיה ראש בראש: המנצחת איתה יורדים 30 ק\"ג בניסוי בין שתי זריקות ההרזיה של אלי לילי, רטטרוטייד הובילה לירידה של כרבע ממשקל הגוף, לעומת כחמישית עם מונג'רו",
+   "body_ok": 1,
+   "body_source": "webfetch extraction (summarized)",
+   "body_text": "Trial TRIUMPH-5, Eli Lilly. 863 adults with obesity grade 2/3 (BMI>=35), ~half with type 2 diabetes. Baseline weight 120.8kg, BMI 42.4. Weekly injection, retatrutide (up to 12mg) vs Mounjaro/tirzepatide (up to 15mg), max tolerated dose. Duration 80 weeks. Sites: US, Argentina, Germany, Poland, double-blind. Weight loss ALL participants: retatrutide ~30.8kg (25.7%) vs Mounjaro ~24kg (20.3%). Without diabetes: retatrutide 35.1kg (28.9%) vs Mounjaro 28.2kg (23.5%). With T2D: retatrutide 26.8kg (22.8%) vs Mounjaro 20.2kg (17.3%). Reached BMI<30: 50% (retatrutide) vs 32.7% (Mounjaro). Reached BMI<25: 18.6% vs 9.2% (company says not statistically corrected). Side effects (retatrutide vs Mounjaro): nausea 34.2%/31.8%, diarrhea 33%/26.9%, vomiting 18.6%/13.7%, dysesthesia 9.1%/2.6%, UTI 7%/3.9%, hypotension 5.6%/2.8%, discontinuation due to AEs 7.9%/3.9%. Data are top-line results released by manufacturer Eli Lilly, not yet published in a peer-reviewed journal; full analysis not yet released. Retatrutide not yet approved; Lilly plans FDA submission Q1 2027."
+  }
+ ],
+ "primary_source": {
+  "found": true,
+  "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+  "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+  "publisher": "Eli Lilly and Company (press release)",
+  "date": "2026-12-07",
+  "key_figures": {
+   "status": "Manufacturer-released topline results (Eli Lilly, 2026-12-07); NOT peer-reviewed; full results to be presented at a future medical meeting and journal. Retatrutide is investigational, not approved; BLA to FDA planned by Q1 2027.",
+   "trial": "TRIUMPH-5 (NCT06662383), phase 3, randomized 1:1, double-blind, 863 adults, BMI>=35, ~half with T2D, 80 weeks, US/Argentina/Germany/Poland",
+   "baseline": "mean weight 120.8 kg (266.3 lb), mean BMI 42.4",
+   "doses": "retatrutide up to 12 mg vs tirzepatide up to 15 mg weekly, maximum tolerated dose",
+   "estimand": "efficacy estimand (as if all randomized participants stayed on treatment); treatment-regimen estimand not reported",
+   "weight_loss_all": "25.7% (30.8 kg) vs 20.3% (24.0 kg)",
+   "weight_loss_no_T2D": "28.9% (35.1 kg) vs 23.5% (28.2 kg)",
+   "weight_loss_T2D": "22.8% (26.8 kg) vs 17.3% (20.2 kg)",
+   "BMI_lt_30": "50.0% vs 32.7% (nominal p<.001, not controlled for type 1 error)",
+   "BMI_lt_25": "18.6% vs 9.2% (nominal p<.001, not controlled for type 1 error)",
+   "AEs_reta_vs_tirz": "nausea 34.2/31.8; diarrhea 33.0/26.9; vomiting 18.6/13.7; constipation 18.1/19.7; decreased appetite 11.2/7.7; dysesthesia 9.1/2.6; UTI 7.0/3.9; hypotension 5.6/2.8; discontinuation due to AEs 7.9/3.9 (%)"
+  },
+  "search_notes": "English+Hebrew search. Lilly investor page located but returned HTTP 403 to fetch/curl; figures verified from two independent same-day trade-press reproductions of the release (hcplive.com, drugdiscoverytrends.com), consistent with each other and with search snippets of the release. Data are manufacturer topline, not peer-reviewed. Hebrew search found no other Hebrew primary source."
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "source_loc": "headline",
+   "claim_text": "המנצחת איתה יורדים 30 ק\"ג",
+   "source_figure": "Mean 30.8 kg loss (efficacy estimand) in a population with mean baseline weight 120.8 kg / BMI 42.4",
+   "verdict": "imprecise",
+   "note": "The 30 kg is a trial mean for a severely obese cohort (BMI>=35, mean 120.8 kg) under the efficacy estimand (assumes everyone stayed on treatment). Phrased as what 'one loses' with the drug, it reads as a typical individual outcome; absolute kg scale with baseline weight, so the % figure (25.7%) is the transferable one. Body text supplies the context."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "headline",
+   "claim_text": "רטטרוטייד הובילה לירידה של כרבע ממשקל הגוף, לעומת כחמישית עם מונג'רו",
+   "source_figure": "25.7% vs 20.3%",
+   "verdict": "accurate",
+   "note": "Correct rounding of the topline figures."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "863 adults with obesity grade 2/3 (BMI>=35), ~half with type 2 diabetes",
+   "source_figure": "863; BMI>=35; ~half T2D",
+   "verdict": "accurate",
+   "note": "Matches."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Baseline weight 120.8kg, BMI 42.4",
+   "source_figure": "120.8 kg; BMI 42.4",
+   "verdict": "accurate",
+   "note": "Matches."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Retatrutide up to 12mg vs Mounjaro up to 15mg, max tolerated dose; 80 weeks; US, Argentina, Germany, Poland; double-blind",
+   "source_figure": "Same",
+   "verdict": "accurate",
+   "note": "Design figures match the release."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "All participants: retatrutide ~30.8kg (25.7%) vs Mounjaro ~24kg (20.3%)",
+   "source_figure": "25.7% (30.8 kg) vs 20.3% (24.0 kg)",
+   "verdict": "accurate",
+   "note": "Matches; article does not name the efficacy estimand (assumes full adherence), a minor omission that tends to flatter both arms equally."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Without diabetes: 35.1kg (28.9%) vs 28.2kg (23.5%)",
+   "source_figure": "28.9% (35.1 kg) vs 23.5% (28.2 kg)",
+   "verdict": "accurate",
+   "note": "Matches."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "With T2D: 26.8kg (22.8%) vs 20.2kg (17.3%)",
+   "source_figure": "22.8% (26.8 kg) vs 17.3% (20.2 kg)",
+   "verdict": "accurate",
+   "note": "Matches."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Reached BMI<30: 50% vs 32.7%",
+   "source_figure": "50.0% vs 32.7% (not controlled for type 1 error)",
+   "verdict": "accurate",
+   "note": "Matches; article flags the lack of statistical correction for the BMI<25 figure, which per the source applies to both BMI-threshold comparisons."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Reached BMI<25: 18.6% vs 9.2% (not statistically corrected)",
+   "source_figure": "18.6% vs 9.2%, not controlled for type 1 error",
+   "verdict": "accurate",
+   "note": "Matches including the caveat."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Side effects: nausea 34.2/31.8, diarrhea 33/26.9, vomiting 18.6/13.7, dysesthesia 9.1/2.6, UTI 7/3.9, hypotension 5.6/2.8, discontinuation 7.9/3.9 (%)",
+   "source_figure": "Identical values in release",
+   "verdict": "accurate",
+   "note": "All seven AE rates match. Article omits constipation (18.1 vs 19.7, the one AE more common on tirzepatide) and decreased appetite; not material."
+  },
+  {
+   "outlet": "ynet",
+   "source_loc": "body",
+   "claim_text": "Top-line results from manufacturer, not peer-reviewed; retatrutide not approved; FDA submission planned Q1 2027",
+   "source_figure": "Topline, not peer-reviewed; investigational; BLA by Q1 2027",
+   "verdict": "accurate",
+   "note": "Article correctly carries the topline/unapproved caveats."
+  }
+ ],
+ "status": "complete"
+}
