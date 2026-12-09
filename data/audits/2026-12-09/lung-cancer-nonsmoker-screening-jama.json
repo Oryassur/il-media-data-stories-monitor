@@ -12,12 +12,57 @@
     }
   ],
   "primary_source": {
-    "status": "pending",
-    "url": null,
-    "title": null,
-    "note": "JAMA Oncology study, published online 2026-11-19, on small-cell lung cancer screening using Medicare data (17,099 SCLC patients, 949 screened before diagnosis)."
+    "status": "found",
+    "url": "https://jamanetwork.com/journals/jamaoncology/article-abstract/2856651",
+    "title": "Computed Tomography Screening and Small Cell Lung Cancer Stage Shift and Survival (Potter AL, ..., Sequist LV, Yang CJ; JAMA Oncology, published online 2026-11-19; doi:10.1001/jamaoncol.2026.4667)",
+    "note": "Abstract read on jamanetwork.com (full text not accessed). Retrospective SEER-Medicare cohort, US patients aged 65-78 diagnosed with SCLC 2015-2021, follow-up through 2022; median age 72.0; 52.6% female. Screened = >=1 LDCT screening in the 12 months before diagnosis. Abstract does not report smoking status; US LDCT screening eligibility (USPSTF/CMS) requires a heavy smoking history, so the screened group is by construction smokers/former smokers. Corroborated by ASCO Post (2026-12-03) and AuntMinnie write-ups. PubMed record 43056109 blocked by browser check."
   },
-  "claims": [],
+  "claims": [
+    {
+      "claim_text": "המחקר כלל 17,099 חולים שאובחנו עם סרטן ריאות מסוג תאים קטנים (SCLC), כולם מבוטחי Medicare",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "17,099 Medicare beneficiaries with SCLC, aged 65-78, diagnosed 2015-2021 (SEER-Medicare)",
+      "verdict": "accurate",
+      "note": "תואם את התקציר. טווח הגילים במחקר הוא 65–78 (חציון 72), כלומר האוכלוסייה כולה מבוגרת – לא 'בעיקר' 65+ אלא אך ורק."
+    },
+    {
+      "claim_text": "949 מהם עברו בדיקת סקר בשנה שלפני האבחנה",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "949 (5.5%) had >=1 LDCT screening in the 12 months before diagnosis; 16,150 unscreened",
+      "verdict": "accurate",
+      "note": "תואם את התקציר. הכתבה לא מציינת שמדובר ב-5.5% בלבד מהמדגם."
+    },
+    {
+      "claim_text": "בעת האבחנה, ל-44.2% מהנבדקים הייתה התפשטות מרוחקת, לעומת 70.4% מאלה שלא נבדקו",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "Distant-stage disease 44.2% screened vs 70.4% unscreened (P<.001)",
+      "verdict": "accurate",
+      "note": "תואם במדויק את התקציר; הממצא נשמר גם בניתוח מותאם ציון נטייה (propensity-matched)."
+    },
+    {
+      "claim_text": "שלוש שנים לאחר האבחנה, 28% מהנבדקים היו בחיים, לעומת 10.8% מאלה שלא נבדקו",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "3-year overall survival 28.0% screened vs 10.8% unscreened (P<.001)",
+      "verdict": "accurate",
+      "note": "תואם את התקציר. הכתבה מסייגת בצדק שמדובר במחקר תצפיתי ושאבחון מוקדם לבדו עשוי לנפח הישרדות נראית (lead-time bias) – הסתייגות נכונה ביחס לנתון זה."
+    },
+    {
+      "claim_text": "סרטן ריאות בלי סיגריה אחת: האם גם בני 40 צריכים להיבדק?",
+      "outlet": "ynet",
+      "location": "headline",
+      "verified_figure": "Study population: US Medicare patients aged 65-78 with SCLC; screened group defined by LDCT screening, which under US (USPSTF/CMS) rules requires a heavy smoking history. The abstract reports no data on never-smokers or on anyone under 65.",
+      "verdict": "overstated",
+      "note": "הכותרת ממסגרת את הסיפור סביב לא-מעשנים בני 40, אך הנתונים שהכתבה מביאה מגיעים ממחקר על בני 65–78 עם סרטן ריאות מסוג תאים קטנים – תת-סוג הקשור כמעט בלעדית לעישון – ושהנבדקים בו עברו סקר שזכאותו בארה\"ב מותנית בהיסטוריית עישון כבדה. המחקר אינו מספק שום נתון על לא-מעשנים או על צעירים, ולכן הצמדתו לשאלת סקר בני 40 שלא עישנו מרחיבה את היקף הממצא הרבה מעבר למה שהמקור תומך בו. גוף הכתבה עצמו (וד\"ר גל שטראוס) מסייג שהרחבה כזו דורשת ראיות חזקות יותר – הפער הוא בעיקר בכותרת."
+    }
+  ],
   "note": "Article quotes Dr. Gal Strauss (Sheba/Chosidman Cancer Center) cautioning the study is observational, not proof screening reduces mortality. Key figures to verify against the JAMA Oncology paper: 17,099 total patients; 949 screened within a year pre-diagnosis; 44.2% vs 70.4% distant-spread at diagnosis (screened vs unscreened); 28% vs 10.8% three-year survival. Also check headline's framing ('should 40-year-olds also get checked') against the study population, which is Medicare (≥65) and smoking-history-linked SCLC, not never-smokers in their 40s — likely scope mismatch between headline and study population.",
-  "summary_he": null
+  "summary_he": "הבעיה המרכזית בכתבת ynet היא בכותרת: היא שואלת אם גם בני 40 שלא עישנו 'סיגריה אחת' צריכים להיבדק, אך המחקר שעליו נשענת הכתבה (Potter ועמיתים, JAMA Oncology, 19.11.2026) בחן אך ורק חולי Medicare בני 65–78 עם סרטן ריאות מסוג תאים קטנים – תת-סוג הקשור כמעט בלעדית לעישון. קבוצת הנבדקים במחקר הוגדרה לפי בדיקת CT במינון נמוך, שהזכאות לה בארה\"ב מותנית בהיסטוריית עישון כבדה, והמחקר אינו מדווח על שום נתון לגבי לא-מעשנים או צעירים; לכן הכותרת מנפחת את היקף הממצא (verdict: overstated). לעומת זאת, כל הנתונים המספריים בגוף הכתבה תואמים במדויק את תקציר המאמר: 17,099 חולים, 949 שנבדקו בשנה שלפני האבחנה, 44.2% מול 70.4% עם התפשטות מרוחקת, ו-28% מול 10.8% הישרדות לשלוש שנים. הכתבה אינה מציינת שהנבדקים היו 5.5% בלבד מהמדגם, אך זו השמטה שאינה משנה את משמעות הנתונים. ראוי לציין שגוף הכתבה מסייג נכון: מדובר במחקר תצפיתי שאינו מוכיח הפחתת תמותה, ואבחון מוקדם לבדו עלול לנפח את ההישרדות הנראית. גם ד\"ר גל שטראוס מצוטט כמי שאומר שהרחבת הסקר ללא-מעשנים בשנות ה-40 דורשת ראיות חזקות יותר – כך שהפער הוא בין הכותרת לבין הגוף והמקור, לא בנתונים עצמם. פרטי הזכאות הישראליים (60–74, 20 שנות קופסה) נתמכים במקורות ציבוריים אך הם עובדת מדיניות ולא נשפטו כטענת דאטה.",
+  "claims_out_of_scope": [
+    "Israeli eligibility context (basket 2025 for 65-74, extended 2026 to 60-64, 20+ pack-years): policy/registry fact, not a data claim; age range and 20 pack-years corroborated by Maccabi eligibility page and Walla report on the 2026 basket, 15-year quit window not independently verified.",
+    "Quotes from Dr. Gal Strauss (event/attribution)."
+  ]
 }

@@ -12,12 +12,77 @@
     }
   ],
   "primary_source": {
-    "status": "partial",
-    "url": "https://www.gov.il/he/service/genetic-survey-before-or-during-pregnancy",
-    "title": "משרד הבריאות — בדיקות סקר גנטיות לפני או בזמן היריון (gov.il); + Singer et al., J Med Genet 2024 (expanded targeted preconception panel in Israel)",
-    "note": "Israeli Ministry of Health health-basket decision (expanded carrier screening added Nov 2024) and published carrier-frequency / birth-defect-risk literature for the Israeli population."
+    "status": "found_partial",
+    "url": "https://www.walla.co.il/news/israel/3797696",
+    "title": "משרד הבריאות (דרך וואלה, נוב' 2025): הסקר המורחב — 280 מחלות, 628 מוטציות, בתוקף מנובמבר 2024; Singer et al., J Med Genet 2024;61(8):783 (2.6% זוגות בסיכון); Nov-Klaiman et al. 2025 (PMC12669736: 650 וריאנטים ב-290 גנים)",
+    "note": "No single MoH decision document was directly reachable (gov.il returned 403). Panel size and start date corroborated by MoH figures reported by Walla, Leumit, Maccabi and a 2025 peer-reviewed commentary citing MoH Dept. of Community Genetics. No official national 'share of at-risk couples' or 'at-risk births per year' figure was found; closest is a 2024 private-panel cohort study.",
+    "additional_urls": [
+      "https://jmg-bmj-com.bibliotheek.ehb.be/content/61/8/783",
+      "https://blogs.bmj.com/jmg/2024/05/08/an-expanded-targeted-preconception-screening-panel-in-israel-findings-and-insights/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12669736/",
+      "https://www.leumit.co.il/en/pregnancy/before-your-pregnancy/genetic-screening-tests/",
+      "https://www.maccabi4u.co.il/eligibilites/5703/",
+      "https://www.gov.il/he/service/genetic-survey-before-or-during-pregnancy"
+    ]
   },
-  "claims": [],
+  "claims": [
+    {
+      "claim_text": "החל מנובמבר 2024 נוסף לסל הבריאות סקר גנטי מורחב",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "הסקר המורחב נכנס לתוקף בנובמבר 2024 (משרד הבריאות דרך וואלה; מכבי: החל מ-15.11.2024)",
+      "verdict": "accurate",
+      "note": "התאריך תואם את מקורות קופות החולים ומשרד הבריאות."
+    },
+    {
+      "claim_text": "הבדיקה המורחבת כוללת כ-600 מוטציות ללא תלות במוצא",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "628 מוטציות ב-280 מחלות (משרד הבריאות, 2025); 'יותר מ-650 מוטציות' / 650 וריאנטים ב-290 גנים (לאומית; Nov-Klaiman 2025)",
+      "verdict": "accurate",
+      "note": "'כ-600' הוא עיגול שמרני ומתאים לטווח 628–650 המדווח במקורות."
+    },
+    {
+      "claim_text": "לפני נובמבר 2024 נבדקו זוגות ל-20-30 מוטציות בהתאם למוצא",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "הסקר הקודם כלל בין 3 ל-30 מחלות (לא מוטציות), בהתאם למוצא (לאומית); לסיסטיק פיברוזיס לבדה נבדקו 18 וריאנטים לפני ההרחבה (Nov-Klaiman 2025)",
+      "verdict": "imprecise",
+      "note": "הכתבה מבלבלת בין מחלות למוטציות ומצמצמת את הטווח: המקור מדבר על 3–30 מחלות, ומספר המוטציות בפועל היה גבוה יותר עבור חלק מהמוצאים. הכיוון (קפיצה גדולה בהיקף) נכון, אך ההשוואה המספרית אינה מדויקת."
+    },
+    {
+      "claim_text": "כ-2% מהזוגות בישראל הם נשאים של אותה מוטציה",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "2.6% (79 מתוך 3,018 זוגות) זוגות בסיכון במחקר עוקבה על פאנל ממוקד פרטי (Singer et al., J Med Genet 2024) — כולל גם נשים נשאיות של מחלה בתאחיזה ל-X; לא נמצא נתון לאומי רשמי",
+      "verdict": "imprecise",
+      "note": "סדר הגודל סביר, אך המקור הקרוב ביותר שנמצא הוא מחקר יחיד על פאנל פרטי (ולא הסקר הלאומי) שמדווח 2.6% ובהגדרה רחבה יותר; הכתבה אינה מציינת מקור ומציגה את הנתון כנתון לאומי."
+    },
+    {
+      "claim_text": "כ-4,000 תינוקות נולדים מדי שנה בסיכון של 25% למחלה קשה כמו סיסטיק פיברוזיס או טיי-זקס",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "לא נמצא מקור ראשוני לנתון. חישוב גס (כ-2%–2.6% זוגות בסיכון × כ-180 אלף לידות בשנה) נותן כ-3,600–4,700 הריונות בסיכון — אך זה תרגיל אריתמטי, לא נתון מפורסם",
+      "verdict": "unsupported",
+      "note": "הכתבה אינה מייחסת את הנתון למקור, וחיפוש בעברית ובאנגלית לא העלה נתון רשמי. הניסוח גם מטעה: מדובר בהריונות של זוגות בסיכון 25%, לא ב'תינוקות שנולדים' עם סיכון."
+    },
+    {
+      "claim_text": "מעבדת הפוריות באיכילוב פועלת 26 שנה ללא טעויות מתועדות",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "לא נמצא מקור חיצוני (דו\"ח פיקוח, פרסום משרד הבריאות) המאשר או שולל את הנתון",
+      "verdict": "unsupported",
+      "note": "הנתון מבוסס על אמירת המוסד עצמו בלבד; אין מקור עצמאי. ראוי לציין שבנובמבר 2025 דווח על תקלות קריאה בסקר הלאומי (גן MECR, בדיקת BRCA) — שלא יוחסו לאיכילוב, אך ממחישות שטעויות מעבדה בתחום מתועדות."
+    },
+    {
+      "claim_text": "ישראל מעניקה את אחד המימונים הציבוריים הנדיבים בעולם לתחום",
+      "outlet": "n12",
+      "location": "body",
+      "verified_figure": "לא נמצא מקור השוואתי בינלאומי בכתבה או בחיפוש; ידוע שהסקר המורחב ניתן חינם לכלל האוכלוסייה (פעם אחת לזוג)",
+      "verdict": "unsupported",
+      "note": "הטענה סבירה בכיוונה (סקר לאומי חינמי ללא תלות במוצא הוא נדיר), אך אין בכתבה מקור השוואתי ולא נמצא מחקר המדרג את ישראל."
+    }
+  ],
   "note": "Most figures in the article are uncited / attributed only to the Ichilov clinic itself (26 years, zero errors; 'most generous public funding in the world'), which likely verdicts unsupported or source_not_found. The two most checkable claims: (1) expanded screen covers ~600 mutations vs 20-30 before Nov 2024; (2) ~2% of couples in Israel are both carriers of the same mutation, and ~4,000 babies/year are born with a 25% disease risk. Verify against Israeli MoH / genetics literature.",
-  "summary_he": null
+  "summary_he": "הכתבה של N12 על הסקר הגנטי המורחב מדויקת ברובה בנתוני הליבה של המדיניות, אך נשענת על כמה מספרים ללא מקור. הבעיה המשמעותית ביותר היא הנתון 'כ-4,000 תינוקות נולדים מדי שנה בסיכון של 25%': לא נמצא לו מקור ראשוני, והניסוח מבלבל בין הריונות של זוגות בסיכון לבין תינוקות שנולדים — אם כי חישוב גס מראה שסדר הגודל אינו מופרך. הנתון 'כ-2% מהזוגות נשאים של אותה מוטציה' קרוב לממצא של מחקר יחיד (2.6%, Singer ועמיתים, 2024), אך זה מחקר על פאנל פרטי ובהגדרה רחבה יותר, ולא נתון לאומי רשמי. ההשוואה 'לפני כן 20-30 מוטציות' אינה מדויקת: לפי המקורות נבדקו 3–30 מחלות (לא מוטציות), ולחלק מהמחלות נבדקו מוטציות רבות. לעומת זאת, מועד ההרחבה (נובמבר 2024) והיקף הבדיקה (כ-600; בפועל 628–650 מוטציות) מאומתים. הטענות על 26 שנות פעילות ללא טעויות במעבדת איכילוב ועל 'אחד המימונים הנדיבים בעולם' נשענות על אמירת המוסד והכתב בלבד, ללא מקור חיצוני. בסך הכול: 2 טענות מדויקות, 2 לא מדויקות ו-3 לא נתמכות; לא נמצאה טענה הסותרת את המקור."
 }

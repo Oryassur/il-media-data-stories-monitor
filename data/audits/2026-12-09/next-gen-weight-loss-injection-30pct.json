@@ -8,16 +8,40 @@
       "headline": "מבטיחה ירידה של 30% במשקל: הדור הבא של זריקות ההרזיה",
       "url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s1/1127559/",
       "body_ok": 0,
-      "body_note": "fetch returned HTTP 403 (bot-blocked), both via WebFetch and curl with browser UA; body unreachable"
+      "body_note": "fetch returned HTTP 403 (bot-blocked), both via WebFetch and curl with browser UA; body unreachable; re-tried by audit subagent 2026-12-09 via WebFetch: HTTP 403 again"
     }
   ],
   "primary_source": {
-    "status": "pending",
-    "url": null,
-    "title": null,
-    "note": "Headline doesn't name the drug; likely retatrutide, CagriSema, or another next-gen GLP-1/triple agonist in trials promising ~30% body-weight reduction. Search clinical-trial results (Phase 3 data) for whichever drug matches 'next generation' + '30% weight loss' framing circulating in Israeli health press this week."
+    "status": "found",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-powerful-weight-loss",
+    "title": "Lilly's triple agonist, retatrutide, delivered powerful weight loss in pivotal Phase 3 obesity trial (TRIUMPH-1)",
+    "publisher": "Eli Lilly and Company (press release)",
+    "date": "2026-05-21",
+    "secondary_relevant_source": {
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+      "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial (TRIUMPH-5)",
+      "date": "2026-12-07"
+    },
+    "key_figures": {
+      "TRIUMPH-1_primary": "80 weeks, 2,339 adults with obesity/overweight without T2D: mean weight loss 19.0% (4 mg), 25.9% (9 mg), 28.3% (12 mg) vs 2.2% placebo",
+      "TRIUMPH-1_30pct_figure": "30.3% (85.0 lb) = prespecified blinded extension to 104 weeks, only participants with baseline BMI>=35 (n=532 in extension), 12 mg arm; Lilly phrased it as 'up to an average of 30.3%'",
+      "TRIUMPH-1_responders": "45.3% of the 12 mg cohort lost >=30% of body weight",
+      "TRIUMPH-5_headtohead": "80 weeks, 863 adults BMI>=35: 25.7% retatrutide vs 20.3% tirzepatide (no T2D: 28.9% vs 23.5%; T2D: 22.8% vs 17.3%); efficacy estimand",
+      "status": "Manufacturer topline/press-release data; retatrutide investigational, not approved; BLA planned by Q1 2027"
+    },
+    "note": "Drug identified with medium-high confidence as Eli Lilly's retatrutide (triple GIP/GLP-1/glucagon agonist): it is the drug widely billed as the 'next generation' after Mounjaro in Israeli and international press, TRIUMPH-5 results were released Dec 7 2026 (2 days before the Kan headline), and its trial program is the only one with a published ~30% figure. Kan body unreachable, so the specific trial cited by Kan is not confirmed. Lilly investor page itself returned 403; figures verified via AJMC (TRIUMPH-1, quoting the release) and HCPLive/Pharmacy Times/Healio (TRIUMPH-5, Dec 7) plus the 2026-12-08 audit's verified figures."
   },
-  "claims": [],
+  "claims": [
+    {
+      "claim_text": "מבטיחה ירידה של 30% במשקל: הדור הבא של זריקות ההרזיה",
+      "outlet": "kan",
+      "location": "headline",
+      "verified_figure": "רטטרוטייד (אלי לילי), TRIUMPH-1: ממוצע 28.3% ב-80 שבועות במינון הגבוה (12 מ\"ג), 19.0%-25.9% במינונים הנמוכים; 30.3% רק בהרחבה ל-104 שבועות בתת-קבוצה עם BMI≥35 במינון 12 מ\"ג; 45.3% ממקבלי 12 מ\"ג ירדו 30% ומעלה. TRIUMPH-5 (פורסם 7.12.2026): ממוצע 25.7% (28.9% ללא סוכרת).",
+      "verdict": "imprecise",
+      "confidence": "medium",
+      "note": "הנתון 30% אמיתי, אך הוא התוצאה הטובה ביותר בתוכנית הניסויים: מינון מרבי, משך ארוך (104 שבועות) ותת-אוכלוסייה עם BMI≥35 — ולא הממוצע של הניסוי (28.3% במינון הגבוה, פחות במינונים נמוכים; 25.7% בניסוי TRIUMPH-5 שפורסם יומיים קודם). הכותרת משמיטה את המינון, את משך הטיפול ואת האוכלוסייה, והפועל 'מבטיחה' מציג את התוצאה המיטבית כצפי כללי. הפער מהממוצע במינון הגבוה קטן (כ-2 נקודות אחוז) וחברת לילי עצמה ניסחה 'עד 30.3%', ולכן הפסיקה היא 'לא מדויק' ולא 'מוגזם'; אם הכתבה עסקה ב-TRIUMPH-5 בלבד הפער גדול יותר. גוף הכתבה לא נגיש (403) ולכן לא ידוע אם הסייגים מופיעים בה; זיהוי התרופה ברמת ביטחון בינונית-גבוהה."
+    }
+  ],
   "note": "Body unreachable (body_ok=0) — per spec, audit the HEADLINE claim on its own since it carries a specific empirical figure (30% weight loss) even without body text.",
-  "summary_he": null
+  "summary_he": "הכותרת של כאן, 'מבטיחה ירידה של 30% במשקל: הדור הבא של זריקות ההרזיה', אינה מציינת את שם התרופה, וגוף הכתבה חסום (HTTP 403), ולכן נבדקה הכותרת בלבד. לפי העיתוי והניסוח, התרופה היא ככל הנראה רטטרוטייד של אלי לילי (אגוניסט משולש GLP-1/GIP/גלוקגון), שתוצאות ניסוי TRIUMPH-5 שלה מול מונג'רו פורסמו ב-7 בדצמבר, יומיים לפני הכותרת. הנתון '30%' אכן קיים במקור: בניסוי TRIUMPH-1 נרשמה ירידה ממוצעת של 30.3% — אבל רק בהרחבה ל-104 שבועות, בתת-קבוצה עם BMI של 35 ומעלה ובמינון המרבי של 12 מ\"ג. תוצאת הניסוי הראשית הייתה 28.3% ב-80 שבועות במינון הגבוה, ו-19%-26% במינונים הנמוכים; בניסוי TRIUMPH-5 הממוצע היה 25.7% (28.9% בקרב משתתפים ללא סוכרת). כלומר, הכותרת לוקחת את התוצאה המיטבית בתוכנית הניסויים ומציגה אותה כ'הבטחה' כללית, בלי לציין מינון, משך ואוכלוסייה. מאחר שהפער מהממוצע במינון הגבוה קטן יחסית ולילי עצמה ניסחה 'עד 30.3%', הפסיקה היא 'לא מדויק' (imprecise) ולא 'מוגזם' — אך היא גובלת בכך, במיוחד אם הכתבה עסקה ב-TRIUMPH-5. עוד ראוי לציין שמדובר בנתוני יצרן (הודעות לעיתונות), שהתרופה טרם אושרה, ושהנשירה עקב תופעות לוואי הייתה גבוהה יותר מאשר במונג'רו. רמת הביטחון בפסיקה בינונית, בשל אי-הוודאות לגבי הניסוי שהכתבה התבססה עליו."
 }

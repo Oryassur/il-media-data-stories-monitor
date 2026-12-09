@@ -12,12 +12,63 @@
     }
   ],
   "primary_source": {
-    "status": "pending",
-    "url": null,
-    "title": null,
-    "note": "Israel Democracy Institute, Security and Democracy Survey 2026 (National Security and Democracy Center + Viterbi Center for Public Opinion Research), fieldwork by Midgam, Aug 10-19 2026, N=607 Jewish Israelis 18+, margin of error 3.98%."
+    "status": "found",
+    "url": "https://www.idi.org.il/articles/67600",
+    "title": "סקר מיוחד לשנת 2026: צה\"ל והביטחון הלאומי בראי החברה הישראלית (המכון הישראלי לדמוקרטיה, 08.12.2026)",
+    "note": "Israel Democracy Institute, Security and Democracy Survey 2026 (National Security and Democracy Center + Viterbi Center for Public Opinion Research), fieldwork by Midgam, Aug 10-19 2026, N=607 Jewish Israelis 18+, margin of error 3.98%. Verified on IDI page: fieldwork 10-19 Aug 2026, N=607, ±3.98%, Midgam. The page contains NO 5x multiple and NO separate trust-in-government item.",
+    "pdf_url": "https://www.idi.org.il/media/33487/a-survey-of-jewish-public-opinion-on-military-and-national-security-issues.pdf"
   },
-  "claims": [],
+  "claims": [
+    {
+      "claim_text": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות",
+      "outlet": "ynet",
+      "location": "headline",
+      "verified_figure": "שאלת העדפה יחסית אחת: \"על מי סומכים יותר בקבלת החלטות לגבי פעילות מבצעית רחבת היקף\" — 51% על הדרג הצבאי, 9% על הדרג המדיני, 23% על שניהם באותה מידה, 14.5% על אף אחד (יחס 51/9≈5.7). אין בסקר מדד אמון נפרד בממשלה, והמכון לא מציג \"פי 5\".",
+      "verdict": "imprecise",
+      "note": "הכיוון נכון והכותרת אף מסייגת ל\"החלטות המבצעיות\", והמכון עצמו כותב \"סומכים הרבה יותר על הדרג הצבאי\". אבל \"פי 5\" הוא יחס בין שיעורי המעדיפים בשאלת בחירה כפויה, לא יחס בין רמות אמון: הכותרת מציגה אותו כאילו האמון בצה\"ל גבוה פי 5 מהאמון בממשלה. 23% סומכים על שניהם באותה מידה, כך ששיעור הסומכים על הדרג המדיני (לפחות כמו על הצבאי) הוא 32% ולא 9%. בנוסף, הסקר שאל על \"הדרג הצבאי\" ו\"הדרג המדיני\", לא על \"צה\"ל\" ו\"הממשלה\". המספר עצמו (51 מול 9) מדויק, ו\"פי 5\" הוא עיגול כלפי מטה של 5.7."
+    },
+    {
+      "claim_text": "79% מהיהודים נותנים אמון בצה\"ל (86% ב-2024, 81% ב-2025); מרכז 88%, שמאל 69%, ימין 78.5%",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "79% (אוג׳ 2026), 81% (אוק׳ 2025), 86% (אוק׳ 2024); מרכז 83%→88%, שמאל 71%→69%, ימין 83%→78.5%",
+      "verdict": "accurate",
+      "note": "תואם את המקור. מדד האמון הכללי בצה\"ל (79%) אינו מושווה בסקר לשום מדד אמון בממשלה, ולכן אינו יכול לשמש בסיס ל\"פי 5\"."
+    },
+    {
+      "claim_text": "63.5% נותנים אמון בפיקוד הבכיר; בימין 58%",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "63.5% (65% ב-2025, 62% ב-2024); ימין 58%",
+      "verdict": "accurate",
+      "note": "תואם את המקור."
+    },
+    {
+      "claim_text": "64% נותנים אמון ברמטכ\"ל (מרכז 84%, שמאל 68%, ימין 57%; חילונים 75.5%, חרדים 24%)",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "64%; מרכז 84%, שמאל 68%, ימין 57%; חילונים 75.5%, חרדים 24%",
+      "verdict": "accurate",
+      "note": "תואם את המקור."
+    },
+    {
+      "claim_text": "51% סומכים יותר על הדרג הצבאי בהחלטות מבצעיות, 9% על המדיני, 23% על שניהם, 14.5% על אף אחד; מרכז 74%, שמאל 73%, ימין 39% (14% מדיני, 30% שניהם)",
+      "outlet": "ynet",
+      "location": "body",
+      "verified_figure": "51% / 9% / 23% / 14.5%; מרכז 74%, שמאל 73%; ימין 39% צבאי, 14% מדיני, 30% שניהם",
+      "verdict": "accurate",
+      "note": "גוף הכתבה מציג נכון את השאלה ואת כל ההתפלגות. הבעייתיות היא רק בדחיסה לכותרת."
+    },
+    {
+      "claim_text": "שחיקת תפיסת הממלכתיות (ירידה בתפיסת הניטרליות הפוליטית של גופי הביטחון)",
+      "outlet": "ynet",
+      "location": "headline",
+      "verified_figure": "צה\"ל נתפס ניטרלי: 53% (61% ב-2025); מוסד 50.5% (61%), שב\"כ 45.5% (54.5%), משטרה 29% (35%)",
+      "verdict": "accurate",
+      "note": "\"ממלכתיות\" היא תווית של העיתון למדד הניטרליות הפוליטית, אבל הירידה שתוארה קיימת בנתונים."
+    }
+  ],
   "note": "Headline says trust in IDF is 'פי 5' (5x) that of the government. Body's actual figures: 51% trust the military echelon more on large-scale operational decisions vs 9% who trust the political echelon more (ratio ~5.67x) — a SPECIFIC comparative question about who to trust MORE on operational decisions, not a general 'trust in IDF' (79%) vs 'trust in government' (not given in extracted text) comparison. Check whether the primary IDI report supports generalizing this specific operational-trust question into the headline's blanket 'trust in IDF vs. government' framing — classic survey-subquestion-to-headline overstatement/misinterpretation pattern.",
-  "summary_he": null
+  "summary_he": "הבעיה העיקרית היא בכותרת של ynet, \"פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות\". היא מציגה יחס בין שיעורי המשיבים בשאלת העדפה יחסית כאילו היה יחס בין שתי רמות אמון. בסקר של המכון הישראלי לדמוקרטיה (פורסם ב-8.12.2026) נשאלו המשיבים על מי הם סומכים יותר בהחלטות על פעילות מבצעית רחבת היקף: 51% ענו הדרג הצבאי ו-9% הדרג המדיני. היחס הוא כ-5.7, ומכאן \"פי 5\". אבל 23% ענו שהם סומכים על שני הדרגים באותה מידה, ו-14.5% שאינם סומכים על אף אחד מהם, כך שאין כאן מדד של \"אמון בממשלה\". בסקר אין שאלת אמון נפרדת בממשלה, והמכון עצמו לא מציג \"פי 5\" אלא כותב שהציבור \"סומך הרבה יותר על הדרג הצבאי\". בנוסף, הסקר שאל על \"הדרג הצבאי\" ועל \"הדרג המדיני\", ולא על \"צה\"ל\" ועל \"הממשלה\". לכן הכותרת סווגה כלא מדויקת: הכיוון נכון והמספרים אמיתיים, אבל בסיס ההשוואה מטעה. כל הנתונים בגוף הכתבה תואמים את המקור: אמון בצה\"ל 79% (81% ב-2025, 86% ב-2024), אמון בפיקוד הבכיר 63.5%, אמון ברמטכ\"ל 64%, וגם הפילוחים לפי מחנות ולפי הגדרה דתית. גם \"שחיקת הממלכתיות\" שבכותרת נשענת על ירידה אמיתית בתפיסת צה\"ל כגוף ניטרלי פוליטית, מ-61% ל-53%.",
+  "secondary_finding": "No separately measured \"trust in government/political echelon\" item exists in this IDI wave; the only comparison basis is the relative-preference item. Other 2026 polls (e.g. JPPI, Mar 2026, per search snippet only: ~80% trust IDF command vs 54% government) imply a far smaller absolute gap than 5x, but they use different questions and samples and were not verified against primary documents."
 }

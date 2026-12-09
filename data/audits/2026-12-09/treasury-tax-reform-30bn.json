@@ -28,10 +28,10 @@
     }
   ],
   "primary_source": {
-    "status": "pending",
+    "status": "not_found",
     "url": null,
-    "title": null,
-    "note": "Likely the Income-from-Work Taxation Committee report (first since 2011 Trachtenberg committee); search Finance Ministry / Knesset Research Center publications"
+    "title": "דוח הוועדה לבחינת מיסוי הכנסות הפרט מעבודה (ועדת השלושה: אהרונוביץ, פרוזנפר, אברמזון), פורסם להערות הציבור 8.12.2026",
+    "note": "The committee document itself was not located online after Hebrew+English searches (gov.il search returns only the 2000 Ben-Bassat committee). Verification relies on detailed, mutually consistent coverage that relays the report's own figures: ynet https://www.ynet.co.il/economy/article/bj4jo00rl7g (itemized list of cancellations), Walla https://finance.walla.co.il/item/3878883 (revenue target + distributional table), Bizportal https://www.bizportal.co.il/general/news/article/20052141 (403 to fetcher; search snippet only). Verdicts below are against the report as relayed by these sources and should be re-checked once the document is found."
   },
   "claims": [],
   "note": "Headline claim is a flat '30 billion shekel' tax-benefit cancellation. n12's detailed breakdown of the SAME committee plan lists funding sources totaling only ~13bn/year, and total existing tax benefits on labor at ~27.5bn/year (roughly triple the 2011 level). Check whether '30bn' matches the committee's own total, is a rounding of 27.5bn, double-counts something, or is simply unsupported by the cited breakdown. Also check the claim 'the top deciles will specifically profit' (n12 only shows top QUINTILE marginal-rate cut, not deciles explicitly said to profit) vs n12's own figure 'top two deciles pay ~90% of income tax' as a sanity check.",

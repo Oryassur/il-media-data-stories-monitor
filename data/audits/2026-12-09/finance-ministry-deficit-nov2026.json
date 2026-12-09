@@ -12,10 +12,10 @@
     }
   ],
   "primary_source": {
-    "status": "pending",
-    "url": null,
-    "title": null,
-    "note": "Israel Ministry of Finance / Accountant General monthly budget performance report (דוח חודשי על ביצוע התקציב), November 2026"
+    "status": "corroborated_secondary",
+    "url": "https://www.ynet.co.il/economy/article/hynklpsexe",
+    "title": "משרד האוצר — נתוני ביצוע התקציב והכנסות המדינה לחודש נובמבר 2026 (פורסם 8.12.2026); הודעת gov.il המקורית לא נגישה (403/404), האימות נעשה מול סיקור מקביל של ynet, דבר ו-funder שמצטט את ההודעה",
+    "note": "The gov.il press release for Nov 2026 could not be fetched (gov.il pages 403, guessed BlobFolder PDF paths 404). Figures verified against near-verbatim reproductions of the MoF release in ynet (hynklpsexe), Davar (711373) and Funder ('משרד האוצר מפרסם את נתוני ביצוע התקציב והכנסות המדינה ממיסים לחודש נובמבר 2026')."
   },
   "claims": [],
   "note": "Rich official-statistics article: 12-month cumulative deficit 3.3% of GDP (Nov 2026, unchanged from Oct, vs 3.2% Sep); deficit target history (3.2%->3.6%->4.9%); tax revenue YTD NIS 553.5bn vs NIS 503.3bn same period last year (=10%); YTD expenditure NIS 604.8bn vs NIS 578.2bn (=4.6%); Nov deficit NIS 3.5bn vs NIS 3.4bn Nov 2025; YTD deficit through Nov NIS 51.3bn vs NIS 74.9bn same period last year; 2026 annual expenditure ceiling NIS 698.2bn with 13.4% remaining for Dec. Verify these against the actual MoF monthly release.",

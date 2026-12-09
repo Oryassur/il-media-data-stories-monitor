@@ -8,16 +8,31 @@
       "headline": "בור של 31.5 מיליארד שקל: מלכודת התקציב ההמשכי שמחכה לממשלה הבאה",
       "url": "https://www.themarker.com/news/macroeconomics/2026-12-08/ty-article-magazine/.premium/000001a2-4c39-dbb4-a5bf-fc3b20d50000",
       "body_ok": 0,
-      "body_note": "paywalled; only standfirst visible: '2027 תתחיל עם תקציב המשכי הקטן ב-31.5 מיליארד שקל' vs a 'normal' budget, no source named in visible text"
+      "body_note": "paywalled; only standfirst visible: '2027 תתחיל עם תקציב המשכי הקטן ב-31.5 מיליארד שקל' vs a 'normal' budget, no source named in visible text | auditor WebFetch 2026-12-09: still paywalled (subscriber-only); only headline, standfirst and a Janus-themed teaser visible; no source or methodology for 31.5bn visible."
     }
   ],
   "primary_source": {
-    "status": "pending",
+    "status": "identified_not_directly_read",
     "url": null,
-    "title": null,
-    "note": "Search for Finance Ministry / Knesset Research Center / Bank of Israel estimate of the 2027 continuity-budget ('תקציב המשכי') shortfall"
+    "title": "נומרטור משרד האוצר (אגף התקציבים) — עדכון יולי 2026: התחייבויות הממשלה לשנת 2027",
+    "note": "The Treasury Numerator (July 2026) puts 2027 firm government commitments at NIS 673.5bn; the statutory continuity-budget ceiling for 2027 is ~NIS 642bn (2026 effective base ~633bn excluding one-time allocations, +~1.3% population growth, per Basic Law: State Economy formula). 673.5-642=31.5. The Numerator document itself could not be located/opened online; figures confirmed via Calcalist (03.11.26, Shlomo Taitelbaum) and Calcalist Tech (04.11.26), Bizportal (403 on fetch, figures via search snippets). The 642bn ceiling is a journalistic derivation from the statutory formula, not an officially published Treasury number found in search. Formula background: Knesset Research & Information Center brief 'תקציב המשכי – שנת 2026'.",
+    "supporting_urls": [
+      "https://www.calcalist.co.il/local_news/article/r1rasn8tze",
+      "https://www.calcalistech.com/ctechnews/article/z3g4nx8j4",
+      "https://www.bizportal.co.il/capitalmarket/news/article/20050211",
+      "https://fs.knesset.gov.il/globaldocs/MMM/0e3ad0e6-e7e0-f011-a866-005056aa9911/2_0e3ad0e6-e7e0-f011-a866-005056aa9911_11_21369.pdf"
+    ]
   },
-  "claims": [],
-  "note": "Thin visible text (paywalled) but a specific, checkable figure: NIS 31.5bn gap between a 1/12-continuity budget and a 'normal' full 2027 budget. Primary source not yet identified from the article itself.",
-  "summary_he": null
+  "claims": [
+    {
+      "claim_text": "2027 תתחיל עם תקציב המשכי הקטן ב-31.5 מיליארד שקל מהתקציב ה\"נורמלי\" (כותרת: \"בור של 31.5 מיליארד שקל\")",
+      "outlet": "themarker",
+      "location": "headline",
+      "verified_figure": "התחייבויות הממשלה ל-2027 לפי נומרטור האוצר (יולי 2026): 673.5 מיליארד ש\"ח; תקרת התקציב ההמשכי ל-2027 לפי הנוסחה בחוק: כ-642 מיליארד ש\"ח; פער: 31.5 מיליארד ש\"ח",
+      "verdict": "accurate",
+      "note": "הנתון תואם בדיוק את החישוב 673.5 פחות 642 = 31.5 מיליארד ש\"ח, כפי שפורסם בכלכליסט (3.11.26) על בסיס נומרטור האוצר. מסמך הנומרטור עצמו לא אותר ולא נקרא ישירות, ותקרת ה-642 היא חישוב עיתונאי לפי הנוסחה בחוק ולא נתון רשמי שפורסם. 'התקציב הנורמלי' בכתבה הוא בפועל רשימת ההתחייבויות הקשיחות בנומרטור, ולא תקציב מאושר. לפי הערכת כלכליסט הצורך בפועל גבוה יותר (כ-720 מיליארד, פער של כ-80 מיליארד), ולכן 31.5 מיליארד הוא הערכה שמרנית של הפער. גוף הכתבה חסום (paywall), ולכן נבדקו רק הכותרת והפתיח."
+    }
+  ],
+  "note": "Thin visible text (paywalled) but a specific, checkable figure: NIS 31.5bn gap between a 1/12-continuity budget and a 'normal' full 2027 budget. Primary source not yet identified from the article itself. | Audit complete 2026-12-09: verdict accurate (arithmetic matches Treasury Numerator 673.5bn minus statutory ceiling ~642bn); Numerator doc not read directly.",
+  "summary_he": "הכתבה של TheMarker (איתמר ששון, 8.12.26) נמצאת מאחורי חומת תשלום, ולכן נבדקו רק הכותרת והפתיח, שלפיהם 2027 תתחיל עם תקציב המשכי הקטן ב-31.5 מיליארד שקל מהתקציב ה\"נורמלי\". המקור הראשוני שאותר לנתון הוא נומרטור משרד האוצר (עדכון יולי 2026), שלפיו ההתחייבויות הקשיחות של הממשלה ל-2027 הן 673.5 מיליארד ש\"ח. תקרת התקציב ההמשכי ל-2027 נאמדת בכ-642 מיליארד ש\"ח: בסיס 2026 בניכוי ההוצאות החד-פעמיות, כ-633 מיליארד, בתוספת גידול אוכלוסייה של כ-1.3%. ההפרש בין שני הנתונים הוא בדיוק 31.5 מיליארד ש\"ח, וכלכליסט פרסם אותו כבר ב-3.11.26. לכן הנתון בכותרת מדויק (accurate), ולא נמצאו בו טעות או פרשנות שגויה. שתי הסתייגויות: מסמך הנומרטור עצמו לא אותר ולא נקרא ישירות, וה-642 הוא חישוב לפי הנוסחה בחוק ולא מספר רשמי שפורסם. נוסף על כך, 'התקציב הנורמלי' הוא בפועל רשימת ההתחייבויות בנומרטור, והערכות עצמאיות (כלכליסט) מציבות את הצורך האמיתי בכ-720 מיליארד ש\"ח, כלומר פער של כ-80 מיליארד. מכאן ש-31.5 מיליארד הוא הערכה שמרנית ולא מוגזמת."
 }
