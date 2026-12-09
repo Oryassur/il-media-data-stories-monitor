@@ -1,0 +1,23 @@
+{
+  "slug": "finance-ministry-deficit-nov2026",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 10,
+      "headline": "הגירעון נותר בשיעור 3.3%; הכנסות המדינה ממסים עלו ב–10%",
+      "url": "https://www.themarker.com/news/2026-12-08/ty-article/000001a2-5561-de2c-a7f3-dd7d5ffa0000",
+      "body_ok": 1,
+      "body_note": "fetched: monthly deficit table, revenue/expenditure figures, all attributed to Finance Ministry"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "Israel Ministry of Finance / Accountant General monthly budget performance report (דוח חודשי על ביצוע התקציב), November 2026"
+  },
+  "claims": [],
+  "note": "Rich official-statistics article: 12-month cumulative deficit 3.3% of GDP (Nov 2026, unchanged from Oct, vs 3.2% Sep); deficit target history (3.2%->3.6%->4.9%); tax revenue YTD NIS 553.5bn vs NIS 503.3bn same period last year (=10%); YTD expenditure NIS 604.8bn vs NIS 578.2bn (=4.6%); Nov deficit NIS 3.5bn vs NIS 3.4bn Nov 2025; YTD deficit through Nov NIS 51.3bn vs NIS 74.9bn same period last year; 2026 annual expenditure ceiling NIS 698.2bn with 13.4% remaining for Dec. Verify these against the actual MoF monthly release.",
+  "summary_he": null
+}

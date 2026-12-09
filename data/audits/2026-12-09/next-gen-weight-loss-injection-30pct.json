@@ -1,0 +1,23 @@
+{
+  "slug": "next-gen-weight-loss-injection-30pct",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "kan",
+      "rank": 15,
+      "headline": "מבטיחה ירידה של 30% במשקל: הדור הבא של זריקות ההרזיה",
+      "url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s1/1127559/",
+      "body_ok": 0,
+      "body_note": "fetch returned HTTP 403 (bot-blocked), both via WebFetch and curl with browser UA; body unreachable"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "Headline doesn't name the drug; likely retatrutide, CagriSema, or another next-gen GLP-1/triple agonist in trials promising ~30% body-weight reduction. Search clinical-trial results (Phase 3 data) for whichever drug matches 'next generation' + '30% weight loss' framing circulating in Israeli health press this week."
+  },
+  "claims": [],
+  "note": "Body unreachable (body_ok=0) — per spec, audit the HEADLINE claim on its own since it carries a specific empirical figure (30% weight loss) even without body text.",
+  "summary_he": null
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "continuity-budget-gap-31.5bn",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 6,
+      "headline": "בור של 31.5 מיליארד שקל: מלכודת התקציב ההמשכי שמחכה לממשלה הבאה",
+      "url": "https://www.themarker.com/news/macroeconomics/2026-12-08/ty-article-magazine/.premium/000001a2-4c39-dbb4-a5bf-fc3b20d50000",
+      "body_ok": 0,
+      "body_note": "paywalled; only standfirst visible: '2027 תתחיל עם תקציב המשכי הקטן ב-31.5 מיליארד שקל' vs a 'normal' budget, no source named in visible text"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "Search for Finance Ministry / Knesset Research Center / Bank of Israel estimate of the 2027 continuity-budget ('תקציב המשכי') shortfall"
+  },
+  "claims": [],
+  "note": "Thin visible text (paywalled) but a specific, checkable figure: NIS 31.5bn gap between a 1/12-continuity budget and a 'normal' full 2027 budget. Primary source not yet identified from the article itself.",
+  "summary_he": null
+}

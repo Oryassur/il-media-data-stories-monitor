@@ -1,0 +1,23 @@
+{
+  "slug": "lung-cancer-nonsmoker-screening-jama",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 9,
+      "headline": "סרטן ריאות בלי סיגריה אחת: האם גם בני 40 צריכים להיבדק?",
+      "url": "https://www.ynet.co.il/health/article/rjfkbfxj7e",
+      "body_ok": 1,
+      "body_note": "fetched via WebFetch summary"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "JAMA Oncology study, published online 2026-11-19, on small-cell lung cancer screening using Medicare data (17,099 SCLC patients, 949 screened before diagnosis)."
+  },
+  "claims": [],
+  "note": "Article quotes Dr. Gal Strauss (Sheba/Chosidman Cancer Center) cautioning the study is observational, not proof screening reduces mortality. Key figures to verify against the JAMA Oncology paper: 17,099 total patients; 949 screened within a year pre-diagnosis; 44.2% vs 70.4% distant-spread at diagnosis (screened vs unscreened); 28% vs 10.8% three-year survival. Also check headline's framing ('should 40-year-olds also get checked') against the study population, which is Medicare (≥65) and smoking-history-linked SCLC, not never-smokers in their 40s — likely scope mismatch between headline and study population.",
+  "summary_he": null
+}

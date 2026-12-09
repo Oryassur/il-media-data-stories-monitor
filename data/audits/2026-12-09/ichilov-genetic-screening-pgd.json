@@ -1,0 +1,23 @@
+{
+  "slug": "ichilov-genetic-screening-pgd",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 8,
+      "headline": "מהפכה גנטית \"העובר שיוחזר לא יחלה\": בדיקת הדם שמשנה את הגורל הגנטי",
+      "url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-fbe8c83b6d052a1032.htm",
+      "body_ok": 1,
+      "body_note": "fetched via WebFetch summary"
+    }
+  ],
+  "primary_source": {
+    "status": "partial",
+    "url": "https://www.gov.il/he/service/genetic-survey-before-or-during-pregnancy",
+    "title": "משרד הבריאות — בדיקות סקר גנטיות לפני או בזמן היריון (gov.il); + Singer et al., J Med Genet 2024 (expanded targeted preconception panel in Israel)",
+    "note": "Israeli Ministry of Health health-basket decision (expanded carrier screening added Nov 2024) and published carrier-frequency / birth-defect-risk literature for the Israeli population."
+  },
+  "claims": [],
+  "note": "Most figures in the article are uncited / attributed only to the Ichilov clinic itself (26 years, zero errors; 'most generous public funding in the world'), which likely verdicts unsupported or source_not_found. The two most checkable claims: (1) expanded screen covers ~600 mutations vs 20-30 before Nov 2024; (2) ~2% of couples in Israel are both carriers of the same mutation, and ~4,000 babies/year are born with a 25% disease risk. Verify against Israeli MoH / genetics literature.",
+  "summary_he": null
+}

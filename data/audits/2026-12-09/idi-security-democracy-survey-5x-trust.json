@@ -1,0 +1,23 @@
+{
+  "slug": "idi-security-democracy-survey-5x-trust",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 18,
+      "headline": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
+      "url": "https://www.ynet.co.il/news/article/h12vk5slql",
+      "body_ok": 1,
+      "body_note": "fetched via WebFetch summary"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "Israel Democracy Institute, Security and Democracy Survey 2026 (National Security and Democracy Center + Viterbi Center for Public Opinion Research), fieldwork by Midgam, Aug 10-19 2026, N=607 Jewish Israelis 18+, margin of error 3.98%."
+  },
+  "claims": [],
+  "note": "Headline says trust in IDF is 'פי 5' (5x) that of the government. Body's actual figures: 51% trust the military echelon more on large-scale operational decisions vs 9% who trust the political echelon more (ratio ~5.67x) — a SPECIFIC comparative question about who to trust MORE on operational decisions, not a general 'trust in IDF' (79%) vs 'trust in government' (not given in extracted text) comparison. Check whether the primary IDI report supports generalizing this specific operational-trust question into the headline's blanket 'trust in IDF vs. government' framing — classic survey-subquestion-to-headline overstatement/misinterpretation pattern.",
+  "summary_he": null
+}

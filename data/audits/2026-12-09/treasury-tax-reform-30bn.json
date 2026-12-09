@@ -1,0 +1,39 @@
+{
+  "slug": "treasury-tax-reform-30bn",
+  "date": "2026-12-09",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 3,
+      "headline": "ביטול הטבות מס ב־30 מיליארד שקל: האוצר הציג תוכנית גזירות",
+      "url": "https://www.haaretz.co.il/tmr/news/macroeconomics/2026-12-08/ty-article/.premium/000001a2-55b1-d119-a1b3-7db1b47d0000",
+      "body_ok": 0,
+      "body_note": "paywalled (.premium), only standfirst visible"
+    },
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "תוכנית הגזירות שהציגו בכירי האוצר: ביטול הטבות מס ב–30 מיליארד שקל",
+      "url": "https://www.themarker.com/news/macroeconomics/2026-12-08/ty-article/.premium/000001a2-55b1-d119-a1b3-7db1b47d0000",
+      "body_ok": 0,
+      "body_note": "same article id as haaretz (sister publication), paywalled"
+    },
+    {
+      "outlet": "n12",
+      "rank": 4,
+      "headline": "השינוי שיכול לפגוע במשכורת, והסוף לפטור ממע\"מ באילת תוכנית האוצר נחשפת: דווקא העשירונים העליונים ירוויחו",
+      "url": "https://www.mako.co.il/news-money/calculators/Article-28413a107e552a1032.htm",
+      "body_ok": 1,
+      "body_note": "fetched, Bizportal byline, detailed breakdown"
+    }
+  ],
+  "primary_source": {
+    "status": "pending",
+    "url": null,
+    "title": null,
+    "note": "Likely the Income-from-Work Taxation Committee report (first since 2011 Trachtenberg committee); search Finance Ministry / Knesset Research Center publications"
+  },
+  "claims": [],
+  "note": "Headline claim is a flat '30 billion shekel' tax-benefit cancellation. n12's detailed breakdown of the SAME committee plan lists funding sources totaling only ~13bn/year, and total existing tax benefits on labor at ~27.5bn/year (roughly triple the 2011 level). Check whether '30bn' matches the committee's own total, is a rounding of 27.5bn, double-counts something, or is simply unsupported by the cited breakdown. Also check the claim 'the top deciles will specifically profit' (n12 only shows top QUINTILE marginal-rate cut, not deciles explicitly said to profit) vs n12's own figure 'top two deciles pay ~90% of income tax' as a sanity check.",
+  "summary_he": null
+}
