@@ -1,0 +1,40 @@
+{
+ "slug": "manpowergroup-q1-2027-employment-outlook",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 6,
+   "headline": "למרות ה–AI: צפי התעסוקה לרבעון הראשון בשיא, במיוחד בענף אחד",
+   "url": "https://www.themarker.com/career/2026-12-10/ty-article/.premium/000001a2-5a1f-dae2-a9af-7e7f72f60000",
+   "body_ok": 0,
+   "body_note": "paywalled beyond lead; visible: ManpowerGroup Employment Outlook Survey for Israel Q1 2027: 38% net positive outlook (highest in survey's 15-year history, above global figure); finance sector 60% positive; high-tech 44% positive; quote on employers still wanting to hire despite more labor-saving tools"
+  }
+ ],
+ "primary_source": {
+  "status": "not_found",
+  "url": null,
+  "title": "ManpowerGroup Employment Outlook Survey, Israel, Q1 2027 (expected release ~December 2026)",
+  "note": "Genuine multilingual search (Hebrew + English) across ManpowerGroup's investor-relations site, MEOS report pages, and general web search failed to locate a published Q1 2027 release. The most recent indexed data found is Q4 2026 (global NEO ~29%; Israel ~34%, behind UAE 41% and Sweden 39%) and Q2/Q3 2026. The Q1 2027 edition is plausible (ManpowerGroup publishes quarterly) but was not reachable at audit time -- likely too recent to be indexed, not because it doesn't exist."
+ },
+ "claims": [
+  {
+   "claim_text": "Q1 2027 net employment outlook for Israel: 38% positive, highest in the survey's 15-year history, above the global figure",
+   "outlet": "themarker",
+   "location": "body",
+   "verified_figure": "not locatable at audit time; most recent confirmed Israel figure is Q4 2026 at 34%",
+   "verdict": "source_not_found",
+   "note": "לא אותר פרסום רשמי של מנפאואר לרבעון הראשון של 2027 בחיפוש מקיף (עברית ואנגלית); הנתון הזמין האחרון (רבעון רביעי 2026) מציב את ישראל על 34%, ולא ניתן לאשר או להפריך את הטענה ל-38% ול'שיא של 15 שנה' ללא גישה לדוח המקורי."
+  },
+  {
+   "claim_text": "Financial services sector: 60% positive outlook; high-tech: 44% positive",
+   "outlet": "themarker",
+   "location": "body",
+   "verified_figure": "not locatable at audit time",
+   "verdict": "source_not_found",
+   "note": "לא אותר פילוח סקטוריאלי עבור רבעון ראשון 2027; הפילוח העדכני שנמצא (רבעון שני 2026) מציג נתונים שונים מאוד (מידע 41%, פיננסים 35%), ואינו ניתן להשוואה ישירה לרבעון הנדון."
+  }
+ ],
+ "note": "Genuine search for the specific Q1 2027 Israel release failed; this appears to be a timing/indexing gap rather than evidence the figures are wrong.",
+ "summary_he": "הכתבה ב-TheMarker מצטטת את סקר התעסוקה של חברת מנפאואר (ManpowerGroup) לרבעון הראשון של 2027, לפיו ציפיות התעסוקה בישראל עומדות על 38% - השיא בתולדות הסקר (15 שנה) - עם בלט לענף הפיננסים (60%) וההיי-טק (44%). חיפוש מקיף ברשת, בעברית ובאנגלית, לא הצליח לאתר את הפרסום הרשמי של מנפאואר לרבעון הזה: הנתון העדכני ביותר שנמצא הוא לרבעון הרביעי של 2026, שבו ישראל עמדה על 34% (מאחורי האמירויות ושוודיה). מכיוון שמנפאואר כן מפרסמת דוחות רבעוניים קביעים, סביר שהפרסום לרבעון הראשון של 2027 פשוט חדש מכדי להיות מאונדקס במנועי החיפוש במועד הביקורת, ולא שהנתון שגוי. בשל כך לא ניתן לאשר או להפריך את הנתונים שבכתבה (38%, שיא 15 שנה, פיננסים 60%, היי-טק 44%), והם מסומנים כ'מקור לא נמצא' - לא כטענה בלתי נתמכת, אלא כהודאה בכך שהחיפוש לא הגיע למקור הראשוני."
+}

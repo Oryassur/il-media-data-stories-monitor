@@ -1,0 +1,48 @@
+{
+ "slug": "ai-scam-fraud-losses-2026",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "n12",
+   "rank": 19,
+   "headline": "הכפיל שמייצר כסף? הונאות ה-AI שגונבות מיליארדים מהציבור",
+   "url": "https://www.mako.co.il/news-money/tech12/Article-df76b726a3752a1026.htm",
+   "body_ok": 1,
+   "body_note": "fetched: article cites unnamed 'economic data' for AI-fraud losses: 2024 ~$335M, 2025 ~$2.52B, H1 2026 ~$972M; no source/study named for these figures; rest of article is anecdotal fraud cases (deepfakes, voice clones)"
+  }
+ ],
+ "primary_source": {
+  "status": "found_secondary",
+  "url": "https://surfshark.com/research/deepfake-fraud-statistics",
+  "title": "Surfshark, \"Deepfake Fraud Statistics\" research dataset (cumulative, periodically updated)",
+  "note": "The N12 article itself names NO source for its figures ('economic data' only) -- this is itself notable. Independent search found a near-exact match in Surfshark's deepfake-fraud research: 2024 losses $335M and 2025 losses $2.52bn match the article's figures precisely. However the article's 'first half of 2026: ~$972M' does NOT match Surfshark's actual first-half-2026 figure ($764M) -- $972M instead corresponds to Surfshark's cumulative Jan-Sept 2026 (first three quarters) figure, per a later Surfshark release."
+ },
+ "claims": [
+  {
+   "claim_text": "2024: AI/deepfake fraud losses ~$335 million",
+   "outlet": "n12",
+   "location": "body",
+   "verified_figure": "Surfshark deepfake fraud research: $335 million, 2024",
+   "verdict": "accurate",
+   "note": "הנתון תואם במדויק את מאגר הנתונים של Surfshark, אך הכתבה עצמה לא ציינה כל מקור עבור הנתון."
+  },
+  {
+   "claim_text": "2025: AI/deepfake fraud losses jumped to ~$2.52 billion",
+   "outlet": "n12",
+   "location": "body",
+   "verified_figure": "Surfshark deepfake fraud research: $2.52 billion, 2025",
+   "verdict": "accurate",
+   "note": "הנתון תואם במדויק את מאגר הנתונים של Surfshark, אך הכתבה עצמה לא ציינה כל מקור עבור הנתון."
+  },
+  {
+   "claim_text": "First half of 2026: AI/deepfake fraud damage estimated at ~$972 million",
+   "outlet": "n12",
+   "location": "body",
+   "verified_figure": "Surfshark's actual H1-2026 (Jan-June) figure is $764 million; the $972 million figure corresponds to Surfshark's Jan-September 2026 (first THREE quarters) cumulative figure",
+   "verdict": "misinterpreted",
+   "note": "הנתון של 972 מיליון דולר אמיתי במאגר של Surfshark, אך הוא מתייחס לתשעת החודשים הראשונים של 2026 (ינואר-ספטמבר) ולא ל'מחצית הראשונה' כפי שנכתב בכתבה; המחצית הראשונה האמיתית (ינואר-יוני) עומדת על 764 מיליון דולר. ייחוס הנתון לתקופת זמן שגויה משנה את הקצב הנתפס של הגידול בהונאות."
+  }
+ ],
+ "note": "Article cited no source at all for its headline figures -- worth flagging regardless of the fact that a plausible matching dataset (Surfshark) was found.",
+ "summary_he": "הכתבה ב-N12 טוענת שהונאות מבוססות AI (דיפ-פייק) גנבו מהציבור העולמי 335 מיליון דולר ב-2024, שהסכום טפס ל-2.52 מיליארד דולר ב-2025, ושבמחצית הראשונה של 2026 ההיזק מוערך ב-972 מיליון דולר - אך הכתבה עצמה לא נותנת שום מקור לנתונים האלה, ומסתפקת בניסוח המעורפל 'נתונים כלכליים'. בבדיקה נמצא מאגר נתונים של חברת Surfshark שמתעד הונאות דיפ-פייק עולמיות, ושני הנתונים הראשונים (335 מיליון ב-2024 ו-2.52 מיליארד ב-2025) תואמים אותו במדויק. הנתון השלישי, לעומת זאת, מוטעה: 972 מיליון דולר הוא אכן נתון אמיתי מתוך אותו מאגר, אך הוא מתייחס לתשעת החודשים הראשונים של 2026 (ינואר-ספטמבר) ולא ל'מחצית הראשונה' כנטען בכתבה - המחצית הראשונה האמיתית (ינואר-יוני) עומדת על 764 מיליון דולר בלבד. כלומר, הכתבה מציגה היקף הונאות גבוה יותר ולתקופה קצרה יותר ממה שהמקור בפועל מראה, מה שמעוות את קצב הגידול הנתפס. בנוסף, העובדה שהכתבה לא ציינה שום מקור לנתונים כלל, גם כשהם נכונים, היא כשל שקיפות שראוי לציון."
+}

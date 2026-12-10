@@ -1,0 +1,48 @@
+{
+ "slug": "channel14-anti-haredi-statements-2x6",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 10,
+   "headline": "\"נוכלים\" ו\"כפויי טובה\": הנתונים שחושפים איך ערוץ 14 התהפך על החרדים",
+   "url": "https://www.themarker.com/news/themedia/2026-12-09/ty-article/.premium/000001a2-5aa6-d148-a9b7-dabecb450000",
+   "body_ok": 0,
+   "body_note": "paywalled beyond lead; visible: statements against Haredim on Channel 14 rose 2.6x over the past two weeks per 'empirical examination' by the Movement for Public Press (התנועה לעיתונות ציבורית); baseline/comparison window not specified in visible text; names host Yinon Magal (also on 103FM)"
+  },
+  {
+   "outlet": "haaretz",
+   "rank": 6,
+   "headline": "הנתונים חושפים איך ערוץ 14 התהפך על החרדים",
+   "url": "https://www.haaretz.co.il/tmr/news/themedia/2026-12-09/ty-article/.premium/000001a2-5aa6-d148-a9b7-dabecb450000",
+   "body_ok": 0,
+   "body_note": "same article content as TheMarker (shared Haaretz-TheMarker byline/content), paywalled identically"
+  }
+ ],
+ "primary_source": {
+  "status": "not_found",
+  "url": null,
+  "title": "Movement for Public Press (התנועה לעיתונות ציבורית) report on Channel 14's Haredi coverage",
+  "note": "Two genuine Hebrew-language searches (direct search for the organization name + Channel 14 + Haredim + the 2.6x figure, and a broader search for any 2026 report by this organization on Channel 14) failed to locate the report. Related-but-distinct findings: a Sapir University academic content-analysis study of Channel 14's 2024 broadcasts on 'anti-journalism' criteria (different metric, different methodology, different outlet-type); a Le Monde investigation citing 500+ 'exceptional' statements on Channel 14 since October 2023 (different metric: cumulative count over ~2 years, not a 2-week rate-of-change); and unrelated regulatory/licensing disputes between Channel 14 and the Second Authority. None of these corroborate the specific '2.6x over two weeks' claim."
+ },
+ "claims": [
+  {
+   "claim_text": "מספר ההתבטאויות נגד החרדים בערוץ 14 זינק בשבועיים האחרונים פי 2.6, לפי 'בחינה אמפירית' של התנועה לעיתונות ציבורית",
+   "outlet": "themarker",
+   "location": "headline/body",
+   "verified_figure": "could not be located after genuine multilingual search",
+   "verdict": "source_not_found",
+   "note": "לא אותר הדוח המקורי של התנועה לעיתונות ציבורית, לא דרך אתר הארגון ולא דרך סיקור משני; מחקרים קרובים שנמצאו (מחקר אנטי-עיתונות של אוניברסיטת ספיר, תחקיר לה מונד) בודקים מדדים שונים לחלוטין ואינם יכולים לאשר או להפריך את הנתון הספציפי הזה."
+  },
+  {
+   "claim_text": "same claim as republished on Haaretz (shared content)",
+   "outlet": "haaretz",
+   "location": "headline/body",
+   "verified_figure": "could not be located after genuine multilingual search",
+   "verdict": "source_not_found",
+   "note": "תוכן משותף עם הכתבה ב-TheMarker; אותה מסקנה חלה."
+  }
+ ],
+ "note": "Primary report not locatable; verdict is source_not_found rather than unsupported, since this kind of niche-NGO content-monitoring report may simply not be indexed/public, not because the claim is fabricated.",
+ "summary_he": "הכתבה המשותפת ל-TheMarker ול-Haaretz טוענת, בהתבסס על 'בחינה אמפירית' של התנועה לעיתונות ציבורית, שמספר ההתבטאויות נגד החרדים בערוץ 14 זינק בשבועיים האחרונים פי 2.6. חיפוש מקיף בעברית - גם לפי שם הארגון המדויק וגם לפי הנתון המספרי - לא הצליח לאתר את הדוח המקורי, לא באתר הארגון ולא בסיקור עצמאי אחר. נמצאו שני מחקרים קרובים בנושא אך שונים במובהק: מחקר של אוניברסיטת ספיר על 'אנטי-עיתונות' בשידורי ערוץ 14 ב-2024 (מתודולוגיה שונה לחלוטין), ותחקיר של לה מונד שמדבר על יותר מ-500 התבטאויות חריגות מצטברות מאז אוקטובר 2023 (מדד מצטבר על פני כשנתיים, ולא קצב שינוי על פני שבועיים). בלי גישה לדוח המקורי, אי אפשר לאשר את הבסיס להשוואה (לעומת מה נמדד פי 2.6?), את גודל המדגם או את שיטת הספירה. הממצא מסומן כ'מקור לא נמצא' ולא כ'לא נתמך', מכיוון שסביר שמדובר בדוח ארגוני ייעודי שפשוט לא מאונדקס ברשת, ולא בנתון שהומצא - אך בלי אימות, לא ניתן לקבוע אם הנתון מדויק, מוטה או מופרז."
+}

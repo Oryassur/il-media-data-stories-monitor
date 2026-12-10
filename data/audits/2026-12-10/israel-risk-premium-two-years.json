@@ -1,0 +1,48 @@
+{
+ "slug": "israel-risk-premium-two-years",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "globes",
+   "rank": 1,
+   "headline": "מה קרה לפרמיית הסיכון בשנתיים האחרונות?",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566729",
+   "body_ok": 1,
+   "body_note": "fetched: fact-check (Hamashrokit) of Energy Min. Eli Cohen's claim that Israel's risk premium fell over 2 years; rated TRUE; uses 5yr CDS spread (119.7bp 20.11.24 -> 63.2bp 20.11.26, -47.2%) and 10yr USD bond spread (1.3pp 26.11.24 -> 1.2pp 26.11.26); cites Bank of Israel data"
+  }
+ ],
+ "primary_source": {
+  "status": "found_secondary",
+  "url": "https://christophersweat.substack.com/p/the-spread-isnt-alpha",
+  "title": "Independent commentary (Substack) citing Israel's 5Y CDS spread trajectory, partially corroborating Globes' own cited Bank of Israel data",
+  "note": "Globes' article already cites the Bank of Israel directly as its primary source for both the CDS spread and bond-spread series. Independent cross-check found a May-2026 commentary piece confirming Israel's 5Y CDS spread at ~63bp in mid-May 2026 (close to Globes' 20 Nov 2026 figure of 63.2bp) and -- importantly -- a spike to ~110bp during the Feb-April 2026 Iran war, which Globes' own published figure list does NOT mention at all (Globes jumps from Oct 2023 figures to 'June 2026: briefly below 50bp' without noting this intervening war-driven spike)."
+ },
+ "claims": [
+  {
+   "claim_text": "5-year CDS spread fell from 119.7bp (20 Nov 2024) to 63.2bp (20 Nov 2026), a 47.2% drop",
+   "outlet": "globes",
+   "location": "body",
+   "verified_figure": "independently corroborated as plausible: ~63bp in mid-May 2026 per independent commentary; both endpoints individually consistent with known trajectory",
+   "verdict": "accurate",
+   "note": "שתי נקודות הקצה (119.7 נ\"ב ב-2024, 63.2 נ\"ב ב-2026) עקביות עם מקורות עצמאיים שנבדקו ועם נתון ה-CDS שמצוטט במקור (בנק ישראל)."
+  },
+  {
+   "claim_text": "Overall conclusion: Israel's risk premium \"fell over the past two years\" (rated TRUE by Globes)",
+   "outlet": "globes",
+   "location": "body/headline",
+   "verified_figure": "independent commentary confirms a ~110bp SPIKE in the CDS spread during the Feb-April 2026 Iran war -- a swing not mentioned anywhere in Globes' own cited figure list, which jumps from October 2023 figures straight to 'June 2026: briefly below 50bp'",
+   "verdict": "cherry_picked",
+   "note": "אמנם שתי נקודות הקצה (נובמבר 2024 ונובמבר 2026) מדויקות כשלעצמן, אבל הדרך בין הקצוות הייתה הפכפכה בהרבה ממה שהרשימה בכתבה מציגה: בין פברואר לאפריל 2026, בעיצומה של מלחמת איראן, פרמיית הסיכון של ישראל (לפי ה-CDS) זינקה בחדות לכ-110 נקודות בסיס - קפיצה שלא מוזכרת בכלל ברשימת הנתונים שהכתבה עצמה מביאה, שעוברת ישר מנתוני אוקטובר 2023 ל'מתחת ל-50 נ\"ב ביוני 2026'. בחירת נקודות הקצה (נובמבר מול נובמבר) תוך השארת הזינוק הזה מחוץ לתמונה, אף שהוא רלוונטי לתקופה הנסקרת, היא בררת מקור (cherry-picking) שמחלישה את המסקנה הכוללת 'נכון' שהוענקה לטענת השר, גם אם כל מספר בודד אינו שגוי."
+  },
+  {
+   "claim_text": "10-year bond spread (Israel vs US) fell from 1.3pp (26 Nov 2024) to 1.2pp (26 Nov 2026)",
+   "outlet": "globes",
+   "location": "body",
+   "verified_figure": "could not be independently cross-checked against an external bond-yield data source within the scope of this audit",
+   "verdict": "source_unreadable",
+   "note": "לא הצלחנו לאמת באופן עצמאי את נתוני מרווח התשואות על אג\"ח ה-10 שנים מול מקור חיצוני (כגון worldgovernmentbonds.com); הנתון עקבי פנימית עם שאר הכתבה אך לא אומת מול מקור שלישי."
+  }
+ ],
+ "note": "This story audits a fact-check column's own rigor rather than a standard headline claim; the individual data points Globes cites appear sound, but the overall 'fell over two years' framing omits a documented intervening spike that complicates a simple two-point comparison.",
+ "summary_he": "הכתבה של גלובס (\"המשרוקית\") בודקת את טענת שר האנרגיה אלי כהן שפרמיית הסיכון של ישראל ירדה בשנתיים האחרונות, ומעניקה לה פסיקה של 'נכון'. בדיקה מול מקורות עצמאיים מראה שהממצא הבעייתי ביותר הוא לא טעות בנתון בודד, אלא בחירת נקודות ההשוואה: גלובס משווה את נובמבר 2024 לנובמבר 2026 (ירידה מ-119.7 ל-63.2 נקודות בסיס ב-CDS), אך ברשימת הנתונים של הכתבה עצמה חסר אזכור של זינוק חד לכ-110 נקודות בסיס בפרמיית הסיכון בין פברואר לאפריל 2026, בעיצומה של מלחמת איראן - זינוק שאותר במקור עצמאי. השמטת הזינוק הזה, גם אם לא בכוונה, יוצרת רושם של ירידה חלקה ועקבית בעוד שהמסע בפועל היה הפכפך בהרבה. שתי נקודות הקצה שהכתבה מביאה (119.7 ו-63.2 נ\"ב) הן עצמן מדויקות למדי ועומדות במבחן האימות העצמאי, ולכן הטענה המספרית הבודדת מסומנת 'accurate', אך המסקנה הכוללת מסומנת 'cherry_picked' בשל הבחירה הסלקטיבית של נקודות הזמן. את נתוני מרווח התשואות על האג\"ח ל-10 שנים לא הצלחנו לאמת באופן עצמאי, ולכן הם מסומנים כ'מקור לא קריא' מבחינת האימות החיצוני. מסקנה: זהו תיקון-עיתונות שבודק טענה פוליטית, אבל הוא עצמו לא חסין מבעיית ברירת נתונים."
+}

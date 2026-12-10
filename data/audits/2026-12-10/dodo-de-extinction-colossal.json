@@ -1,0 +1,23 @@
+{
+ "slug": "dodo-de-extinction-colossal",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 11,
+   "headline": "להחזיר את הדודו? לא כולם בטוחים שזה רעיון טוב",
+   "url": "https://www.ynet.co.il/environment-science/article/rjeq7kt1qx",
+   "body_ok": 1,
+   "body_note": "fetched: Colossal Biosciences dodo de-extinction project via Nicobar-pigeon genome editing; well-caveated with named critics (Sandler, Laidlaw) and a scientist (Novak) noting the result need not look identical; no genetic-similarity percentage or other disputable empirical figure given"
+  }
+ ],
+ "primary_source": {
+  "status": "not_applicable",
+  "url": null,
+  "title": "Colossal Biosciences dodo de-extinction project (self-reported progress claims, already caveated in the article)",
+  "note": "No specific, disputable empirical figure is advanced by the article beyond project-timeline and target-weight descriptions, which are presented as the company's own stated goals, not as settled findings being misrepresented."
+ },
+ "claims": [],
+ "note": "Triaged in as a 'maybe' (scientific research project claims) but on inspection carries zero judgable data/analysis claims: the article already includes critical voices (Sandler, Laidlaw) and a scientist noting no genetic-similarity percentage is claimed, with timeline/target-weight framed as the company's own stated goal rather than an empirical finding being misreported. Dropped from the day's 12 per spec.",
+ "summary_he": "הכתבה על מאמצי Colossal Biosciences להחזיר את הדודו באמצעות ערכית הגנום של יונת הניקובר אינה מכילה טענת נתונים ספציפית הניתנת לבדיקה: אין אחוז דמיון גנטי מוצהר, ולוח הזמנים ('תחילת שנות ה-30') מוצג כמטרה של החברה ולא כממצא מדעי שסופר באופן מוטה. הכתבה כבר משלבת קולות מבקרים (סנדלר, לדלו) ומדענית נוספת (נובאק) שמבהירה שאין כוונה לשכפול מדויק. בשל כך אין בסיפור טענות הניתנות לפסיקה במובן של הטקסונומיה, וההחלטה היא להוציאו מרשימת 12 הסיפורים של היום."
+}

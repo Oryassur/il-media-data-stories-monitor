@@ -1,0 +1,48 @@
+{
+ "slug": "haredi-coalition-budget-2027",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 5,
+   "headline": "סך התקציב שהובטח לחרדים: 2.3 מיליארד שקל בשנה",
+   "url": "https://www.themarker.com/news/politics/2026-12-09/ty-article-live/.premium/000001a2-5a42-ddd5-afe6-5bd279350000?liveBlogItemId=195255238",
+   "body_ok": 1,
+   "body_note": "fetched: single live-blog paragraph by Avi Bar-Eli, 16:12 9.12.26: aggregate of all budget items promised to UTJ for FY2027 = NIS 2.3bn, attributed to the Yashar-UTJ coalition agreement; no breakdown given"
+  },
+  {
+   "outlet": "n12",
+   "rank": 11,
+   "headline": "ההסכמים חושפים: הכספים שאיזנקוט התחייב להעביר לחרדים",
+   "url": "https://www.mako.co.il/news-money/2026_q4/Article-a192b91dbaa52a1026.htm",
+   "body_ok": 1,
+   "body_note": "fetched: itemized breakdown, mostly Haredi education ~NIS 1.75bn total, incl. NIS 1.4bn/yr extra yeshiva funding 2027-28, NIS 9m/20m/30m various yeshiva funds, NIS 120m+20m seminaries, NIS 100m/yr Haredi culture, NIS 70m/yr youth orgs, NIS 10m/yr scholarships, NIS 440m+ kindergarten reform, NIS 58m after-school, plus unquantified items (5yr classroom plan, employment integration plan)"
+  }
+ ],
+ "primary_source": {
+  "status": "not_found",
+  "url": null,
+  "title": "Yashar-UTJ coalition agreement (Dec 2026), budget annex",
+  "note": "Genuine multilingual search failed to locate the signed agreement text itself or a third outlet's independent reconciliation of the two figures. Related context found: an early-December Israel Hayom estimate (pre-signing, via jfeed.com) put total funds flowing to the Haredi community under a possible Yashar-UTJ deal at NIS 8-12bn/year (NIS 32-48bn over 4 years) -- a much broader and higher figure, but explicitly caveated as a non-final outline, so it is not a reliable cross-check for the FINAL signed deal's specific line items. Separately, Calcalist pieces about an unspecified/possibly different coalition agreement describe NIS ~2.35-2.4bn earmarked for Haredi education specifically, of which ~1.4bn is yeshiva funding -- a figure in the same range as N12's ~1.75bn tally, but it could not be confirmed to refer to this same Dec 2026 agreement rather than an earlier government's."
+ },
+ "claims": [
+  {
+   "claim_text": "סך התקציב שהובטח לחרדים: 2.3 מיליארד שקל בשנה (sum of all FY2027 budget items promised to UTJ)",
+   "outlet": "themarker",
+   "location": "headline",
+   "verified_figure": "could not be independently verified against the signed agreement text or a third-party reconciliation",
+   "verdict": "source_not_found",
+   "note": "לא נמצא טקסט ההסכם הקואליציוני החתום או מקור עצמאי שמאשר את הסכום המצטבר הזה; הנתון סביר בהיקפו לעומת הסכמים קואליציוניים חרדיים קודמים, אך לא אומת ישירות."
+  },
+  {
+   "claim_text": "itemized breakdown totaling ~NIS 1.75bn, mostly Haredi education (yeshivas, seminaries, kindergartens, culture, youth, scholarships)",
+   "outlet": "n12",
+   "location": "body",
+   "verified_figure": "could not be independently verified against the signed agreement text; order of magnitude is broadly consistent with similar historical Haredi-education coalition allocations (~2.35-2.4bn NIS in a separate, unconfirmed-date Calcalist report)",
+   "verdict": "source_not_found",
+   "note": "הפירוט מפורט ועקבי פנימית, וסדר הגודל תואם הסכמים קואליציוניים חרדיים קודמים שדווחו באמצעי תקשורת אחרים, אך לא נמצא מקור ראשוני (טקסט ההסכם) לאימות ישיר של הסכום הזה או של ההתאמה בינו לבין נתון ה-2.3 מיליארד של TheMarker."
+  }
+ ],
+ "note": "Could not reconcile the two outlets' figures against a primary document; both are plausible and the ~1.75bn (education-focused) could mathematically be a subset of the ~2.3bn (all UTJ items) given the several unquantified items noted by N12 (5-year classroom plan, employment-integration plan, service-member benefits) -- but this is an inference, not a verified reconciliation.",
+ "summary_he": "שתי כתבות - ב-TheMarker וב-N12 - מדווחות על התחייבויות תקציביות ליהדות התורה בהסכם הקואליציוני עם מפלגת ישר (דצמבר 2026): TheMarker מצטטת נתון מצטבר יחיד של 2.3 מיליארד שקל בשנה לכל הסעיפים שהובטחו ל-2027, בלי פירוט; N12 מביאה פירוט מפורט של כ-1.75 מיליארד שקל, רובו לחינוך חרדי (ישיבות, סמינרים, גני ילדים, תרבות, תנועות נוער), בתוספת כמה סעיפים בלי סכום נקוב. חיפוש מקיף לא הצליח לאתר את טקסט ההסכם החתום עצמו או דיווח צד-שלישי שמיישב בין שני המספרים. נמצא הקשר חלקי: הערכה מוקדמת (טרום-חתימה) של ישראל היום העריכה את כלל הכספים לחרדים בהסכם אפשרי על 8-12 מיליארד שקל בשנה - גבוה בהרבה, אך זו הייתה הערכה לא סופית שעלולה לכלול היקף רחב בהרבה מהסעיפים הספציפיים שדווחו. מכיוון שלא נמצא מקור ראשוני לאימות ישיר, שתי הטענות מסומנות כ'מקור לא נמצא' ולא כטענות שגויות - אך גם לא ניתן לאשר את דיוקן. מבחינה מתמטית, ייתכן ש-1.75 מיליארד (חינוך) הוא תת-קבוצה של 2.3 מיליארד (כל הסעיפים), בהתחשב בסעיפים הלא-מתומחרים שהוזכרו ב-N12 - אך זו הערכה ולא אימות."
+}

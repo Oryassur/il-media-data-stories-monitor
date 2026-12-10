@@ -1,0 +1,32 @@
+{
+ "slug": "ukraine-crypto-corruption-capital-130bn",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 19,
+   "headline": "130 מיליארד דולר בשנה: הבירה העולמית החדשה לשחיתות קריפטו",
+   "url": "https://www.themarker.com/wallstreet/2026-12-09/ty-article/.premium/000001a2-4ba8-d1ea-abaa-cbfd23bb0000",
+   "body_ok": 0,
+   "body_note": "paywalled; visible standfirst/summary only: syndicated Economist piece, actual visible headline on page reads 'Ukraine has become a global capital of crypto corruption, and a new law is trying to fix it, late'; mentions Ukrainian law-enforcement operation 'מבצע קרתגו' (Operation Carthage) against criminal gangs (fraud of European pensioners, drug production, counterfeiting, bribery); $130bn/year figure and city attribution not visible in accessible text"
+  }
+ ],
+ "primary_source": {
+  "status": "found_secondary",
+  "url": "https://dev.ua/en/news/krypta-the-economist-1796647885",
+  "title": "The Economist (via dev.ua relay), citing Chainalysis: Ukraine's annual crypto transaction volume ~$130bn (highest per-capita in the world)",
+  "note": "Original Economist article itself not directly accessed (paywalled); verified via Ukrainian tech-news relay (dev.ua) which quotes the Economist piece and names Chainalysis as the data source. A related dev.ua item gives the Ukrainian crypto economy's volume at $128.3bn for July 2025-June 2026, consistent with the ~$130bn figure. TheMarker's own body text is also paywalled beyond the lead."
+ },
+ "claims": [
+  {
+   "claim_text": "130 מיליארד דולר בשנה: הבירה העולמית החדשה לשחיתות קריפטו (headline equates the $130bn figure with \"crypto corruption\")",
+   "outlet": "themarker",
+   "location": "headline",
+   "verified_figure": "Chainalysis-sourced figure (per The Economist, via dev.ua): ~$130bn/year is Ukraine's TOTAL crypto TRANSACTION VOLUME (highest per-capita globally) — a measure of overall market activity (legitimate + illicit mixed), not a measure of corrupt or criminal funds specifically",
+   "verdict": "misinterpreted",
+   "note": "הנתון של 130 מיליארד דולר מצוטט כנראה במדויק מצ'יינאליסיס, אך הוא מתאר את נפח המסחר הכולל במטבעות קריפטוגרפיים באוקראינה (לנפש - הגבוה בעולם), ולא סכום כספים מושחתים או פליליים. הכותרת מציגה את הנתון כאילו הוא עצמו מדד ל\"שחיתות קריפטו\", בעוד שבפועל רוב הנפח הזה הוא פעילות שוק רגילה; הקישור בין נפח המסחר הכולל לבין שחיתות הוא פרשנות שגויה של מה שהנתון בפועל מודד."
+  }
+ ],
+ "note": "Body paywalled (could not get further than the lead); headline claim judged against the identified Economist/Chainalysis figure found via secondary relay.",
+ "summary_he": "הכתבה ב-TheMarker (מתורגמת/מסונדקת מהאקונומיסט) נושאת כותרת שמציגה 130 מיליארד דולר בשנה כמדד לכך שאוקראינה הפכה ל\"בירה העולמית החדשה לשחיתות קריפטו\". בבדיקה מול המקור (האקונומיסט, כפי שצוטט באתר האוקראיני dev.ua, המסתמך על חברת הניתוח צ'יינאליסיס) מתברר שהנתון של 130 מיליארד דולר (ולפי גרסה קרובה - 128.3 מיליארד דולר לתקופה יולי 2025-יוני 2026) מתאר את נפח המסחר הכולל במטבעות קריפטוגרפיים באוקראינה, שהוא הגבוה בעולם לנפש - לא סכום של כספים מושחתים או פליליים. זו טעות פרשנות מרכזית: הכותרת מציגה מדד לגודל השוק כאילו הוא עצמו מדד לשחיתות, בעוד שרוב הפעילות הזו היא ככל הנראה מסחר לגיטימי, והחשש מהשחיתות (הלבנת הון, שחיתות פוליטית) הוא רק חלק אחד מהתמונה שהאקונומיסט מתאר. גוף הכתבה של TheMarker חסום בחומת תשלום ולכן לא ניתן היה לבדוק אם הכתבה עצמה מבהירה את ההבחנה הזו בטקסט הפנימי - אך הכותרת, שהיא לרוב מה שרוב הקוראים רואים, יוצרת רושם מוטעה. מסקנה: פרשנות שגויה (misinterpreted) של נתון אמיתי."
+}

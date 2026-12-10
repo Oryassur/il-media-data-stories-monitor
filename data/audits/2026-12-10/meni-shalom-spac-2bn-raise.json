@@ -1,0 +1,32 @@
+{
+ "slug": "meni-shalom-spac-2bn-raise",
+ "date": "2026-12-10",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 7,
+   "headline": "בתיאוריה הוא גייס 2 מיליארד שקל. בשטח כמעט אף עסקה לא מתקדמת",
+   "url": "https://www.themarker.com/markets/2026-12-10/ty-article/.highlight/000001a2-5b3d-de2c-a7f3-df7d46bb0000",
+   "body_ok": 0,
+   "body_note": "paywalled beyond lead; visible: businessman Meni Shalom 'in theory' raised NIS 2bn from American investors via SPAC about 1.5 years ago, no major deal completed since, no source cited for the 2bn figure in visible text; also mentions he stepped down as chair/CEO of water.io (TASE-listed shell, ~NIS 2m market cap), reported $60k/month income"
+  }
+ ],
+ "primary_source": {
+  "status": "not_found",
+  "url": null,
+  "title": "SPAC/SEC filing or press release for Meni Shalom's fundraising vehicle",
+  "note": "Two genuine searches (Hebrew: name + SPAC + amount; English: name + water.io + SPAC + resignation) returned zero matches for this person, this SPAC, or this fundraising event. Search surfaced other, unrelated Israeli SPACs (Tom Livne's Iron Dome Acquisition Corp, Izhar Shay's SPAC, ION Acquisition Corp) and background on water.io (formerly Impacx.io) but nothing connecting Meni Shalom to a NIS 2bn / SPAC raise or to a resignation from water.io."
+ },
+ "claims": [
+  {
+   "claim_text": "בתיאוריה מני שלום גייס 2 מיליארד שקל ממשקיעים אמריקאים באמצעות ספאק; בפועל כמעט אף עסקה לא מתקדמת",
+   "outlet": "themarker",
+   "location": "headline",
+   "verified_figure": "not locatable after genuine multilingual search",
+   "verdict": "source_not_found",
+   "note": "לא נמצא כל אזכור של מני שלום, של ספאק בסכום הזה, או של ההתפטרות המדווחת מ-water.io, בחיפוש מקיף בעברית ובאנגלית; לא ניתן לאשר או להפריך את הנתון."
+  }
+ ],
+ "note": "Genuinely could not identify this person/vehicle; likely too obscure/recent for current search indexing, or a name-transliteration mismatch. Not evidence the claim is false.",
+ "summary_he": "הכתבה ב-TheMarker טוענת שמני שלום גייס, בתיאוריה, 2 מיליארד שקל ממשקיעים אמריקאים באמצעות ספאק (חברת צ'ק פתוח), אך בפועל לא קידם כמעט עסקה. חיפוש מקיף ברשת, גם בעברית וגם באנגלית, לא העלה כל אזכור של האדם, של הספאק הנדון, או של הסכום הזה - לא בדיווחי SEC, לא בעיתונות הכלכלית הישראלית ולא במקורות אחרים שנבדקו. גם לגבי הפרט הנוסף בכתבה, שלפיו שלום התפטר מתפקידו כיו\"ר ומנכ\"ל water.io, לא נמצא אישור. מכיוון שהכתבה עצמה חסומה (paywall) מעבר לפתיח, ומכיוון שהחיפוש העצמאי לא העלה דבר, לא ניתן לקבוע אם נתון ה-2 מיליארד שקל מדויק, מוגזם או שגוי - הממצא מסומן כ'מקור לא נמצא' בלבד, ולא כטענה מופרכת, בהתאם לכלל שלא להמציא נתוני מקור."
+}
