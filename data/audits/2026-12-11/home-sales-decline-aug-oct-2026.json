@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "slug": "home-sales-decline-aug-oct-2026",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "מכירות הדירות החדשות צנחו באוגוסט־אוקטובר ב–55% לעומת הרבעון הקודם",
+      "url": "https://www.themarker.com/realestate/2026-12-10/ty-article/.premium/000001a2-601e-de2c-a7f3-fd5efe110000",
+      "body_ok": 0,
+      "body_note": "Paywalled (premium); only lead/subtitle and partial figures visible via fetch."
+    }
+  ],
+  "primary_source": {
+    "status": "unreadable",
+    "name": "הלמ\"ס — הודעה לתקשורת: דירות בעסקאות נדל\"ן (מכירת דירות), אוגוסט–אוקטובר 2026, פורסמה 10.12.2026",
+    "url": "https://www.cbs.gov.il/he/subjects/Pages/%D7%9E%D7%9B%D7%99%D7%A8%D7%AA-%D7%93%D7%99%D7%A8%D7%95%D7%AA-%D7%97%D7%93%D7%A9%D7%95%D7%AA.aspx",
+    "note": "The CBS release exists: several outlets cite it as published Thu 10.12.2026. But the release PDF/URL could not be retrieved. The CBS topic page is JS-rendered and empty when fetched, and direct requests to cbs.gov.il return a BigIP 'Oops' block page. So figures below were checked against CBS numbers as reproduced line-by-line in same-day coverage, mainly nadlancenter.co.il/article/16080 (10.12.26), corroborated by magdilim.co.il, tlvonline.co.il and bizportal headlines. Key CBS figures as reproduced: total sales Aug–Oct 21,113 (-17.2% vs May–Jul); new apartments 9,398 (44.5%, -11.9%); Oct total 6,926, new 3,155 (45.6%), 871 subsidized (27.6% of new); Tel Aviv-Yafo city new apts 544 vs 1,221 (-55.4%); Tel Aviv district new apts 1,372 (-45.1%). Verdicts rest on this secondary reproduction and should be re-checked against the CBS PDF once it can be retrieved."
+  },
+  "claims": [
+    {
+      "claim": "מכירות הדירות החדשות צנחו באוגוסט־אוקטובר ב–55% לעומת הרבעון הקודם (כותרת, ללא ציון גאוגרפי)",
+      "outlet": "themarker",
+      "verified_figure": "ארצית: מכירות דירות חדשות ירדו ב-11.9% (9,398 דירות). הירידה של 55.4% היא בעיר תל אביב-יפו בלבד (544 לעומת 1,221). במחוז תל אביב הירידה הייתה 45.1%.",
+      "verdict": "misinterpreted",
+      "note": "The headline gives a figure for one city (Tel Aviv-Yafo) as if it covered all new-apartment sales. The national decline in new-apartment sales was 11.9%, according to CBS figures as reproduced by nadlancenter. The subtitle does name Tel Aviv; the headline does not."
+    },
+    {
+      "claim": "מכירות הדירות החדשות בתל אביב ירדו ב-55% באוגוסט–אוקטובר לעומת הרבעון הקודם (כותרת משנה)",
+      "outlet": "themarker",
+      "verified_figure": "עיר תל אביב-יפו: 544 דירות חדשות באוגוסט–אוקטובר לעומת 1,221 במאי–יולי, ירידה של 55.4%. (מחוז תל אביב: ירידה של 45.1%, ל-1,372 דירות.)",
+      "verdict": "accurate",
+      "note": "Correct if 'Tel Aviv' means the city (Tel Aviv-Yafo), which is the usual reading. It would be wrong for Tel Aviv district (-45.1%). The visible text did not confirm whether TheMarker said city or district. Checked against CBS figures as reproduced by nadlancenter, not against the CBS PDF."
+    },
+    {
+      "claim": "מכירות הדירות החדשות באוגוסט–אוקטובר ירדו ב-17.2%, מ-25,508 דירות במאי–יולי ל-21,110 דירות",
+      "outlet": "themarker",
+      "verified_figure": "21,113 (כ-21,110) הוא סך כל הדירות שנמכרו (חדשות + יד שנייה), ירידה של 17.2%. דירות חדשות: 9,398, ירידה של 11.9%. הנתון 25,508 לא אומת ישירות. הוא עקבי חשבונית עם ירידה של 17.2% בסך המכירות, והוא יותר מפי שניים ממכירות הדירות החדשות בכל רבעון של 2026.",
+      "verdict": "misinterpreted",
+      "note": "The figures match CBS total sales (all apartment types), not new-apartment sales; new apartments fell 11.9% to 9,398. Caveat: TheMarker's body text was paywalled, and the 'new apartments' wording comes from the prior fetch's summary. If TheMarker labelled it as total sales, this claim is accurate. The exact 25,508 prior-period count was not found in any source."
+    },
+    {
+      "claim": "ירידה של 17% במכירות ברבעון אוגוסט–אוקטובר בסך הכול לעומת שלושת החודשים הקודמים",
+      "outlet": "themarker",
+      "verified_figure": "סך המכירות (כל סוגי הדירות) באוגוסט–אוקטובר 2026: 21,113, ירידה של 17.2% לעומת מאי–יולי (עלייה של 6.1% לעומת התקופה המקבילה אשתקד).",
+      "verdict": "accurate",
+      "note": "Correct as a figure for total sales across all of Israel. Checked against CBS figures as reproduced by nadlancenter."
+    },
+    {
+      "claim": "באוקטובר נמכרו 6,930 דירות (כל הסוגים)",
+      "outlet": "themarker",
+      "verified_figure": "6,926 דירות באוקטובר 2026",
+      "verdict": "accurate",
+      "note": "Rounded from 6,926, in line with CBS's usual rounding to tens."
+    },
+    {
+      "claim": "45.6% מהדירות שנמכרו באוקטובר היו חדשות",
+      "outlet": "themarker",
+      "verified_figure": "3,155 דירות חדשות מתוך 6,926, כלומר 45.6%",
+      "verdict": "accurate",
+      "note": "Matches."
+    },
+    {
+      "claim": "27.6% מהמכירות באוקטובר היו בסבסוד ממשלתי",
+      "outlet": "themarker",
+      "verified_figure": "871 דירות חדשות בסבסוד ממשלתי, שהן 27.6% ממכירות הדירות החדשות באוקטובר (כ-12.6% מכלל המכירות)",
+      "verdict": "accurate",
+      "note": "The share is 27.6% of new-apartment sales. The prior fetch read TheMarker as saying 'of new sales', which is correct. Stated as a share of all October sales, it would be misinterpreted."
+    },
+    {
+      "claim": "מכירות דירות יד שנייה ירדו בכל המחוזות",
+      "outlet": "themarker",
+      "verified_figure": "לפי הדיווח, מכירות יד שנייה ירדו בכל המחוזות ובערים המובילות, למעט נהריה (+20%, 180 דירות, ברמת עיר)",
+      "verdict": "accurate",
+      "note": "Consistent with CBS figures as reproduced by nadlancenter. The one exception (Nahariya) is a city, not a district."
+    }
+  ],
+  "summary_he": "הטעות המשמעותית ביותר היא בכותרת של TheMarker: לפיה מכירות הדירות החדשות צנחו ב-55%, ללא ציון גאוגרפי. לפי נתוני הלמ\"ס מ-10.12.2026, כפי שפורטו בסיקור מקביל באותו יום, הירידה של 55.4% (מ-1,221 ל-544 דירות) היא בעיר תל אביב-יפו בלבד. במחוז תל אביב הירידה הייתה 45.1%, ובכל הארץ ירדו מכירות הדירות החדשות ב-11.9% בלבד (9,398 דירות). כותרת המשנה, שמציינת את תל אביב, נכונה. הכותרת הראשית מציגה נתון של עיר אחת כאילו הוא ארצי. בעיה שנייה: הנתונים 21,110 דירות וירידה של 17.2% (מ-25,508) הם סך כל המכירות, חדשות ויד שנייה, ולא מכירות דירות חדשות כפי שתוארו בטקסט שנחשף. אם בגוף הכתבה הם מתוארים כסך המכירות, הם מדויקים. נתוני אוקטובר אומתו: 6,930 דירות (6,926), 45.6% חדשות ו-27.6% בסבסוד מתוך הדירות החדשות. ירידת יד שנייה בכל המחוזות תואמת את הדיווח. הסתייגות: הודעת הלמ\"ס עצמה לא נפתחה, כי אתר הלמ\"ס חוסם גישה אוטומטית. האימות נעשה מול נתוני הלמ\"ס כפי שפורטו בסיקור אחר מאותו יום, וכדאי לבדוק אותם שוב מול ה-PDF הרשמי. גם גוף הכתבה של TheMarker חסום בחומת תשלום, ולכן הניסוח המדויק בגוף הכתבה לא אומת."
+}

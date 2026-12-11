@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-11",
+  "slug": "doctor-choice-survey-phoenix",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 6,
+      "headline": "רק חצי מהאוכלוסייה מגיעה לרופא שרצתה: רק 52% מהישראלים הגיעו לרופא המומחה שהעדיפו",
+      "url": "https://www.ynet.co.il/health/article/mrc4hektr",
+      "body_ok": 1,
+      "body_note": "Sponsored content (בשיתוף הפניקס). Survey by Madgam, commissioned with Phoenix+ynet. No sample size/dates/methodology disclosed in article."
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "name": "Madgam (מדגם) survey commissioned with Phoenix Insurance (הפניקס) and ynet, 2026",
+    "url": null,
+    "note": "No independently published version of the survey exists anywhere I could reach: no report, press release, topline or questionnaire on fnx.co.il (including the 'A-list' doctor-referral product page), on Madgam, on wires or in trade press. Hebrew and English searches on 2026-12-11 found the survey only in a series of ynet articles sponsored by Phoenix ('בשיתוף הפניקס'). The survey clearly exists as a commissioned study, but its data cannot be checked. The audited article (datePublished 2026-12-07) discloses no methodology beyond 'מדגם מייצג של הציבור בישראל'. An earlier sponsored ynet article (https://www.ynet.co.il/health/article/ryte1lwnfl, datePublished 2026-10-22) gives the only methodology detail found: 'הסקר נערך בקרב 510 משיבים המהווים מדגם מייצג של כלל האוכלוסייה אשר הביע צורך לשימוש בשירותי רופא מומחה בשנה האחרונה'. It repeats 52% and 46%, and has the 37% 'available doctor' regret figure, but not the 5% figure. So the base appears to be n=510 people who needed a specialist in the past year, not the general population. Fieldwork dates, sampling mode, margin of error and question wording are disclosed nowhere. Other sponsored pieces from the same series (qiut2q1tq, 4elsmtuv0, me6ghufh3) cite the same Madgam/Phoenix/ynet survey and also give no methodology."
+  },
+  "claims": [
+    {
+      "claim": "רק חצי מהאוכלוסייה מגיעה לרופא שרצתה / רק 52% מהישראלים הגיעו לרופא המומחה שהעדיפו (מסגור הכותרת)",
+      "outlet": "ynet",
+      "verified_figure": "Earlier sponsored ynet piece from the same survey (ryte1lwnfl): base = 510 respondents 'אשר הביע צורך לשימוש בשירותי רופא מומחה בשנה האחרונה'",
+      "verdict": "overstated",
+      "note": "The headline applies the figure to 'half the population' and to 'Israelis'. The only disclosed base is people who needed a specialist in the past year (n=510), not the whole public. This article itself says only 'מדגם מייצג של הציבור בישראל' and omits that restriction."
+    },
+    {
+      "claim": "רק 52% הגיעו לרופא המומחה שאליו העדיפו להגיע",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "unsupported",
+      "note": "The same 52% figure appears in the 22 Oct 2026 sponsored piece, so it is consistent within the series. No reachable primary data, topline or question wording confirms it. No margin of error is given (roughly ±4.3pp for n=510 if it were a probability sample, which is not stated)."
+    },
+    {
+      "claim": "46% בחרו ברופא הפנוי ביותר",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "unsupported",
+      "note": "No primary data confirms the figure. 52%+46%=98%: the remaining 2% is never explained (other, don't know, or rounding). The article presents a two-way split ('only half got their choice, the rest settled for the available doctor') that does not sum to 100%, so the either/or framing is imprecise as well."
+    },
+    {
+      "claim": "37% ממי שהתפשרו על הרופא הפנוי הרגישו בדיעבד שלא הגיעו לרופא המדויק ביותר",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "unsupported",
+      "note": "The figure matches the Oct 2026 sponsored piece, but no primary data supports it. It is a subgroup figure: about 46% of 510, or roughly 235 respondents, if that base applies. Neither the subgroup size nor the question wording is disclosed. The same series also uses a separate 37% ('waited more than a month'), which invites confusion but is not a contradiction."
+    },
+    {
+      "claim": "לעומת 5% בלבד בקרב מי שהגיעו לרופא שבו בחרו מראש",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "unsupported",
+      "note": "The figure appears only in this article; it is not in the Oct 2026 piece or in any other version found. The subgroup is about 52% of 510, or roughly 265 respondents, if that base applies, so 5% is about 13 people. No subgroup n, significance test or question wording is given. The 37% vs 5% comparison is the article's central causal suggestion, that settling for the available doctor brings regret, and nothing verifiable backs it."
+    }
+  ],
+  "summary_he": "זוהי כתבת תוכן ממומן (\"בשיתוף הפניקס\") שמקדמת את שירות ההפניה לרופאים בתשלום של הפניקס. הסקר שהיא מצטטת הוזמן על ידי הפניקס ו־ynet עצמם ונערך בידי חברת מדגם. לא נמצא שום פרסום עצמאי של הסקר: אין דוח, אין הודעה לעיתונות, אין נוסח שאלות ואין טווח טעות. כל הנתונים מופיעים רק בסדרת כתבות ממומנות ב־ynet. הבעיה המהותית ביותר היא בכותרת \"רק חצי מהאוכלוסייה\" ו\"52% מהישראלים\". כתבה ממומנת קודמת מאותה סדרה (22.10.2026) מגלה שהסקר נערך בקרב 510 משיבים שנזקקו לרופא מומחה בשנה האחרונה בלבד, ולא בקרב כלל הציבור, ולכן ההכללה מוגזמת. הנתונים 52% ו־46% מסתכמים ב־98%, ו־2% אינם מוסברים. החלוקה הדיכוטומית שהכתבה מציגה אינה שלמה. גם ההשוואה בין 37% חרטה בקרב מי שבחרו ברופא הפנוי לבין 5% בקרב מי שקיבלו את בחירתם נשענת על תתי־קבוצות של כמה מאות משיבים לכל היותר, ללא גודל מדגם מדווח. הנתון 5% אינו מופיע בשום גרסה אחרת של הסקר. המומחים המצוטטים קשורים למרכז הרפואי מאיר ולהפניקס, ואינם פרשנים בלתי תלויים. הכתבה מסומנת כממומנת, אבל היא מציגה את ממצאי הסקר כעובדות כלליות על הציבור הישראלי. כל ארבעת האחוזים מסווגים כלא נתמכים, ומסגור הכותרת כמוגזם."
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "slug": "defense-budget-1.1tn-eisenkot-liberman",
+  "cluster": [
+    {
+      "outlet": "n12",
+      "rank": 4,
+      "headline": "1.1 טריליון שקל: ההסכם בין איזנקוט לליברמן נחשף",
+      "url": "https://www.mako.co.il/news-money/2026_q4/Article-8a9850c8a8b52a1026.htm",
+      "body_ok": 1,
+      "body_note": "Side agreement ('ההסכם הנלווה') between Yashar (Eisenkot) and Yisrael Beiteinu (Liberman) parties. Article itself inconsistent: headline/body say ~1.1tn NIS over 2028-2032 assuming 2027 base (185bn/yr) held flat, but a summary bullet in the same article says ~1tn NIS."
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "name": "ההסכם הנלווה בין ישר לישראל ביתנו (Yashar–Yisrael Beiteinu coalition side-agreement)",
+    "url": null,
+    "note": "The agreement text is not public. N12 neither quotes it in full nor links it; it paraphrases the terms: a 2027 defense budget of at least 185bn NIS in 2027 prices, protected from across-the-board cuts, which serves as the base for a 2028-2032 multi-year plan. A joint Eisenkot-Liberman professional committee will draft that plan, without the designated Finance Minister. Ynet's report on the published coalition agreement (ynet.co.il/news/article/hytkkjvgxx) covers only ministry allocations, with no defense-budget clause and no link to the document. A Calcalist PDF that came up in search is a 2021 coalition document and is not relevant. Bizportal (article 20052353, 403 to our fetcher; seen only as a search snippet) repeats 185bn and '1.1tn by 2032'. It may rest on the same reporting, so it is not independent confirmation of the agreement text. Search found no Globes, Calcalist, TheMarker or Walla coverage of the budget figures. The 1.1tn and ~1tn totals are N12's own flat-base extrapolations. The article itself presents them conditionally ('עשוי', 'אם התקציב יישאר ברמה זו'), not as figures in the agreement."
+  },
+  "claims": [
+    {
+      "claim": "איזנקוט וליברמן סיכמו: תקציב הביטחון בדרך ל-1.1 טריליון שקל עד 2032 / 'ועשוי להסתכם ב-1.1 טריליון שקל עבור שש השנים הבאות'",
+      "outlet": "n12",
+      "verified_figure": "185bn x 6 (2027-2032 inclusive) = 1,110bn ≈ 1.1tn, only if the 2027 base year is counted and the budget stays flat in real terms; the agreed multi-year plan period 2028-2032 is 5 years: 185 x 5 = 925bn",
+      "verdict": "overstated",
+      "note": "The arithmetic is right only if 2027 is counted as one of the six years (2027-2032 = 6 years; 185 x 6 = 1,110bn). The multi-year plan the agreement is said to set is for 2028-2032, which is 5 years (925bn). The article's own subtitle says 'לחמש השנים הבאות'. The agreement, as reported, sets only a single-year 2027 floor. Per the article, the actual multi-year framework is still to be recommended by a committee. So 1.1tn is a mechanical extrapolation (185bn held flat in 2027 prices), not an agreed 6-year total. The body hedges it ('עשוי', 'אם התקציב יישאר ברמה זו'). The headline ('סיכמו ... 1.1 טריליון') presents it as the agreed outcome."
+    },
+    {
+      "claim": "התוכנית הרב-שנתית עשויה להסתכם בכ-1 טריליון שקל (summary bullet in the same article)",
+      "outlet": "n12",
+      "verified_figure": "Multi-year plan 2028-2032 at a flat 185bn = 5 x 185 = 925bn (~0.93tn)",
+      "verdict": "imprecise",
+      "note": "This contradicts the article's own 1.1tn headline and body figure. The bullet fits the 5-year multi-year plan (2028-2032), not the 6-year 2027-2032 sum: 185 x 5 = 925bn, rounded generously up to 'כ-1 טריליון'. The two figures differ in scope (5 vs 6 years), not in the base. The article never says which scope it means, so readers get two different totals for 'the plan'."
+    },
+    {
+      "claim": "תקציב הביטחון בשנה הבאה (2027) יעמוד על 185 מיליארד שקלים לפחות, במחירי 2027, ומוגן מקיצוצים רוחביים",
+      "outlet": "n12",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "This rests only on N12's paraphrase of a non-public side-agreement. Bizportal repeats 185bn, but it may come from the same reporting and its page was not readable to us (403). No other outlet and no party statement was found confirming the figure or the protection from cuts. The 185bn is plausible against the context the article gives, which other reports corroborate: 112bn originally approved for 2026, grown to 158bn, with ~25bn more pending (2026 ≈ 183bn if approved). It is still unverified against the agreement."
+    },
+    {
+      "claim": "בסיס של 185 מיליארד גבוה ב-50% גם מיעד התקציב השנתי של 120 מיליארד שקל שהציב לעצמו משרד הביטחון לעשור הקרוב",
+      "outlet": "n12",
+      "verified_figure": "185 / 120 = 1.54 → +54%",
+      "verdict": "accurate",
+      "note": "The arithmetic holds: (185-120)/120 = 54%, so '50%' is a conservative round-down. The ~120bn/yr Defense Ministry target for the coming decade appears in earlier N12 reporting (mako news-money 2026_q3 Article-89c166bc024af91026) and fits Netanyahu's +350bn/decade plan (~120bn/yr). The article notes that the 120bn excluded the cost of further fighting rounds, so the comparison is not like-for-like, but it says so. The price base of the 120bn target (vs 185bn in 2027 prices) is not stated."
+    }
+  ],
+  "summary_he": "הכותרת מציגה 1.1 טריליון שקל כסכום ש'סוכם', אבל המספר הוא הכפלה מכנית של בסיס שנתי אחד: 185 מיליארד שקל כפול 6 שנים (2027–2032) = 1,110 מיליארד. התוכנית הרב-שנתית שההסכם מתייחס אליה היא לשנים 2028–2032, כלומר 5 שנים בלבד, וגם כותרת המשנה של הכתבה עצמה אומרת 'לחמש השנים הבאות'. לפי אותו בסיס, 5 שנים הן 925 מיליארד שקל. מכאן גם הסתירה הפנימית: בולט הסיכום בכתבה מדבר על 'כ-1 טריליון' לתוכנית הרב-שנתית, כלומר 925 מיליארד בעיגול נדיב, בעוד שהכותרת והגוף מדברים על 1.1 טריליון. ההבדל בין המספרים הוא בהיקף השנים (5 מול 6) ולא בבסיס, והכתבה אינה מבהירה זאת. לפי הכתבה עצמה, ההסכם קובע רק רצפה לשנת 2027. את המסגרת הרב-שנתית בפועל תמליץ ועדה מקצועית משותפת, כך שאין 'סכום מוסכם' לשש שנים. נוסח ההסכם הנלווה בין ישר לישראל ביתנו לא פורסם. נתון ה-185 מיליארד נשען על פרפרזה של N12, ואת ביזפורטל, שחוזרת עליו, לא הצלחנו לקרוא, ולכן הנתון לא אומת. ההשוואה ליעד של 120 מיליארד שקל בשנה של משרד הביטחון נכונה חשבונית (185/120 = כ-54%, והכתבה עיגלה ל-50%), והכתבה מציינת שהיעד לא כלל סבבי לחימה."
+}

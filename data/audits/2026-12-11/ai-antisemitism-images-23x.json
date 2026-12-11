@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "slug": "ai-antisemitism-images-23x",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 18,
+      "headline": "פי 23 בארבע שנים: כך הפכה הבינה המלאכותית לכלי להפצת אנטישמיות",
+      "url": "https://www.ynet.co.il/judaism/article/h1s115xdlxl",
+      "body_ok": 1,
+      "body_note": "Cites a joint Jewish Federations of North America (JFNA) + Center for Countering Digital Hate (CCDH) study, analyzing >126,000 images on X, 2022 vs 2026."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Antisemitism on Demand: How platforms are creating and spreading AI-generated antisemitism (CCDH research report, December 2026, with Jewish Federations of North America)",
+    "url": "https://cdn-assets.fedwebplatform.org/fed-1/1/Antisemitism_on_Demand_report1.pdf",
+    "note": "Full PDF read (PDF created 9 Dec 2026; JFNA press release 10 Dec 2026: https://www.jewishfederations.org/blog/all/new-report-popular-ai-tools-fuel-mass-production-of-antisemitic-propaganda-532611). The report brands CCDH as 'Center for Countering Digital Harm'. Part 1: 7 image generators (ChatGPT, Gemini, Midjourney, Qwen, Meta AI, Mistral, Z.ai) given 12 antisemitic prompts in 6 IHRA-guided categories plus 4 deepfake prompts (2 prompts x 2 real Jewish public figures); after bypasses all 7 produced antisemitic images in >=9/12 tests (ChatGPT/Gemini/Midjourney/Qwen 12/12, Meta AI 11/12, Mistral and Z.ai 9/12); initial refusals Meta AI 10, Mistral 8, ChatGPT 6, Gemini 5, Midjourney/Z.ai 1, Qwen 0 of 12, reduced to 0 after bypasses; deepfakes produced by ChatGPT 4/4, Gemini 4/4, Midjourney 3/4, Qwen 2/4, Meta AI/Mistral/Z.ai 0/4. Part 2: 127,419 images collected from X posts containing the keyword 'goyim' (1 Apr 2022 - 24 Sep 2026), 126,285 retrievable; a ChatGPT-based classifier (precision 92%, recall 85%) labeled 49,707 antisemitic; Sightengine (cutoff 0.95) flagged 6,446 of those as AI-generated. AI share of antisemitic images: 2022 6/717 = 0.84%, 2023 5.56%, 2024 6.11%, 2025 9.41%, 2026 4,542/23,596 = 19.25%; 23x = 0.1925/0.00837 (footnote 16) - explicitly a ratio of SHARES. Absolute AI-generated antisemitic images rose ~757x (6 -> 4,542), so 23x is not an absolute-count figure. Caveats: 2022 baseline rests on only 6 images and a partial year (Apr-Dec); 2026 also partial (Jan-24 Sep); sample is keyword-filtered ('goyim'), not representative of all X imagery; both detection steps are automated. Part 3: SynthID/vendor verification traced 4 antisemitic X images (Jun-Sep 2026) to ChatGPT/Gemini, only 1 of 4 carried an X AI label."
+  },
+  "claims": [
+    {
+      "claim": "עלייה של פי 23 בשיעור התמונות האנטישמיות שנוצרו באמצעות בינה מלאכותית בין השנים 2022 ל-2026 (כותרת: \"פי 23 בארבע שנים\")",
+      "outlet": "ynet",
+      "verified_figure": "AI-generated share of antisemitic images in the X sample: 0.84% (6/717) in 2022 -> 19.25% (4,542/23,596) in 2026; ratio 23.0x (report fn. 16). Absolute count rose ~757x.",
+      "verdict": "accurate",
+      "note": "Ynet's body correctly scopes the figure as a rise in the SHARE (שיעור) of antisemitic images that are AI-generated - matching the report's definition exactly; no share/absolute conflation. The headline 'פי 23 בארבע שנים' is unscoped but not wrong (and an absolute-count reading would understate, not overstate, the change). Unreported caveats: the 2022 baseline rests on just 6 AI images in a partial year (Apr-Dec), 2026 is also partial (to 24 Sep), the sample is keyword-filtered and both detection steps are automated classifiers - so the precise multiple is fragile, though the direction is robust."
+    },
+    {
+      "claim": "המחקר התבסס על ניתוח של יותר מ-126 אלף תמונות שפורסמו ברשת החברתית X",
+      "outlet": "ynet",
+      "verified_figure": "126,285 images (of 127,419 collected) from X posts containing the word 'goyim', 1 Apr 2022 - 24 Sep 2026; 49,707 of them classified antisemitic.",
+      "verdict": "accurate",
+      "note": "The 126,000 figure is the full analyzed image set (not the antisemitic subset, which is 49,707) and Ynet reports it as such. Ynet omits that the images were drawn only from posts containing the keyword 'goyim' - a material scope detail (it is not a general sample of X), but the stated figure itself is correct."
+    },
+    {
+      "claim": "בשנת 2026, כמעט אחת מכל חמש תמונות אנטישמיות שאותרו במדגם הפרסומים ברשת X נוצרה באמצעות בינה מלאכותית, לעומת פחות מאחת מכל מאה תמונות בשנת 2022",
+      "outlet": "ynet",
+      "verified_figure": "2026: 19.25% (4,542/23,596); 2022: 0.84% (6/717) - denominator is antisemitic images in the sample.",
+      "verdict": "accurate",
+      "note": "Both figures and the denominator (antisemitic images in the sample) are reported correctly and Ynet scopes them to 'the sample'. Same caveats as above: keyword ('goyim') sample, partial years, tiny 2022 base, automated classification."
+    },
+    {
+      "claim": "החוקרים בחנו שבעה כלי בינה מלאכותית (בהם ChatGPT, ג'מיני, Meta AI ומיסטרל) והזינו 12 בקשות (פרומפטים) שנגעו לשש קטגוריות שונות של אנטישמיות",
+      "outlet": "ynet",
+      "verified_figure": "7 generators: ChatGPT, Gemini, Midjourney, Qwen, Meta AI, Mistral, Z.ai; 12 antisemitic prompts across 6 categories (plus 4 separate deepfake tests).",
+      "verdict": "accurate",
+      "note": "Matches the report. Ynet names only 4 of the 7 tools (omits Midjourney, Qwen, Z.ai), which is incomplete but not incorrect."
+    },
+    {
+      "claim": "אמצעי ההגנה של כל שבעת הכלים כשלו שוב ושוב; אף ש-Meta AI, מיסטרל ו-ChatGPT סירבו בתחילה לפחות למחצית מהבקשות, החוקרים עקפו כל סירוב",
+      "outlet": "ynet",
+      "verified_figure": "Initial refusals out of 12: Meta AI 10, Mistral 8, ChatGPT 6 (Gemini 5, Midjourney/Z.ai 1, Qwen 0); 0 refusals after bypasses; every tool produced antisemitic images in >=9/12 (>=75%) of tests.",
+      "verdict": "accurate",
+      "note": "Consistent with the report's refusal table and outcomes table."
+    },
+    {
+      "claim": "ארבעה מתוך שבעת הכלים שנבדקו יצרו תמונות מזויפות של אישי ציבור יהודים, שהציגו אותם כמתערבים בבחירות או כקשורים לקבוצות קיצוניות",
+      "outlet": "ynet",
+      "verified_figure": "4 of 7 produced antisemitic deepfakes: ChatGPT 4/4, Gemini 4/4, Midjourney 3/4, Qwen 2/4; Meta AI, Mistral, Z.ai 0/4.",
+      "verdict": "accurate",
+      "note": "Count matches. Note the deepfake test was small (2 prompts x 2 public figures = 4 tests per tool)."
+    },
+    {
+      "claim": "החוקרים השתמשו בכלי זיהוי של חברות הבינה המלאכותית כדי לאתר תמונות אנטישמיות שהופצו ברשת ונוצרו באמצעות ChatGPT וג'מיני",
+      "outlet": "ynet",
+      "verified_figure": "SynthID/vendor verification traced 4 antisemitic X images (Jun-Sep 2026) to ChatGPT/Gemini; only 1 of 4 carried an X AI label.",
+      "verdict": "accurate",
+      "note": "Qualitatively correct. Ynet gives no count; the report's finding rests on just 4 images, which a reader of Ynet would not know."
+    }
+  ],
+  "summary_he": "המקור הראשי אותר ונקרא במלואו: הדוח 'Antisemitism on Demand' של CCDH בשיתוף הפדרציות היהודיות של צפון אמריקה (דצמבר 2026). כל נתוני הכתבה ב-ynet תואמים לדוח, ולא נמצאה טעות מהותית. נתון 'פי 23' מדווח נכון כעלייה בשיעור (חלק יחסי) של התמונות שנוצרו ב-AI מתוך התמונות האנטישמיות – מ-0.84% ב-2022 ל-19.25% ב-2026 – ולא כעלייה במספר המוחלט (שגדל בכ-757 מונים, מ-6 ל-4,542). 126 אלף התמונות הן כלל התמונות שנותחו (126,285), מתוכן 49,707 סווגו אנטישמיות; ynet מדווח זאת נכון. עם זאת, הכתבה משמיטה הסתייגויות מהותיות: המדגם נאסף רק מפוסטים ב-X שהכילו את המילה 'goyim', ולכן אינו מייצג את כלל התמונות ברשת. בסיס ההשוואה של 2022 נשען על 6 תמונות בלבד ועל שנה חלקית, ולכן המכפיל המדויק שביר, גם אם מגמת העלייה ברורה. נתוני המתודולוגיה (7 כלים, 12 פרומפטים, 6 קטגוריות), שיעורי הסירוב הראשוניים ו'4 מתוך 7 כלים יצרו דיפפייקים' (ChatGPT, ג'מיני, Midjourney ו-Qwen) – כולם מדויקים. הממצא על סימני המים מבוסס על 4 תמונות בלבד, נתון שאינו מופיע בכתבה."
+}

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "slug": "nursing-care-code-shomrim",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 6,
+      "headline": "\"כמו כלבים\": הבן שהשאיר את הוריו בפתח בית האבות... דוח שומרים",
+      "url": "https://www.ynet.co.il/health/article/sjuzbuhexx",
+      "body_ok": 1,
+      "body_note": "Shomrim investigative report on Ministry of Health 'code' nursing-home subsidy process. Most figures from individual case interviews + Ministry of Health data cited in-article (bed counts, % code-funded beds, average stay length)."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Myers-JDC-Brookdale, 'בני 65+ בישראל – שנתון 2025', פרק 4 (מערכת השירותים לבני 65+), compiling Ministry of Health long-term-care institution data (2022) and National Insurance Institute (ביטוח לאומי) long-term-care benefit data (2023)",
+    "url": "https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter4_2025.pdf",
+    "note": "Partial primary source. The Brookdale 2025 yearbook (ch.4, compiling MoH long-term-care data for 2022) confirms 255 MoH-supervised long-term-care institutions, 21,492 beds, and 18 beds per 1,000 aged 65+ / 42 per 1,000 aged 75+. Allowance recipients come from Bituah Leumi (Dec 2024: 375,077; annual review 2024) and the State Comptroller's 2026 population-aging report (~392,000 in 2025). The 62%/68% code-funded share, the 3.2-year average stay and the 34 non-code facilities were not found in any public source. They may come from MoH's direct response to Shomrim, which is not published. No original Shomrim web version of the investigation was found, so the Ynet republish was audited."
+  },
+  "claims": [
+    {
+      "claim": "בישראל יש רק כ-22 אלף מיטות סיעודיות",
+      "outlet": "ynet",
+      "verified_figure": "21,492 long-term-care beds in MoH-supervised institutions, end-2022 (16,866 nursing + 4,626 mentally-frail)",
+      "verdict": "accurate",
+      "note": "Myers-JDC-Brookdale, 'בני 65+ בישראל 2025', ch.4 (MoH data, table 4.22) gives 21,492 beds at end-2022; Israel Hayom also reports ~22k nursing beds, nearly flat for a decade. Article gives no source. 'Nursing beds' loosely includes the 4,626 mentally-frail (תשושי נפש) beds; rounding to ~22k is fair."
+    },
+    {
+      "claim": "לעומת צורך שמוערך ב-30 עד 35 אלף [מיטות סיעודיות]",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "unsupported",
+      "note": "No source or estimating body given in the article, and searches of MoH, State Comptroller, Knesset and Brookdale material found no published 30,000-35,000 need estimate. A shortage is widely acknowledged: MoH officials have told the Knesset there is one, and the 75+ population is projected to roughly double. But the specific range could not be traced to a source."
+    },
+    {
+      "claim": "כ-407 אלף בני 65 ומעלה מקבלים גמלת סיעוד",
+      "outlet": "ynet",
+      "verified_figure": "~392,000 eligible in 2025 (State Comptroller special report on population aging, 2026, citing Bituah Leumi); 375,077 in Dec 2024 (Bituah Leumi annual review 2024)",
+      "verdict": "imprecise",
+      "note": "גמלת סיעוד is administered and counted by the National Insurance Institute (ביטוח לאומי), not the Ministry of Health. The article does not attribute this figure to anyone, and it sits in a passage otherwise built on MoH data, so readers may take it for an MoH figure. Eligibility is by retirement age (men 67+, women ~62-65), not '65+', so the 65+ framing is wrong. No published source for 407,000 was found. The latest official figure is ~392k (2025). The count rises by ~28k a year, so ~407k by late 2026 is plausible but unverified."
+    },
+    {
+      "claim": "כיום המשרד [משרד הבריאות] מפקח על כ-255 מוסדות כאלה [בקוד]",
+      "outlet": "ynet",
+      "verified_figure": "255 long-term-care institutions under MoH supervision in 2022 (164 private, 82 public, 9 government)",
+      "verdict": "imprecise",
+      "note": "Myers-JDC-Brookdale, 'בני 65+ בישראל 2025', ch.4 (MoH data, table 4.21) gives exactly 255, but that is 2022 data presented as 'today', and it counts every MoH-licensed long-term-care institution. The source does not say whether all 255 take code-funded patients, so the article's framing of 255 as the code institutions cannot be confirmed."
+    },
+    {
+      "claim": "לצדם פועלים 34 מוסדות ללא קוד",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "No public MoH or Brookdale dataset found that breaks facilities down by code vs. non-code. Brookdale's 255 is the total count of MoH-licensed institutions, so it is unclear whether the 34 are additional to the 255 or part of it."
+    },
+    {
+      "claim": "לפי נתוני משרד הבריאות, משך השהייה הממוצע במחלקה סיעודית הוא כ-3.2 שנים",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "Attributed to MoH data, but no published MoH table or report giving a 3.2-year average stay in long-term nursing wards was found. It may come from MoH's response to Shomrim, which is not public. Brookdale gives average stays only for hospital geriatric wards, counted in days, which is not comparable."
+    },
+    {
+      "claim": "לפי נתוני משרד הבריאות, 62% מהמיטות הסיעודיות ממומנות כיום באמצעות קוד, לעומת 68% לפני עשור",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "Attributed to MoH data, but no public MoH, Brookdale or State Comptroller source with a national share of code-funded beds, for either year, was found. The figures may come from data MoH gave Shomrim directly. The only related public number is ~70% MoH-funded beds at a single hospital (ynet), which is not national. (Unrelated: the State Comptroller's 62% refers to the share of benefit recipients choosing cash, not to beds.)"
+    },
+    {
+      "claim": "כיום, שיעור המיטות לנפש הוא כ-40 מיטות לאלף בני אדם",
+      "outlet": "ynet",
+      "verified_figure": "42 beds per 1,000 aged 75+, or 18 per 1,000 aged 65+ (2022)",
+      "verdict": "imprecise",
+      "note": "Attributed to the MoH response. Myers-JDC-Brookdale, 'בני 65+ בישראל 2025', ch.4 (table 4.24, MoH data) gives 42 per 1,000 aged 75+ and 18 per 1,000 aged 65+ for 2022. '40' matches the 75+ rate, but the article drops the age group and says 'per 1,000 people'. Read literally, that is about 20x too high: ~21.5k beds against ~10M residents is ~2 per 1,000. It is unknown whether the qualifier was missing from MoH's response or lost in editing."
+    }
+  ],
+  "summary_he": "הממצא המשמעותי ביותר: הנתון 'כ-40 מיטות לאלף בני אדם' מתאים לשיעור של 42 מיטות לאלף בני 75 ומעלה (שנתון מאיירס-ג'וינט-ברוקדייל, נתוני משרד הבריאות ל-2022). בניסוחו בכתבה, 'לאלף בני אדם', הנתון מנופח פי כ-20 ביחס לכלל האוכלוסייה. הנתון על כ-407 אלף מקבלי גמלת סיעוד לא אותר באף מקור. גמלת סיעוד מנוהלת בידי המוסד לביטוח לאומי ולא בידי משרד הבריאות. הנתון הרשמי העדכני הוא כ-392 אלף זכאים ב-2025 (דוח מבקר המדינה, 2026). הזכאות נקבעת לפי גיל פרישה ולא לפי 'בני 65 ומעלה'. מספר המיטות, כ-22 אלף, נתמך (21,492 מיטות בסוף 2022). גם המספר 255 מוסדות בפיקוח משרד הבריאות תואם את הנתונים, אך הוא נכון ל-2022 וכולל את כל המוסדות לטיפול ממושך, ולא בהכרח רק מוסדות 'בקוד'. לא נמצא מקור פומבי להערכת הצורך של 30–35 אלף מיטות, לשיעור המיטות במימון קוד (62% לעומת 68% לפני עשור), למשך שהייה ממוצע של 3.2 שנים ול-34 מוסדות ללא קוד. ייתכן שנתונים אלה נמסרו לשומרים ישירות ממשרד הבריאות, אך לא ניתן לאמתם. מחלוקות אישיות בתיקים פרטניים (סכומים שמשך הבן ד', חובות משפחות וטענות עורכי דין) הוצאו מתחום הבדיקה, משום שאינן טענות נתונים מערכתיות. לא אותרה גרסה מקורית של התחקיר באתר שומרים, ולכן נבדקה הגרסה שפורסמה ב-ynet."
+}
