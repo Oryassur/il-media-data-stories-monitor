@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "slug": "housing-wealth-gap-cbs",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 6,
+      "headline": "תגיד לי מי ההורים שלך, ואגיד לך איפה תגור",
+      "url": "https://www.ynet.co.il/economy/article/yokra14983439",
+      "body_ok": 1,
+      "body_note": "Weekend-magazine piece (Hila Tzion, Iris Lipshitz-Kliger) on housing equity/intergenerational wealth gap in Israel. Cites CBS Q2 2026 average home price (~2.435m NIS), required equity (~609k NIS), CBS H1 2026 average rent (5,069 NIS/mo), Tel Aviv vs. South district price gap, top-decile rental income share, multi-apartment ownership concentration by decile, plus mortgage-adviser and accountant figures on parental gifts."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "CBS (Israel Central Bureau of Statistics), Price Statistics Monthly: Table 2.2 'Average Prices of Dwellings' and Table 4.9 'Average Monthly Prices of Rent' (editions No. 7/2026 with provisional Q2 2026, and No. 10/2026 with revised Q2 + provisional Q3 2026); decile rental-income/ownership figures checked against CBS Household Expenditure Survey and Adva Center analyses",
+    "url": "https://www.cbs.gov.il/he/publications/Madad/DocLib/2026/price09aa/aa2_2_e.pdf",
+    "note": "Revised edition: https://www.cbs.gov.il/he/publications/Madad/DocLib/2026/price10aa/aa2_2_e.pdf . Direct curl to cbs.gov.il returned empty replies; PDFs retrieved via WebFetch and parsed with pdftotext. Article body taken from Ynet JSON-LD articleBody (published 2026-12-10). Rent table: https://www.cbs.gov.il/he/publications/Madad/DocLib/2026/price10a/a4_9_e.pdf Decile data: Adva Center 'Tmunat Matzav Hevratit 2026' (CBS HES 2023 processing), https://adva.org/wp-content/uploads/2026/07/tmunat-mazav-2026.pdf ; CBS HES 2023 press release https://www.cbs.gov.il/he/mediarelease/DocLib/2026/001/15_26_001b.pdf . Out of scope (not judged): the headline (framing, no figure), mortgage/gift arithmetic by Vider/Bukhris, the illustrative 3%-growth scenario, interviewee anecdotes, and lawyer Raz Cohen's tax-law assertions."
+  },
+  "claims": [
+    {
+      "claim": "מחיר דירה ממוצעת הגיע ברבעון השני של שנת 2026 לסכום של כ-2.435 מיליון שקל, לפי נתוני הלשכה המרכזית לסטטיסטיקה",
+      "outlet": "ynet",
+      "verified_figure": "CBS Table 2.2, Monthly No. 7/2026: Total, IV-VI 2026 = 2,435.0k NIS (13,024 transactions, provisional). Revised in Monthly No. 10/2026 to 2,423.8k NIS (15,212 transactions). Q3 2026 (VII-IX, provisional, published Oct 2026) = 2,286.7k NIS.",
+      "verdict": "accurate",
+      "note": "Exactly matches CBS's provisional Q2 2026 figure; the later revision (-0.5%) is within normal rounding. Caveat: the article (published 2026-12-10) uses Q2, the peak quarter in the series, although CBS had already published Q3 2026 (2.287m, about 6% lower). The figure is correctly dated, so it is not marked down here. That staleness is assessed under the 609k-equity claim, which is framed in the present tense. CBS averages cover 1-6 room dwellings in the price index, excluding subsidized deals and without quality adjustment."
+    },
+    {
+      "claim": "609 אלף שקל. זה ההון העצמי המינימלי שנדרש מאדם כדי לקנות דירה ראשונה במחיר הממוצע בישראל... לזוג צעיר שמצליח לחסוך 5,000 שקל בחודש, מדובר ביותר מעשר שנות חיסכון",
+      "outlet": "ynet",
+      "verified_figure": "25% of CBS provisional Q2 2026 average (2,435.0k) = 608.75k NIS. That is about 606k on the revised Q2 figure (2,423.8k) and about 572k on the latest published quarter, Q3 2026 (2,286.7k). Bank of Israel caps LTV for a single (first) home at 75%, so 25% minimum equity is correct. At 5,000 NIS/month (60k/yr): 609k is 10.1 years; 572k is 9.5 years.",
+      "verdict": "imprecise",
+      "note": "The arithmetic and the 75% LTV rule are correct. But the lead presents 609k as the minimum equity currently 'required', anchored on the Q2 2026 peak quarter. By publication, CBS's newer Q3 2026 average implied ~572k, and the 'more than ten years of saving' line would become ~9.5 years. The figure's time basis is shifted in a way that changes the headline number. It also excludes purchase costs (the article notes this elsewhere)."
+    },
+    {
+      "claim": "לפי נתוני הלמ\"ס לרבעון השני של 2026, מחיר ממוצע של דירה שנמכרה במחוז תל-אביב עמד על 3.577 מיליון שקל, לעומת 1.658 מיליון שקל במחוז הדרום. מדובר בפער של 1.92 מיליון שקל",
+      "outlet": "ynet",
+      "verified_figure": "CBS Table 2.2, Monthly No. 7/2026, IV-VI 2026: Tel Aviv District 3,576.8k NIS; South District 1,658.4k NIS (gap 1,918.4k). Revised (No. 10/2026): Tel Aviv District 3,553.2k, South District 1,631.0k (gap 1,922.2k). Q3 2026 provisional: 3,460.0k vs 1,620.7k (gap 1,839.3k).",
+      "verdict": "accurate",
+      "note": "Matches CBS's provisional Q2 figures to rounding, and the gap of ~1.92m holds after revision. The article correctly caveats that the averages are not adjusted for dwelling size or characteristics. Note that this is the Tel Aviv district, not the city (Tel Aviv city Q2 = 4,553.5k)."
+    },
+    {
+      "claim": "לפי נתוני הלמ\"ס, שכר הדירה הממוצע בישראל במחצית הראשונה של 2026 עמד על 5,069 שקל בחודש, שהם 60,800 שקל בשנה. לאורך 30 שנה מדובר ב-1.825 מיליון שקל בתשלומי שכירות",
+      "outlet": "ynet",
+      "verified_figure": "CBS Table 4.9 (Average Monthly Prices of Rent), Monthly No. 7/2026 and No. 10/2026: Total Q1 2026 = 5,051.7 NIS, Q2 2026 = 5,085.5 NIS; simple mean = 5,068.6 NIS. Q3 2026 = 5,131.8 NIS. 5,069 x 12 = 60,828; x 30 = 1.825m.",
+      "verdict": "accurate",
+      "note": "CBS publishes quarterly (not half-year) rent averages. 5,069 is the average of the Q1 and Q2 2026 figures, which are unchanged in the October revision. The annual and 30-year arithmetic is correct, and the article itself caveats that it excludes future rent increases. The newer Q3 figure (5,132) is slightly higher, so here the older period understates rather than inflates."
+    },
+    {
+      "claim": "ההכנסות של העשירון העליון מדמי שכירות מסתכמות בסכום עתק של כ-11.5 מיליארד שקל בשנה. יותר מכל שבעת העשירונים הראשונים ביחד",
+      "outlet": "ynet",
+      "verified_figure": "Adva Center, 'Tmunat Matzav Hevratit 2026' (pp. 49-50), processing CBS Household Income & Expenditure Survey 2023. Annual household rental income by net-income-per-standard-person decile, in NIS bn (current prices): D1 0.41, D2 0.71, D3 0.87, D4 1.00, D5 1.86, D6 1.58, D7 2.33, D8 4.40, D9 4.52, D10 11.50. Total 29.2bn; top decile share 39.4%. Deciles 1-7 combined = 8.76bn.",
+      "verdict": "accurate",
+      "note": "11.5bn and 'more than the bottom seven deciles combined' (11.5 > 8.76) both check out. Caveats the article omits: the data year (2023, not a current annual figure) and the source (Adva's processing of the CBS HES, which the article doesn't attribute). Adva also notes that survey-reported rental income is likely understated because of non-reporting. These omissions don't change the comparison."
+    },
+    {
+      "claim": "30% מהמשפחות בשני העשירונים בעליונים מחזיקות ברשותן יותר מדירה אחת",
+      "outlet": "ynet",
+      "verified_figure": "Adva Center 2026 report (p. 47), from CBS HES 2023, households by net household-income decile owning two or more dwellings: D5 6%, D6 7%, D7 9%, D8 20%, D9 19%, D10 30% (D1-D4 not shown). 30% is the TOP decile only; the top two deciles (D9+D10) average about 24.5%.",
+      "verdict": "misinterpreted",
+      "note": "The 30% figure is real, but in the source it describes the top income decile alone. The article attaches it to 'the two top deciles', where the share is ~24-25% (decile 9 = 19%). The figure is correctly quoted but applied to the wrong group."
+    },
+    {
+      "claim": "כמעט פי 20 יותר משיעור המשפחות בקרב שני העשירונים התחתונים",
+      "outlet": "ynet",
+      "verified_figure": "The reachable source (Adva 2026 report / CBS HES 2023) does not publish a two-or-more-dwellings share for deciles 1-4; those cells are blank. Residuals from rounded shares (D1: 100-58-41 = ~1%; D2: 100-51-47 = ~2%) imply ~1-2%, which is too coarse to pin a ratio. The CBS HES 2023 press release (Jan 2026) has ownership rates but no multi-dwelling breakdown by decile.",
+      "verdict": "unsupported",
+      "note": "No reachable version of the source states a ~20x ratio or the bottom-two-decile multi-ownership share it would rest on. With the rounded residuals, the ratio could fall anywhere from about 12x to well above 20x. Using the correct top-two-decile figure (~24.5%) instead of 30% would also lower any implied multiple (e.g. ~16x at a 1.5% baseline). The article cites no source for this comparison."
+    }
+  ],
+  "summary_he": "הפער המהותי ביותר בכתבה נוגע לבעלות על דירות לפי עשירונים: הנתון \"30% מחזיקים יותר מדירה אחת\" מתייחס במקור (עיבוד מרכז אדוה לסקר הוצאות משק הבית של הלמ\"ס, 2023) לעשירון העליון בלבד, ולא ל\"שני העשירונים העליונים\" כפי שנכתב; בשני העשירונים העליונים יחד השיעור הוא כ-24.5% (בעשירון התשיעי 19%). ההשוואה \"כמעט פי 20\" לשני העשירונים התחתונים אינה נתמכת במקור הנגיש, שאינו מפרסם את שיעור בעלות על שתי דירות ויותר בעשירונים 4-1, והכתבה אינה מציינת לה מקור. נתון ההון העצמי (609 אלף ש\"ח, 25% ממחיר ממוצע של 2.435 מיליון ש\"ח) נכון חשבונית ותואם את מגבלת המימון של בנק ישראל, אך מוצג כנתון עדכני כשהוא נשען על הרבעון השני של 2026 – רבעון השיא; עד מועד הפרסום פרסמה הלמ\"ס נתון לרבעון השלישי (כ-2.287 מיליון ש\"ח), שלפיו ההון העצמי הנדרש הוא כ-572 אלף ש\"ח ו\"יותר מעשר שנות חיסכון\" הופכות לכ-9.5 שנים. המחיר הממוצע ברבעון השני (2.435 מיליון ש\"ח) תואם במדויק את הנתון הזמני של הלמ\"ס, שעודכן מאז ל-2.424 מיליון ש\"ח – הפרש זניח. פער המחירים בין מחוז תל-אביב (3.577 מיליון) למחוז הדרום (1.658 מיליון) תואם את הלמ\"ס, והפער של כ-1.92 מיליון ש\"ח נשמר גם לאחר העדכון. שכר הדירה הממוצע (5,069 ש\"ח) הוא ממוצע מדויק של נתוני הלמ\"ס לרבעון הראשון והשני של 2026, והחישובים השנתיים נכונים. נתון הכנסות העשירון העליון משכר דירה (11.5 מיליארד ש\"ח, יותר משבעת העשירונים התחתונים יחד – 8.76 מיליארד) נכון, אך מתייחס לשנת 2023 והכתבה אינה מציינת את השנה או את המקור. חישובי המשכנתה והמתנות של היועצים, תרחישי ההמחשה וטענות המיסוי של עורך הדין לא נבדקו, משום שאינם טענות נתונים על מקור חיצוני. סה\"כ נבדקו 7 טענות: 4 מדויקות, 1 לא מדויקת (imprecise), 1 פרשנות שגויה (misinterpreted) ו-1 ללא תימוכין (unsupported)."
+}

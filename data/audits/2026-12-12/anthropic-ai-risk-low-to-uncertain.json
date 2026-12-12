@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12",
+  "slug": "anthropic-ai-risk-low-to-uncertain",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 7,
+      "headline": "אנתרופיק מזהירה: הסיכון לאסון מכלי AI עצמאיים הולך ומתגבר",
+      "url": "https://www.themarker.com/wallstreet/2026-12-11/ty-article/.premium/000001a2-64a7-d770-afb7-e4afecbe0000",
+      "body_ok": 0,
+      "body_note": "Paywalled (TheMarker, Reuters-sourced); only lead visible: Anthropic reportedly raised its self-assessed risk level for disaster from self-improving/autonomous AI models from 'low' to 'uncertain', citing concern over the pace of model development and ability to assess risk; CEO Dario Amodei separately quoted saying tech-industry leaders do not fully grasp AI's complexity/risks. No statistics or named report visible; primary source (Anthropic's own public statement) to be located independently. | Re-fetch 2026-12-12: still paywalled; visible lead + subheadline confirm Reuters byline (Fabiola Arambourou, Marinmay Dey), 11.12.2026 15:10. Audited from lead + Reuters wire (Investing.com syndication) + Anthropic's own post."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Anthropic — 'Updating the alignment and AI R&D risk assessments from our August Risk Report' (10 Dec 2026); Reuters wire 10 Dec 2026 as secondary",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "note": "Anthropic rates two categories: (1) Automated AI R&D: 'low' (Aug 2026) -> 'uncertain', defined as 'we can no longer confidently say that the risk is low'; explicitly NOT 'medium'/'high'. Stated central reason: security (no developer can stop top-tier actors stealing weights); also pace ('AI development could accelerate much further'). (2) Alignment/misalignment: stays 'low' but 'increased since August' (was 'very low' on evidence, rated 'low' as precaution); harder to be confident because latest model is substantially more capable. Reuters wire: https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823 — Amodei quotes from a CBS '60 Minutes' interview excerpt, naming Jensen Huang and Mark Zuckerberg."
+  },
+  "claims": [
+    {
+      "claim": "אנתרופיק העלתה את הערכת הסיכון לאסון ממערכות AI משפרות-עצמן מ'נמוך' ל'לא ודאי'",
+      "outlet": "themarker",
+      "verified_figure": "Automated AI R&D risk: 'low' (Aug 2026 Risk Report) -> 'uncertain' (10 Dec 2026); 'uncertain' = cannot confidently say risk is low; Anthropic says 'medium'/'high' would overstate it",
+      "verdict": "accurate",
+      "note": "Exact levels match Anthropic's own terminology. 'Self-improving systems' is a fair rendering of 'automated AI R&D' (AI models used to train successors)."
+    },
+    {
+      "claim": "אנתרופיק מזהירה: הסיכון לאסון מכלי AI עצמאיים הולך ומתגבר (כותרת)",
+      "outlet": "themarker",
+      "verified_figure": "Raised category is automated AI R&D (low->uncertain); misalignment ('acting against intentions') risk still rated 'low', though increased since August",
+      "verdict": "imprecise",
+      "note": "Directionally correct (both assessed risks rose), but 'autonomous AI tools' blurs the specific category (AI automating AI research) and the headline omits that the new level is 'uncertain', which Anthropic explicitly distinguishes from 'medium'/'high'. Not judged as overstated since body lead gives the exact level."
+    },
+    {
+      "claim": "החברה הביעה דאגה מקצב התפתחות המודלים המתקדמים ומהיכולת של המפתחים להעריך במדויק את הסיכונים",
+      "outlet": "themarker",
+      "verified_figure": "Anthropic: 'A central reason for the change in our risk assessment is security' (weight theft); pace cited ('could accelerate much further'); assessment-confidence caveat applies to the alignment rating (latest model 'substantially more capable... harder to be confident')",
+      "verdict": "imprecise",
+      "note": "Both stated concerns appear in the source, but the visible lead omits the reason Anthropic itself calls central (security) and attaches the assess-ability caveat to the R&D change when the source ties it to the alignment rating. Paywalled body may mention security (Reuters wire does)."
+    }
+  ],
+  "summary_he": "הטענה המרכזית בכתבה — שאנתרופיק העלתה את הערכת הסיכון מ'נמוך' ל'לא ודאי' — מדויקת ותואמת את הפרסום הרשמי של החברה מ-10 בדצמבר 2026 ואת ידיעת רויטרס. עם זאת, הקטגוריה שדירוגה עלה היא ספציפית: אוטומציה של מחקר ופיתוח AI (שימוש במודלים לאימון יורשיהם), ולא 'כלי AI עצמאיים' באופן כללי כפי שמנוסח בכותרת. אנתרופיק מגדירה 'לא ודאי' כ'איננו יכולים עוד לומר בביטחון שהסיכון נמוך', ומציינת במפורש שדירוג 'בינוני' או 'גבוה' יהיה הגזמה — הבחנה שהכותרת אינה משמרת. סיכון חוסר-ההתאמה (מערכות הפועלות בניגוד לכוונות בני אדם) נותר בדירוג 'נמוך', אף שלפי החברה עלה מאז אוגוסט. בנימוקים, הכתבה מדגישה את קצב ההתפתחות ואת היכולת להעריך סיכונים, אך החברה עצמה מגדירה את אבטחת המידע (חשש מגניבת משקלי מודלים) כ'סיבה מרכזית' לשינוי — נימוק שאינו מופיע בפתיח הגלוי. הציטוט של דריו אמודאי אומת: הוא לקוח מקטע ראיון ל'60 דקות' של CBS, שבו מתח ביקורת על ג'נסן הואנג ומארק צוקרברג; כייחוס ציטוט הוא מחוץ להיקף השיפוט לפי המפרט ולא קיבל פסיקה. גוף הכתבה בדה-מרקר חסום בחומת תשלום, והביקורת התבססה על הפתיח הגלוי, על ידיעת רויטרס המקורית ועל הפרסום של אנתרופיק. סיכום: טענה אחת מדויקת ושתיים לא מדויקות (imprecise), ללא סתירה ישירה למקור."
+}

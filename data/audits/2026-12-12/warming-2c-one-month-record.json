@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "slug": "warming-2c-one-month-record",
+  "cluster": [
+    {
+      "outlet": "walla",
+      "rank": 12,
+      "headline": "לראשונה בהיסטוריה: העולם התחמם ביותר מ-2 מעלות בחודש אחד",
+      "url": "https://news.walla.co.il/travel/news-travel/383965431",
+      "body_ok": 0,
+      "body_note": "Fetch redirected to walla.co.il homepage (bot-blocked); body not retrieved. Re-attempted 2026-12-12 with a plain WebFetch: HTTP 301 to https://www.walla.co.il/ (same block); a browser-UA curl attempt was refused by the session's permission policy and not pursued. Headline-only audit per spec. Byline: Reut Goldman."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Copernicus Climate Change Service (C3S) / ECMWF — monthly climate bulletin newsflash, 'Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels' (ERA5 reanalysis), dated Bonn 10/12/2026 (page header 9 Dec 2026); companion page 'Surface air temperature for November 2026'",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "note": "Official C3S bulletin (supersedes the preliminary ERA5 figure circulated by AFP ~2-3 Dec 2026, which gave the same 2.05°C). Key figures: November 2026 global mean surface air temperature 14.53°C, 1.16°C above 1991-2020, 2.05°C above the 1850-1900 (pre-industrial) November average; 'first month on record with a global average temperature more than 2°C above pre-industrial levels'; fourth consecutive month >1.5°C; 15 days at/above +2°C incl. 12 consecutive (19-30 Nov), daily peak +2.30°C on 28 Nov. C3S explicitly caveats that this does NOT mean the Paris Agreement long-term threshold has been crossed, and that November 2026 was not the hottest month in absolute terms (record is for anomaly). Linked to an intensifying El Niño. Note on prior record: C3S page cites Sep 2023 (0.93°C vs 1991-2020, beaten by 0.23°C); AFP wire copy cites Dec 2023 at 1.78°C vs pre-industrial — different baselines, not reconciled here. 'On record' = ERA5 era (ERA5 extends back to 1940; the bulletin chart shows 1979 onward), with pre-industrial baseline estimated from 1850-1900. Other agencies (NASA GISTEMP, NOAA, Berkeley Earth) had not been checked for November 2026 at time of audit; the >2°C figure is a C3S/ERA5 figure."
+  },
+  "claims": [
+    {
+      "claim": "לראשונה בהיסטוריה: העולם התחמם ביותר מ-2 מעלות בחודש אחד",
+      "outlet": "walla",
+      "verified_figure": "C3S/ERA5: November 2026 global mean surface air temperature was 2.05°C above the 1850-1900 pre-industrial November average (1.16°C above 1991-2020) — 'the first month on record' to exceed +2°C. Single month, anomaly record (not absolute-temperature record); not a crossing of the Paris long-term threshold.",
+      "verdict": "imprecise",
+      "note": "The core figure is real and matches the primary source (>2°C, 2.05°C, November 2026, first such month). But the headline (a) omits the baseline entirely — the 2°C is relative to the 1850-1900 pre-industrial average, not a warming 'within one month' as the Hebrew 'העולם התחמם ... בחודש אחד' can be read; (b) converts C3S's 'first month on record' (instrumental/reanalysis era: ERA5 back to 1940, baseline estimated from 1850-1900) into 'לראשונה בהיסטוריה' (first in history); (c) names neither the dataset (Copernicus/ERA5) nor the month. Graded imprecise rather than overstated because the underlying novelty claim ('first ever in the record') is supported; the defect is undefined baseline and widened time-frame wording. Body not available, so it is unknown whether the article supplies these caveats."
+    }
+  ],
+  "summary_he": "הממצא המרכזי: הנתון בכותרת אמיתי, אבל הניסוח מטשטש את קו הבסיס ומרחיב את מסגרת הזמן. לפי העלון הרשמי של שירות האקלים של קופרניקוס (C3S, נתוני ERA5, פורסם ב-10 בדצמבר 2026), הטמפרטורה הממוצעת העולמית בנובמבר 2026 הייתה גבוהה ב-2.05 מעלות מהממוצע של התקופה הטרום-תעשייתית (1850–1900). זהו \"החודש הראשון ברשומות\" שעבר את רף 2 המעלות, אבל לא \"לראשונה בהיסטוריה\": הרשומות של ERA5 מתחילות ב-1940, וקו הבסיס הטרום-תעשייתי הוא הערכה לשנים 1850–1900. הכותרת גם לא מציינת את קו הבסיס, ולכן אפשר לקרוא בה בטעות שהעולם התחמם ב-2 מעלות בתוך חודש אחד. בפועל מדובר בסטייה של חודש בודד מהממוצע הטרום-תעשייתי. בנוסף, הכותרת לא מזכירה את מקור הנתונים ואת החודש. קופרניקוס עצמו מסייג שאין פירוש הדבר שנחצה הסף ארוך הטווח של הסכם פריז. הוא גם מציין שנובמבר 2026 לא היה החודש החם ביותר במונחים מוחלטים, ושהחום החריג קשור לאל ניניו שמתחזק. הפסיקה לכותרת: imprecise, ולא overstated, כי טענת החידוש (\"לראשונה ברשומות\") נתמכת במקור. לא הצלחנו לקבל את גוף הכתבה, כי וואלה מפנה בקשות אוטומטיות לדף הבית (body_ok=0). לכן לא ידוע אם הכתבה עצמה מביאה את הסייגים האלה. לא נבדקו מערכי נתונים נוספים (NASA, NOAA, Berkeley Earth) עבור נובמבר 2026."
+}

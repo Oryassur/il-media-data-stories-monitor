@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-12",
+  "slug": "passport-breach-800k-zveare",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 20,
+      "headline": "מייגן והארי, סם אלטמן וביל גייטס: פרצת הענק שחשפה מידע מ-800 אלף דרכונים",
+      "url": "https://www.ynet.co.il/news/article/syfl0nyxqg",
+      "body_ok": 1,
+      "body_note": "UK government 'urgent review' of a claimed leak of ~800,000 passport records, incl. Harry, Meghan, Sam Altman, Bill Gates, Blair, Boris Johnson. Researcher named: Eaton Zveare. Claimed method: exploited immigration-system vulnerabilities in Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, Zambia (Nigeria called most vulnerable). Breach said to date to 2025; researcher says flaws since fixed. OpenAI confirms Altman replaced his passport, says no evidence of misuse. Re-fetched 2026-12-12 by audit subagent: confirmed; body does not mention Macron."
+    },
+    {
+      "outlet": "kan",
+      "rank": 4,
+      "headline": "הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם",
+      "url": "https://www.kan.org.il/content/kan-news/global/1128962/",
+      "body_ok": 0,
+      "body_note": "Re-fetch 2026-12-12 by audit subagent also returned HTTP 403; Hebrew web search found no indexed copy/snippet. body_ok stays 0 - headline audited alone."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Eaton Zveare, 'God Mode at the Border' (eaton-works.com, 2026-12-10; presented at Black Hat Europe 2026)",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+    "note": "Researcher's own write-up covering Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana. Headline Nigeria figure: 830k international passport applications (Newworks/International Passport Backoffice, 54 embassies); plus 2.47M domestic passport apps, 404k visa, 5M API records; Ethiopia 1.3M+, Ghana ~1.51M, Fiji 24-26k, Sri Lanka 40k, Zambia unknown (>1M suggested). Shows unnamed 'Presidents' and UK PMs among Nigeria images. Corroborating press: The Record (therecord.media, names 'the president of France'), AP via ABC News (names French President Emmanuel Macron explicitly), TechCrunch (first report)."
+  },
+  "claims": [
+    {
+      "claim": "פרצת הענק שחשפה מידע מ-800 אלף דרכונים",
+      "outlet": "ynet",
+      "verified_figure": "830k international passport applications (Nigeria, International Passport/Newworks backoffice, 54 embassies); report body separately cites 370k as of 2026-01-30. Across all six countries the exposed records total several million (Nigeria 2.47M domestic passport apps, 404k visa, 5M API records; Ethiopia 1.3M+; Ghana ~1.51M).",
+      "verdict": "imprecise",
+      "note": "~800k is a fair rounding of the 830k figure, but it is a count of passport *applications* in one Nigerian system, not distinct passports/people across the breach; the denominator is undefined in the headline/body and the total exposure is much larger."
+    },
+    {
+      "claim": "מייגן והארי, סם אלטמן וביל גייטס (וגם טוני בלייר ובוריס ג'ונסון) בין מי שפרטי הדרכון שלהם נחשפו",
+      "outlet": "ynet",
+      "verified_figure": "Report shows Harry, Meghan, Altman, Gates (Nigeria; Gates also Zambia) and unnamed 'UK Prime Ministers'; The Record and AP identify Boris Johnson and Tony Blair.",
+      "verdict": "accurate",
+      "note": "All six names corroborated by primary source images and The Record/AP coverage."
+    },
+    {
+      "claim": "הפריצה ניצלה פרצות במערכות ההגירה של שש מדינות: אתיופיה, פיג'י, גאנה, ניגריה, סרי לנקה וזמביה",
+      "outlet": "ynet",
+      "verified_figure": "Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana",
+      "verdict": "accurate",
+      "note": "Exact match to primary source."
+    },
+    {
+      "claim": "ניגריה הייתה הפגיעה ביותר מבין שש המדינות",
+      "outlet": "ynet",
+      "verified_figure": "Researcher: Nigeria's 'entire border control and immigration infrastructure was comprehensively pwned'",
+      "verdict": "accurate",
+      "note": "Matches primary source."
+    },
+    {
+      "claim": "הפריצה מתוארכת ל-2025",
+      "outlet": "ynet",
+      "verified_figure": "Research began fall 2025 (BMIS found Aug 2025; Nigeria reported to CISA 2025-12-08); Nigeria's immigration service says the attack occurred in 2025. Other countries reported/fixed Feb-Oct 2026; disclosed publicly 2026-12-10.",
+      "verdict": "accurate",
+      "note": "Discovery/access in 2025 confirmed; some exposure persisted into 2026 until fixes ('a few issues remained throughout 2026' in Nigeria)."
+    },
+    {
+      "claim": "החוקר סייע למדינות לתקן את הפרצות ואין סכנה לדליפה נוספת",
+      "outlet": "ynet",
+      "verified_figure": "Report: 'All vulnerabilities are fixed. There is no active threat.' Nigeria and Fiji CERTs responded; Ethiopia/Sri Lanka/Zambia/Ghana CERTs did not respond but systems were fixed or taken down.",
+      "verdict": "accurate",
+      "note": "Matches researcher's statement. Note: report also documents third parties (Sri Lanka defacer 'UnM@SK', someone extracting e-visa data via Nigeria's BMIS AI assistant) accessing systems before fixes - not mentioned by Ynet, but no claim contradicted."
+    },
+    {
+      "claim": "מקרון בין מי שדרכוניהם נחשפו",
+      "outlet": "kan",
+      "verified_figure": "Primary report shows unnamed 'Presidents' among Nigeria-exposed passports; The Record: 'the president of France'; AP (via ABC News): 'French President Emmanuel Macron'.",
+      "verdict": "accurate",
+      "note": "The Macron vs. Ynet discrepancy is an omission by Ynet, not an error by Kan: Kan's claim is corroborated by AP and The Record. Caveat: the researcher's own write-up does not print Macron's name; identification rests on wire/press reading of the redacted image."
+    },
+    {
+      "claim": "הארי ומייגן ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה",
+      "outlet": "kan",
+      "verified_figure": "Harry, Meghan, Prince Edward, Queen of Denmark, Crown Princess of Sweden; Sam Altman (OpenAI co-founder/CEO)",
+      "verdict": "accurate",
+      "note": "Corroborated by primary source."
+    },
+    {
+      "claim": "נחשפו דרכונים של מנהיגים ברחבי העולם",
+      "outlet": "kan",
+      "verified_figure": "Narendra Modi, presidents of France and Germany, president of the EU Council, former UK PMs Johnson and Blair",
+      "verdict": "accurate",
+      "note": "Corroborated by primary source and The Record/AP."
+    }
+  ],
+  "summary_he": "לא נמצאה טעות מהותית באף אחד מהדיווחים; הפער הבולט – הכללת מקרון בכותרת של כאן לעומת היעדרו מכתבת ynet – אינו טעות של כאן: סוכנות AP מזהה במפורש את נשיא צרפת עמנואל מקרון בין מי שדרכוניהם נחשפו, ו-The Record מציין את \"נשיא צרפת\", אם כי בדוח החוקר עצמו הוא מופיע רק כ\"נשיאים\" ללא שם. הנתון \"800 אלף דרכונים\" של ynet מוגדר כמעוגל-בקירוב אך לא מדויק (imprecise): המקור (דוח החוקר איטון זוויר, \"God Mode at the Border\", שהוצג ב-Black Hat Europe) מדבר על 830 אלף בקשות לדרכון בינלאומי במערכת ניגרית אחת – בקשות, לא דרכונים או אנשים ייחודיים. היקף החשיפה הכולל גדול בהרבה: 2.47 מיליון בקשות דרכון מקומיות בניגריה, 1.3 מיליון בקשות ויזה באתיופיה, כ-1.5 מיליון בגאנה ועוד. שאר הטענות אומתו: שש המדינות (אתיופיה, פיג'י, גאנה, ניגריה, סרי לנקה, זמביה), ניגריה כפגיעה ביותר, תחילת הפריצה ב-2025, והצהרת החוקר שכל הפרצות תוקנו ואין איום פעיל. גם רשימת השמות ב-ynet (הארי, מייגן, אלטמן, גייטס, בלייר, ג'ונסון) נתמכת במקור ובסיקור של AP ו-The Record. גוף הכתבה של כאן לא נשלף (HTTP 403 גם בניסיון חוזר), ולכן נבדקה הכותרת בלבד. הודעת ממשלת בריטניה על \"בדיקה דחופה\" והצהרת OpenAI הוחרגו כלוגיסטיקה/ציטוט.",
+  "excluded_note": "Excluded as event logistics/quotes: UK government 'urgent review' (spokesperson statement; not in AP/Record coverage seen), OpenAI's statement that Altman replaced his passport with no sign of misuse."
+}
