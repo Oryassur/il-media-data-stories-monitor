@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-13",
+  "slug": "crime-stats-cities-2025-2026",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 15,
+      "headline": "נתוני האלימות המלאים נחשפים: הערים הכי מסוכנות בארץ - ואלו שהכי בטוחות",
+      "url": "https://www.ynet.co.il/news/article/hyzekynl7g",
+      "body_ok": 1,
+      "body_note": "By Sa'ar Hass. Police violence-victim and murder figures for 2025 (full year) and 2026 (through July/mid-August), obtained via Freedom of Information request by the Freedom of Information Movement (ha-Tnu'a le-Chofesh ha-Meida). Reports per-capita violence-victim rates for the 50 largest cities, murder counts by year/district/ethnicity/gender, and police-reported crime-category declines (vehicle theft, business/home burglary). Frames Ben Gvir's 4-year tenure as National Security Minister as the bloodiest period on record, citing 111 murders in Arab society in 2022 (pre-tenure) vs. an annual figure 'exceeding 200' since."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Israel Police FOI data released to the Freedom of Information Movement (התנועה לחופש המידע) — partial: the Movement's own 29.04.2026 publication of police murder files (2025 full year; 2026 through 24.03.2026). The newer FOI response ynet used (2025 locality violence-victim tables, 2025 districts, 2026 through July) is NOT publicly posted anywhere we could reach.",
+    "url": "https://www.meida.org.il/17864",
+    "note": "Sources actually used: (1) Article body, JSON-LD articleBody, datePublished 2026-12-12: https://www.ynet.co.il/news/article/hyzekynl7g — it calls the data an ynet exclusive ('נחשפים כאן ב-ynet') and links no source document (only ynet's own map, https://israelcrimedata.ynet.co.il/). (2) Freedom of Information Movement post 'בעקבות עתירת התנועה: המשטרה חשפה את נתוני הרצח בישראל', 29.04.2026: https://www.meida.org.il/17864 (page text says 295 murdered in 2025), with police files https://www.meida.org.il/wp-content/uploads/2026/04/Murdered-2025.xlsx (280 incidents / 308 victims, city+month+sector+gender, no district) and https://www.meida.org.il/wp-content/uploads/2026/04/Murdered-2026.xlsx (65 incidents / 75 victims, 02.01–24.03.2026, with district). Direct curl to meida.org.il redirects to an abuse page; files were obtained via WebFetch and parsed locally. (3) Knesset RIC, 'נתוני נרצחים ערבים 2023-2024', 29.12.2025 (police FOI answer published 28.08.2025): https://fs.knesset.gov.il/globaldocs/MMM/f13d1671-a6e1-f011-a866-005056aa9911/2_f13d1671-a6e1-f011-a866-005056aa9911_11_21359.pdf — total victims 173 (2021), 148 (2022), 300 (2023), 282 (2024); Arab murder incidents 103 (2022), 210 (2023), 206 (2024); Arab victims 236 (2023), 224 (2024). (4) Abraham Initiatives counts via press: 2022 = 111 Arab citizens + 4 residents (JPost 29.12.2022, https://www.jpost.com/israel-news/article-726195; later revised to 116); 2025 = 252 (https://www.timesofisrael.com/arab-society-marks-deadliest-year-on-record-with-252-murder-victims-in-2025/); 2026 = 201 incl. 192 citizens as of 15.11.2026 (https://www.jpost.com/israel-news/crime-in-israel/article-914902). (5) Police property-crime figures via Maariv 15.06.2026: https://www.maariv.co.il/news/law/article-1333149 ; police 2024 yearbook coverage, Maariv 06.05.2026: https://www.maariv.co.il/news/law/article-1318128 . Not found: any public police/gov.il FOI answer, Movement post, or data.gov.il dataset containing 2025 per-locality violence-victim counts or rates for the 50 largest cities; police 2025 statistical yearbook was not located as published. (6) CBS Statistical Abstract 2025, table 2.17 (end-2024 population): https://www.cbs.gov.il/he/publications/DocLib/2025/2.ShnatonPopulation/st02_17.pdf — Jerusalem 1,050.2k, Tel Aviv-Yafo 494.9k, Be'er Sheva 223.6k, Modi'in-Maccabim-Re'ut 100.1k; used only to check the per-capita arithmetic."
+  },
+  "claims": [
+    {
+      "claim": "בשנה שעברה (2025) נרצחו 308 איש על רקע פלילי",
+      "outlet": "ynet",
+      "verified_figure": "308 victims in 280 murder incidents in 2025 (sum of 'מספר קורבנות' in police file Murdered-2025.xlsx published by the Freedom of Information Movement, https://www.meida.org.il/wp-content/uploads/2026/04/Murdered-2025.xlsx). The Movement's own page text (https://www.meida.org.il/17864) says 295.",
+      "verdict": "accurate",
+      "note": "Matches the police file exactly. The Movement's April 2026 page text states 295 for the same year (likely excludes some category, e.g. foreign nationals/unknown); ynet's 308 is the full file total. Record vs. police totals 300 (2023) and 282 (2024) per Knesset RIC."
+    },
+    {
+      "claim": "מתוך 308 הנרצחים ב-2025, 253 ערבים – הכי הרבה בכל הזמנים",
+      "outlet": "ynet",
+      "verified_figure": "Police file Murdered-2025.xlsx (meida.org.il): 241 Arab victims (Arab citizens incl. Bedouin, Druze, minors) + 4 Palestinians = 245. Abraham Initiatives: 252 (Times of Israel). Police 2023: 236, 2024: 224 Arab victims (Knesset RIC 29.12.2025).",
+      "verdict": "imprecise",
+      "note": "The reachable police file yields 241–245, not 253; ynet may have a newer FOI response, but it is not public. 253 is close to the Abraham Initiatives' 252, which counts non-citizen residents too. Whichever count is used, 2025 is still the highest on record (prior police peak 236 in 2023). The direction and the 'record' claim hold; the exact figure can't be reproduced and the definition of 'Arab' isn't stated."
+    },
+    {
+      "claim": "47 נשים נרצחו אשתקד – שיא שלילי – מתוכן 25 ערביות",
+      "outlet": "ynet",
+      "verified_figure": "Police file Murdered-2025.xlsx (meida.org.il): 47 female victims, including one girl and the women in two incidents where a man and a woman were killed; 24 of them Arab (Bedouin, Druze and Arab citizens). The Movement's page (meida.org.il/17864): 45 women, up from 29 in 2020. Knesset RIC: 67 women in 2023–2024 combined.",
+      "verdict": "accurate",
+      "note": "The total of 47 matches the file exactly. The Arab subset is 24 in the reachable file against 25 in the article, a difference of one that may come from the newer response or from how a 'רוסי לא ידוע'-type victim was classed. The 'record' claim is consistent with earlier years (29 in 2020, 35 in 2024)."
+    },
+    {
+      "claim": "פרט למקרה אחד שבו נרצחו גבר ואישה, כל יתר 22 המקרים של רצח כפול ושלושה של רצח משולש היו בחברה הערבית",
+      "outlet": "ynet",
+      "verified_figure": "Police file 2025: 22 double-murder incidents and 3 triple-murder incidents in total. All are Arab except one, a man and a woman in Yokneam (Ethiopian Jewish).",
+      "verdict": "imprecise",
+      "note": "The file has 22 doubles in all, including the Yokneam case, so 21 other doubles plus 3 triples were Arab, not 'all the other 22'. This is a minor counting slip; the substance (all multi-victim murders but one were in Arab society) is confirmed."
+    },
+    {
+      "claim": "בתשעה מ-12 החודשים של 2025 אירעו לפחות 20 מעשי רצח, והשיא השלילי היה ביוני – 36 רציחות",
+      "outlet": "ynet",
+      "verified_figure": "Victims per month, police file 2025: Jun 36, Feb 31, Apr 30, Oct 29, Jul 28, Sep 27, Jan 25, Nov 24, Aug 23, Dec 20, May 19, Mar 16. So 10 months had at least 20 (9 had more than 20).",
+      "verdict": "imprecise",
+      "note": "The June peak of 36 is exact. 'At least 20' in 9 months should be 10 (December had exactly 20); '9 months with more than 20' would have been correct. The counts are victims, not incidents."
+    },
+    {
+      "claim": "עד סוף יולי: 165 מקרי רצח בשנה שעברה לעומת 164 השנה (הנתונים מעודכנים עד אמצע אוגוסט); בסך הכול נרצחו עד אז 154 ערבים ו-30 יהודים",
+      "outlet": "ynet",
+      "verified_figure": "Police file 2025, Jan–Jul: 167 incidents and 185 victims. 2026: the reachable file only runs to 24.03.2026 (65 incidents, 75 victims). Article's own 2026 figures: 164 incidents; 154 Arab + 30 Jewish = 184 victims.",
+      "verdict": "imprecise",
+      "note": "RESOLVES THE ARITHMETIC FLAG. The figure 172 does not appear anywhere in the article body (JSON-LD articleBody); it was an error in our extraction. The article compares murder INCIDENTS ('מקרי רצח': 164 vs 165) and then gives VICTIMS by sector (154+30=184). The 2025 police file shows exactly this gap for the same period (167 incidents vs 185 victims), so 184 victims against 164 incidents is consistent, not a contradiction. The article does not label the change of unit, and it says 'through end of July' and 'updated to mid-August' in the same sentence, so readers can easily take 164 and 184 to be the same quantity. The 2026 numbers themselves (164/154/30) cannot be checked, because the post-March 2026 police data is not public. The 2025 baseline of 165 incidents is close to the file's 167."
+    },
+    {
+      "claim": "יותר מ-80% מהנרצחים בשנתיים האחרונות הם ערבים",
+      "outlet": "ynet",
+      "verified_figure": "Article's own figures: (253+154)/(308+184) = 82.7%. Using the reachable police file for 2025 (245 Arab+Palestinian of 308) plus the article's 2026 figures: (245+154)/492 = 81.1%. Police 2023–24: 460/582 = 79% (Knesset RIC).",
+      "verdict": "accurate",
+      "note": "Above 80% with either 2025 count. The 2026 portion cannot be checked independently."
+    },
+    {
+      "claim": "בחלוקה לפי מחוזות (2025): 72 צפון, 63 חוף, 63 מרכז, 52 דרום, 24 תל אביב, 13 ירושלים; 2026 עד סוף יולי: צפון 43, חוף 39, מרכז 32, '27 בחוף', תל אביב 11, ירושלים 8",
+      "outlet": "ynet",
+      "verified_figure": "The reachable 2025 police file has no district field, and the 2026 file stops at 24.03.2026. The district figures can't be checked against any public source.",
+      "verdict": "source_not_found",
+      "note": "Internal problems are visible even without the source. The 2025 districts sum to 287, which matches neither the 308 victims nor the 280 incidents in the police file (and not the 164/165-style incident counts either). The 2026 list names 'חוף' twice (39 and 27), which is almost certainly a typo for South. The 2026 districts sum to 160, against 164 incidents stated. The newer FOI response is unpublished."
+    },
+    {
+      "claim": "בשנת 2022, לפני כניסת בן גביר לתפקיד, נרצחו 111 בני אדם בחברה הערבית; בכל השנים שחלפו המספר עבר את ה-200 – כולל השנה; ארבע שנות כהונתו המדממות ביותר בתולדות המדינה",
+      "outlet": "ynet",
+      "verified_figure": "Abraham Initiatives 2022: 111 Arab citizens + 4 non-citizen residents (JPost, 29.12.2022), later revised to 116. Abraham: 244 (2023), 230 (2024), 252 (2025), 201 incl. 192 citizens by 15.11.2026 (JPost). Police: 236 (2023), 224 (2024) Arab victims (Knesset RIC); 241–245 (2025, police file). Total victims (police): 173 (2021), 148 (2022), 300 (2023), 282 (2024), 308 (2025).",
+      "verdict": "accurate",
+      "note": "Above 200 in every year 2023–2026 under both NGO and police counts. All three full years are the highest totals on record. Caveat: the baseline mixes sources. 111 is the Abraham Initiatives' original citizens-only count (police data shows 103 Arab murder incidents in 2022), while the 2025 figure of 253 comes from police data. A like-for-like comparison (116 vs 252, Abraham) gives the same conclusion, so the mismatch doesn't change the meaning. 2026 only passed 200 in mid-November, so 'including this year' is correct as of publication (12.12.2026)."
+    },
+    {
+      "claim": "מבין 50 הערים הגדולות, אילת במקום האחרון – 1,253 קורבנות עבירות אלימות ב-2025, כמעט 22 לאלף תושבים (הנתון 'משקר' כי אילת עיר תיירות); אחריה באר שבע – 4,172 קורבנות, 18.4 לאלף; נוף הגליל שלישית מהסוף עם 16.29; אחריה טבריה, עכו, רהט, רמלה, בת ים, שפרעם ונצרת",
+      "outlet": "ynet",
+      "verified_figure": "No public source has 2025 violence-victim counts by locality: the Movement's site, gov.il FOI answers and data.gov.il were all searched without result. Denominator check against CBS end-2024 population (table 2.17): Be'er Sheva 4,172/223.6k = 18.7 per 1,000 (article 18.4 implies about 227k, consistent with end-2025 growth). Eilat, about 1,253/57k ≈ 22, is plausible.",
+      "verdict": "source_not_found",
+      "note": "The raw counts come only from the unpublished FOI response that ynet obtained. The rates are arithmetically consistent with a resident-population denominator (CBS), not with victims per incident or per visitor. The tourism caveat is real and the article states it itself: the denominator leaves out visitors and non-resident workers. The 'violence offenses' basket covers threats, extortion and robbery as well as assault and murder (as the article says), so these are rates of reported victimization, not of serious violence."
+    },
+    {
+      "claim": "מספר קורבנות עבירות האלימות הגדול ביותר היה בירושלים – 6,780 – ותל אביב אחריה עם 4,919; אבל הניתוח החשוב יותר הוא ביחס למספר התושבים",
+      "outlet": "ynet",
+      "verified_figure": "Counts not publicly available. Implied rates with CBS end-2024 population: Jerusalem 6,780/1,050.2k ≈ 6.5 per 1,000; Tel Aviv 4,919/494.9k ≈ 9.9 per 1,000, well below Be'er Sheva (18.4) or Eilat (22).",
+      "verdict": "source_not_found",
+      "note": "The body does NOT mix up absolute and per-capita figures. It says explicitly that Jerusalem and Tel Aviv lead on absolute counts only because of their size, and it ranks 'dangerous' cities per capita. The counts themselves can't be checked (see the city-rate claim)."
+    },
+    {
+      "claim": "במודיעין עילית 164 קורבנות, 1.8 לאלף – הכי מעט מבין 50 הערים; במודיעין-מכבים-רעות 196 קורבנות, 1.91 לאלף – כנראה העיר הבטוחה בארץ; גם גבעתיים, רמת השרון, רעננה, הוד השרון, ביתר עילית, אלעד ובני ברק נמוכות",
+      "outlet": "ynet",
+      "verified_figure": "Counts not public. Modi'in-Maccabim-Re'ut: 196/100.1k (CBS end-2024) = 1.96 per 1,000; the article's 1.91 implies about 102.6k, consistent with end-2025 growth. The article itself gives Modi'in Illit's gender split as 159 men + 71 women = 230, not 164.",
+      "verdict": "source_not_found",
+      "note": "The rates can't be checked against a primary source, and the denominators are plausible. Within the article, Modi'in Illit's 164 victims clash with its own gender breakdown (230); see the gender claim. The caveat about under-reporting in Haredi communities is the article's own and is reasonable. It undercuts the 'safest' label for Modi'in Illit, Beitar Illit, Elad and Bnei Brak."
+    },
+    {
+      "claim": "פילוח מגדרי 2025: בתל אביב 4,074 גברים לעומת 2,646 נשים (ובירושלים גברים כמעט פי 2); במודיעין עילית 159 גברים ו-71 נשים; באילת 826 נשים מול 800 גברים; בבאר שבע 2,747 נשים לעומת 2,415 גברים",
+      "outlet": "ynet",
+      "verified_figure": "No public source. Internal check against the article's own totals: Eilat 826+800 = 1,626 vs 1,253 stated victims; Be'er Sheva 2,747+2,415 = 5,162 vs 4,172; Modi'in Illit 159+71 = 230 vs 164; Tel Aviv 4,074+2,646 = 6,720 vs 4,919. 6,720 is almost Jerusalem's 6,780 total.",
+      "verdict": "misinterpreted",
+      "note": "MOST CONSEQUENTIAL ISSUE. In all four cities the men+women figures exceed the article's own total victim count, by a consistent 24–40% (Eilat ×1.30, Be'er Sheva ×1.24, Modi'in Illit ×1.40, Tel Aviv ×1.37). So the gender table cannot be '2025 victims' in the same sense as the totals. It most likely counts victim-offense records (one victim in several offenses), a different period, or includes 2026. Separately, the 'Tel Aviv' split (6,720) almost equals Jerusalem's total (6,780) and has a ratio of about 1.5, not the 'almost 2' claimed. That suggests Jerusalem's breakdown may have been labelled Tel Aviv. The article presents both sets as 'קורבנות'. Because the primary table is unavailable this verdict is inferred, but at least one of the two figure sets is mislabelled. The claim that women outnumber men in Eilat and Be'er Sheva should be treated as unverified."
+    },
+    {
+      "claim": "כותרת: 'נתוני האלימות המלאים נחשפים: הערים הכי מסוכנות בארץ – ואלו שהכי בטוחות'",
+      "outlet": "ynet",
+      "verified_figure": "The underlying measure is victims of police-recorded violence offenses (including threats and extortion) per resident in 2025, for the 50 largest cities. The article itself says the top-ranked city (Eilat) is inflated by its non-resident population and the lowest-ranked (Modi'in Illit) is likely under-reported. The Movement's director says the police released LESS detail than in earlier years.",
+      "verdict": "overstated",
+      "note": "The headline turns reported-victimization rates into an unqualified 'most dangerous / safest' ranking, and calls the data 'full' ('המלאים'). The body admits both ends of the ranking are distorted by the denominator or by reporting bias, and the source organization itself complains the release was less detailed than before. The body is careful about absolute vs. per-capita; the headline drops the caveats."
+    },
+    {
+      "claim": "תגובת המשטרה: 'נרשמה ירידה באירועי הרצח, לצד ירידה של 27% בגניבות כלי רכב, 12% בהתפרצויות לבתי עסק ו-8% בהתפרצויות לדירות'",
+      "outlet": "ynet",
+      "verified_figure": "No police publication with 27%/12%/8% and a stated comparison period was found. Police figures reported by Maariv (15.06.2026): business burglary 2,047 cases in 2026 YTD (−14%) after 2,388 in 2025 (+26%); home burglary 2,574 in 2026 (≈−5%) after 2,715 in 2025 (+12%); vehicle theft 8,596 in 2025 (a slight rise from 8,365), with a 2026 decline of unstated size. Murders: the article's own police data give 164 vs 165 incidents Jan–Jul (−0.6%); police file 2025 Jan–Jul: 185 victims vs 184 in 2026 per the article; 2025 full year was a record of 308.",
+      "verdict": "unsupported",
+      "note": "The percentages have no comparison period, and no public police source matches them. The nearest public 2026 YTD figures (−14% business, about −5% home burglary) differ, though the periods may differ too. The 'decline in murders' amounts to one incident (164 vs 165) after a record year, which is effectively flat. The article prints the police response without context; these property-crime categories don't address the violence and murder data the article is about."
+    },
+    {
+      "claim": "הידי נגב (התנועה לחופש המידע): 'בנתוני הרצח שהועברו לנו חלה ירידה משמעותית בפירוט ובפילוח שהועבר לנו בשנים קודמות'",
+      "outlet": "ynet",
+      "verified_figure": "Reachable police files show inconsistent detail. Murdered-2025.xlsx (released April 2026) has city + month only, with no exact date or district. Murdered-2026.xlsx has exact date + district. The 2023–24 FOI answer (28.08.2025) supported analysis by locality and sub-population (Bedouin/Druze/Christian), per Knesset RIC.",
+      "verdict": "source_not_found",
+      "note": "This is an organizational assessment of the newer, unpublished FOI response, so its level of detail can't be checked. The reachable files fit the claim in part: the 2025 file is coarser (month, no district) than both the 2023–24 response and the 2026 file. That makes it odd that ynet reports 2025 district totals (see the district claim). Recorded for traceability; no figure in it is disputed."
+    },
+    {
+      "claim": "2026: בכל ששת החודשים הראשונים היו יותר מ-20 מעשי רצח, ביולי 'רק' 14; 20 נשים נרצחו בשבעת החודשים הראשונים, בהן 14 ערביות; מחוז צפון הגבוה ביותר – 43 עד סוף יולי",
+      "outlet": "ynet",
+      "verified_figure": "The reachable police file Murdered-2026.xlsx covers only 02.01–24.03.2026: January 27 victims, February 31, March 17 (partial month); by district, North leads with 23 of 65 incidents. No public data for April–July 2026 was found.",
+      "verdict": "source_not_found",
+      "note": "The partial Q1 data fits the pattern (January and February above 20; North the highest district), but the July-cutoff figures come only from the unpublished response. Note that July's '14' is given as victims ('מספר הנרצחים') while the 164 total is in incidents."
+    }
+  ],
+  "summary_he": "הבעיה המשמעותית ביותר בכתבה היא הפילוח המגדרי של קורבנות האלימות. בכל ארבע הערים שעבורן מובאים מספרי גברים ונשים, הסכום גבוה ב-24%–40% מסך הקורבנות שהכתבה עצמה מציינת: באילת 1,626 מול 1,253, בבאר שבע 5,162 מול 4,172, במודיעין עילית 230 מול 164, ובתל אביב 6,720 מול 4,919. לכן אחת משתי סדרות הנתונים אינה \"קורבנות ב-2025\" באותו מובן. בנוסף, הפילוח המיוחס לתל אביב כמעט זהה לסך הקורבנות בירושלים, מה שמעלה חשד שהנתונים הוחלפו. הכותרת \"הערים הכי מסוכנות... והכי בטוחות\" מוגזמת: המדד הוא קורבנות עבירות אלימות שדווחו למשטרה (כולל איומים וסחיטה) ביחס לתושבים, והכתבה עצמה מודה ששני קצוות הדירוג מעוותים, אילת בגלל תיירים ומודיעין עילית בגלל תת-דיווח. נתוני הרצח לשנת 2025 מאוששים בקובץ המשטרה שפרסמה התנועה לחופש המידע באפריל 2026: 308 נרצחים בדיוק (ב-280 אירועים), 47 נשים, ושיא ביוני (36). מספר הנרצחים הערבים (253) אינו משוחזר מהקובץ הציבורי (241 ערבים ועוד 4 פלסטינים), אך קרוב לספירת יוזמות אברהם (252), והקביעה שזהו שיא כל הזמנים נכונה. הסתירה לכאורה בנתוני 2026 נפתרה: המספר 172 אינו מופיע בכתבה. 164 הם מקרי רצח (אירועים) ו-184 (154 ערבים ו-30 יהודים) הם נרצחים, פער זהה לזה שבנתוני 2025 (167 אירועים מול 185 נרצחים). עם זאת, הכתבה עוברת בין היחידות בלי לציין זאת. ההשוואה בין 111 נרצחים ערבים ב-2022 ליותר מ-200 בכל שנה מאז נכונה גם לפי המשטרה וגם לפי יוזמות אברהם, אף שהיא משלבת שני מקורות שונים. פילוח המחוזות ל-2025 אינו מסתכם לאף סך שפורסם (287), ובפילוח ל-2026 מחוז חוף מופיע פעמיים. נתוני הערים, המחוזות ו-2026 שאחרי מרץ מבוססים על תשובת חופש מידע שלא פורסמה ולא אותרה. נתוני הירידה שהציגה המשטרה (27%, 12% ו-8%) אינם מלווים בתקופת השוואה ואינם תואמים נתונים ציבוריים, ו\"הירידה ברצח\" היא אירוע אחד בלבד (164 מול 165).",
+  "_audit_status": "complete"
+}

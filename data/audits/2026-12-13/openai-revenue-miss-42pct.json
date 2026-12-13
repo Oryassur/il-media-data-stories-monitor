@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "slug": "openai-revenue-miss-42pct",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 9,
+      "headline": "דיווח: OpenAI פספסה את יעד ההכנסות שלה לחלק ממוצריה ב-42%",
+      "url": "https://www.themarker.com/wallstreet/2026-12-12/ty-article-live/000001a2-68e1-d54c-aff7-eff16a400000",
+      "body_ok": 1,
+      "body_note": "TheMarker piece citing the Wall Street Journal (2026-12-12). Claims: OpenAI missed its revenue target for a major part of its business, specifically its enterprise-product sales target, by 42%. Sales to key customers reportedly declined in November. The company reportedly struggled to grow ad revenue. Also reports OpenAI launched GPT-6.3 Astra yesterday to fix the prior Astra model (launched last month), which early users called 'odd' and 'inconsistent'. OpenAI reportedly plans an IPO next year and a new funding round, after already lowering its fundraising/valuation targets."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "The Wall Street Journal — \"OpenAI Financials Show Just How Much It Has Riding on New Model Launches\" (Dec 11-12, 2026)",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "note": "WSJ article located via TechCrunch's link (https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98); direct fetch blocked/paywalled, so verified figures come from consistent secondary relays: Bloomberg https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says (403 on fetch; headline 'OpenAI Misses Product Revenue Goal by 42%, WSJ Says'), TechCrunch https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/ (also via https://finance.yahoo.com/technology/ai/articles/openai-reportedly-sees-major-revenue-172755428.html), TNW https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports, NationPress https://www.nationpress.com/business/openai-misses-q4-sales-goal-by-42percent. Model-launch context: 9to5Google https://9to5google.com/2026/11/17/openai-releases-gpt-6-2-astra-and-sol/, Wccftech https://wccftech.com/openais-gpt-6-2-astra-becomes-the-first-model-to-achieve-a-100-score-on-arc-agi-3-while-being-8x-cheaper-than-anthropics-fable-5-2-but-actual-users-are-not-impressed/, Gizmodo https://gizmodo.com/anthropic-could-be-the-real-winner-in-openais-latest-model-release-2000841822. Earlier WSJ run-rate report context: TechCrunch https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/."
+  },
+  "claims": [
+    {
+      "claim": "Headline + body: OpenAI missed its revenue target 'for part of its products' by 42% — specifically the sales target for its enterprise/business product.",
+      "outlet": "themarker",
+      "verified_figure": "Per WSJ relays: 'sales of OpenAI's enterprise product missed the company's revenue target by 42%' (TechCrunch, given as an example of OpenAI missing 'most of its revenue targets in November'); Bloomberg headline: 'OpenAI Misses Product Revenue Goal by 42%'; NationPress: 'fourth-quarter enterprise product sales goal by 42 per cent'. The 42% is a shortfall vs an internal target for the enterprise product only, not overall revenue. Overall context: annualized revenue ~$50B at end-November, ~20% below Q4 internal target (earlier WSJ report); corporate sales +~1% m/m vs consumer +~6%.",
+      "verdict": "imprecise",
+      "note": "The product/segment attribution (enterprise product, not total revenue) matches every relay, and the 42% figure itself is corroborated. But the article omits the target period: relays disagree on whether 42% is measured against a November monthly target (TechCrunch framing) or the Q4 target (NationPress, TNW framing), and the WSJ original could not be read to settle it. A monthly vs quarterly target materially changes what a 42% miss means. The headline's 'לחלק ממוצריה' is also vaguer than the body. Not 'accurate' only because the baseline period is undefined; nothing found contradicts the figure."
+    },
+    {
+      "claim": "Sales to key/major customers reportedly declined in November 2026.",
+      "outlet": "themarker",
+      "verified_figure": "WSJ via TechCrunch: 'spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply'; TNW/Bloomberg: 'Sales to key customers also fell sharply in November, the Journal said.' No percentage given in any relay.",
+      "verdict": "accurate",
+      "note": "Matches the relayed WSJ claim (if anything TheMarker's 'declined' is milder than WSJ's 'fell sharply'). No figure to check; named customers omitted by TheMarker but not misleading."
+    },
+    {
+      "claim": "The company reportedly struggled to grow its advertising revenue.",
+      "outlet": "themarker",
+      "verified_figure": "WSJ via TechCrunch: 'the company also struggled to grow spending from large advertisers'; TNW: 'OpenAI struggled to grow advertising sales with major clients.' No figure given.",
+      "verdict": "accurate",
+      "note": "Matches the relayed WSJ claim. Note WSJ's framing is specifically about large advertisers/major clients; TheMarker's generalization to ad revenue overall is a minor broadening, not a figure change."
+    },
+    {
+      "claim": "OpenAI launched GPT-6.3 Astra the day before (~2026-12-11) to fix the previous Astra model launched last month, which early users called 'odd' and 'inconsistent' (מוזר / לא אחיד).",
+      "outlet": "themarker",
+      "verified_figure": "Previous model = GPT-6.2 Astra (with GPT-6.2 Sol), released 2026-11-17 (9to5Google). Early tester called it 'very uneven & weird'; TNW/Bloomberg: some early users found it 'uneven and frustrating to work with'; Altman: 'Clearly, there was stuff people didn't like about 6.2.' GPT-6.3 Astra released Friday 2026-12-11 per Bloomberg/TNW ('to make up for the slow start' of the prior Astra); TechCrunch calls it 'just-launched'.",
+      "verdict": "accurate",
+      "note": "Dates (Nov 17 prior Astra = 'last month'; Dec 11 = 'yesterday' relative to a Dec 12 piece) and the reception wording ('uneven & weird' -> 'לא אחיד ומוזר') check out. Not to be confused with GPT-6 Astra launched 2026-09-03. The bare launch event is logistics; the in-scope part is the reception claim and the WSJ link between the weak 6.2 launch and the revenue miss, both supported."
+    },
+    {
+      "claim": "OpenAI reportedly plans an IPO next year (2027) and a new funding round, after already lowering its fundraising/valuation targets.",
+      "outlet": "themarker",
+      "verified_figure": "Bloomberg (via TNW): OpenAI faces pressure 'ahead of its planned stock market listing next year' and is working to complete a new round 'after lowering its funding and valuation targets'. NationPress: listing planned 'by the first half of 2027'. Independent reporting: round target reportedly cut from up to ~$30B to ~$20B at ~$1.25T valuation (cryptobriefing.com/openai-seeks-30b-funding-round-at-1-25t-valuation-ahead-of-potential-ipo/, unconfirmed by OpenAI). No figures in TheMarker's claim.",
+      "verdict": "accurate",
+      "note": "Directionally supported; TheMarker gives no figures. Minor attribution blur: the 'lowered funding/valuation targets' context appears to be Bloomberg's addition rather than a WSJ finding, while TheMarker frames the whole piece as WSJ reporting. Independent reports suggest the cut was mainly to round size, with valuation targets still ~$1.25T, so 'lowered valuation targets' is a thin, single-sourced claim."
+    }
+  ],
+  "summary_he": "הנתון המרכזי בכתבה — החטאה של 42% ביעד ההכנסות — אמיתי ומגובה בדיווחים חוזרים של בלומברג, TechCrunch ו-TNW על כתבת וול סטריט ג'ורנל, אך הוא מוצג באופן לא מדויק: הכתבה לא מציינת מול איזו תקופה נמדד היעד. המקורות המשניים חלוקים אם מדובר ביעד חודשי של נובמבר או ביעד הרבעון הרביעי, וכתבת ה-WSJ המקורית חסומה בחומת תשלום ולא ניתן היה להכריע. ההבדל מהותי: החטאה של 42% ביעד חודשי שונה מאוד בחומרתה מהחטאה ביעד רבעוני. הנתון נוגע למוצר הארגוני (Enterprise) בלבד ולא להכנסות החברה בכלל; ניסוח הכותרת 'לחלק ממוצריה' עמום יותר מגוף הכתבה, אך אינו מעוות זאת. לשם הקשר: ההכנסות השנתיות המנורמלות עמדו על כ-50 מיליארד דולר בסוף נובמבר, כ-20% מתחת ליעד הרבעוני, וצמיחת המכירות לעסקים הייתה כ-1% בחודש לעומת כ-6% בצרכנות. הטענות על ירידה חדה במכירות ללקוחות מרכזיים בנובמבר (GitHub, Jane Street, OpenRouter) ועל קושי להגדיל הכנסות מפרסום מתאימות לדיווח. גם פרטי המודלים נכונים: GPT-6.2 Astra הושק ב-17 בנובמבר וזכה לביקורת ('לא אחיד ומוזר'), ו-GPT-6.3 Astra הושק ב-11 בדצמבר. הטענה על הורדת יעדי הגיוס והשווי נשענת ככל הנראה על בלומברג ולא על ה-WSJ, ודיווחים אחרים מצביעים בעיקר על הקטנת היקף הסבב ולא בהכרח על הורדת השווי.",
+  "_audit_status": "complete"
+}

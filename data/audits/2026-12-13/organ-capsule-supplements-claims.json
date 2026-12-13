@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-13",
+  "slug": "organ-capsule-supplements-claims",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 7,
+      "headline": "\"אתם לא יודעים מה אתם בולעים\": הסכנות של טרנד הבריאות החדש",
+      "url": "https://www.ynet.co.il/health/article/bkb5bo2jme",
+      "body_ok": 1,
+      "body_note": "Ynet piece warning about capsules made from ground animal organs (liver, thyroid, testicles, ovaries) marketed for energy/testosterone/fertility/hormonal balance. Quotes Dr. Yoel Toledano (Beilinson) and dietitian Limor Ben Chaim. Cites: (1) Israel Ministry of Health nutrition database comparing steamed beef liver to cooked ground beef per 100g - ~2.4x iron, ~16x vitamin B2, ~23x vitamin B12, ~26x folate, ~5x cholesterol, ~157x copper; also >14mg copper per 100g (~16x adult RDI) and 9,363mcg vitamin A per 100g (>10x male RDI, >13x female RDI); (2) Chapman University study (2020, Journal of Dietary Supplements) testing labels of 49 beef-liver supplements, finding 59% did not fully meet US labeling requirements; (3) a CNN test (2026) of 12 marketed products finding none listed vitamin/mineral content; (4) a 2013 Thyroid journal study testing 10 thyroid-support supplements, 5 containing bovine tissue/extract, finding 9 contained thyroid hormones, some exceeding prescription-treatment doses."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Israel Ministry of Health - Israeli National Nutrition Database (מאגר התזונה הלאומי הישראלי), foods table moh_mitzrachim, via data.gov.il",
+    "url": "https://data.gov.il/dataset/nutrition-database",
+    "api_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=c3cb0630-0650-46c1-a068-82d575c094b2",
+    "accessed": "2026-12-13",
+    "note": "Direct CSV download blocked (CloudFront 403); the same resource was read via the CKAN datastore_search API. Items used: Code 1047 'כבד בקר, מאודה' (Beef, liver, braised) and Code 1478 'בשר בקר, טחון, מבושל' (Beef, ground, cooked). Study/test sources (claims 4-6) are cited inline in each claim's verified_figure."
+  },
+  "claims": [
+    {
+      "claim": "Per the Ministry of Health nutrition database, per 100g steamed beef liver vs. cooked ground beef: ~2.4x the iron, ~16x vitamin B2, ~23x vitamin B12, ~26x folate, ~5x cholesterol, ~157x copper.",
+      "outlet": "ynet",
+      "verified_figure": "MoH Israeli National Nutrition Database (https://data.gov.il/api/3/action/datastore_search?resource_id=c3cb0630-0650-46c1-a068-82d575c094b2&filters={\"Code\":1047} and {\"Code\":1478}), per 100g, liver (code 1047) vs cooked ground beef (code 1478): iron 6.49 vs 2.71 mg (2.4x); riboflavin 3.4 vs 0.21 mg (16.2x); B12 69.99 vs 2.99 mcg (23.4x); folate 251 vs 9.8 mcg (25.6x); cholesterol 393 vs 82 mg (4.8x); copper 14.16 vs 0.09 mg (157.3x).",
+      "verdict": "accurate",
+      "note": "All six ratios reproduce exactly from the cited database rows. Comparison basis choice: the DB also has ground beef fried in oil (codes 669/9087), against which ratios would be larger (e.g. B12 54x, copper 236x); the article used the plain cooked item, i.e. the more conservative comparison - no cherry-picking. Context not stated: this compares whole liver food, not the capsules, whose dose per serving is typically a few grams."
+    },
+    {
+      "claim": "Beef liver contains over 14 mg copper per 100g, about 16 times the recommended daily intake for adults.",
+      "outlet": "ynet",
+      "verified_figure": "MoH Israeli National Nutrition Database (https://data.gov.il/api/3/action/datastore_search?resource_id=c3cb0630-0650-46c1-a068-82d575c094b2, Code 1047 'כבד בקר, מאודה'): copper 14.16 mg/100g. Adult copper RDA (US IOM DRI, adopted in Israeli practice): 900 mcg/day for men and women; UL 10 mg/day (Linus Pauling Institute summary of IOM DRIs: https://lpi.oregonstate.edu/mic/minerals/copper ; NIH ODS fact sheet https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/ returned 403). 14.16/0.9 = 15.7x.",
+      "verdict": "accurate",
+      "note": "Figure and ratio reproduce (15.7x rounds to ~16x). The article does not name its RDI source; the US DRI value of 0.9 mg yields the stated ratio. Not mentioned: 100g of liver also exceeds the 10 mg/day tolerable upper limit - but this refers to whole liver, not to a capsule dose."
+    },
+    {
+      "claim": "Beef liver contains 9,363 mcg vitamin A per 100g - over 10x the recommended intake for men and over 13x for women.",
+      "outlet": "ynet",
+      "verified_figure": "MoH Israeli National Nutrition Database (https://data.gov.il/api/3/action/datastore_search?resource_id=c3cb0630-0650-46c1-a068-82d575c094b2, Code 1047): vitamin_a_re 9,363 mcg/100g. Adult vitamin A RDA (US IOM DRI): 900 mcg RAE/day men, 700 mcg RAE/day women; UL for preformed vitamin A 3,000 mcg/day (https://lpi.oregonstate.edu/mic/vitamins/vitamin-A ; NIH ODS https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/ returned 403). 9363/900 = 10.4x; 9363/700 = 13.4x.",
+      "verdict": "accurate",
+      "note": "Exact match to the DB value; ratios reproduce. Minor unit nuance: DB field is retinol equivalents (RE) while the RDA is in RAE; for liver, vitamin A is almost entirely preformed retinol, so RE ~ RAE and the comparison holds. Again, whole-food liver values - the article does not show how much of this a capsule actually delivers (CNN found labels don't state it)."
+    },
+    {
+      "claim": "A Chapman University study (2020, Journal of Dietary Supplements) examined the labels of 49 beef-liver supplements and found 59% did not fully meet US labeling requirements.",
+      "outlet": "ynet",
+      "verified_figure": "Silva AJ, Dahm OJ, Hellberg RS (Chapman University), 'Bovine Liver Supplement Labeling Practices and Compliance With U.S. Regulations', Journal of Dietary Supplements, published online 5 Nov 2020, DOI 10.1080/19390211.2020.1834048 (https://digitalcommons.chapman.edu/food_science_articles/50 ; PubMed 33148079 https://pubmed.ncbi.nlm.nih.gov/33148079/ - bot-check page, abstract read via Chapman Digital Commons). Labels of 49 bovine liver supplements reviewed; 59% had at least one instance of noncompliance with US labeling regulations. Most common: missing domestic address/phone (39%), noncompliant nutrient content claim (31%), missing/noncompliant disclaimer (6%); 85% of nutrient content claims noncompliant.",
+      "verdict": "accurate",
+      "note": "Institution, year, journal, sample size and 59% all match. It was a label review, not lab testing of contents; the article describes it as testing labels, which is correct. Note that the most common noncompliance was a missing manufacturer address/phone, not hidden contents - so the 59% figure on its own does not show consumers 'don't know what they're swallowing'."
+    },
+    {
+      "claim": "A CNN test (2026) of 12 organ-supplement products currently on the market found that none listed their vitamin/mineral content on the label.",
+      "outlet": "ynet",
+      "verified_figure": "CNN, Amanda Schupak, 'Why people are swallowing freeze-dried cow organs', 27 Nov 2026 (syndicated: https://www.ksl.com/article/51648422/why-people-are-swallowing-freeze-dried-cow-organs ; https://www.ctvnews.ca/health/article/why-people-are-swallowing-freeze-dried-cow-organs/ - body not served there; https://www.cp24.com/news/world/2026/11/27/why-people-are-swallowing-freeze-dried-cow-organs/): 'When CNN reviewed a dozen products currently on the market, none stated their nutrient contents.' The same piece cites the 2020 study of 49 beef-liver supplements as finding 'the majority did not include on the label which vitamins and minerals they contained or in what quantities.'",
+      "verdict": "accurate",
+      "note": "Year (2026), count (12) and finding (no nutrient contents stated) match. CNN describes it as a review of labels, not a laboratory test; 'test' is loose wording but the finding concerns labels, which is what the article states. The original CNN.com URL was not fetched directly; text read via KSL syndication carrying the CNN byline."
+    },
+    {
+      "claim": "A 2013 study in the journal Thyroid tested 10 thyroid-support supplements; 5 contained bovine thyroid tissue/extract, and 9 of the 10 contained thyroid hormones, some at levels exceeding doses used in prescription treatment of hypothyroidism.",
+      "outlet": "ynet",
+      "verified_figure": "Kang G, Parks JR, et al. (citation as given in the ATA commentary; corresponding senior author Bernet V), 'Thyroxine and triiodothyronine content in commercially available thyroid health supplements', Thyroid 2013;23(10):1233-7, PMID 23758055 (abstract: https://read.qxmd.com/read/23758055/thyroxine-and-triiodothyronine-content-in-commercially-available-thyroid-health-supplements ; ATA commentary, Clin Thyroidol 2013;25:166-167 https://www.thyroid.org/wp-content/uploads/publications/clinthy/volume25/issue8/clinthy_v258_166_167.pdf ; ATA patient summary https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-6-issue-10/vol-6-issue-10-p-3). 10 supplements; 5 herbal, 5 labeled as containing raw bovine thyroid tissue/powder. 9/10 had detectable T3 (1.3-25.4 ug/tablet), 5/10 had T4 (5.77-22.9 ug/tablet). At recommended dose 5 delivered >10 ug/day T3, 4 delivered 8.57-91.6 ug/day T4. Conclusion: 'clinically relevant amounts of T4 and T3, some of which exceeded common treatment doses for hypothyroidism.'",
+      "verdict": "accurate",
+      "note": "All figures match the abstract. Nuance not in the claim: the 5 non-bovine products were herbal, and all 5 herbal ones also contained T3 (2 also T4) despite no label mention - i.e. the hidden-hormone problem was not limited to animal-gland products. One of the 5 bovine products contained neither hormone."
+    }
+  ],
+  "summary_he": "בדיקת הנתונים בכתבה של ynet על כמוסות איברי בעלי חיים לא העלתה טעויות: כל שש הטענות המספריות שנבדקו תואמות את המקורות הראשוניים. יחסי הריכוז בין כבד בקר מאודה לבשר בקר טחון מבושל (פי 2.4 ברזל, פי 16 ויטמין B2, פי 23 ויטמין B12, פי 26 חומצה פולית, פי 5 כולסטרול ופי 157 נחושת) משתחזרים במדויק ממאגר התזונה הלאומי של משרד הבריאות, והכתבה אף בחרה בהשוואה השמרנית מבין הפריטים במאגר. גם 14.16 מ\"ג נחושת ו-9,363 מק\"ג ויטמין A ל-100 גרם כבד תואמים את המאגר, והיחסים לקצובה המומלצת (כפי 16, וכפי 10 לגברים ו-13 לנשים) נכונים לפי ערכי ה-DRI המקובלים. המחקר מאוניברסיטת צ'פמן (2020) אכן בדק תוויות של 49 תוספי כבד בקר ומצא ש-59% לא עמדו במלואן בדרישות הסימון האמריקאיות, אך ההפרה הנפוצה ביותר הייתה היעדר כתובת או טלפון של היצרן ולא הסתרת תכולה. סקירת CNN מנובמבר 2026 מצאה שאף אחד מתריסר מוצרים לא ציין את תכולת הרכיבים התזונתיים – זו בדיקת תוויות, לא בדיקת מעבדה. מחקר Thyroid משנת 2013 אכן מצא הורמוני בלוטת התריס ב-9 מתוך 10 תוספים, חלקם ברמות העולות על מינוני טיפול; עם זאת, חמישה מהמוצרים היו צמחיים ולא מבוססי בלוטה בקרית, וכולם הכילו T3 – כלומר הבעיה אינה ייחודית לתוספי איברים. הסתייגות כללית: נתוני התזונה מתייחסים לכבד כמזון שלם, ולא למינון בכמוסה, שהוא בדרך כלל גרמים בודדים ביום.",
+  "_audit_status": "complete"
+}
