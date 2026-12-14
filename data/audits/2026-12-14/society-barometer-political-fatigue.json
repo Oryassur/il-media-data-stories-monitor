@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-14",
+  "slug": "society-barometer-political-fatigue",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "rank": 6,
+      "headline": "Nearly one in five Israelis has pulled back from a relationship over politics, survey finds",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-nearly-one-in-five-israelis-has-pulled-back-from-a-relationship-over-politics-survey-finds",
+      "body_ok": 1,
+      "body_note": "Full article retrieved. Survey: 'Israeli Society Barometer', commissioned by the Center for Jewish Impact (chair Robert Singer), fielded by Geocartography Group, n=500 nationally representative Israeli adults (Jewish+Arab proportional), fieldwork early December (year not stated in article). Figures reported: 19% scaled back/cut contact with someone over politics; 71% said public controversies affected personal relationships; 51% avoid discussing current affairs with relatives; 41% had heated argument with relative/friend; 38% kept political views to self at work; 62% said latest election campaign deepened divisions (4% narrowed); 56% said solidarity weakened over past year (13% strengthened, with 68% of 55+ vs ~half of 18-34 reporting decline); 73% believe Israel can become cohesive (vs 63% Nov 2024); belief in Jewish-Arab coexistence 44% (Dec) vs 35% (Jan) [Arab 74%, secular Jewish 52%, traditional 32%, religious/Haredi 17%]; 42% expect life to improve in next 6 months (roughly flat vs January) with breakdowns by sector; 68% saw antisemitic/hate-inciting content re Jews on social media in past 3 months (43% at least weekly; 76% of 18-34); 86% agree Israel is safest place for Jews; connection to state institutions/symbols since Oct 7 at 41% (up from 32% Nov 2025), 20% feeling less connected (down from 35%); priorities: national security and cost of living tied at 31% each (security up from 25% in August, cost of living down from 38%); 13% reducing social divisions, 11% education/health/public services, 10% conscription/burden-sharing dispute."
+    }
+  ],
+  "primary_source": {
+    "status": "source_not_found",
+    "name": "Israeli Society Barometer, wave 7 (Center for Jewish Impact, fielded by Geocartography Group, early Dec 2026, n=500)",
+    "url": "https://www.jewish-impact.org/activities/categories/israeli-society-barometer",
+    "note": "The Center's own release/PDF for the December 2026 wave was not found: its Barometer page lists waves only through the Sep 2026 post (August 2026 fieldwork), and no other outlet's independent coverage of the Dec 2026 wave was reachable (Israel Hayom 403; i24's own Hebrew version, https://www.i24news.tv/he/news/news/israel-poll-political-polarization-family, dated 2026-12-13, matches the English figures but is the same outlet, so it isn't independent confirmation). The current-wave figures therefore can't be verified. Trend BASELINES were checked against earlier waves: CJI Dec 9 2024 release (63% cohesive, 36% coexistence); Maariv 2026-03-11 and Singer/JPost 2026-03-17 on the wave fielded in February 2026 (67% cohesive, 35% Jewish-Arab coexistence, 58% do not expect improvement = 42% optimistic, 38% cost of living top priority); CJI Sep 2026 release and Singer/JPost 2026-08-30 on the August 2026 wave (73% cohesive, 42% coexistence [Arab 74, secular 48, religious/Haredi 7], priorities CoL 38 / security 25 / unity 13 / conscription 11). The CJI PDFs for Nov-Dec 2025 and Feb/Mar 2026 are linked as Wix uploads but couldn't be retrieved. Timeline: there was no January 2026 wave. The waves ran Jun 2024, Nov 2024, ~Jun 2025, Nov-Dec 2025, Feb 2026 (published March, with Iran add-on questions in early March), Aug 2026 and Dec 2026 (7th). The article's 'January' baselines match the February 2026 wave."
+  },
+  "claims": [
+    {
+      "claim": "Survey methodology: n=500 nationally representative Israeli adults, Jewish+Arab proportional, fielded by Geocartography in early December (2026)",
+      "outlet": "i24",
+      "verified_figure": "Not confirmed for this wave; every prior wave was n=500, 18+, nationally representative, Geocartography (CJI 2024-2026 releases)",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions. The stated methodology is consistent with all six earlier waves, and the Hebrew i24 version gives the year as 2026. Note n=500 gives a margin of error of about ±4.4 pts at 95%, which matters for the trend claims below. The English article omits the fieldwork year."
+    },
+    {
+      "claim": "Headline: 'nearly one in five' Israelis (19%) scaled back or cut off contact with someone over their political views in recent months",
+      "outlet": "i24",
+      "verified_figure": "19% per i24 Hebrew; no independent source",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions. If 19% is correct, 'nearly one in five' describes it accurately. Unrelated surveys (e.g. Tzohar/Mashav 2025, 50% 'considered or cut' ties) measure a different question and should not be compared."
+    },
+    {
+      "claim": "71% said public controversies have affected their personal relationships",
+      "outlet": "i24",
+      "verified_figure": "71%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "51% avoid discussing current affairs with relatives",
+      "outlet": "i24",
+      "verified_figure": "51%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "41% had a heated argument with a relative or friend",
+      "outlet": "i24",
+      "verified_figure": "41%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "38% kept political views to themselves at work",
+      "outlet": "i24",
+      "verified_figure": "38%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "62% said the latest election campaign deepened divisions; 4% said it narrowed them",
+      "outlet": "i24",
+      "verified_figure": "62% / 4%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "56% said mutual responsibility/solidarity weakened over the past year (13% strengthened); 68% of those 55+ vs about half of 18-34",
+      "outlet": "i24",
+      "verified_figure": "56% / 13%; 68% (55+), ~50% (18-34)",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions. The age subgroups at n=500 are small (roughly 100-150 respondents each), so the subgroup gap carries wide uncertainty."
+    },
+    {
+      "claim": "73% believe Israel can be a cohesive society, roughly unchanged from August",
+      "outlet": "i24",
+      "verified_figure": "August 2026 wave: 73% (CJI Sep 2026 release; Singer, JPost 2026-08-30)",
+      "verdict": "accurate",
+      "note": "The August baseline matches exactly. The December 73% itself is not independently confirmed."
+    },
+    {
+      "claim": "73% is up from 63% in November 2024",
+      "outlet": "i24",
+      "verified_figure": "CJI release of 2024-12-09 ('final assessment for 2024'): 63%",
+      "verdict": "accurate",
+      "note": "The baseline matches the Nov/Dec 2024 wave. The intermediate readings (two-thirds in Nov-Dec 2025, 67% in Feb 2026) are omitted, but the claim as worded holds."
+    },
+    {
+      "claim": "Belief in Jewish-Arab coexistence rose from 35% in January to 44% in December",
+      "outlet": "i24",
+      "verified_figure": "35% is from the wave fielded in FEBRUARY 2026 (Maariv 2026-03-11). There was no January wave. The August 2026 wave measured 42%.",
+      "verdict": "imprecise",
+      "note": "The baseline month is mislabeled: the 35% reading is from the wave fielded in February 2026 and published in March. The framing also skips the most recent reading, 42% in August 2026. Against August, December's 44% is up about 2 points, which is within the margin of error. Most of the 9-point 'rise' happened by August. The direction is right but the trend is overstated by the choice of baseline. Same error in i24's Hebrew version."
+    },
+    {
+      "claim": "Coexistence by sector (Dec): Arab 74%, secular Jewish 52%, traditional 32%, religious/Haredi 17%",
+      "outlet": "i24",
+      "verified_figure": "Not confirmed for Dec. August 2026 for comparison: Arab 74%, secular 48%, religious/Haredi 7%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions. The sector subsamples are small (religious/Haredi likely under 100), so movements such as 7%->17% since August are fragile."
+    },
+    {
+      "claim": "42% expect life to improve in the next six months, little changed from January",
+      "outlet": "i24",
+      "verified_figure": "Wave fielded in Feb 2026: 58% did not expect improvement (= 42% did) (Maariv 2026-03-11; Singer, JPost 2026-03-17). There was no January wave.",
+      "verdict": "imprecise",
+      "note": "The 'little changed' comparison holds (42% vs 42%), but the baseline is from the February 2026 wave, not January. The December 42% itself is not independently confirmed. For context, the Nov-Dec 2025 wave had 45% (Singer, JPost 2025-12-21)."
+    },
+    {
+      "claim": "Optimism by sector since 'January': secular 27%->41%, Arab 41%->63%, traditional 47%->32%, religious/Haredi 68%->41%",
+      "outlet": "i24",
+      "verified_figure": "Baselines not published in any accessible coverage of the Feb 2026 wave. The CJI PDF couldn't be retrieved.",
+      "verdict": "source_unreadable",
+      "note": "The sector baselines may be in the Feb/Mar 2026 CJI PDF, which couldn't be read. The 'January' label is in any case wrong (the wave was fielded in February). Swings of 15-27 points in small sector subsamples carry large sampling error."
+    },
+    {
+      "claim": "68% saw antisemitic/hate-inciting content about Jews on social media in past 3 months; 43% at least weekly; 76% among 18-34",
+      "outlet": "i24",
+      "verified_figure": "68% / 43% / 76%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions. The English phrasing is ambiguous about whether the 43% is of all respondents or of those exposed. The Hebrew version reads it as all respondents."
+    },
+    {
+      "claim": "86% agree Israel is the safest place for Jews",
+      "outlet": "i24",
+      "verified_figure": "86%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "41% feel more connected to state institutions/symbols since Oct 7, up from 32% in November 2025; less connected fell from 35% to 20%",
+      "outlet": "i24",
+      "verified_figure": "The Nov-Dec 2025 wave's figures on this question are not in any accessible coverage. The CJI PDF ('Nov - Dec 2025') couldn't be retrieved.",
+      "verdict": "source_unreadable",
+      "note": "The baseline date (Nov 2025) is consistent with that wave's Nov-Dec 2025 fieldwork, but the 32%/35% values couldn't be checked."
+    },
+    {
+      "claim": "Priorities: national security 31% (up from 25% in August), cost of living 31% (down from 38%)",
+      "outlet": "i24",
+      "verified_figure": "August 2026 wave: cost of living 38%, security 25% (CJI Sep 2026 release)",
+      "verdict": "accurate",
+      "note": "Both August baselines match. The December 31%/31% is not independently confirmed."
+    },
+    {
+      "claim": "Traditional Jews naming security first: 44%, up from 25% in August",
+      "outlet": "i24",
+      "verified_figure": "No August sector breakdown published in accessible sources",
+      "verdict": "source_not_found",
+      "note": "The August release text gives priorities overall only. Coincidentally the overall August security figure was also 25%, so a sector/overall mix-up can't be ruled out. Unverifiable."
+    },
+    {
+      "claim": "Arab respondents naming cost of living first: 46%",
+      "outlet": "i24",
+      "verified_figure": "46%",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    },
+    {
+      "claim": "Other priorities: reducing social divisions 13%, education/health/public services 11%, conscription dispute 10%",
+      "outlet": "i24",
+      "verified_figure": "13% / 11% / 10% (Aug 2026 for comparison: unity 13%, conscription 11%)",
+      "verdict": "source_not_found",
+      "note": "Unverifiable: the Center's Dec 2026 release wasn't found; the figure appears only in i24's own English and Hebrew versions."
+    }
+  ],
+  "status": "complete"
+}

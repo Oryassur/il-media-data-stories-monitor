@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-14",
+  "slug": "water-tariff-hike-exceeds-plan",
+  "cluster": [
+    {
+      "outlet": "n12",
+      "rank": 16,
+      "headline": "עכשיו מכה נוספת לכיס: מחירי המים יזנקו בינואר בכ-6% - יותר מכפול מהמתוכנן",
+      "url": "https://www.mako.co.il/news-shorts/2026-m12_w03/shorts-00283d4b89e62a1032.htm",
+      "body_ok": 0,
+      "body_note": "Video-short format (22s clip), no text article body; headline/description only."
+    },
+    {
+      "outlet": "themarker",
+      "rank": 9,
+      "headline": "המתנה של אלי כהן לשרה הנכנסת: עלייה של כ-6% בתעריף המים",
+      "url": "https://www.themarker.com/news/energy/2026-12-13/ty-article/000001a2-6e94-d6e4-a3e3-6e9f07ab0000",
+      "body_ok": 1,
+      "body_note": "Full non-paywalled article retrieved. Water Authority Council approved ~5.8% average tariff increase (low tier 8.51->9.00 NIS/m3, regular tier 15.62->16.52 NIS/m3, +~8.7 NIS/month for average 4-person household at 16 m3). Original proposal was reportedly 2.3% (per council materials cited by the outlet), effective January. Background: closed-system water sector funded entirely by consumer bills, prior one-off revenues, Sept algae crisis cost ~160M NIS, council measures (developer-return cut, public-garden subsidy removal) scaled back under pressure. Outgoing minister Eli Cohen urged successor Orit Farkash-HaCohen to postpone; context piece frames this as a 'gift' left for the incoming minister."
+    }
+  ],
+  "primary_source": {
+    "status": "source_unreadable",
+    "name": "Israel Water Authority (רשות המים) — tariffs page / Council decision on 2027 water & sewage tariffs (13 Dec 2026)",
+    "url": "https://www.gov.il/he/pages/rates_general1",
+    "note": "The Authority's official tariff page on gov.il returned HTTP 403 to the fetcher, and no gov.il press release or council protocol for the 13-Dec-2026 decision surfaced in search (the newest tariff book indexed is the 2025 edition). The figures were cross-checked against independent secondary reports instead. (a) The preliminary/hearing proposal of ~2.3%: Maariv, 15-Nov-2026 (https://www.maariv.co.il/news/politics/article-1387699) gives low tier 8.51->~8.70 and high tier 15.62->~15.97 NIS/m3 incl. VAT, and says options of ~6% were discussed in the council. NEWSru, 5-Nov-2026 (https://www.newsru.co.il/finance/5nov2026/maim326.html) reports a preliminary council decision of ~2.3% (259M NIS, ~3.5 NIS/month for a family of 5) on a 4-3 vote, with the minority (Water Authority, Finance and Environment ministries) seeking 5.74%. NEWSru, 10-Dec-2026 (https://www.newsru.co.il/finance/10dec2026/maim308.html) mentions a 7.6% request from the Authority's professional staff. (b) The final ~5.8% approved on 13-Dec-2026, effective 1-Jan-2027, with low tier 8.51->9.00, regular 15.62->16.52 NIS/m3 incl. VAT and a recognized quantity of 3.5 m3/person/month, is reported consistently by Davar (https://www.davar1.co.il/712407/), ynet, Walla, Bizportal and others. 'January' therefore means January 2027."
+  },
+  "claims": [
+    {
+      "claim": "Headline: water prices will jump in January by about 6% (מחירי המים יזנקו בינואר בכ-6%)",
+      "outlet": "n12",
+      "verified_figure": "Average water & sewage tariff increase of ~5.8% (tier ratios 9.00/8.51 = 16.52/15.62 = +5.76%), effective 1-Jan-2027",
+      "verdict": "accurate",
+      "note": "Rounding 5.76-5.8% to ~6% is fair, and 'January' is January 2027. Checked against consistent secondary reports and the stated tariff tiers, because the Authority's gov.il page could not be read."
+    },
+    {
+      "claim": "Headline: the increase is more than double what was planned (יותר מכפול מהמתוכנן)",
+      "outlet": "n12",
+      "verified_figure": "Preliminary council decision and public-hearing draft: ~2.3% (low tier 8.51->~8.70 NIS/m3). Final: ~5.8%. Ratio ~2.5x",
+      "verdict": "accurate",
+      "note": "The 2.3% baseline was the council's own preliminary decision sent to public hearing (Maariv 15-Nov-2026, NEWSru 5-Nov-2026), so 'planned' fits it. 5.8/2.3 = 2.5, which is more than double. Context the headline leaves out: a council minority (the Authority, Finance and Environment ministries) had already backed 5.74% in November, and Authority staff reportedly sought 7.6%. Measured against those figures, the final rate is not a jump. This is a missing-context point, not an error in the figure. Body text not available (video short, body_ok=0)."
+    },
+    {
+      "claim": "Headline: about 6% increase in the water tariff (עלייה של כ-6% בתעריף המים)",
+      "outlet": "themarker",
+      "verified_figure": "~5.8% average (+5.76% on both household tiers)",
+      "verdict": "accurate",
+      "note": "This is fair rounding, and the body gives the precise 5.8%. The 'gift from Eli Cohen to the incoming minister' framing is political interpretation, not a data claim, so it was not judged."
+    },
+    {
+      "claim": "Body: Water Authority Council approved an average increase of ~5.8%, effective January",
+      "outlet": "themarker",
+      "verified_figure": "~5.8%, approved 13-Dec-2026, effective 1-Jan-2027",
+      "verdict": "accurate",
+      "note": "Consistent with Davar, ynet, Walla and Bizportal reports of the same decision."
+    },
+    {
+      "claim": "Body: low tier rises from 8.51 to 9.00 NIS/m3 and regular tier from 15.62 to 16.52 NIS/m3 (incl. VAT)",
+      "outlet": "themarker",
+      "verified_figure": "8.51->9.00 and 15.62->16.52 NIS/m3 incl. VAT; recognized quantity 3.5 m3/person/month",
+      "verdict": "accurate",
+      "note": "The 'before' values (8.51/15.62) match the November hearing coverage (Maariv) and the 2026 tariff (8.508 before VAT rounding, per ICE). Both tiers rise by an identical +5.76%, which is consistent with the ~5.8% headline average."
+    },
+    {
+      "claim": "Body: average 4-person household using ~16 m3/month pays ~8.7 NIS/month more",
+      "outlet": "themarker",
+      "verified_figure": "Recomputed: 14 m3 at the low tier + 2 m3 at the regular tier. Before 150.38 NIS, after 159.04 NIS, so +8.66 NIS/month",
+      "verdict": "accurate",
+      "note": "The arithmetic reproduces the stated figure from the published tiers and the 3.5 m3/person recognized quantity."
+    },
+    {
+      "claim": "Body: the original proposal was 2.3%",
+      "outlet": "themarker",
+      "verified_figure": "~2.3% preliminary council decision / hearing draft (Nov 2026)",
+      "verdict": "accurate",
+      "note": "Corroborated by Maariv (15-Nov-2026) and NEWSru (5-Nov-2026). A 5.74% minority position existed at the same council vote, so 'original proposal' refers to the adopted draft rather than the only option on the table."
+    }
+  ],
+  "status": "complete"
+}

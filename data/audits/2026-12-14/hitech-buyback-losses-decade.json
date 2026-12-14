@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-14",
+  "slug": "hitech-buyback-losses-decade",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 7,
+      "headline": "חברות ההייטק שמות מיליארדים על המניות של עצמן — ומפסידות",
+      "url": "https://www.themarker.com/markets/2026-12-13/ty-article/.highlight/000001a2-5f3a-d148-a9b7-dfbaea4e0000",
+      "body_ok": 1,
+      "body_note": "Paywalled; only JSON-LD teaser (351 chars) plus subheadline/intro accessible via page metadata. Subheadline/summary claims: Israeli hi-tech companies listed on Wall Street spent about $30 billion over the past decade buying back their own shares; Check Point accounts for nearly half of that total; Check Point's current share price is high relative to the price at which most of its buybacks were made (implying losses on those buybacks); most other companies (e.g. Wix, monday.com) judged their own share price to be low and paid a high price (implying the opposite timing error); piece frames 2026 as a record year for buybacks. Byline: Omri Zarhovitz, published 2026-12-13 06:15. No company-by-company buyback figures, methodology, or named data source visible outside the paywall."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Check Point Software 20-F filings (FY2015, FY2022, FY2024) and quarterly results releases (FY2025, Q3 2026); Wix and monday.com repurchase announcements/6-Ks; no published source for the $30B multi-company aggregate",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001015922/000117891325000867/zk2532836.htm",
+    "note": "Partial. Check Point's own buyback spending is fully reconstructible from SEC filings: cumulative repurchases since 2003 were $4.82B at 31-Dec-2015 (FY2015 20-F) and $15.67B at 31-Dec-2024 (FY2024 20-F); 2025 = ~$1.4B for ~6.8M shares (Q4/FY2025 release); 2026 = ~$325M per quarter, ~$1B through Q3 (Q3 2026 release; Calcalist). The ~$30B aggregate across Israeli Wall-Street-listed hi-tech is a TheMarker-original analysis whose company list and methodology are not published outside the paywall; not found anywhere else. Other sources: FY2015 20-F https://www.sec.gov/Archives/edgar/data/0001015922/000119312516564301/d121681d20f.htm ; FY2025 results https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/ ; Q3 2026 results https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/ ; CHKP price $170.31 close 11-Dec-2026 (stockanalysis.com); Wix $2B program https://www.nasdaq.com/press-release/wix-announces-board-authorization-2-billion-share-repurchase-program-2026-01-28 ; monday.com $500M program https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Announces-New-500-Million-Share-Repurchase-Program/default.aspx"
+  },
+  "claims": [
+    {
+      "claim": "Israeli hi-tech companies listed on Wall Street spent about $30 billion over the past decade buying back their own shares",
+      "outlet": "themarker",
+      "verified_figure": "No independent consolidated figure found. Component check: Check Point alone ~$13.2B (2016 to Q3 2026); Wix ~$1.6B tender (Apr 2026) plus earlier programs; monday.com $870M program completed in 2026 (with ~$553M in Q1 2026 alone). Adding other large Israeli-linked repurchasers (e.g. NICE, Amdocs, CyberArk) makes a total of ~$30B plausible, depending on which companies are included.",
+      "verdict": "source_not_found",
+      "note": "TheMarker-original aggregate; the company list and period definition are behind the paywall and not published elsewhere, so the total cannot be rebuilt. Whether Amdocs (Israeli-founded, Guernsey-registered) is counted could move the total by several billion dollars. The figure is plausible, not verified."
+    },
+    {
+      "claim": "Check Point accounts for nearly half of the ~$30B buyback total",
+      "outlet": "themarker",
+      "verified_figure": "Check Point repurchases 2016 to Q3 2026 ≈ $13.2B: $15.67B cumulative at end-2024 minus $4.82B at end-2015 = $10.85B (2016-2024), plus ~$1.4B (2025), plus ~$1.0B (Q1-Q3 2026). That is ~44% of $30B; ~$13.5B with a likely Q4 2026 tranche.",
+      "verdict": "accurate",
+      "note": "Derived from Check Point's own 20-F cumulative-repurchase disclosures and its quarterly releases. 'Nearly half' is a fair description of ~44-45%."
+    },
+    {
+      "claim": "Check Point's current share price is high relative to the price at which most of its buybacks were made",
+      "outlet": "themarker",
+      "verified_figure": "CHKP closed at $170.31 on 11-Dec-2026. Implied average repurchase prices: 2015 ~$82; 2022 ~$126 ($1.3B/10.3M); 2024 ~$169 ($1.3B/7.7M); 2025 ~$206 ($1.4B/6.8M); Q3 2026 ~$130 ($325M/2.5M). The 2016-2021 buybacks were made largely at ~$100-130. About $11-12B of the ~$13.2B decade total was bought below today's price; only the 2025 tranche (~$1.4B) was clearly above it.",
+      "verdict": "accurate",
+      "note": "The direction matters: a current price above most purchase prices means Check Point's buybacks are, on paper, mostly in the money (well timed), not loss-making. The audit skeleton's body_note reads this as 'implying losses', which is the wrong direction. The headline's 'and losing' (ומפסידות) fits the other companies, not Check Point. The margin on 2024 purchases is thin (~$169 avg vs ~$170 now), and the 2025 purchases are under water."
+    },
+    {
+      "claim": "Most other companies (e.g. Wix, monday.com) judged their own share price to be low but paid a high price for buybacks",
+      "outlet": "themarker",
+      "verified_figure": "Wix: ~$1.6B tender offer completed April 2026 (~30% of shares); the stock fell ~56% in H1 2026 and market cap dropped to ~$3B about a month after the tender. monday.com: $870M program (authorized Sep 2025) completed in 2026; the stock is down ~45% year to date (market cap ~$3.2B), and a new $500M program was announced 30-Nov-2026.",
+      "verdict": "accurate",
+      "note": "Both named examples bought back stock at prices well above current levels, so on paper the buybacks are loss-making. The examples are consistent with the claim. 'Most other companies' across the full (unpublished) company list could not be checked company by company."
+    },
+    {
+      "claim": "2026 is a record year for buybacks by Israeli Wall-Street-listed hi-tech companies",
+      "outlet": "themarker",
+      "verified_figure": "2026 includes unusually large single programs (Wix ~$1.6B tender, monday.com ~$870M, Check Point ~$1.3B run-rate), but no year-by-year aggregate is available to compare against prior years.",
+      "verdict": "source_not_found",
+      "note": "Plausible given Wix's and monday.com's unprecedented 2026 programs, but the year-by-year series behind the 'record' framing is not published outside the paywall."
+    }
+  ],
+  "status": "complete"
+}

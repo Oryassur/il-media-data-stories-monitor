@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-14",
+  "slug": "elderly-mental-health-decline-2026",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 3,
+      "headline": "מצבם הנפשי של בני 65 ומעלה הידרדר מאז 7 באוקטובר, אף שבריאותם השתפרה",
+      "subheadline": "בתוך 3 שנים צנחה ישראל מהמקום העשירי ל-25 מתוך 28 מדינות במדד מצב הרוח של המבוגרים",
+      "url": "https://www.haaretz.co.il/news/numofweek/2026-12-13/ty-article/.premium/000001a2-55dd-ddd5-afe6-5fdfe37f0000",
+      "body_ok": 1,
+      "body_note": "Paywalled ('numofweek'/'Number of the Week' column); only the JSON-LD teaser paragraph (437 chars) plus headline/subhead are accessible, but these already carry the article's specific numeric claims: CBS (Central Bureau of Statistics) published early November that 89% of Israelis 65+ are satisfied with their lives; a few weeks later CBS published that more than half of the same age group (13% of the population) reported feeling sad/depressed in the month before interview; within 3 years Israel moved from a relatively favorable position to one of the 4 countries with the highest share of older adults reporting these feelings; headline box cites 50.6% feeling depression/sadness; subheadline states Israel fell from 10th to 25th of 28 countries in a 'mood index' for older adults over 3 years. Byline: Ofer Edrat, published 2026-12-13 06:00."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "CBS (Israel Central Bureau of Statistics) — 'National Indicators for Optimal Ageing in Israel' series (מדדים לאומיים להזדקנות מיטבית / 'מפת המדדים הלאומיים להזדקנות מיטבית'), drawing on the SHARE survey (Survey of Health, Ageing and Retirement in Europe) for the 28-country 'felt depressed or sad in the month before interview' comparison; plus CBS Social Survey 2025 (Senior Citizens Month release) for life satisfaction",
+    "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/370/33_26_370b.pdf",
+    "urls": [
+      "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/343/19_26_343b.pdf",
+      "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/370/33_26_370b.pdf",
+      "https://www.cbs.gov.il/he/mediarelease/DocLib/2024/364/33_24_364b.pdf"
+    ],
+    "note": "All three CBS media releases read directly (PDF text). (1) Release 343/2026, 1 Nov 2026, 'לקט נתונים מתוך הסקר החברתי 2025 לרגל חודש האזרח הוותיק הבין-לאומי': 'מרבית האוכלוסייה (89%) בגיל 65 ומעלה בישראל מרוצים מחייהם: 34% מרוצים מאוד ו-55% נוספים מרוצים'. (2) Release 370/2026, 24 Nov 2026 (PDF dated 24/11/2026; press coverage from 22 Nov), 'מדדים לאומיים להזדקנות מיטבית בישראל – נתונים נבחרים מתוך הדוח השלישי, 2025': 65+ = 1.3 million, 13.3% of population in 2025; 'בשנת 2025 ישראל נמנית על אחת מארבע המדינות עם האחוז הגבוה ביותר של תחושת דיכאון או עצבות בקרב בני 65 ומעלה (51%; בחודש שקדם לריאיון)', source SHARE; 'ישראל הפכה מהמדינה השנייה עם האחוז הנמוך ביותר בשנת 2015 (31%), לאחת מארבע המדינות עם האחוז הגבוה ביותר בשנת 2025 (51%)'. The release has its own section titled 'שינויים על רקע המלחמה' ('changes against the background of the war') noting a marked rise since 2023 in Social Survey depression reports (women 27.5%->42.5%); it does not claim causation. Health: life expectancy at 65 still rising, Israel near top vs EU, declines in several cancer/stroke incidence rates, women's IADL improved (75.8%->78.6%), but men's ADL worsened (84.5%->78.0%, 2015->2025). (3) Release 364/2024, 19 Nov 2024 (second report, data year 2022): 'על פי הנתונים מסקר SHARE, בשנת 2022 ישראל דורגה במקום העשירי מתוך 28 המדינות שהשתתפו בסקר, עם 39.8% שחשו מדוכאים או עצובים בחודש שקדם לריאיון' (Greece best 29.5%, Portugal worst 56.0%). The 'mood index' in the subheadline is therefore this single SHARE indicator (% aged 65+ who felt sad or depressed in the month before interview), ranked across 28 SHARE countries (27 European + Israel), not a composite index. The full third report (with decimal-level tables) could not be located on cbs.gov.il, so the exact 50.6% decimal and the exact 25th rank were not seen verbatim; the release gives 51% and 'one of the four highest' (= rank 25-28 of 28; Calcalist reports 'fourth place'). Secondary coverage cross-checked: Calcalist 22.11.2026 (note: Calcalist's '31% in 2022' conflates the 2015 baseline), Davar 23.11.2026, Maariv 1.11.2026 and 24.11.2026. Earlier note follows. Identified the 'mood index': it is the SHARE item 'felt sad or depressed in the last month', ranked by CBS across 28 SHARE countries (27 European + Israel) in its biennial Optimal Ageing indicators report. Baseline read directly from CBS release 364/2024 (19 Nov 2024, data year 2022): 'על פי הנתונים מסקר SHARE, בשנת 2022 ישראל דורגה במקום העשירי מתוך 28 המדינות שהשתתפו בסקר, עם 39.8% שחשו מדוכאים או עצובים בחודש שקדם לריאיון' (Greece best 29.5%, Portugal worst 56.0%). The 2026 edition (third report, data to 2025; published by CBS Sunday 22 Nov 2026 per Calcalist/Davar) could not be located on cbs.gov.il; its figures are known only via secondary coverage: Calcalist 22.11.2026 (SHARE, 27 European countries + Israel, Israel 4th-highest at 51% in 2025), Davar 23.11.2026 (one of four highest, 51%; 13.3% of population aged 65+), Maariv 24.11.2026. Life satisfaction 89% = 34% very satisfied + 55% satisfied per Bizportal coverage of CBS Social Survey 2025 (Senior Citizens Month release)."
+  },
+  "claims": [
+    {
+      "claim": "Body: CBS published in early November that 89% of Israelis aged 65+ are satisfied with their lives.",
+      "outlet": "haaretz",
+      "verified_figure": "89% (34% very satisfied + 55% satisfied), CBS release 343/2026, 1 Nov 2026, Social Survey 2025",
+      "verdict": "accurate",
+      "note": "Figure, source and timing all match the primary release."
+    },
+    {
+      "claim": "Body: a few weeks later CBS published that more than half of the same age group reported feeling sad/depressed in the month before the interview.",
+      "outlet": "haaretz",
+      "verified_figure": "51% of those 65+ felt depression or sadness in the month before the interview (SHARE, 2025), CBS release 370/2026, 24 Nov 2026",
+      "verdict": "accurate",
+      "note": "Published about three weeks after the 89% release; the reference period (month before interview) and age group match. The 'month' measure comes from SHARE; CBS's own Social Survey measure, a different one, uses the past 12 months."
+    },
+    {
+      "claim": "Body: the 65+ age group is 13% of the population.",
+      "outlet": "haaretz",
+      "verified_figure": "13.3% in 2025 (1.3 million), CBS release 370/2026; 12.9% per the Senior Citizens Month coverage",
+      "verdict": "accurate",
+      "note": "Rounded correctly."
+    },
+    {
+      "claim": "Headline box: 50.6% felt depression/sadness.",
+      "outlet": "haaretz",
+      "verified_figure": "51% (rounded) in CBS release 370/2026",
+      "verdict": "accurate",
+      "note": "Consistent with the release's rounded 51%. The one-decimal figure probably comes from the full report's tables, which could not be retrieved, so the decimal itself was not seen verbatim."
+    },
+    {
+      "claim": "Body: within 3 years Israel moved from a relatively favorable position to one of the 4 countries with the highest share of older adults reporting these feelings.",
+      "outlet": "haaretz",
+      "verified_figure": "2022: 10th of 28 (39.8%), CBS release 364/2024; 2025: one of the four highest (51%), CBS release 370/2026",
+      "verdict": "accurate",
+      "note": "Matches CBS's two consecutive reports on the same SHARE indicator. CBS's own 2026 release headlines a 10-year comparison instead (2015: second-lowest, 31%), which makes the shift look even sharper; the article's 3-year window is a fair and more conservative choice."
+    },
+    {
+      "claim": "Subheadline: within 3 years Israel fell from 10th to 25th of 28 countries in the older adults' 'mood index'.",
+      "outlet": "haaretz",
+      "verified_figure": "10th of 28 in 2022 (CBS 364/2024, verbatim); 2025: 'one of the four highest' = 25th-28th of 28 (CBS 370/2026); Calcalist reports 4th-highest, i.e. 25th",
+      "verdict": "accurate",
+      "note": "The ranks are consistent with CBS; 10th is verbatim and 25th follows from 'one of four highest' and the press's 'fourth place'. Minor wording issue: this is not a composite 'mood index' but a single SHARE indicator (% aged 65+ who felt sad or depressed in the month before interview), ranked with lower = better."
+    },
+    {
+      "claim": "Headline: the mental state of those aged 65+ has deteriorated since October 7.",
+      "outlet": "haaretz",
+      "verified_figure": "Depression indicators rose 2022->2025 (SHARE 39.8%->51%; Social Survey women 27.5%->42.5%, 'marked rise since 2023'); CBS 370/2026 presents this under 'שינויים על רקע המלחמה'",
+      "verdict": "accurate",
+      "note": "The temporal framing comes from CBS itself, which presents the rise against the background of the war. It is a before/after comparison, not a measured causal effect, and the headline says 'since', not 'because'. 'Mental state' rests on the depression/sadness indicators: loneliness has been stable at about 26% since 2023 after a decade of decline, life satisfaction stayed high (89%), and volunteering rose. The article itself reports the 89% satisfaction, so the contrast is disclosed."
+    },
+    {
+      "claim": "Headline: ...even though their (physical) health improved.",
+      "outlet": "haaretz",
+      "verified_figure": "CBS 370/2026: life expectancy at 65 keeps rising (Israel near the top vs EU), declines in several cancer and stroke incidence rates, women's IADL functioning 75.8%->78.6%; BUT men reporting no ADL difficulty fell 84.5%->78.0% (2015->2025), and women's healthy years are under 50% of life expectancy",
+      "verdict": "imprecise",
+      "note": "Broadly supported (longevity and most morbidity indicators improved), but the CBS picture is mixed: some health and functioning indicators worsened, notably men's daily-living functioning. 'Health improved' is a fair summary only of the general direction."
+    }
+  ],
+  "status": "complete"
+}
