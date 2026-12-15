@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "slug": "railway-escalator-elevator-downtime-foi",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 30,
+      "headline": "דרגנוע מושבת 277 ימים בשנה: הנתונים שברכבת ישראל לא רצו לחשוף",
+      "url": "https://www.ynet.co.il/economy/article/yokra14988941",
+      "body_ok": 1,
+      "body_note": "Full body retrieved via fetch. Source: Freedom of Information request by the Israel Freedom of Information Movement (after petitioning Lod District Court), data from Israel Railways. Network-wide (Jan 2022-Jul 2026): 9,391 fault calls, 18,757 cumulative out-of-service days. Headline figure '277 days' is the body's own worst-case single-escalator stat (Merkazit HaMifratz coast line, 2024), not a network-wide or typical figure -- flag for scope check: headline may overstate/generalize a single-station worst case as if representative."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Israel Freedom of Information Movement (התנועה לחופש המידע): 'רכבת ישראל הסתירה: כמעט 19 אלף ימים של תקלות בדרגנועים ובמעליות' (15 Dec 2026) + Israel Railways raw call log (xlsx, 12,604 rows, Jan 2022-26 Jul 2026) + IR FOI response letter (8 Dec 2026, ref 26043380)",
+    "url": "https://www.meida.org.il/18604",
+    "note": "NGO page confirms the aggregate figures (9,391 calls; 18,757 days = 9,619 elevator + 9,138 escalator; 47 outages >1 month; 2024=5,415 worst year; Jan-Jul 2026=2,976 > all of 2022; station table Savidor 1,224 / TAU 1,042 / Mifratz coast 1,010; 51% / 43% station rates). The NGO page itself does NOT mention 277/272. Raw dataset downloaded (https://www.meida.org.il/wp-content/uploads/2026/12/Train-escalator-DATA.xlsx) and independently analysed: two calls at 'מרכזית המפרץ - קו החוף' for 'דרגנוע 2' (opened 21 Feb 2024 07:09) and 'דרגנוע 1' (opened 26 Feb 2024 08:24), both closed 24 Nov 2024 08:00 -> elapsed 277.0 and 272.0 days. These are the two longest calls in the whole 9.5k-call dataset (next longest 108 days, TA HaShalom 2026); median disabling-call duration is 1 day, mean ~2.1. My own reconstruction (filter: 'not working' categories incl. post-power-outage/flooding; drop close<open) gives 612 calls >=7 days (article: ~600) and 50-52 >30 days (article: 47), and confirms 2024 as the peak year; exact day totals depend on the article's unpublished filter/dedup rules and were not reproduced to the unit. IR response PDF: https://www.meida.org.il/wp-content/uploads/2026/12/Escalator-Train-Response.pdf"
+  },
+  "claims": [
+    {
+      "claim": "HEADLINE: 'דרגנוע מושבת 277 ימים בשנה' (an escalator is out of service 277 days a year) — as framed in the headline",
+      "outlet": "ynet",
+      "verified_figure": "277 days is real but is a single continuous outage of one escalator (escalator 2, Merkazit HaMifratz coast line, 21 Feb-24 Nov 2024) — the single longest call out of ~9,500 disabling calls in Jan 2022-Jul 2026. Median call = 1 day; next-longest outside this station = 108 days.",
+      "verdict": "cherry_picked",
+      "note": "The number itself is accurate, so 'overstated' (an inflated figure) does not fit. The problem is selection plus framing. The headline takes the single most extreme data point in the dataset and, using the generic 'an escalator' with the rate-like 'בשנה' (per year), presents it as a typical or recurring annual condition. In fact it was a one-off nine-month outage in one year, at one unit. The body supplies the context (station-level and network totals), but the headline alone does not. Also, both 277/272 calls were closed at exactly 08:00 on the same date, so the end date may be administrative (the article itself says ~28% of calls closed at 08:00; I measured 29.4%)."
+    },
+    {
+      "claim": "Body: two escalators at Merkazit HaMifratz (coast line) were out of service 277 and 272 days in 2024",
+      "outlet": "ynet",
+      "verified_figure": "Raw data: 277.0 and 272.0 elapsed days (calls opened 21 Feb and 26 Feb 2024, both closed 24 Nov 2024 08:00)",
+      "verdict": "accurate",
+      "note": "Independently reproduced from the Israel Railways xlsx released via the FOI Movement. Attributed correctly to specific units, station and year in the body."
+    },
+    {
+      "claim": "Jan 2022-Jul 2026: 9,391 disabling-fault calls; 18,757 cumulative out-of-service days (9,619 elevators + 9,138 escalators)",
+      "outlet": "ynet",
+      "verified_figure": "Matches the FOI Movement publication exactly. My independent reconstruction yields a similar order of magnitude (9,553 disabling calls under my filter), but the exact filter and dedup rules are unpublished.",
+      "verdict": "accurate",
+      "note": "Matches the primary source. 'Days' are station-type calendar days with ≥1 open call, summed across stations; this is not continuous full outage, a caveat the article states itself."
+    },
+    {
+      "claim": "47 outages lasted more than a month; ~600 faults took more than a week to fix",
+      "outlet": "ynet",
+      "verified_figure": "NGO page: 47 >1 month. Raw-data reconstruction: 50-52 calls ≥30 days, 612 calls ≥7 days",
+      "verdict": "accurate",
+      "note": "Within reconstruction tolerance. The ~600 figure is not on the NGO page but is consistent with the raw data."
+    },
+    {
+      "claim": "2024 was the worst year: 5,415 out-of-service days, about double 2022 (2,655); Jan-Jul 2026 (2,976) already exceeds all of 2022",
+      "outlet": "ynet",
+      "verified_figure": "NGO page confirms 5,415 (2024, worst) and 2,976 (Jan-Jul 2026 > 2022). 5,415/2,655 = 2.04x. Reconstruction also gives 2024 as the peak year.",
+      "verdict": "accurate",
+      "note": "Internally consistent. 2023 and 2025 figures are omitted in both the article and the NGO page; omitting them does not change the 'worst year' conclusion (my reconstruction shows 2024 > 2023, 2025)."
+    },
+    {
+      "claim": "Station level: Merkazit HaMifratz coast escalators disabled on 51% of days; Savidor elevators 43%; most out-of-service days: Savidor 1,224, Tel Aviv University 1,042, Mifratz coast 1,010",
+      "outlet": "ynet",
+      "verified_figure": "Identical figures on the FOI Movement page",
+      "verdict": "accurate",
+      "note": "51% of ~1,668 period days ≈ 850 escalator days, consistent with the station's 1,010 combined total. Exact station totals depend on how the NGO merged location labels (e.g., the raw data splits 'סבידור מרכז' and 'סבידור - מודעי'), so I did not reproduce them to the unit."
+    },
+    {
+      "claim": "Israel Railways (quoted): equipment availability above 94% nationwide; most faults fixed within hours",
+      "outlet": "ynet",
+      "verified_figure": "No availability metric is in the released data. Raw durations: median 1 day, ~49% of disabling calls closed within 24 hours.",
+      "verdict": "unsupported",
+      "note": "This is the company's attributed claim, not ynet's own. The 94% figure is not derivable from the released data, and 'within hours' is only partly consistent with it (about half of calls close within 24 hours). Correctly presented as a response, not endorsed."
+    }
+  ],
+  "status": "complete",
+  "hebrew_summary": "הכותרת של ynet, 'דרגנוע מושבת 277 ימים בשנה', מבוססת על נתון אמיתי, אבל הוא נבחר באופן מגמתי (cherry_picked). בנתוני רכבת ישראל הגולמיים, שפרסמה התנועה לחופש המידע, מדובר בקריאה אחת: דרגנוע 2 בתחנת מרכזית המפרץ – קו החוף, שהושבת ברציפות מ-21 בפברואר עד 24 בנובמבר 2024. זו התקלה הארוכה ביותר מבין כ-9,500 קריאות השבתה בין 2022 ליולי 2026. הקריאה הארוכה הבאה, מחוץ לצמד הדרגנועים בתחנה הזו, נמשכה 108 ימים, וחציון משך התקלה הוא יום אחד. הניסוח 'דרגנוע' ו'בשנה' מציג אירוע חריג וחד-פעמי כמצב שגרתי, שנתי או מייצג. גוף הכתבה מתקן את הרושם ומייחס את הנתון לשני דרגנועים ספציפיים ב-2024. הנתונים בגוף הכתבה מדויקים ותואמים את פרסום התנועה לחופש המידע ואת הקובץ הגולמי: 9,391 קריאות, 18,757 ימי השבתה מצטברים, 2024 כשנת השיא עם 5,415 ימים, ו-47 תקלות שנמשכו יותר מחודש. שחזור עצמאי מהקובץ מאשר גם את 277 ו-272 הימים, את כ-600 התקלות שנמשכו מעל שבוע ואת 2024 כשנה הגרועה ביותר. הכתבה עצמה מציינת הסתייגויות מתודולוגיות חשובות: 'יום השבתה' הוא יום שבו הייתה פתוחה לפחות קריאה אחת, וכ-28% מהקריאות נסגרו בדיוק בשעה 8:00, כך שתאריך הסגירה אינו בהכרח מועד התיקון. גם שתי התקלות הארוכות נסגרו באותו מועד, בשעה 8:00. טענת רכבת ישראל לזמינות של מעל 94% אינה ניתנת לאימות מתוך הנתונים שנמסרו. בשורה התחתונה: הכותרת מטעה בהיקף, אך הכתבה עצמה מבוססת היטב."
+}

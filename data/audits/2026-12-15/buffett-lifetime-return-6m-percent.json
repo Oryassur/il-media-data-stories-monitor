@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "slug": "buffett-lifetime-return-6m-percent",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "תשואה של יותר מ–6,000,000%: היתרון של באפט לא היה בבחירת מניות",
+      "url": "https://www.themarker.com/markets/2026-12-14/ty-article/.highlight/000001a2-5f6f-d619-adb3-7f7fab9b0000",
+      "body_ok": 0,
+      "body_note": "Paywalled; only headline, lede (Buffett died ~2 weeks before publication, article frames his edge as emotional discipline / cash discipline, not stock-picking) visible. No methodology, baseline year, or return measure (share price total return vs. book value vs. annualized) visible for the 6,000,000% figure."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Berkshire Hathaway Inc., 2025 Annual Letter to Shareholders (Greg Abel's first as CEO, released 2026-02-28), table 'Berkshire's Performance vs. the S&P 500', p. 20",
+    "url": "https://www.berkshirehathaway.com/letters/2025ltr.pdf",
+    "note": "PDF downloaded and text-extracted. Table (annual % change in per-share market value of Berkshire vs. S&P 500 with dividends included) reports: 2025 +10.9% vs +17.9%; Compounded Annual Gain 1965-2025: 19.7% vs 10.5%; Overall Gain 1964-2025: 6,099,294% vs 46,061%. Footnote: calendar years except 1965-66 (FY ended 9/30) and 1967 (15 months ended 12/31). Prior letter (2024 letter, through end-2024) reported 5,502,284% (CNBC/NBC reporting), so ~6.1M% is the latest disclosed figure as of the article date. Measure starts at Buffett's takeover of Berkshire (end-1964), excludes the 1956-69 Buffett Partnership years. Book-value-per-share series is no longer published in the table (dropped since the 2018 letter)."
+  },
+  "claims": [
+    {
+      "claim": "Buffett's (Berkshire's) return was more than 6,000,000%",
+      "outlet": "themarker",
+      "verified_figure": "6,099,294% overall gain in Berkshire per-share market value, end-1964 to end-2025 (Berkshire 2025 shareholder letter); 19.7% compounded annual vs. 46,061% / 10.5% for S&P 500 with dividends",
+      "verdict": "accurate",
+      "note": "The headline figure is a fair round-down of the company's own most recent disclosed figure, using the standard measure (per-share market value since Buffett took control). It is not an outlier: secondary English coverage of the 2025 letter (e.g. fourweekmba.com, AOL finance) cites the same 6,099,294% figure. Caveats the paywalled headline cannot show: (1) the figure ends at 31 Dec 2025, not at Buffett's death in late 2026; (2) it is Berkshire's share-price gain, not Buffett's personal or partnership-era record (1956-69, excluded); (3) 2025 was Buffett's last year as CEO, so the period is coterminous with his stewardship. None of these makes 'more than 6,000,000%' misleading. The causal framing (edge was discipline, not stock-picking) is opinion/analysis and not judged."
+    }
+  ],
+  "hebrew_summary": "הכותרת של TheMarker מייחסת לבאפט תשואה של יותר מ-6,000,000%. המקור הראשוני הוא מכתב בעלי המניות של ברקשייר האת'וויי לשנת 2025 (פורסם בפברואר 2026), שבו טבלת הביצועים מול S&P 500 מדווחת על עלייה מצטברת של 6,099,294% בשווי השוק למניה של ברקשייר בין סוף 1964 לסוף 2025. באותה תקופה עלה מדד S&P 500 כולל דיבידנדים ב-46,061%, והתשואה השנתית המצטברת הייתה 19.7% לעומת 10.5%. מכאן ש'יותר מ-6,000,000%' הוא עיגול כלפי מטה הוגן של הנתון הרשמי העדכני ביותר, ולא נתון חריג או מנופח. במכתב הקודם (עד סוף 2024) דווח 5,502,284%, כך שהכותרת משתמשת בנתון העדכני. המדד הוא שווי השוק של מניית ברקשייר מאז שבאפט השתלט על החברה, ואינו כולל את שנות השותפות של באפט (1956–1969). הנתון מסתיים בסוף 2025, השנה האחרונה של באפט כמנכ\"ל, ולא במועד מותו. גוף הכתבה חסום בחומת תשלום, ולכן נבדקה הכותרת בלבד. הטענה הפרשנית, שלפיה יתרונו של באפט היה משמעת רגשית ולא בחירת מניות, היא דעה ולא נבדקה. פסק דין: accurate (מדויק).",
+  "status": "complete"
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "slug": "police-yearbook-femicide-resignations-2025",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 9,
+      "headline": "זינוק ברצח נשים, ובעזיבת שוטרים: הנתונים שפורסמו רק אחרי עזיבת בן גביר",
+      "url": "https://www.ynet.co.il/news/article/rjzx1jaxml",
+      "body_ok": 1,
+      "body_note": "Full body retrieved via fetch. Source: same 2025 Israel Police Statistical Yearbook. Femicide: 46 women murdered in 2025 vs 35 in 2024 (+31.4%); 9 killed by partners both years. Police resignations: 2,282 in 2025 vs 1,861 in 2024 (+22.6%); recruitment down 13.6% to 3,013. Headline implies the report's publication timing was politically delayed (disputed by sources)."
+    }
+  ],
+  "primary_source": {
+    "status": "partially_retrieved",
+    "name": "Israel Police Statistical Yearbook 2025 (שנתון סטטיסטי - משטרת ישראל)",
+    "url": "https://www.gov.il/he/pages/police_statistical_2025",
+    "url_note": "2025 yearbook PDF could not be retrieved: gov.il pages return 403 to automated fetch and the 2024-pattern BlobFolder path for 2025 returns 404. The 2024 yearbook (police_statistical_2024, data extracted 16.2.25) WAS retrieved and used to verify all 2024 baselines: https://www.gov.il/BlobFolder/reports/police_statistical_2024/he/%D7%A9%D7%A0%D7%AA%D7%95%D7%9F%20%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%202024%20%D7%9E%D7%A9%D7%98%D7%A8%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf (tables 1.52, 6.11, 6.13). 2025 figures corroborated by independent coverage of the same yearbook: Maariv 14/12/2026 (https://www.maariv.co.il/news/law/article-1398567: 2,282 leavers, 55% resigned, 3,013 recruits, 280 murder files) and Kan citing police data (46 of 307 murder victims in 2025 were women, vs 35 in 2024). NGO cross-check: Israel Observatory on Femicide counted 44 women murdered 1 Jan-18 Nov 2025 (32 classed as femicide) -- consistent in magnitude with the police full-year 46.",
+    "note": "Audit subagent to locate official yearbook and verify figures; also assess the publication-delay claim against the dispute reported in the article (police sources vs ministry vs Ben Gvir's office) -- note: this delay/attribution dispute is event logistics / framing, not a data claim, so judge only the numeric femicide/resignation claims."
+  },
+  "claims": [
+    {
+      "claim": "46 women were murdered in Israel in 2025 vs 35 in 2024 -- a 31.4% jump",
+      "outlet": "ynet",
+      "verified_figure": "2024: 35 (2024 yearbook, table 1.52). 2025: 46 (Kan citing police data; 2025 yearbook PDF not directly retrieved). (46-35)/35 = 31.4%.",
+      "verdict": "accurate",
+      "note": "Baseline verified in primary source; 2025 figure corroborated by independent reporting of police data and consistent with the IOF NGO tally (44 by 18 Nov 2025). Arithmetic correct. The police category is 'women murder victims' (all motives), not femicide in the NGO sense; the article's wording 'רצח נשים' matches the police term."
+    },
+    {
+      "claim": "9 women were killed by their partners in 2025, 'similar to the previous year'; the other 37 were killed for other motives",
+      "outlet": "ynet",
+      "verified_figure": "2024 yearbook: 8 women killed by partners in 2024 (35 = 8 partner + 27 other motives). 2025: 9 partner + 37 other (per article; 9+37=46 is internally consistent).",
+      "verdict": "imprecise",
+      "note": "The 2024 primary source shows 8 partner killings, not 9; the brief's reading of the article as '9 in both years (unchanged)' is not supported by the 2024 yearbook. The yearbook notes murder counts are dynamic and revised year to year (e.g. 2024 murder files were 263 in the 2024 yearbook vs 264 cited for 2024 in 2025 coverage), so a revision to 9 is possible but unconfirmed. Substantively the article is right that the increase is almost entirely in non-partner killings (27 -> 37)."
+    },
+    {
+      "claim": "Latest 2026 data: 14 fewer women murdered than in the same period last year (alongside 37 fewer murder victims overall)",
+      "outlet": "ynet",
+      "verified_figure": "Not in the yearbook. Other police-sourced interim reports: i24 -- 19 women murdered since start of 2026 vs 34 in the same period of 2025 (-15); CBS -- 20 women as of 1 Nov 2026. Period and source of the Ynet figure not stated.",
+      "verdict": "imprecise",
+      "note": "The article does label these as 'the most recent 2026 data', separate from the yearbook, so it is not a silent blend. But it gives no cutoff date or named source, and sets preliminary, period-to-date counts next to final full-year 2025 yearbook figures (different data vintages, subject to revision). The magnitude is broadly consistent with other interim reports (-15), so not contradicted."
+    },
+    {
+      "claim": "2,282 regular-service officers left the police in 2025 vs 1,861 in 2024, a 22.6% rise (headline: 'more than 22%')",
+      "outlet": "ynet",
+      "verified_figure": "2024: 1,861 releases (2024 yearbook, tables 6.11/6.13). 2025: 2,282 (corroborated by Maariv 14/12/2026). (2282-1861)/1861 = 22.6%.",
+      "verdict": "accurate",
+      "note": "Article correctly uses 'finished their service' (all exit reasons), not 'resignations'. Headline 'עזיבת שוטרים' (departures) is fair; translating it as 'resignations' would overstate, since only ~55% resigned."
+    },
+    {
+      "claim": "Reasons for leaving in 2025: 55.2% resigned (~1,260), 36.5% retired, 7.5% dismissed, 0.8% died in service",
+      "outlet": "ynet",
+      "verified_figure": "Shares sum to 100%; 55.2% x 2,282 = 1,260. Maariv (same yearbook): 55% resigned. 2024 yearbook comparison: 51% resigned, 40% retired, 8% dismissed, 1% died.",
+      "verdict": "accurate",
+      "note": "Internally consistent and corroborated. Resignations rose both in share (51% -> 55.2%) and count (~949 -> ~1,260)."
+    },
+    {
+      "claim": "3,013 officers recruited in 2025, down 13.6% from 3,487 in 2024; recruit-minus-leaver gap narrowed from 1,626 to 731",
+      "outlet": "ynet",
+      "verified_figure": "2024: 3,487 recruits (2024 yearbook, table 6.11). 2025: 3,013 (Maariv). (3487-3013)/3487 = 13.6%. 3,487-1,861 = 1,626; 3,013-2,282 = 731.",
+      "verdict": "accurate",
+      "note": "All arithmetic checks. Note Haaretz uses a different recruitment basis (incl. temporary/student hires), so other outlets' recruitment figures may differ without contradicting these."
+    }
+  ],
+  "worst_verdict": "imprecise",
+  "hebrew_summary": "רוב הנתונים בכתבת ynet עמדו בבדיקה מול השנתון הסטטיסטי של משטרת ישראל. קובץ השנתון לשנת 2025 לא היה נגיש לנו ישירות, ולכן נתוני הבסיס של 2024 אומתו מול השנתון של 2024, ונתוני 2025 מול דיווחים בלתי תלויים על אותו שנתון. הזינוק ברצח נשים (46 ב-2025 לעומת 35 ב-2024, עלייה של 31.4%) מדויק, והחישוב נכון. גם הספירה העצמאית של ארגון Israel Observatory on Femicide (44 נשים עד 18 בנובמבר 2025) מתיישבת עם הנתון הזה. אי-דיוק אחד: לפי שנתון 2024 נרצחו ב-2024 שמונה נשים בידי בני זוגן, ולא תשע. לכן קביעה ש-9 נשים נרצחו בידי בני זוגן בשתי השנים אינה נתמכת, אלא אם הנתון עודכן בשנתון החדש. עם זאת, הטענה העיקרית נכונה: כמעט כל העלייה היא ברצח ממניעים אחרים (מ-27 ל-37). נתוני כוח האדם מדויקים: 2,282 שוטרי קבע סיימו את שירותם לעומת 1,861 (עלייה של 22.6%), 55.2% מהם התפטרו (לעומת 51% ב-2024), והגיוס ירד ב-13.6% ל-3,013. הכתבה משווה גם את 'הנתונים העדכניים ל-2026' (ירידה של 14 נשים נרצחות) לנתונים הסופיים של 2025. נתוני 2026 מסומנים בה כעדכניים, אבל בלי תאריך חיתוך ובלי מקור, ומדובר בנתונים ראשוניים מסוג אחר, ולכן ההצגה אינה מדויקת. המחלוקת על עיכוב הפרסום לא נבדקה, כי אינה טענה מבוססת נתונים.",
+  "status": "complete"
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-15",
+  "slug": "police-yearbook-traffic-safety-2025",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 6,
+      "headline": "פחות דוחות בשנה שבה מספר ההרוגים בתאונות זינק לפי המשטרה, מספר דוחות התנועה ב-2025 ירד ביותר מ-120 אלף לעומת 2024. בערים נרשם זינוק של 13.2% בתאונות קטלניות",
+      "url": "https://www.ynet.co.il/news/article/bydlotplme",
+      "body_ok": 1,
+      "body_note": "Full body retrieved via fetch. Source: Israel Police 2025 Statistical Yearbook. Citations down to 1,079,167 (from 1,201,322 in 2024); road fatalities 459 in 2025 vs 439 in 2024 (two-decade high); fatal accidents 438 vs 405; urban fatal accidents +13.2% (167->189)."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "name": "Israel Police Statistical Yearbook 2024 (gov.il, prior-year baselines incl. 10-year citation series) + CBS media release 176/2026 'Road Accidents with Casualties - Selected Final Data of 2025' (9 Jun 2026). The 2025 Police Yearbook itself (published ~mid-Dec 2026) could not be retrieved.",
+    "url": "https://www.gov.il/BlobFolder/reports/police_statistical_2024/he/%D7%A9%D7%A0%D7%AA%D7%95%D7%9F%20%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%202024%20%D7%9E%D7%A9%D7%98%D7%A8%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf ; https://www.cbs.gov.il/he/mediarelease/DocLib/2026/176/27_26_176b.pdf",
+    "note": "2025 Police Yearbook PDF not found at gov.il (BlobFolder name variants 404; gov.il pages 403 to automated fetch). Fatality/fatal-accident totals verified against CBS final 2025 data. Citation series verified against chart 4.30 of the 2024 Police Yearbook (2015-2024 by year, read via PDF coordinates): 2024 total = 1,089,238; 2022 total = 1,201,322; 1,079,167 = 2017 'ברירת משפט' sub-series. Secondary cross-check: Walla Cars (15/12/2026, https://www.walla.co.il/cars/car-news/3879538), citing the same 2025 yearbook, reports 1,459,604 citations in 2025 vs 1,090,894 in 2024 (+~34%)."
+  },
+  "claims": [
+    {
+      "claim": "Traffic citations fell from 1,201,322 in 2024 to 1,079,167 in 2025 (a drop of >122,000).",
+      "outlet": "ynet",
+      "verified_figure": "2024 Police Yearbook chart 4.30: 2024 total citations = 1,089,238 (1,201,322 is the 2022 total; 1,079,167 is the 2017 'ברירת משפט' sub-series value). Walla, citing the 2025 yearbook: 1,459,604 in 2025 vs 1,090,894 in 2024 (+~34%).",
+      "verdict": "contradicted",
+      "note": "Both of Ynet's numbers appear verbatim as other years/series in the police's own 10-year citation chart, which suggests the chart was misread. The 2024 baseline Ynet gives contradicts the police's published 2024 figure, and the only other report on the 2025 yearbook found shows citations rising sharply, not falling. The 2025 yearbook PDF itself could not be retrieved to confirm the 2025 total directly."
+    },
+    {
+      "claim": "Headline framing: 'fewer citations in the year road deaths jumped' (implies enforcement fell as deaths rose).",
+      "outlet": "ynet",
+      "verified_figure": "Deaths rose 439->459 (+4.6%, CBS final data); citations per the police series rose (2024 ~1.09M; 2025 1.46M per Walla's reading of the 2025 yearbook).",
+      "verdict": "contradicted",
+      "note": "The juxtaposition rests on the citation drop, which the police's 2024 data and the parallel Walla report contradict. Even taken at face value, the article itself notes the report gives no explanation for the change, so implying a causal enforcement-deaths link would be unsupported."
+    },
+    {
+      "claim": "Road fatalities: 459 in 2025 vs 439 in 2024, a two-decade high.",
+      "outlet": "ynet",
+      "verified_figure": "CBS final 2025 data: 459 killed in 2025 vs 439 in 2024 (+4.6%); rate 4.5 per 100k. NRSA/Or Yarok also describe 2025 as the deadliest year in ~two decades.",
+      "verdict": "accurate",
+      "note": "Matches the CBS release exactly; the 2024 figure also matches the 2024 Police Yearbook (439)."
+    },
+    {
+      "claim": "Fatal accidents: 438 in 2025 vs 405 in 2024, 6.5% of all accidents.",
+      "outlet": "ynet",
+      "verified_figure": "CBS: 438 fatal accidents in 2025 vs 405 in 2024 (+8.1%). 438/6,739 police-recorded injury accidents = 6.5%. CBS base of 7,717 injury accidents gives 5.7%.",
+      "verdict": "accurate",
+      "note": "Counts match CBS. The 6.5% share is consistent with the police's own accident count (6,739); it differs from CBS only because the two bodies use different accident definitions."
+    },
+    {
+      "claim": "Urban fatal accidents +13.2% (167->189); urban fatalities 168->189.",
+      "outlet": "ynet",
+      "verified_figure": "2024 baselines confirmed in the 2024 Police Yearbook (urban fatal accidents 167, urban killed 168). The 2025 values are not retrievable. CBS (which classifies roads differently) implies urban fatal accidents ~149->~170 (+~14%) and urban killed ~150->~170.",
+      "verdict": "source_unreadable",
+      "note": "The 2025 yearbook was not accessible. The direction and size of the urban rise are independently corroborated by CBS. 189 appearing as both the fatal-accident and the fatality count is plausible but could not be checked."
+    },
+    {
+      "claim": "Inter-urban fatal accidents +4.6% (238->249); inter-urban fatalities 271->270.",
+      "outlet": "ynet",
+      "verified_figure": "2024 baselines confirmed in the 2024 Police Yearbook (238 fatal accidents, 271 killed). CBS: inter-urban killed unchanged at 289; inter-urban fatal accidents ~256->~268 (+~4.7%).",
+      "verdict": "source_unreadable",
+      "note": "The 2025 values could not be read from the yearbook. The trend (flat deaths, ~5% more fatal accidents) is corroborated by CBS under its own road classification. 189+270=459 and 189+249=438 are internally consistent."
+    },
+    {
+      "claim": "Speeding = 38% of citations; failure to take precautions (incl. phone use) = 11.8%.",
+      "outlet": "ynet",
+      "verified_figure": "2024 Police Yearbook chart 4.31 (2024): speeding 21%, failure to take precautions 15%. 2025 not retrievable.",
+      "verdict": "source_unreadable",
+      "note": "A jump in speeding's share from 21% to 38% would fit Walla's report of a speed-enforcement surge that pushed citations up, which also undermines the 'fewer citations' framing."
+    },
+    {
+      "claim": "Traffic-prosecution indictments +18% to 11,818; license-revocation requests +23% to 5,108.",
+      "outlet": "ynet",
+      "verified_figure": "2024 Police Yearbook chart 1.75 (2023-2024): indictments in accident/serious-offense cases ~10,005 in 2024 (11,818 would be +18.1%, consistent). Revocation-request labels for 2023/2024 read 3,818/3,981, so 5,108 would be +28-34%, not +23%.",
+      "verdict": "source_unreadable",
+      "note": "The 2025 yearbook was not accessible. The indictment growth is consistent with the 2024 baseline. The +23% for revocation requests does not reconcile with the 2024 chart labels, perhaps because of a data revision; worth checking once the 2025 PDF is available."
+    },
+    {
+      "claim": "Pedestrians: 75.6% of 1,917 injured pedestrians hurt due to failure to yield; 109 pedestrians killed incl. 31 aged 74+.",
+      "outlet": "ynet",
+      "verified_figure": "2024 Police Yearbook: 121 pedestrians killed and 2,126 injured in 2024; failure to yield 77%. CBS final 2025: 126 pedestrians killed (+5.0% vs 120) and 2,188 hurt (-6.5%).",
+      "verdict": "source_unreadable",
+      "note": "The 2025 police figures could not be verified. Ynet's 109 implies a ~10% fall in pedestrian deaths per police data, while CBS shows a 5% rise. The divergence is notable but may reflect differences in definitions or data cutoffs."
+    }
+  ],
+  "hebrew_summary": "הטענה המרכזית בכותרת של ynet, שמספר דוחות התנועה ירד ב-2025 ל-1,079,167 לעומת 1,201,322 ב-2024, עומדת בסתירה לנתוני המשטרה עצמה. בשנתון הסטטיסטי של המשטרה לשנת 2024 מופיע סך של 1,089,238 דוחות לשנת 2024. המספר 1,201,322 הוא סך הדוחות של שנת 2022, והמספר 1,079,167 הוא נתון 'ברירת משפט' של שנת 2017 באותו תרשים רב-שנתי, כך שככל הנראה מדובר בקריאה שגויה של התרשים. וואלה, שדיווח על אותו שנתון 2025, מציג תמונה הפוכה: 1,459,604 דוחות ב-2025 לעומת 1,090,894 ב-2024, זינוק של כ-34%. לכן גם המסגור 'פחות דוחות בשנה שבה ההרוגים זינקו', שמרמז על קשר בין ירידה באכיפה לעלייה בהרוגים, אינו נתמך. נתוני ההרוגים מדויקים: 459 הרוגים ב-2025 לעומת 439 ב-2024, ו-438 תאונות קטלניות לעומת 405, בהתאם לנתונים הסופיים של הלמ\"ס. נתוני הבסיס של 2024 לתאונות הקטלניות ולהרוגים בתחום העירוני והבין-עירוני תואמים את שנתון 2024, ומגמת העלייה בערים (כ-13%) נתמכת גם בנתוני הלמ\"ס. את נתוני 2025 על כתבי אישום, פסילות רישיון, חלוקת העבירות והולכי רגל לא ניתן היה לאמת, כי קובץ השנתון לא היה נגיש. העלייה של 23% בבקשות לפסילת רישיון אינה מתיישבת עם נתוני 2024 בשנתון הקודם. נתון 109 הולכי הרגל ההרוגים מנוגד במגמתו לנתוני הלמ\"ס, שלפיהם נהרגו 126 הולכי רגל, עלייה של 5%.",
+  "status": "complete"
+}

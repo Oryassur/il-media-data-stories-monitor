@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-15",
+  "slug": "eisenkot-coalition-historical-record-numbers",
+  "cluster": [
+    {
+      "outlet": "globes",
+      "rank": 1,
+      "headline": "המספרים של ממשלת איזנקוט והתקדים ההיסטורי",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567070",
+      "body_ok": 1,
+      "body_note": "Full body retrieved via fetch (Globes 'HaMashrokit' analysis, 10.12.2026, Uria Bar-Meir + Globes team). Many historical-comparison claims: 54-MK coalition (narrowest in Israeli history, vs Peres 1995's 59); 25 ministers; 4.63 ministers per 10 coalition MKs (vs 4.66 Netanyahu-Gantz, 4.69 outgoing); 10 women ministers (~40%, first double-digit in Israeli history) vs 6 outgoing / 9 Bennett-Lapid / ~17% 21st-century average; education breakdown of ministers; government-durability comparisons since 2003. Flagged internal inconsistency: education figures sum to 26 ministers while stated cabinet total is 25."
+    }
+  ],
+  "primary_source": {
+    "status": "partial",
+    "name": "Israel Democracy Institute: 'An Israeli Government with 59 MKs?' (minority-government history) + 'The 37th government in numbers' + IDI on women ministers in the 36th government; Wikipedia list of Israeli governments (formation/end dates); the Globes article itself (re-fetched) for internal arithmetic",
+    "url": "https://en.idi.org.il/articles/38924",
+    "note": "Additional sources: https://idi.org.il/articles/46878 (37th govt: 31 ministers incl. PM, 64 coalition MKs, 6 factions, 5 women = ~16%); https://www.idi.org.il/articles/67587 (36th govt record of 9 women ministers); https://en.wikipedia.org/wiki/Twenty-sixth_government_of_Israel (Peres govt Nov 1995-Jun 1996, Labor+Meretz+Yiud). No single official dataset of ministers' education or of per-government ministers/MK ratios was found; those figures were checked by recomputing from the article's own numbers and from IDI counts. Government durations recomputed from public formation/end dates (outgoing 37th govt assumed to end Dec 2026 per the article's reporting context). The 'Eisenkot government' itself is the article's reporting premise and was not verified."
+  },
+  "claims": [
+    {
+      "claim": "Minister education breakdown of the incoming government: 16 master's (62%), 5 bachelor's (19%), 0 doctorates, 4 religious education (15%), 1 high-school only (4%); 21 academics (81%) — in a cabinet the same article puts at 25 ministers",
+      "outlet": "globes",
+      "verified_figure": "16+5+0+4+1 = 26 people; every percentage is computed on a base of 26 (16/26=61.5%, 5/26=19.2%, 4/26=15.4%, 1/26=3.8%, 21/26=80.8%), while the cabinet size (25), the women share (10/25=40%) and the ministers-per-MK ratio (25/54=4.63) all use 25",
+      "verdict": "unsupported",
+      "note": "Internal arithmetic inconsistency in the article's own data: the education table counts 26 people against a stated 25-minister cabinet. Likely the PM was counted in the education table but not in the cabinet total (or one minister double-counted), but the article does not say so. The outgoing-government column uses yet another base (30, i.e. 23 of 30 academics), apparently excluding the PM. Mixed denominators make the incoming-vs-outgoing education comparison unreliable as published. The article's text also has a typo ('שמונים חמישה') for the bachelor's count."
+    },
+    {
+      "claim": "54-MK coalition is the narrowest in Israeli history; Peres's 1995 government had 59 MKs",
+      "outlet": "globes",
+      "verified_figure": "IDI: Rabin II became a 59-MK minority after three Yiud MKs joined (Jan 1995); Peres's 26th government (Nov 1995) continued with Labor+Meretz+Yiud, usually given as 59 (some sources 58). But Rabin II operated with only 56 MKs from Sept 1993 to Jan 1995 after Shas left",
+      "verdict": "imprecise",
+      "note": "Peres 1995 = 59 is supported by IDI (some sources say 58). 'Narrowest in history' holds only for coalition size at swearing-in; Rabin's government ran for ~16 months on 56 MKs, and Barak's and Bennett-Lapid's coalitions shrank below 59 mid-term. The article should specify 'at formation'."
+    },
+    {
+      "claim": "Ra'am's 8 MKs will support from outside without a coalition agreement (unlike Bennett-Lapid) and without a signed outside-support agreement (unlike Rabin's second government)",
+      "outlet": "globes",
+      "verified_figure": "Ra'am was a formal coalition member in Bennett-Lapid (2021); Rabin II relied on outside support of Hadash and the Arab Democratic Party (5 MKs) under a written support arrangement (the 'blocking bloc')",
+      "verdict": "accurate",
+      "note": "Historical comparisons match the record; IDI confirms the outside support of 5 Arab-party MKs for Rabin II (IDI does not detail the agreement's form, but its existence is widely documented). The current Ra'am arrangement is the article's reporting premise."
+    },
+    {
+      "claim": "Cabinet of 25 = 4.63 ministers per 10 coalition MKs vs 4.66 (Netanyahu-Gantz) and 4.69 (outgoing govt); without the two UTJ MKs the ratio would be 4.81, a new record",
+      "outlet": "globes",
+      "verified_figure": "25/54=4.63, 25/52=4.81 (arithmetic correct). Outgoing 37th govt per IDI: 31 ministers incl. PM / 64 MKs = 4.84 (4.69 only if PM excluded, 30/64). Netanyahu-Gantz: 34/73≈4.66 at swearing-in",
+      "verdict": "imprecise",
+      "note": "Ratios are arithmetically consistent only if the PM is excluded from minister counts. On IDI's count including the PM, the outgoing government already stood at ~4.84, above the claimed 'record' 4.81. The 'new record' claim depends on an unstated counting convention, which also clashes with the 26-person education table."
+    },
+    {
+      "claim": "Yashar holds 27 of 54 coalition seats (50%); most ruling parties since 1996 held under half of their coalition; Sharon II reached 56%; post-2003 average 43%",
+      "outlet": "globes",
+      "verified_figure": "Recomputed: Sharon II Likud 38/68=56%; Olmert Kadima 29/67=43%; Netanyahu II 27/74=36%; Netanyahu III 31/68=46%; Netanyahu IV 30/61=49%; 35th govt Likud 36/73=49%; Bennett-Lapid Yamina 6/61≈10%; 37th Likud 32/64=50% -> mean ≈42-43%",
+      "verdict": "accurate",
+      "note": "Recomputed figures match the article's 56% and ~43%. Result is sensitive to counting the Bennett-Lapid 'ruling party' as Yamina."
+    },
+    {
+      "claim": "5 coalition factions vs an average of 5.4 since the abolition of direct election",
+      "outlet": "globes",
+      "verified_figure": "Rough recount of 8 governments since 2003 gives ~5.5-5.8 depending on how joint lists (Likud-Beiteinu, Blue&White splinters) are counted; IDI's 1992-2022 table averages ~5.6",
+      "verdict": "imprecise",
+      "note": "Same order of magnitude; exact 5.4 could not be reproduced and depends on faction-counting rules the article does not state."
+    },
+    {
+      "claim": "10 women ministers (~40%) — first double-digit figure in Israeli history; Bennett-Lapid had 9 (one-third)",
+      "outlet": "globes",
+      "verified_figure": "IDI confirms Bennett-Lapid's 9 women ministers was the all-time record (~1/3 of cabinet); 10/25=40%",
+      "verdict": "accurate",
+      "note": "Historical record confirmed: no previous government had 10+ women ministers. The 10 incoming ministers are the article's reporting premise."
+    },
+    {
+      "claim": "Outgoing government had 6 women ministers (20%), or 17.2% at swearing-in",
+      "outlet": "globes",
+      "verified_figure": "IDI: 5 women of 31 ministers at swearing-in on 29.12.2022 = ~16%; 6/30=20% later in term",
+      "verdict": "imprecise",
+      "note": "5 women at swearing-in is correct, but 17.2% implies a base of 29 ministers; IDI's count (31 incl. PM) gives 16.1%, and 30 excl. PM gives 16.7%. Another sign of inconsistent minister denominators."
+    },
+    {
+      "claim": "Women averaged ~17% of ministers through most of the 21st century",
+      "outlet": "globes",
+      "verified_figure": "Rough recount (Sharon I/II ~10-13%, Olmert ~12%, Netanyahu II ~7%, III ~18%, IV ~20%, 35th ~22%, Bennett-Lapid ~33%, 37th ~16%) gives ~15-17%",
+      "verdict": "imprecise",
+      "note": "Plausible but unsourced; no official series located. Our rough recount lands slightly lower (~15-16%) depending on whether mid-term changes are counted."
+    },
+    {
+      "claim": "Of 8 governments since 2003, 5 lasted more than 2y9m and 3 more than 3y10m",
+      "outlet": "globes",
+      "verified_figure": "Sharon II ~3y2m, Olmert ~2y11m, Netanyahu II ~3y11.5m, Netanyahu III ~2y2m, Netanyahu IV ~5y0m, 35th ~1y1m, Bennett-Lapid ~1y6.5m, 37th ~3y11.5m (to Dec 2026) -> 5 above 2y9m, 3 above 3y10m",
+      "verdict": "accurate",
+      "note": "Counts reproduce from public formation/end dates (with the 37th government ending Dec 2026 per the article's premise)."
+    },
+    {
+      "claim": "Average government duration since 2003 is ~2 years 10 months",
+      "outlet": "globes",
+      "verified_figure": "Recomputed mean ≈ 35-36 months (~2y11-12m) nominal; ~35 months even counting the 34th govt only to the Dec 2018 Knesset dissolution",
+      "verdict": "imprecise",
+      "note": "Article's 34 months understates the recomputed mean by 1-2 months; minor, and sensitive to end-date conventions."
+    },
+    {
+      "claim": "Netanyahu-Gantz government lasted ~1y1m; Bennett-Lapid ~1y7m",
+      "outlet": "globes",
+      "verified_figure": "35th govt 17.5.2020-13.6.2021 (~1y1m); 36th govt 13.6.2021-29.12.2022 (~1y6.5m)",
+      "verdict": "accurate",
+      "note": "Matches public record."
+    },
+    {
+      "claim": "The 34th government (2015) lasted nominally ~5 years (effectively 4+) and was the third-longest in Israeli history",
+      "outlet": "globes",
+      "verified_figure": "34th govt 14.5.2015-17.5.2020 (5y0m nominal, incl. ~17 months as caretaker through three elections); Knesset dissolved Dec 2018 (~3y7m)",
+      "verdict": "unsupported",
+      "note": "Nominal 5 years is correct, but 'effectively a bit over four' fits neither the Dec 2018 dissolution (~3y7m) nor the April 2019 election (~3y11m) cleanly, and the 'third-longest' ranking could not be verified and depends on method (nominally it is arguably the longest)."
+    },
+    {
+      "claim": "Minority-government precedents: Rabin II, Barak, Bennett-Lapid",
+      "outlet": "globes",
+      "verified_figure": "Rabin II fell to 56 MKs in 1993 (IDI); Barak's coalition collapsed in 2000; Bennett-Lapid lost its majority in 2022 after defections",
+      "verdict": "accurate",
+      "note": "All three are well-documented cases of governments operating without a Knesset majority."
+    }
+  ],
+  "hebrew_summary": "הבעיה המהותית ביותר בניתוח של גלובס היא חוסר עקביות פנימי במספרי השרים: פילוח ההשכלה (16 בעלי תואר שני, 5 בעלי תואר ראשון, 4 בעלי השכלה תורנית ו-1 בעל השכלה תיכונית) מסתכם ב-26 אנשים, וכל האחוזים בטבלה מחושבים על בסיס 26, בעוד הכתבה עצמה קובעת שבממשלה 25 שרים. ייתכן שראש הממשלה נספר בטבלת ההשכלה ולא בסך השרים, אך הדבר לא מוסבר, ובעמודת הממשלה היוצאת נעשה שימוש בבסיס נוסף (30). אותה בעיה של מכנים משתנים פוגעת גם בטענה ש-4.81 שרים לכל 10 ח\"כים בקואליציה יהיו \"שיא חדש\": לפי המכון הישראלי לדמוקרטיה, הממשלה ה-37 הושבעה עם 31 שרים (כולל ראש הממשלה) ו-64 ח\"כים, כלומר כ-4.84. גם שיעור השרות בממשלה היוצאת ביום ההשבעה הוא כ-16% לפי המכון, ולא 17.2%. הטענה שממשלת פרס ב-1995 נשענה על 59 ח\"כים נתמכת במקורות, אבל \"הקואליציה הצרה בתולדות ישראל\" נכון רק לגבי גודלה ביום ההקמה, שכן ממשלת רבין השנייה תפקדה כ-16 חודשים עם 56 ח\"כים בלבד. הטענה ש-10 שרות יהיו שיא ראשון במספר דו-ספרתי מדויקת, והשיא הקודם הוא 9 שרות בממשלת בנט-לפיד. נתוני העמידות של הממשלות מאז 2003 (5 מתוך 8 החזיקו יותר משנתיים ותשעה חודשים, ו-3 יותר משלוש שנים ועשרה חודשים) משתחזרים, אך הממוצע המחושב קרוב יותר לשנתיים ו-11 חודשים מאשר לשנתיים ועשרה. הקביעה שהממשלה ה-34 הייתה השלישית באורכה בתולדות המדינה לא אומתה.",
+  "status": "complete"
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "slug": "cbs-emigrant-academics-share-2025",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 13,
+      "headline": "57% מהמהגרים מישראל הם אקדמאים, ואיפה גרים רוב העולים החדשים?",
+      "url": "https://www.haaretz.co.il/tmr/news/2026-12-14/ty-article/.premium/000001a2-742f-d2a0-a7f3-7faf683e0000",
+      "body_ok": 0,
+      "body_note": "Paywalled beyond lede. Lede visible: 57.4% of Israeli emigrants aged 25-64 in 2025 held an academic degree (headline rounds to 57%); share peaked 60.4% in 2023; above 50% every year since 2014; ~70,000 classified as emigrants in 2025 vs ~50,000 added via immigration. Source: Central Bureau of Statistics (CBS/הלמ\"ס). Second headline question (where most new immigrants live) not covered in visible lede -- body_ok=0 for that sub-claim specifically."
+    }
+  ],
+  "primary_source": {
+    "status": "found_secondary_only",
+    "name": "Israel Central Bureau of Statistics (הלשכה המרכזית לסטטיסטיקה - הלמ\"ס), final 2025 international-migration data (emigrants/returning residents/olim), released Monday 2026-12-14",
+    "url": null,
+    "note": "The CBS release itself (PDF/HTML on cbs.gov.il) could not be located or retrieved; searches only surfaced unrelated CBS releases (e.g. 282/2026 Rosh Hashana 'Israel in Figures', 9 Sep 2026; Jan 2026 preliminary tables). Figures verified against same-day secondary coverage of the CBS release: mako/N12 (2026-12-14 13:00, https://www.mako.co.il/news-money/2026_q4/Article-14fc3996e2472a1034.htm) and ynet (https://www.ynet.co.il/news/article/ryswkraxqe). Both report: 69.5k emigrants in 2025 (82.8k in 2024, 59.4k in 2023); 20.9k olim; 18.8k returning residents; international migration balance -21.1k (so total inflows ~48.4k); among emigrants aged 25-64 with education recorded in the 2024 education register (~34k people) 57.3% held an academic degree (31.9% BA, 22.4% MA, 3.0% PhD), ~19.5k academics left vs ~4.1k returned. Neither gives the 2014-2025 series. 2023 corroboration from earlier coverage of the 2023 CBS data (Intellinews: 39.6% of 2023 leavers lacked academic qualifications; Globes: ~60% academic). Article headline on TheMarker itself (https://www.themarker.com/news/2026-12-14/ty-article/.premium/000001a2-742f-d2a0-a7f3-7faf683e0000) reads 'תנועת ההשכלה: 57% מהמהגרים מישראל בגילי 64-25 ב-2025 היו בעלי תואר אקדמי' with subhead 'כ-70 אלף ישראלים הוגדרו כמהגרים ישראלים יוצאים ב-2025, לעומת כ-50 אלף שנוספו לאוכלוסייה בעקבות הגירה' -- i.e. the subhead says '~50k added via migration' (all inflows), not '~50k olim'."
+  },
+  "claims": [
+    {
+      "claim": "57.4% of Israeli emigrants aged 25-64 in 2025 held an academic degree",
+      "outlet": "haaretz",
+      "verified_figure": "57.3% (31.9% BA + 22.4% MA + 3.0% PhD) of emigrants aged 25-64 whose education is recorded in the 2024 education register (~34k people), per ynet and mako coverage of the CBS release",
+      "verdict": "accurate",
+      "note": "0.1pp discrepancy vs secondary sources (57.4 vs 57.3) is likely rounding/different computation from CBS tables; immaterial. CBS primary not directly retrieved."
+    },
+    {
+      "claim": "Homepage headline: '57% of emigrants from Israel are academics' (no age qualifier)",
+      "outlet": "haaretz",
+      "verified_figure": "57.3% applies only to emigrants aged 25-64 with a recorded education (~34k of 69.5k total emigrants); ~19.5k academics = ~28% of all 2025 emigrants",
+      "verdict": "imprecise",
+      "note": "The homepage teaser drops the 'aged 25-64' qualifier that appears in TheMarker's own article headline ('בגילי 64-25'), and the CBS base is further restricted to those with education-register data. Restricting education stats to working-age adults is standard, so the figure is not wrong in substance, but the unqualified 'מהמהגרים מישראל' generalizes to a population roughly twice as large as the one CBS measured."
+    },
+    {
+      "claim": "The academic share among emigrants aged 25-64 peaked at 60.4% in 2023",
+      "outlet": "haaretz",
+      "verified_figure": "~60.4% academic in 2023 (39.6% of 2023 leavers lacked academic qualifications per Intellinews; Globes: ~60% academic) -- consistent with 57.3% in 2025 being lower",
+      "verdict": "accurate",
+      "note": "Corroborated by independent earlier coverage of CBS 2023 data; that it is the series peak could not be checked without the full CBS series."
+    },
+    {
+      "claim": "The academic share has exceeded 50% every year since 2014",
+      "outlet": "haaretz",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "No 2014-2025 time series found in the retrieved secondary coverage; the CBS release/tables containing the series could not be retrieved. Plausible (2022: 33.2% held a BA alone per ynet) but unverified."
+    },
+    {
+      "claim": "~70,000 people were classified as Israeli emigrants in 2025",
+      "outlet": "haaretz",
+      "verified_figure": "69.5k (CBS final, Dec 2026); preliminary Dec 2025 figure 69.3k",
+      "verdict": "accurate",
+      "note": "Down from the 82.8k peak in 2024. CBS counts a person as an emigrant after most of a year abroad, so some 2025 emigrants actually left in 2024."
+    },
+    {
+      "claim": "~50,000 were added to the population through migration in 2025",
+      "outlet": "haaretz",
+      "verified_figure": "Total inflows ~48.4k (69.5k emigrants minus -21.1k balance): 20.9k olim + 18.8k returning residents + family reunification/other",
+      "verdict": "accurate",
+      "note": "TheMarker's subhead says 'שנוספו לאוכלוסייה בעקבות הגירה' (all migration inflows), which matches. If read as 'new immigrants (olim)' it would be wrong: CBS counts only 20.9k olim in 2025 (31.1k in 2024, 46.1k in 2023). Also not to be confused with the Israelis-only net deficit (~50.7k)."
+    },
+    {
+      "claim": "Headline question: where do most new immigrants live?",
+      "outlet": "haaretz",
+      "verified_figure": null,
+      "verdict": "source_unreadable",
+      "note": "Not answered in the visible lede (article body paywalled). Secondary coverage of the same CBS release (ynet, mako) gives no locality data for olim; ynet lists only top localities of emigrants (Tel Aviv-Yafo 9.4k, Haifa 5.0k, Netanya 4.8k, Jerusalem 4.1k, Bat Yam 2.3k)."
+    }
+  ],
+  "hebrew_summary": "כותרת TheMarker/הארץ (14.12.2026) מבוססת על נתוני הלמ\"ס הסופיים להגירה בשנת 2025, שפורסמו באותו יום שני; את ההודעה המקורית של הלמ\"ס לא הצלחנו לאתר, והאימות נעשה מול סיקור מקביל של ynet ו-N12 לאותה הודעה. הנתון המרכזי מדויק: 57.3% (בכתבה 57.4%) מהמהגרים היוצאים בני 25–64 שהשכלתם רשומה במרשם ההשכלה היו בעלי תואר אקדמי — 31.9% תואר ראשון, 22.4% תואר שני ו-3% תואר שלישי. עם זאת, הכותרת בעמוד הבית ('57% מהמהגרים מישראל הם אקדמאים') משמיטה את הסייג של גילי 25–64, שמופיע בכותרת הכתבה עצמה; הנתון חל על כמחצית בלבד מ-69.5 אלף היורדים, ולכן הכותרת אינה מדויקת. השיא של 60.4% ב-2023 נתמך בסיקור קודם של נתוני הלמ\"ס (39.6% ללא השכלה אקדמית). את הטענה שהשיעור עולה על 50% בכל שנה מאז 2014 לא ניתן היה לאמת, כי סדרת הנתונים המלאה לא נמצאה. מספר היורדים (כ-70 אלף; בפועל 69.5 אלף) מדויק. גם 'כ-50 אלף שנוספו בעקבות הגירה' מתאים לסך הנכנסים (כ-48.4 אלף: עולים, תושבים חוזרים ואיחוד משפחות), אך אין לקרוא אותו כמספר העולים — הלמ\"ס מונה רק 20.9 אלף עולים ב-2025. השאלה השנייה בכותרת, היכן גרים רוב העולים החדשים, לא נענתה בחלק הגלוי של הכתבה, ובסיקור המקביל לא נמצאו נתונים על יישובי מגורי העולים.",
+  "status": "complete"
+}
