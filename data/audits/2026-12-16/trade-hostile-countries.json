@@ -1,0 +1,155 @@
+{
+  "slug": "trade-hostile-countries",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "למרות המשבר ביחסים: עלייה בסחר עם מדינות עוינות לישראל | הנתונים המלאים",
+      "url": "https://www.ynet.co.il/news/article/skbol5rgml",
+      "rank": 19,
+      "day": "2026-12-15"
+    }
+  ],
+  "body_ok": 1,
+  "primary_source_status": "unreadable",
+  "claims": [
+    {
+      "claim_scope": "headline",
+      "claim_text_he": "למרות המשבר ביחסים: עלייה בסחר עם מדינות עוינות לישראל",
+      "claim_text_en": "Despite the diplomatic crisis: rise in trade with countries hostile to Israel",
+      "source_figure": "Turkey (2024 to 2025): exports $598.6M to $10.9M, imports about $2B to $924.1M, total about -64% (Globes, June 2026). Ireland: Israeli exports down 30.8% in Jan-Sep 2026 according to the article itself.",
+      "verdict": "cherry_picked",
+      "note": "רוב המדינות שבהן נרשמה עלייה (האמירויות, מרוקו, מצרים, ירדן, גרמניה, בריטניה) הן שותפות שלום או בעלות ברית, לא 'מדינות עוינות'. דווקא המדינות שנוקטות בפועל צעדים כלכליים נגד ישראל מציגות ירידה: טורקיה (64%-, הירידה הגדולה ביותר בערכים מוחלטים, כ-1.7 מיליארד דולר), היצוא לאינדונזיה (50 ל-27 מיליון דולר) והיצוא לאירלנד (30.8%-). הכותרת מכלילה מעליות נקודתיות למגמה, ומתעלמת מהמקרה הבולט שסותר אותה."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "סחר הסחורות בין ישראל לאיחוד האמירויות עמד ב-2025 על 2.4 מיליארד דולר",
+      "claim_text_en": "Israel-UAE goods trade was $2.4B in 2025",
+      "source_figure": "Ministry source inaccessible. Other series: UAE foreign ministry $3.209B in 2025 (vs. $3.254B in 2024). UN Comtrade (Israel-reported) about $1.75B (exports $636.2M plus imports $1.11B).",
+      "verdict": "source_unreadable",
+      "note": "המקור המשרדי חסום (403). סדרות רשמיות אחרות נותנות ערכים שונים מאוד, 1.75 עד 3.2 מיליארד דולר, כנראה בגלל הגדרות שונות. לכן לא ניתן לאמת את הנתון 2.4."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "בינואר-ספטמבר 2026 הסחר עם האמירויות עלה ב-11.3% ל-1.9 מיליארד דולר, לעומת 1.7 מיליארד בתקופה המקבילה",
+      "claim_text_en": "Jan-Sep 2026 UAE trade rose 11.3% to $1.9B from $1.7B",
+      "source_figure": "Ministry source inaccessible. UAE foreign ministry: Jan-May 2026 about $1.243B, about +1% y/y; Jan-Mar 2026 +4.8% y/y.",
+      "verdict": "source_unreadable",
+      "note": "החשבון פנימי עקבי (1.7 ל-1.9 בתוך טווח העיגול). מנגד, הסדרה האמירתית מראה צמיחה של כ-1% בלבד בינואר-מאי 2026. אי אפשר להכריע בלי המקור המשרדי."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "כ-84% מהיקף הסחר עם האמירויות ב-2025 היה יבוא לישראל; יצוא הסחורות הישראלי לאמירויות הסתכם בכ-394 מיליון דולר",
+      "claim_text_en": "About 84% of 2025 UAE trade was imports to Israel; Israeli goods exports to the UAE were about $394M",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $636.2M, imports $1.11B, so imports were about 64% of trade.",
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית (394 מתוך 2,400 הם כ-16%). עם זאת, בסדרת Comtrade שישראל מדווחת היצוא גבוה בכ-60% וחלק היבוא הוא כ-64% בלבד. הפער מהותי, והמקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "המשמעות היא שישראל טרם מיצתה את פוטנציאל היצוא לשוק האמירתי, עובדה המגבילה את מנוף הלחץ הכלכלי-מדיני שלה",
+      "claim_text_en": "This means Israel has not exhausted export potential to the UAE, limiting its economic-political leverage",
+      "source_figure": null,
+      "verdict": "unsupported",
+      "note": "זו מסקנה אנליטית שאינה נובעת מהנתונים. גירעון סחר בלבד אינו מעיד על 'פוטנציאל לא ממוצה'. אפשר אף לטעון את ההפך: כשהאמירויות מוכרות לישראל הרבה יותר משהיא קונה ממנה, התלות הכלכלית היא שלהן בשוק הישראלי. אין בכתבה נתון שתומך בטענת המנוף."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "במרוקו הסחר עלה ב-20% ב-2025 (מ-109 ל-132 מיליון דולר)",
+      "claim_text_en": "Morocco trade rose 20% in 2025 (from $109M to $132M)",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $115.75M plus imports $111.75M, about $227.5M.",
+      "verdict": "source_unreadable",
+      "note": "109 ל-132 הם 21.1%, כך שה-20% סביר בעיגול. הסדרה החלופית מראה היקף גבוה בהרבה, בעיקר ביבוא, ככל הנראה בגלל ייחוס לפי ארץ מקור. המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "בינואר-ספטמבר 2026 הסחר עם מרוקו זינק ב-71.4% ל-143 מיליון דולר, בעיקר בזכות היצוא הישראלי (עלייה של 67%, ל-123 מיליון דולר)",
+      "claim_text_en": "Jan-Sep 2026 Morocco trade jumped 71.4% to $143M, mainly due to Israeli exports (+67% to $123M)",
+      "source_figure": null,
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית: התקופה המקבילה כ-83 מיליון דולר, ומתוכם יצוא של כ-74 מיליון. היצוא מסביר כ-49 מתוך כ-60 מיליון הדולר של הגידול. אין מקור ראשוני נגיש לאימות."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר הכולל עם גרמניה עלה ב-9.5% (מ-8.6 ל-9.5 מיליארד דולר בין 2024 ל-2025)",
+      "claim_text_en": "Total trade with Germany rose 9.5% (from $8.6B to $9.5B, 2024 to 2025)",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $3.03B plus imports $5.92B, about $8.95B.",
+      "verdict": "source_unreadable",
+      "note": "לפי המספרים המעוגלים הגידול הוא 10.5%, אך ה-9.5% עדיין אפשרי בגבולות העיגול. Comtrade מראה היקף 2025 נמוך יותר (8.95 מיליארד). המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם ספרד גדל ב-3% (מ-3.1 ל-3.2 מיליארד דולר)",
+      "claim_text_en": "Trade with Spain grew 3% (from $3.1B to $3.2B)",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $1.0B plus imports $1.91B, about $2.91B.",
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית. הסדרה החלופית נמוכה בכ-9%. המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם בריטניה עלה ב-6% (מ-3.8 ל-4.1 מיליארד דולר)",
+      "claim_text_en": "Trade with the UK rose 6% (from $3.8B to $4.1B)",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $1.5B plus imports $2.12B, about $3.62B.",
+      "verdict": "source_unreadable",
+      "note": "לפי המספרים המעוגלים הגידול הוא 7.9%, אך 6% אפשרי בגבולות העיגול. הסדרה החלופית נמוכה יותר. המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "באירלנד הסחר הכולל בינואר-ספטמבר 2026 עלה ב-11.9% ל-3.24 מיליארד דולר; היבוא זינק ב-41.9% (ל-2.41 מיליארד), היצוא ירד ב-30.8% (ל-827 מיליון)",
+      "claim_text_en": "Ireland Jan-Sep 2026 total trade +11.9% to $3.24B; imports +41.9% to $2.41B; exports -30.8% to $827M",
+      "source_figure": "Globes (Sep 2025, CBS data): Israeli exports to Ireland in Jan-Aug 2025 fell over 50% (NIS 8.2B to NIS 3.9B), driven by Intel chip shipments; the ministry called it a business matter, not a political one. UN Comtrade: 2025 imports from Ireland $846.9M.",
+      "verdict": "source_unreadable",
+      "note": "המספרים עקביים פנימית (2.41 ועוד 0.827 הם 3.24; הגידול מחושב ל-12%). שני דברים חשובים: הגידול כולו ביבוא, והיצוא הישראלי ירד. התנודות נובעות בעיקר ממשלוחי שבבים של אינטל, שמשרד הכלכלה עצמו הגדיר כעניין עסקי ולא פוליטי. לכן אירלנד אינה ראיה ל'סחר שגדל למרות העוינות'. היבוא המשתמע לינואר-ספטמבר 2025 (כ-1.7 מיליארד) גבוה מאוד מנתון Comtrade לכל 2025, וזה פער שלא ניתן להכריע."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם מצרים זינק בינואר-ספטמבר 2026 ב-46.4% ל-594 מיליון דולר (אחרי ירידה של 3.2% ב-2025); היצוא עלה ב-77.2% ל-282 מיליון, והיבוא עלה ב-26.4%",
+      "claim_text_en": "Egypt Jan-Sep 2026 trade +46.4% to $594M (after -3.2% in 2025); exports +77.2% to $282M; imports +26.4%",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $204.1M, imports $686.6M.",
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית: התקופה המקבילה כ-406 מיליון דולר, ומתוכם יצוא של כ-159 מיליון. הנתונים אינם כוללים את יצוא הגז הטבעי למצרים, שהיקפו גדול בהרבה, ולכן 'היקף הסחר' שמוצג חלקי. Comtrade מראה יבוא גבוה בהרבה. המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם ירדן: גידול של 33.6% ב-2025; בינואר-ספטמבר 2026 עלייה של 17.6% ל-565 מיליון דולר, יצוא +66.2% ל-117 מיליון, יבוא +9.2%",
+      "claim_text_en": "Jordan: +33.6% in 2025; Jan-Sep 2026 +17.6% to $565M, exports +66.2% to $117M, imports +9.2%",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): exports $96.6M, imports $237.5M.",
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית: התקופה המקבילה כ-481 מיליון דולר. היבוא המשתמע לינואר-ספטמבר 2026 (כ-448 מיליון) כמעט כפול מהיבוא ב-Comtrade לכל 2025, פער שלא ניתן להכריע בלי המקור המשרדי. ירדן מקיימת עם ישראל הסכם שלום ויחסים דיפלומטיים."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם אינדונזיה עלה ב-2025 ב-19% (מ-111 ל-133 מיליון דולר), בעיקר מיבוא מוגבר (עלייה של 72% ל-106 מיליון דולר)",
+      "claim_text_en": "Indonesia trade rose 19% in 2025 ($111M to $133M), mainly from imports (+72% to $106M)",
+      "source_figure": "UN Comtrade (Israel-reported, 2025): imports from Indonesia $378.7M.",
+      "verdict": "source_unreadable",
+      "note": "עקבי פנימית. בסדרה לפי ארץ מקור היבוא גבוה פי 3.5, ככל הנראה סחורה אינדונזית שמגיעה דרך מדינות שלישיות. לכן נתוני ה'סחר הישיר' מייצגים רק חלק מהקשר הכלכלי. המקור המשרדי לא נגיש."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "היצוא הישראלי לאינדונזיה ירד מ-50 ל-27 מיליון דולר (2024 ל-2025)",
+      "claim_text_en": "Israeli exports to Indonesia fell from $50M to $27M (2024 to 2025)",
+      "source_figure": "UN Comtrade (Israel-reported): 2025 exports to Indonesia $27.32M.",
+      "verdict": "accurate",
+      "note": "נתון 2025 תואם את Comtrade (27.3 מיליון דולר). הנתון מראה ירידה של כ-46% ביצוא, וזה מחליש את המסגור של 'עלייה בסחר' עם מדינה ללא יחסים."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "במלזיה הוכפל היקף הסחר בינואר-ספטמבר 2026; היצוא הישראלי עלה ב-73.1% והיבוא שילש את עצמו",
+      "claim_text_en": "Malaysia trade doubled in Jan-Sep 2026; Israeli exports +73.1%, imports tripled",
+      "source_figure": null,
+      "verdict": "source_unreadable",
+      "note": "לא פורסמו ערכים מוחלטים, ולא נמצא מקור ראשוני נגיש. אין דרך לאמת את הנתון או לבחון את גודל הבסיס, שעשוי להיות קטן מאוד."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "הסחר עם טורקיה צנח ב-64% בין 2024 ל-2025, והיצוא הישראלי אליה ירד מ-599 מיליון דולר ל-11 מיליון",
+      "claim_text_en": "Turkey trade fell 64% 2024 to 2025; Israeli exports fell from $599M to $11M",
+      "source_figure": "Globes (June 2026): exports $598.6M (2024) to $10.9M (2025); imports about $2B to $924.1M, total about -64%. UN Comtrade: 2025 exports $10.87M (2025 imports by origin $2.12B).",
+      "verdict": "accurate",
+      "note": "תואם את הנתונים שפורסמו (598.6 ל-10.9 מיליון דולר; בסך הכול 2.6 ל-0.94 מיליארד, כלומר -64%). בסדרה לפי ארץ מקור היבוא מטורקיה עדיין כ-2.1 מיליארד דולר, ככל הנראה דרך מדינות שלישיות. לכן ה'קריסה' מתייחסת לסחר הישיר בלבד."
+    }
+  ],
+  "primary_source_url": "https://www.gov.il/he/pages/news-141226",
+  "primary_source_search_note": "Searched in Hebrew and English (gov.il / Foreign Trade Administration, CBS, Globes, UN Comtrade via Trading Economics). The ministry's conference press release on gov.il was found but returns HTTP 403, and no public per-country data sheet was found. Cross-checks used Globes (Turkey, Ireland), UN Comtrade (Israel-reported 2025 figures), and the UAE foreign ministry; these series often diverge from the ministry's figures (probably different definitions such as country of origin vs. country of purchase).",
+  "summary_he": "הבעיה החמורה ביותר היא הכותרת (cherry_picked). רוב המדינות שבהן נרשמה עלייה בסחר הן שותפות שלום או בעלות ברית - האמירויות, מרוקו, מצרים, ירדן, גרמניה ובריטניה - ולא 'מדינות עוינות'. דווקא המדינות שפועלות כלכלית נגד ישראל מראות ירידה: הסחר עם טורקיה צנח ב-64% (כ-1.7 מיליארד דולר, השינוי הגדול ביותר בערכים מוחלטים בכתבה כולה), היצוא לאינדונזיה ירד מ-50 ל-27 מיליון דולר, והיצוא לאירלנד ירד ב-30.8%. לגבי אירלנד: כל העלייה בסחר הכולל היא ביבוא, וגלובס ומשרד הכלכלה עצמו ייחסו את התנודות למשלוחי שבבים של אינטל - עניין עסקי ולא פוליטי - כך שאירלנד אינה ראיה ל'סחר שגדל למרות העוינות'. הכתבה גם קובעת שהגירעון מול האמירויות מעיד על 'פוטנציאל יצוא לא ממוצה' המגביל את 'מנוף הלחץ' של ישראל (unsupported) - מסקנה שאינה נובעת מהנתונים, ואף ניתן לטעון את ההפך. המקור הראשוני (הודעת משרד הכלכלה לכנס הנספחים) אותר אך חסום (HTTP 403), ולא נמצא גיליון נתונים פומבי לפי מדינה, כך שרוב הטענות המספריות סומנו source_unreadable - אך חשבונן הפנימי עקבי. סדרות נתונים רשמיות חלופיות (UN Comtrade, משרד החוץ האמירתי) נותנות ערכים שונים במידה ניכרת, כנראה בשל הגדרות שונות, ולכן לא סומנה אף טענה כ-contradicted. אומתו ישירות: הקריסה בסחר עם טורקיה והירידה ביצוא לאינדונזיה (accurate)."
+}

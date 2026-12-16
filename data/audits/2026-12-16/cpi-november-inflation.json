@@ -1,0 +1,83 @@
+{
+  "slug": "cpi-november-inflation",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "headline": "המדד ירד ב-0.2% בנובמבר; האינפלציה עלתה ל-1.4%; מחירי הדירות שבו לעלות",
+      "url": "https://www.themarker.com/news/2026-12-15/ty-article/.premium/000001a2-79d2-de8a-abe2-79d2a5a40000",
+      "rank": 15,
+      "day": "2026-12-15"
+    }
+  ],
+  "body_ok": 1,
+  "primary_source_status": "found",
+  "primary_source_url": "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/410/10_26_410b.pdf",
+  "primary_source_search_note": "Web search (Hebrew/English) surfaced press coverage but not the release itself; the three CBS press releases of 15 Dec 2026 18:30 were located directly on cbs.gov.il and read in full: 410/2026 (CPI November 2026), 409/2026 (housing price index, Sep-Oct 2026, https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/409/10_26_409b.pdf) and 408/2026 (input price indices November 2026, https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/408/10_26_408b.pdf). Article body is paywalled after the second paragraph, so only the visible claims were audited.",
+  "claims": [
+    {
+      "claim_scope": "headline",
+      "claim_text_he": "המדד ירד ב-0.2% בנובמבר",
+      "claim_text_en": "The CPI fell 0.2% in November",
+      "source_figure": "CBS 410/2026: CPI fell 0.2% in November 2026 vs. October 2026, to 105.0 points (base: 2024 avg = 100.0)",
+      "verdict": "accurate",
+      "note": "תואם במדויק את הודעת הלמ\"ס 410/2026: ירידה של 0.2% במדד המחירים לצרכן בנובמבר 2026 לעומת אוקטובר."
+    },
+    {
+      "claim_scope": "headline",
+      "claim_text_he": "האינפלציה עלתה ל-1.4%",
+      "claim_text_en": "Inflation rose to 1.4%",
+      "source_figure": "CBS 410/2026: 12-month change (Nov 2026 vs. Nov 2025) +1.4%; CBS 362/2026: 12-month change to October 2026 was +1.1%",
+      "verdict": "accurate",
+      "note": "לפי הלמ\"ס האינפלציה ב-12 החודשים האחרונים עמדה על 1.4%, לעומת 1.1% בפרסום אוקטובר — כך שגם 'עלתה' נכון. העלייה נובעת מאפקט בסיס (ירידה חדה של 0.5% בנובמבר 2025 יצאה מהחישוב)."
+    },
+    {
+      "claim_scope": "headline",
+      "claim_text_he": "מחירי הדירות שבו לעלות",
+      "claim_text_en": "Housing prices resumed rising",
+      "source_figure": "CBS 409/2026: housing price index rose 0.2% (provisional) in Sep-Oct 2026 vs. Aug-Sep 2026; Sep-Oct 2026 vs. Sep-Oct 2025: -0.7%",
+      "verdict": "accurate",
+      "note": "הלמ\"ס מדווחת על עלייה של 0.2% בהשוואה הדו-חודשית האחרונה, אחרי ירידות בתקופות הקודמות (לפי סיקור מקביל: -0.2% ו-0.7%-). יש לסייג: הנתון ארעי, מתייחס לעסקאות ספטמבר-אוקטובר ולא לנובמבר, ובחישוב שנתי המחירים עדיין בירידה."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "בהסתכלות על החודשים האחרונים, מדד מחירי הדירות עלה ב-0.2%",
+      "claim_text_en": "Looking at recent months, the housing price index rose 0.2%",
+      "source_figure": "CBS 409/2026: +0.2% (provisional), transactions Sep-Oct 2026 vs. Aug-Sep 2026",
+      "verdict": "accurate",
+      "note": "המספר נכון ומיוחס לנכון לשינוי הדו-חודשי. הניסוח 'החודשים האחרונים' עמום מעט, אך אינו מעוות את הנתון."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "בהשוואה לתקופה המקבילה ב-2025 המדד ירד ב-0.7%",
+      "claim_text_en": "Compared with the same period in 2025, the index fell 0.7%",
+      "source_figure": "CBS 409/2026: all-dwellings index Sep-Oct 2026 vs. Sep-Oct 2025: -0.7% (new dwellings separately: -0.7% bi-monthly, +0.4% annual)",
+      "verdict": "accurate",
+      "note": "תואם את הלמ\"ס: מדד מחירי הדירות הכולל ירד ב-0.7% לעומת ספטמבר-אוקטובר 2025. אין בלבול עם הדירות החדשות, שבהן הנתון הדו-חודשי (במקרה) גם הוא 0.7%- והשנתי 0.4%+."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "ירידות מחירים בולטות נרשמו בסעיפי פירות טריים וריהוט וציוד לבית",
+      "claim_text_en": "Notable price declines were recorded in fresh fruit and furniture & household equipment",
+      "source_figure": "CBS 410/2026: notable declines — fresh fruit -4.6%, furniture and household equipment -1.2%, culture and entertainment -1.1%, owner-occupied housing services -0.3%",
+      "verdict": "accurate",
+      "note": "שני הסעיפים מופיעים בראש רשימת הירידות הבולטות בהודעת הלמ\"ס (פירות טריים 4.6%-, ריהוט וציוד לבית 1.2%-)."
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "מדד מחירי תשומות הבנייה למגורים עלה ב-0.4%",
+      "claim_text_en": "The residential construction input price index rose 0.4%",
+      "source_figure": "CBS 408/2026: residential building input price index rose 0.4% in November 2026 to 104.8 points (from 104.4; base July 2025 = 100); excl. wages +0.5%; 12-month +3.7%",
+      "verdict": "accurate",
+      "note": "תואם את הודעת הלמ\"ס 408/2026. (גלובס דיווח על 0.5% — זהו המדד ללא שכר עבודה, לא המדד הכולל.)"
+    },
+    {
+      "claim_scope": "body",
+      "claim_text_he": "האינפלציה (שיעור השינוי במדד ב-12 החודשים האחרונים) עלתה ל-1.4%, כך לפי פרסום הלמ\"ס",
+      "claim_text_en": "Inflation (the 12-month rate of change in the index) rose to 1.4%, according to the CBS release",
+      "source_figure": "CBS 410/2026: Nov 2026 vs. Nov 2025 +1.4% (prior month: 1.1%)",
+      "verdict": "accurate",
+      "note": "ההגדרה והמספר תואמים את פרסום הלמ\"ס."
+    }
+  ],
+  "summary_he": "כל 8 הטענות הנתוניות שנבדקו בכתבה קיבלו פסיקת accurate - אין כאן סימן אדום. המקור הראשי (שלוש הודעות הלמ\"ס מ-15.12.2026: מדד המחירים לצרכן, מדד מחירי הדירות ומדד תשומות הבנייה) אותר ונקרא במלואו. מדד המחירים לצרכן אכן ירד ב-0.2% בנובמבר 2026, והאינפלציה השנתית עלתה ל-1.4% (מ-1.1% באוקטובר) - עלייה שנובעת בעיקר מאפקט בסיס, כיוון שהירידה החדה של נובמבר 2025 יצאה מחישוב 12 החודשים. שני נתוני מחירי הדירות שמופיעים בכתבה (עלייה דו-חודשית של 0.2% מול ירידה שנתית של 0.7%) הם שני מדדים שונים ולא בלבול - הכתבה מציגה אותם נכון. גם הירידות הבולטות בפירות טריים וברהיטים, ומדד תשומות הבנייה למגורים (עלייה של 0.4%), תואמים במדויק את פרסומי הלמ\"ס. הסתייגות הקשר היחידה, שלא הורידה את הפסיקה: הכותרת 'מחירי הדירות שבו לעלות' מתבססת על נתון ארעי מעסקאות ספטמבר-אוקטובר בלבד, ובחישוב השנתי המחירים עדיין יורדים - הלמ\"ס מציינת שזו תקופת הירידות השנתיות הארוכה ביותר. גוף הכתבה חסום בחלקו בחומת תשלום, כך שנבדקו רק הקטעים הגלויים."
+}

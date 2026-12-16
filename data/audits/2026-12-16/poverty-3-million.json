@@ -1,0 +1,28 @@
+{
+  "slug": "poverty-3-million",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "headline": "נתונים מדאיגים: שלושה מיליון ישראלים חיים בעוני, יותר ממיליון מהם ילדים",
+      "url": "https://news.walla.co.il/news/israel/383966042",
+      "rank": 19,
+      "day": "2026-12-15"
+    }
+  ],
+  "body_ok": 0,
+  "body_note": "Article URL redirects to homepage (link rot / dead link); audited headline claim only.",
+  "primary_source_status": "found",
+  "primary_source_url": "https://d10y0kcpcp831h.cloudfront.net/wp-content/uploads/2026/12/5571-latet-book-2027-interactive-2.pdf",
+  "primary_source_search_note": "Hebrew and English searches tied the figures to Latet's Alternative Poverty Report No. 24 (Israel 2026), published around 2026-12-15. We downloaded the full PDF, which ha-makom.co.il links to, and read the figures in its text. The official National Insurance Institute report (income-based, 2024 data, published earlier) gives about 2 million poor people, 880 thousand of them children, which is a different measure.",
+  "claims": [
+    {
+      "claim_scope": "headline",
+      "claim_text_he": "שלושה מיליון ישראלים חיים בעוני, יותר ממיליון מהם ילדים",
+      "claim_text_en": "Three million Israelis live in poverty, more than a million of them children",
+      "source_figure": "Latet's Alternative Poverty Report 2026, multidimensional poverty index: 3,020,593 people (29.7% of the population, 725,014 households) live in poverty, of them 1,121,341 children (35.2% of children). In the report's own words: '3 מיליון עניים, מתוכם יותר מ-1.1 מיליון ילדים'.",
+      "verdict": "accurate",
+      "note": "הנתונים בכותרת תואמים את נתוני דו\"ח העוני האלטרנטיבי של 'לתת' לשנת 2026: 3,020,593 נפשות בעוני, מהן 1,121,341 ילדים. הסתייגות: מדובר במדד עוני רב-ממדי של ארגון לא ממשלתי, ולא בקו העוני הרשמי של ביטוח לאומי, שלפיו יש כ-2 מיליון עניים וכ-880 אלף ילדים עניים. הכותרת אינה מציינת את המקור, וגוף הכתבה לא היה זמין לבדיקה. נוסף על כך, שיעור הילדים העניים לפי אותו מדד דווקא ירד מ-39.6% ל-35.2%."
+    }
+  ],
+  "summary_he": "פסיקה: accurate. המספרים בכותרת - שלושה מיליון עניים, מעל מיליון מהם ילדים - תואמים בדיוק את דוח העוני האלטרנטיבי של עמותת 'לתת' לשנת 2026 (מס' 24): 3,020,593 נפשות בעוני (29.7% מהאוכלוסייה) ו-1,121,341 ילדים עניים (35.2% מהילדים). הסתייגות הקשר החשובה ביותר: הכותרת אינה מציינת שמדובר במדד העוני הרב-ממדי של 'לתת' ולא בקו העוני הרשמי של ביטוח לאומי, שלפיו (נתוני 2024) יש כ-2 מיליון עניים וכ-880 אלף ילדים עניים - מספר נמוך משמעותית. גוף הכתבה לא היה זמין לבדיקה (קישור מת), כך שלא ניתן לדעת אם הכתבה עצמה ייחסה את הנתון למקורו הנכון. הערה נוספת: לפי אותו מדד של 'לתת', שיעור הילדים העניים דווקא ירד מ-39.6% ל-35.2% בין השנים, מה שהחמיר הוא שיעור העוני החמור ואי-הביטחון התזונתי החמור בקרב ילדים, שעלה ב-53%. אין כאן סימן אדום."
+}
