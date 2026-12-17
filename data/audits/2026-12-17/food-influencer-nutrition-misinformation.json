@@ -1,0 +1,121 @@
+{
+  "slug": "food-influencer-nutrition-misinformation",
+  "date": "2026-12-17",
+  "title_he": "80% טעויות: משפיעני אוכל ומידע תזונתי מטעה",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "80% טעויות: כך משפיעני האוכל מאכילים אתכם בבולשיט",
+      "url": "https://www.ynet.co.il/wellness/article/rjb11qh0xqe",
+      "rank": 5,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "name": "University of Canberra study led by Danielle Shine, published JMIR Formative Research (Nov 20); secondary: Pew Research Center study (October)",
+    "status": "found",
+    "citation": "Shine D, Knight-Agarwal C, O'Neil M, Fujita M, Minehan M. Nutrition in the Influencer Era: Content Analysis of Nutrition Information Shared by Macro- and Mega-Influencers on Instagram and TikTok. JMIR Form Res. 2026 Nov 20;10:e95982.",
+    "doi": "10.2196/95982",
+    "pmid": "43063485",
+    "pmcid": "PMC13839259",
+    "urls": [
+      "https://formative.jmir.org/2026/1/e95982",
+      "https://pubmed.ncbi.nlm.nih.gov/43063485/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839259/"
+    ],
+    "access_note": "formative.jmir.org returned an AWS WAF challenge (empty body) to automated fetches; full text read via PMC efetch XML (PMC13839259) and abstract via PubMed.",
+    "methodology": {
+      "sample": "37,364 public nutrition-related posts scraped (Apify) from 100 macro-/mega-influencers, Mar 2024 - Mar 2025; 1,000 posts randomly sampled (10 per influencer) for assessment.",
+      "inclusion": "Public accounts, >100,000 followers, regularly posting nutrition content in English, active in study period; organizations/brands and recipe/cooking/fitness-primary accounts excluded; Instagram Stories excluded. 83/100 influencers US-based, 13 UK.",
+      "scoring": "Three criteria, each on a 5-point Likert scale (total 3-15): (1) consistent with evidence-based nutrition practice? (2) contributes to a positive and useful understanding of food/nutrition and health? (3) contributes to propagation of misinformation? Score <=7 = 'low quality' ('nutrition misinformation'); 8 = neutral; >=9 = high quality.",
+      "misinformation_definition": "Information that asserts or implies claims inconsistent with the weight of accepted scientific evidence; content-based, not intent-based. The composite score also penalizes fear-based / non-useful framing (criterion 2), so the 'misinformation' class is broader than strictly false claims.",
+      "results": "Low quality/misinformation 785/1000 (78.5%); neutral 47 (4.7%); high quality 168 (16.8%). 24/100 influencers had verifiable nutrition qualifications, of whom 9 had a verified professional dietitian credential. Of 100 influencers: 76% promoted supplements, 71% food-related items, 63% sold own books, 46% paid advisory services, 22% biohacking products.",
+      "stated_limitations": "Only >100k-follower accounts (microinfluencers excluded); only public posts, no Stories; only Instagram and TikTok; qualitative analysis restricted to misinformation-classified posts. No measurement of effects on followers' behaviour or health."
+    },
+    "secondary_source": {
+      "name": "Pew Research Center, 'What Do Health and Wellness Influencers Post About?' (Data Labs report, Oct 7, 2026) and Nov 12, 2026 short read",
+      "urls": [
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/10/pl_2026.10.07_wellness-influencers-report.pdf",
+        "https://www.pewresearch.org/short-reads/2026/11/12/download-my-free-guide-what-products-and-services-do-health-and-wellness-influencers-promote/"
+      ],
+      "findings": "535,512 Instagram/TikTok/YouTube posts by 6,334 health and wellness influencers, Feb 1 - Apr 30, 2026: 38% promoted a product or service. Separate survey (5,023 US adults, June 2025): 40% of US adults ever get health/wellness info from influencers or podcasts."
+    }
+  },
+  "notes_from_fetch": "ynet headline claims '80% errors'; body text gives the study's actual figure as 78.5% of posts classified as misleading nutrition information - headline rounds up. Check if 80% vs 78.5% is normal rounding (accurate) or a meaningful inflation. Study: 1,000 posts from 100 influencers reviewed (from 37,000+ collected), Instagram/TikTok, Mar 2024-Mar 2025. Other figures: 16.8% high quality; 24/100 had verifiable nutrition training (9 registered dietitians); 76% promoted supplements, 71% food products, 63% sold own books, 46% paid consulting. Pew: 38% of posts promoted a product; ~40% of US adults get health info from influencers/podcasts.",
+  "claims": [
+    {
+      "id": 1,
+      "location": "headline",
+      "claim_he": "80% טעויות",
+      "claim_en": "80% errors",
+      "verdict": "overstated",
+      "source_value": "78.5% (785/1000) of posts scored <=7 on a composite 3-criterion quality scale and were labelled 'low quality (nutrition misinformation)'",
+      "explanation": "The study does not count factual errors. Its 78.5% class is a composite low-quality score that includes criterion 2 (does the post give a 'positive and useful understanding' of nutrition), which penalizes fear-based or context-free framing even when statements are not false. ynet's own body says so: 'not all posts classified as misleading necessarily contained completely false information... in some cases it was correct information presented partially, without context'. Labelling the figure 'errors' (and 'bullshit') presents a misinformation/low-quality classification as a rate of factual mistakes, which overstates what was measured. The subheadline ('nearly 80% contained misleading information') describes it correctly."
+    },
+    {
+      "id": 2,
+      "location": "headline",
+      "claim_he": "80%",
+      "claim_en": "80% (numeric rounding of 78.5%)",
+      "verdict": "imprecise",
+      "source_value": "78.5%",
+      "explanation": "Rounding 78.5% to 80% adds 1.5 percentage points and rounds to the nearest 10 rather than the nearest whole number (79%); the subheadline's 'nearly 80%' (כמעט 80%) is the accurate form. The numeric inflation alone is small and does not change the story's meaning, so on its own it is imprecise rather than overstated; the overstated verdict on the headline comes from claim 1 (what the number measures)."
+    },
+    {
+      "id": 3,
+      "location": "body",
+      "claim_he": "78.5% מהפרסומים סווגו כמידע תזונתי מטעה, ורק 16.8% נמצאו באיכות גבוהה",
+      "claim_en": "78.5% of posts classified as misleading nutrition information; only 16.8% high quality",
+      "verdict": "accurate",
+      "source_value": "785/1000 (78.5%) low quality / misinformation; 168/1000 (16.8%) high quality; 47 (4.7%) neutral",
+      "explanation": "Both figures match Table 1 of the paper exactly."
+    },
+    {
+      "id": 4,
+      "location": "body",
+      "claim_he": "1,000 פוסטים של 100 משפיענים פופולריים באינסטגרם ובטיקטוק; נאספו יותר מ-37 אלף פרסומים בין מרץ 2024 למרץ 2025; עשרה פרסומים מכל משפיען; יותר מ-100 אלף עוקבים",
+      "claim_en": "1,000 posts from 100 influencers on Instagram/TikTok; 37,000+ collected Mar 2024-Mar 2025; 10 random posts per influencer; >100k followers each",
+      "verdict": "accurate",
+      "source_value": "37,364 posts scraped from 100 influencers, Mar 2024-Mar 2025; random sample of 1,000 (10 per influencer); inclusion >100,000 followers",
+      "explanation": "All sample and method figures match the paper's Methods section."
+    },
+    {
+      "id": 5,
+      "location": "body",
+      "claim_he": "רק ל-24 הייתה הכשרה בתחום התזונה שהחוקרים הצליחו לאמת. תשעה בלבד היו בעלי הסמכה מאומתת כדיאטנים",
+      "claim_en": "Only 24 of 100 had verifiable nutrition training; only 9 held verified dietitian certification",
+      "verdict": "accurate",
+      "source_value": "24/100 verifiable nutrition qualifications; of these, 9 'professional dietitian credential verified' (Table 3)",
+      "explanation": "Matches the abstract and Table 3. Some secondary coverage citing the preprint gives 22/100; the published version says 24/100, as ynet reports."
+    },
+    {
+      "id": 6,
+      "location": "body",
+      "claim_he": "76% מהמשפיענים קידמו תוספי תזונה, 71% שיווקו מוצרים הקשורים למזון (וכן 63% ספרים, 46% ייעוץ בתשלום)",
+      "claim_en": "76% of influencers promoted supplements, 71% food-related products, 63% own books, 46% paid consulting",
+      "verdict": "accurate",
+      "source_value": "76/100 supplements, 71/100 food-related items, 63/100 own books, 46/100 paid advisory services",
+      "explanation": "Figures match the paper and are correctly attributed to influencers (not posts)."
+    },
+    {
+      "id": 7,
+      "location": "body",
+      "claim_he": "המחקר התמקד במשפיענים בעלי קהל גדול המפרסמים באנגלית ולא כלל חשבונות קטנים יותר, פלטפורמות אחרות או סטוריז; החוקרים לא בדקו השפעה בפועל על הרגלי אכילה או בריאות",
+      "claim_en": "Scope: large English-language accounts only; excludes smaller accounts, other platforms, Stories; no measurement of actual effects on eating habits or health",
+      "verdict": "accurate",
+      "source_value": "Paper's inclusion criteria and Limitations section",
+      "explanation": "The body represents the study's scope and limitations fairly and in more detail than much English-language coverage. One omission: 83 of the 100 influencers were US-based (13 UK), which is relevant for an Israeli audience but is not a numeric error. The headline's 'food influencers are feeding you' generalizes beyond this scope (an English-language, mostly US, >100k-follower sample), but the body itself corrects this, so no separate data verdict is given."
+    },
+    {
+      "id": 8,
+      "location": "body",
+      "claim_he": "מחקר נפרד של Pew מצא כי 38% מהפרסומים כללו קידום של מוצר או שירות (וכ-40% מהמבוגרים בארה\"ב מקבלים מידע בריאותי ממשפיענים/פודקאסטים)",
+      "claim_en": "Pew (October): 38% of health-influencer posts promoted a product or service; ~40% of US adults get health info from influencers/podcasts",
+      "verdict": "accurate",
+      "source_value": "Pew Data Labs, Oct 7 2026: 38% of 535,512 posts by 6,334 health/wellness influencers (Instagram, TikTok, YouTube; Feb-Apr 2026) promoted a product/service; Pew survey: 40% of US adults ever get health/wellness info from influencers or podcasts",
+      "explanation": "Both figures match Pew. Pew's 38% is a different unit (share of posts, broader health/wellness influencer set, three platforms) from the Canberra study's per-influencer commercial percentages; ynet presents it as a separate study, so there is no conflation."
+    }
+  ],
+  "summary_he": "הבעיה העיקרית היא בכותרת: \"80% טעויות\" מציגה את ממצא המחקר כשיעור של שגיאות עובדתיות, אבל המחקר לא ספר טעויות. 78.5% מהפוסטים קיבלו ציון איכות נמוך (7 ומטה בסולם 3–15) על פי שלושה מדדים, ואחד מהם בודק אם הפוסט תורם להבנה \"חיובית ושימושית\" של תזונה, כך שגם הפחדה או הצגת מידע בלי הקשר מורידות את הציון. גוף הכתבה עצמו מבהיר שלא כל הפוסטים שסווגו כמטעים הכילו מידע שקרי, ולכן הכותרת מגזימה במה שנמדד. בנוסף, עיגול 78.5% ל-80% אינו מדויק, אף שהפער קטן; כותרת המשנה (\"כמעט 80%\") מנוסחת נכון. שאר הנתונים בגוף הכתבה תואמים את המאמר המקורי ב-JMIR Formative Research (Shine ושות', 20 בנובמבר 2026): 1,000 פוסטים של 100 משפיענים מתוך 37,364 שנאספו, 16.8% באיכות גבוהה, 24 משפיענים עם הכשרה מאומתת ומתוכם 9 דיאטנים, וכן 76%/71%/63%/46% לתוספים, מוצרי מזון, ספרים וייעוץ. הכתבה מציגה בהגינות את מגבלות המחקר: חשבונות גדולים באנגלית בלבד, אינסטגרם וטיקטוק בלבד, ובלי בדיקה של השפעה בריאותית בפועל. היא אינה מציינת ש-83 מתוך 100 המשפיענים פועלים בארה\"ב. נתוני Pew (38% מהפוסטים קידמו מוצר, וכ-40% מהמבוגרים בארה\"ב מקבלים מידע בריאותי ממשפיענים או מפודקאסטים) מדויקים ומוצגים כמחקר נפרד.",
+  "audit_status": "completed"
+}

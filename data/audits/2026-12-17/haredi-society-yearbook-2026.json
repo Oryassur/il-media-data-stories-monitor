@@ -1,0 +1,255 @@
+{
+  "slug": "haredi-society-yearbook-2026",
+  "date": "2026-12-17",
+  "title_he": "שנתון החברה החרדית 2026 — ילודה, תעסוקה, שכר והשכלה",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "החברה החרדית משתנה: יולדים פחות, עובדים יותר",
+      "url": "https://www.ynet.co.il/judaism/article/yokra14991743",
+      "rank": 4,
+      "body_ok": 1
+    },
+    {
+      "outlet": "n12",
+      "headline": "הקשר בין נוכחות החרדים בממשלה - לגידול במספר האברכים: 6% זכאות לבגרות, חצי מהשכר",
+      "url": "https://www.mako.co.il/news-money/2026_q4/Article-bc558a1aaab72a1034.htm",
+      "rank": 4,
+      "body_ok": 1
+    },
+    {
+      "outlet": "walla",
+      "headline": "תעסוקה, גיוס ועוני: כך משתנה החברה החרדית בישראל",
+      "url": "https://news.walla.co.il/news/israel/383966224",
+      "rank": 7,
+      "body_ok": 0
+    },
+    {
+      "outlet": "haaretz",
+      "headline": "המכון הישראלי לדמוקרטיה: הילודה בחברה החרדית צנחה בעשור האחרון",
+      "url": "https://www.haaretz.co.il/tmr/news/macroeconomics/2026-12-16/ty-article/.premium/000001a2-7ae1-d2a0-a7f3-7be56de70000",
+      "rank": 12,
+      "body_ok": 0
+    },
+    {
+      "outlet": "themarker",
+      "headline": "המכון הישראלי לדמוקרטיה: הילודה בחברה החרדית צנחה בעשור האחרון",
+      "url": "https://www.themarker.com/news/macroeconomics/2026-12-16/ty-article/.premium/000001a2-7ae1-d2a0-a7f3-7be56de70000",
+      "rank": 5,
+      "body_ok": 0,
+      "note": "same underlying article as haaretz (syndicated TheMarker piece)"
+    }
+  ],
+  "primary_source": {
+    "name": "Israel Democracy Institute — Haredi Society Yearbook 2026 (שנתון החברה החרדית 2026), ed. Dr. Gilad Malach & Gabriel Gordon",
+    "status": "found",
+    "url": "https://www.idi.org.il/haredi/2026",
+    "press_release_url": "https://www.idi.org.il/articles/67824",
+    "chapter_urls": {
+      "population": "https://www.idi.org.il/haredi/2026/?chapter=67464",
+      "education": "https://www.idi.org.il/haredi/2026/?chapter=67465",
+      "standard_of_living": "https://www.idi.org.il/haredi/2026/?chapter=67466",
+      "employment": "https://www.idi.org.il/haredi/2026/?chapter=67467",
+      "lifestyle": "https://www.idi.org.il/haredi/2026/?chapter=67468",
+      "public_services": "https://www.idi.org.il/haredi/2026/?chapter=67469"
+    }
+  },
+  "notes_from_fetch": "ynet and n12 bodies independently confirm figures from the same yearbook (6%/24% bagrut eligibility, 48.5%/67% wage ratios, editors Malach/Gordon). Haaretz/TheMarker (same article, paywalled) gives slightly different fertility figures (6.6->6 vs CBS 6.75) and a 32% IDF-conscription figure not seen in ynet/n12 extracts - needs verification, possible conflation. Walla body unreachable (body_ok=0).",
+  "claims": [
+    {
+      "outlet": "ynet",
+      "location": "headline",
+      "claim_text_he_or_en": "יולדים פחות",
+      "source_figure": "IDI recalculation from CBS administrative data: 6.64 (2010-2012) -> 6.04 (2022-2024), -0.6. Official CBS survey-based estimate: 6.68 -> 6.75, which the yearbook's population chapter describes as 'כמעט שלא השתנה בעשור האחרון'.",
+      "verdict": "imprecise",
+      "note": "Supported by the yearbook's own headline finding (the press release says fertility fell from 6.6 to 6), but the decline appears only in the authors' administrative-data recalculation; the official CBS series shows no decline. The headline gives a finding that depends on the method as if it were settled."
+    },
+    {
+      "outlet": "ynet",
+      "location": "headline",
+      "claim_text_he_or_en": "עובדים יותר",
+      "source_figure": "Haredi men employment (25-66): 52% (2015) -> 54.5% (2025) -> 55.8% (Q1-Q3 2026). Haredi women: 71% (2015) -> 81.5% (2025).",
+      "verdict": "accurate",
+      "note": "Both men's and women's employment rates rose."
+    },
+    {
+      "outlet": "ynet",
+      "location": "subheadline",
+      "claim_text_he_or_en": "רק 6% מהם מתגייסים לצה\"ל",
+      "source_figure": "6% = share of men aged 25-34 who SELF-IDENTIFY as haredi who have ever served (vs 89% religious, 92% secular), CBS Social Survey. Separately: 4,298 haredi-education graduates enlisted in draft year 2025 (vs ~1,200/yr in 2019-2022), and only 32% of haredi-education graduates aged 20-29 who served still self-identify as haredi.",
+      "verdict": "misinterpreted",
+      "note": "'מהם' refers to the 1.5 million haredim and 'מתגייסים' is present-tense enlistment. The source figure is a past-service rate for one age and gender group (men 25-34), defined by current self-identification. Because most haredi-educated soldiers stop identifying as haredi, this measure systematically understates enlistment. It is not an enlistment rate for haredim. The ynet body states the figure correctly."
+    },
+    {
+      "outlet": "ynet",
+      "location": "subheadline",
+      "claim_text_he_or_en": "רק ל-9% מהם יש תואר אקדמי",
+      "source_figure": "ynet body: 9% of haredi MEN hold a degree (vs 41% of non-haredi Jewish men); 22% of haredi women (vs 56%). Not located on the fetched yearbook pages.",
+      "verdict": "imprecise",
+      "note": "The subheadline applies the men-only figure to all haredim. Women's rate is 22%, according to ynet's own body. The underlying 9%/22% values could not be confirmed on the fetched primary-source pages."
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "Fertility fell from 6.64 (2010-2012) to 6.04 (2022-2024), per IDI calculation from CBS data",
+      "source_figure": "6.64 -> 6.04 (authors' recalculation); CBS official 6.68 -> 6.75",
+      "verdict": "accurate",
+      "note": "Correctly attributed to IDI's calculation. The body omits the official CBS 6.75 estimate, which shows no decline."
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "Haredi men employment 55.8% in 2026, up from 51% in 2015; haredi women 81.5% in 2026, up from 71% in 2015",
+      "source_figure": "Men: 52% (2015), 55.8% (Q1-Q3 2026). Women: 71% (2015), 81.5% (2025).",
+      "verdict": "imprecise",
+      "note": "The 2015 baseline for men is 52%, not 51%. The women's 81.5% is a 2025 figure, not 2026. The direction and magnitude are otherwise correct."
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "Wages 2024: haredi man 10,913 NIS = 48.5% of non-haredi Jewish man (22,478); haredi woman 9,644 NIS = 67% of non-haredi Jewish woman (14,332)",
+      "source_figure": "Identical in IDI press release and employment chapter",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "Bagrut eligibility 16% in haredi education vs 85%; boys 5%->6%, girls 20%->24% over five years; 10% meet university requirements vs 76%",
+      "source_figure": "Education chapter: 16% overall (2023/24), boys 6% (5% in 2018/19), girls 24% (20% in 2018/19), 85% state/state-religious; 10% vs 76%",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "6% of men aged 25-34 who self-identify as haredi served in the army, vs 92% secular and 89% religious; 69% of 2025 enlistees in haredi tracks, 22.5% combat",
+      "source_figure": "Lifestyle chapter: identical",
+      "verdict": "accurate",
+      "note": "The body defines the 6% correctly, unlike the subheadline."
+    },
+    {
+      "outlet": "ynet",
+      "location": "body",
+      "claim_text_he_or_en": "1,514,250 haredim at end of 2026, 14.6% of population, about double the ~750,000 in 2009",
+      "source_figure": "Population chapter: identical",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "n12",
+      "location": "headline",
+      "claim_text_he_or_en": "הקשר בין נוכחות החרדים בממשלה - לגידול במספר האברכים",
+      "source_figure": "Education chapter (B.3): the only declines were in 2013-2014 (haredi parties in opposition); 2021 growth was only 2.5% (in opposition); 2023 growth was 8.5% after the parties returned to the coalition, about double demographic growth. The yearbook concludes that fluctuations correlate with coalition presence and state funding.",
+      "verdict": "accurate",
+      "note": "'הקשר' (link) matches the yearbook's correlational claim. The body calls it 'מתאם' and does not claim causation."
+    },
+    {
+      "outlet": "n12",
+      "location": "headline",
+      "claim_text_he_or_en": "6% זכאות לבגרות",
+      "source_figure": "6% = haredi BOYS only (2023/24). Girls 24%. Overall haredi education 16%.",
+      "verdict": "cherry_picked",
+      "note": "Without a gender qualifier, the headline gives the lowest subgroup figure (boys) as the sector rate. The overall rate is 16%, about 2.7 times higher. The body specifies boys and gives the girls' 24%."
+    },
+    {
+      "outlet": "n12",
+      "location": "headline",
+      "claim_text_he_or_en": "חצי מהשכר",
+      "source_figure": "Men 48.5% (2024). Women 67%. All haredi employees 56% of non-haredi Jewish employees.",
+      "verdict": "imprecise",
+      "note": "'Half' fits haredi men (48.5%) but not women (67%) or all haredi employees (56%). The headline does not specify gender. The subheadline and body specify men."
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "Wage ratio all haredi employees 56% (76% in 2003); men 71% -> 48.5%; women 67% (80% in 2003), 9,644 NIS",
+      "source_figure": "Employment chapter: identical",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "Only 6% of haredi boys eligible for bagrut, almost unchanged over 5 years; girls 24%; state 85%; 10% vs 76% university threshold",
+      "source_figure": "Education chapter: boys 6% (5% in 2018/19), girls 24%, 85%, 10% vs 76%",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "Fertility: CBS official 6.68 -> 6.75 (almost no change); authors' administrative-data calculation 6.64 -> 6.04",
+      "source_figure": "Population chapter: identical",
+      "verdict": "accurate",
+      "note": "Presents both methods, which is the most complete fertility treatment in the cluster."
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "Yeshiva/kollel numbers fell only in 2013-2014 and jumped 8.5% in 2023 after return to coalition, twice demographic growth; half of yeshiva students aged 20 still in kollel at 30, 20% at 50",
+      "source_figure": "Education chapter B.3: identical (50% at 30, 30% at 40, 20% at 50)",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "4,298 haredi-education graduates enlisted in 2025, 3.4 times the 2022 figure; only 32% of haredi-educated veterans aged 20-29 still self-identify as haredi; 6% of haredi men 25-34 served vs 89%/92%",
+      "source_figure": "Lifestyle chapter: 4,298 in 2025 vs ~1,200/yr in 2019-2022 (+240%, about 3.4-3.6x); 32% and 6% as stated",
+      "verdict": "accurate",
+      "note": "'Still' (עדיין) for the 32% slightly implies a change of identity, which the cross-sectional survey does not directly measure. The figure itself is correct."
+    },
+    {
+      "outlet": "n12",
+      "location": "body",
+      "claim_text_he_or_en": "Haredi male employment 55.8% (Q1-Q3 2026) vs 86%; women 81.5% vs 83%; poverty 33% families / 45% children vs 14% / 13%",
+      "source_figure": "Employment chapter and press release: identical",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "outlet": "haaretz",
+      "location": "headline",
+      "claim_text_he_or_en": "המכון הישראלי לדמוקרטיה: הילודה בחברה החרדית צנחה בעשור האחרון",
+      "source_figure": "Authors' recalculation: 6.64 -> 6.04 (2010-2012 to 2022-2024), about -9%. Official CBS: 6.68 -> 6.75. The yearbook's population chapter says that under the official estimate fertility 'כמעט שלא השתנה בעשור האחרון'.",
+      "verdict": "overstated",
+      "note": "IDI does report a decline, so the direction is attributed correctly. But 'צנחה' (plunged) overstates a decline of about 0.6 children (about 9%) over roughly 12 years. That decline appears only in the authors' alternative method, while the official series is flat. The headline omits that the result depends on the method."
+    },
+    {
+      "outlet": "haaretz",
+      "location": "body (pre-fetched extract only; full body paywalled, body_ok=0)",
+      "claim_text_he_or_en": "Fertility fell from 6.6 to 6, vs CBS official estimate of 6.75",
+      "source_figure": "6.64 -> 6.04 (authors); CBS 6.75 (2022-2024)",
+      "verdict": "accurate",
+      "note": "Rounded figures match the press release ('6.6 to 6'). Judged only from the extract in notes_from_fetch."
+    },
+    {
+      "outlet": "haaretz",
+      "location": "body (pre-fetched extract only; full body paywalled, body_ok=0)",
+      "claim_text_he_or_en": "32% of haredi-education graduates aged 20-29 who served in the IDF identify as haredi",
+      "source_figure": "Lifestyle chapter: only 32% of haredi-education graduates aged 20-29 who served in the IDF self-identify as haredi (CBS Social Survey 2018-2025)",
+      "verdict": "accurate",
+      "note": "Not a conflation. The 32% (share of haredi-educated veterans who still self-identify as haredi) and the 6% (share of self-identified haredi men 25-34 who served) measure different things, and both appear in the yearbook. They are consistent: because many haredi-educated soldiers stop identifying as haredi, a self-identification-based service rate (6%) understates enlistment from haredi education."
+    },
+    {
+      "outlet": "themarker",
+      "location": "headline",
+      "claim_text_he_or_en": "המכון הישראלי לדמוקרטיה: הילודה בחברה החרדית צנחה בעשור האחרון",
+      "source_figure": "Same as haaretz headline (syndicated article)",
+      "verdict": "overstated",
+      "note": "The same article as Haaretz, so the same assessment applies."
+    },
+    {
+      "outlet": "themarker",
+      "location": "body (pre-fetched extract only; paywalled)",
+      "claim_text_he_or_en": "Fertility 6.6 -> 6 vs CBS 6.75; 32% of IDF-serving haredi-educated graduates aged 20-29 identify as haredi",
+      "source_figure": "As for haaretz",
+      "verdict": "accurate",
+      "note": "Same syndicated article as Haaretz."
+    }
+  ],
+  "walla_note": "Walla: body unreachable (body_ok=0). The skeleton headline 'תעסוקה, גיוס ועוני: כך משתנה החברה החרדית בישראל' names topics only and makes no specific data claim, so there are zero judgable claims. (A search result shows the same URL under a different title, 'יותר חרדים משתלבים בשוק העבודה ובצבא, אך פערי ההשכלה והשכר נותרו גדולים'. That title is directionally consistent with the yearbook: men's and women's employment rose, enlistment rose, and the bagrut and wage gaps remain large. It was not formally judged because it is not the archived headline.)",
+  "summary_he": "הטעות המשמעותית ביותר נמצאה בכותרת המשנה של ynet: \"רק 6% מהם מתגייסים לצה\"ל\". לפי השנתון, 6% הוא שיעור הגברים בני 25–34 המגדירים עצמם חרדים ששירתו בצבא, ולא שיעור הגיוס של החרדים. מדד זה מקטין את היקף הגיוס, משום שרק 32% מבוגרי החינוך החרדי ששירתו ממשיכים להגדיר עצמם חרדים, ובשנת הגיוס 2025 התגייסו 4,298 בוגרי חינוך חרדי. גוף הכתבה ב-ynet מציג את הנתון נכון. עוד בכותרת המשנה של ynet: נתון 9% בעלי התואר האקדמי מיוחס לכלל החרדים, אף שהוא מתייחס לגברים בלבד. הכותרת \"יולדים פחות\" נשענת על חישוב מחדש של המחברים (מ-6.64 ל-6.04), בעוד שהאומדן הרשמי של הלמ\"ס אינו מראה ירידה (6.75). כותרת הארץ/דה מרקר \"הילודה צנחה בעשור האחרון\" מגזימה: מדובר בירידה של כ-9% שמופיעה רק בשיטת החישוב החלופית. בכותרת של N12, \"6% זכאות לבגרות\" הוא נתון הבנים בלבד (הבנות 24%, והשיעור הכולל 16%). \"חצי מהשכר\" נכון לגברים (48.5%), אך לא לנשים (67%) ולא לכלל השכירים החרדים (56%). גוף הכתבה ב-N12 מדויק ומציג את שתי שיטות חישוב הפריון. נתון ה-32% בהארץ/דה מרקר תואם את השנתון ואינו סותר את נתון ה-6%, כי השניים מודדים דברים שונים. בוואלה לא היה גוף כתבה נגיש, והכותרת אינה כוללת טענה נתונית שאפשר לבדוק.",
+  "audit_status": "completed"
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "hightech-entrepreneur-emigration-2024",
+  "date": "2026-12-17",
+  "title_he": "יזמי הייטק עוזבים: המחקר של רשות החדשנות",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "headline": "Troubling figures: More than 25% of Israeli high-tech entrepreneurs who founded companies in 2024 moved abroad; 71% of companies whose Israeli founders have all moved abroad have no employees in Israel",
+      "url": "https://www.i24news.tv/en/news/israel/technology-science/artc-troubling-figures-more-than-25-of-israeli-high-tech-entrepreneurs-who-founded-companies-in-2024-moved",
+      "rank": 4,
+      "body_ok": 1
+    },
+    {
+      "outlet": "themarker",
+      "headline": "המספרים נחשפים: הוכפל שיעור היזמים שעוברים לחו\"ל לאחר הקמת סטארט־אפ",
+      "url": "https://www.themarker.com/technation/2026-12-16/ty-article/.highlight/000001a2-79e3-d3e4-adb3-fdeb59810000",
+      "rank": 3,
+      "body_ok": 0,
+      "note": "paywalled; headline figure 28% visible"
+    },
+    {
+      "outlet": "haaretz",
+      "headline": "המספרים נחשפים: הוכפל שיעור היזמים שעוברים לחו\"ל לאחר הקמת סטארט־אפ",
+      "url": "https://www.haaretz.co.il/tmr/technation/2026-12-16/ty-article/.highlight/000001a2-79e3-d3e4-adb3-fdeb59810000",
+      "rank": 18,
+      "body_ok": 0,
+      "note": "same underlying article as themarker (syndicated)"
+    }
+  ],
+  "primary_source": {
+    "name": "Israel Innovation Authority (רשות החדשנות) — study on relocation of Israeli tech entrepreneurs, based on LinkedIn/Diligence database data, companies founded 2009-2024",
+    "status": "found",
+    "publisher": "רשות החדשנות (Israel Innovation Authority)",
+    "published": "2026-12-16",
+    "press_release_url": "https://innovationisrael.org.il/press_release/relocation-of-entrepreneurs-and-company-activities-abroad-report/",
+    "full_report_url": "https://innovationisrael.org.il/document/relocation-of-entrepreneurs-and-company-activities-abroad-report/",
+    "methodology": "LinkedIn data via the Dealigence database; 5,557 entrepreneurs in 3,878 tech companies founded after 2008 through 2024 (release says 'after 2008', not 2009).",
+    "verified_figures": {
+      "entrepreneurs_abroad_by_founding_year": {"2022": "17.5%", "2023": "22%", "2024": "27.7%", "change_2022_2024": "+58% relative (x1.58)"},
+      "companies_all_israeli_founders_abroad": {"2022": "15.7% (rounded 16%)", "2023": "24.9%", "2024": "29.5% (rounded ~30%)", "release_wording": "כמעט הוכפל (almost doubled), x1.88"},
+      "employment_in_israel_2024_founded": {"all_founders_in_israel": "85%", "split_founders": "66%", "all_founders_abroad": "9%"},
+      "all_abroad_companies_with_zero_israel_employees": {"2022": "70.2%", "2023": "73.7%", "2024": "70.6% (headline rounds to 71%)"},
+      "lost_companies_2024": "~36 companies; founding them in Israel would have added ~6% to Israeli company formation that year",
+      "rnd_abroad_from_start": {"split_founders": "22.3%", "all_founders_in_israel": "6.9%"},
+      "serial_entrepreneurs_next_company_abroad": {"moved_abroad": "61.4%", "stayed": "21.5%"}
+    },
+    "accessed_via": "Press release page fetched directly 2026-12-17; figures cross-checked with Calcalist/CTech and Geektime coverage."
+  },
+  "notes_from_fetch": "i24 (English) body gives detailed figures: 17.5%(2022)->27.7%(2024) entrepreneurs moved abroad (+58% over 2 years); all-founders-abroad companies 16%(2022)->~30%(2024); 71% of all-abroad companies have zero Israel employees; ~36 companies in 2024 had no Israeli employees, ~6% higher company count had they stayed. TheMarker/Haaretz paywalled headline rounds to 28% and 'doubled' - compare precisely against i24's 27.7%/58% figures for overstatement/rounding check.",
+  "claims": [
+    {
+      "outlet": "i24",
+      "claim_text": "More than 25% of Israeli high-tech entrepreneurs who founded companies in 2024 moved abroad; 17.5% (2022) -> 27.7% (2024), +58% over two years",
+      "source_figure": "17.5% (2022), 22% (2023), 27.7% (2024); release states a 58% rise in two years",
+      "verdict": "accurate",
+      "note": "Matches the release exactly. 27.7/17.5 = 1.58."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "Companies whose Israeli founders all moved abroad: 16% (2022) -> ~30% (2024)",
+      "source_figure": "16% / 'about 30%' in release text; exact 15.7% (2022) -> 29.5% (2024)",
+      "verdict": "accurate",
+      "note": "Uses the release's own rounded figures."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "71% of companies whose Israeli founders have all moved abroad have no employees in Israel",
+      "source_figure": "70.6% (2024 cohort); 70.2% (2022), 73.7% (2023)",
+      "verdict": "accurate",
+      "note": "71% is the release's own rounding of 70.6%."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "~36 companies in 2024 had no Israeli employees; the number of companies founded that year would have been ~6% higher had they stayed",
+      "source_figure": "~36 companies; ~6% addition to Israeli company formation in 2024",
+      "verdict": "accurate",
+      "note": "Matches the release. The 6% is the Authority's own counterfactual estimate, not a measured figure."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "28% of entrepreneurs move abroad after founding a startup (headline figure visible behind the paywall)",
+      "source_figure": "27.7% (2024 founding cohort)",
+      "verdict": "accurate",
+      "note": "Standard rounding of 27.7%. Note that the figure applies to the 2024 founding cohort only, not to all founders. That context could not be checked because the body is paywalled."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text": "הוכפל שיעור היזמים שעוברים לחו\"ל לאחר הקמת סטארט־אפ (the share of entrepreneurs moving abroad after founding a startup has doubled)",
+      "source_figure": "Entrepreneur share 17.5% -> 27.7% (+58%, x1.58). The 'almost doubled' (כמעט הוכפל) wording in the release refers to a different metric: companies whose founders are ALL abroad, 15.7% -> 29.5% (x1.88).",
+      "verdict": "overstated",
+      "note": "The headline attaches 'doubled' to the share of entrepreneurs, which rose 58%, not 100%. The near-doubling in the release is for the share of companies whose founders are all abroad, and even that is x1.88, which the Authority itself calls 'almost' doubled. The headline both mixes the two metrics and drops the 'almost'. The paywalled body may state this correctly; this verdict covers the headline only."
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text": "הוכפל שיעור היזמים שעוברים לחו\"ל לאחר הקמת סטארט־אפ (syndicated TheMarker headline)",
+      "source_figure": "Entrepreneur share x1.58 (17.5% -> 27.7%); all-founders-abroad company share x1.88 (15.7% -> 29.5%, 'almost doubled')",
+      "verdict": "overstated",
+      "note": "Same syndicated headline as TheMarker; same finding. Body paywalled."
+    }
+  ],
+  "summary_he": "הטעות המרכזית היא בכותרת של TheMarker, שהתפרסמה גם בהארץ: \"הוכפל שיעור היזמים שעוברים לחו\"ל\". לפי הודעת רשות החדשנות מ-16.12.2026, שיעור היזמים שעברו לחו\"ל עלה מ-17.5% (חברות שהוקמו ב-2022) ל-27.7% (חברות שהוקמו ב-2024). זו עלייה של 58% ולא הכפלה. הרשות כתבה \"כמעט הוכפל\" על מדד אחר: שיעור החברות שכל מייסדיהן הישראלים בחו\"ל, שעלה מ-15.7% ל-29.5% (פי 1.88). הכותרת ייחסה את ההכפלה למדד הלא נכון והשמיטה את המילה \"כמעט\", ולכן היא מוגזמת (overstated). גוף הכתבה חסום מאחורי חומת תשלום, ולכן לא נבדק אם הנתונים מוצגים בו כראוי. הנתון 28% בכותרת הוא עיגול תקין של 27.7%. כתבת i24 מדויקת בכל הנתונים שנבדקו: 17.5% ל-27.7% (+58%), 16% לכ-30%, 71% (70.6%) מהחברות שכל מייסדיהן בחו\"ל ללא עובדים בישראל, וכ-36 חברות שהיו מוסיפות כ-6% להקמת החברות ב-2024. נתון ה-6% הוא אומדן של הרשות עצמה ולא מדידה ישירה. המחקר מבוסס על נתוני לינקדאין ממאגר דיליג'נס: 5,557 יזמים ב-3,878 חברות שהוקמו אחרי 2008.",
+  "audit_status": "completed"
+}

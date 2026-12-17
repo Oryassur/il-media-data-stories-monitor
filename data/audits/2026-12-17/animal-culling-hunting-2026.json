@@ -1,0 +1,40 @@
+{
+  "slug": "animal-culling-hunting-2026",
+  "date": "2026-12-17",
+  "title_he": "1,333 כלבים נורו למוות ו-184 אלף חיות בר ניצודו",
+  "cluster": [
+    {
+      "outlet": "walla",
+      "headline": "1,333 כלבים נורו למוות ו-184 אלף חיות בר ניצודו",
+      "url": "https://news.walla.co.il/news/israel/383966328",
+      "rank": 7,
+      "body_ok": 0
+    }
+  ],
+  "primary_source": {
+    "name": "Let the Animals Live (תנו לחיות לחיות) annual 'State of the Animals in Israel' report, published Dec 2026 and covering calendar year 2025. Figures come from freedom-of-information requests to government bodies (Israel Nature and Parks Authority, Ministry of Agriculture and Food Security, and others)",
+    "status": "found_via_secondary",
+    "url": null,
+    "secondary_confirmations": [
+      "https://www.ynet.co.il/environment-science/article/hylr11lal7x",
+      "https://www.israelhayom.co.il/news/local/article/21695990",
+      "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7ddb-d3e4-adb3-fddb8e7c0000",
+      "https://www.jpost.com/israel-news/article-887845"
+    ],
+    "period": "calendar year 2025 (single annual report; both figures come from the same report)",
+    "figures": {
+      "dogs_shot_by_inpa_2025": 1333,
+      "dogs_shot_by_inpa_2024": 792,
+      "sport_hunting_2025": 122200,
+      "sport_hunting_2024": 101827,
+      "management_culling_2025": 62142,
+      "total_wild_animals_hunted_2025": 184342,
+      "total_note": "184,342 = 122,200 sport hunting + 62,142 management culling (ציד ממשקי/דילול) under state licence"
+    },
+    "caveats": "The NGO's full 2025-data report PDF was not located directly; figures were taken from consistent secondary reporting (ynet, Israel Hayom, Haaretz, JPost). The NGO's prior-year report describes its FOI-based data as partial and an undercount. The Ministry of Agriculture told ynet that 'הנתונים המובאים בדו\"ח אינם נכונים', but its stated objection concerns calendar-year snapshots and enforcement/fine counts, not the dog-shooting or hunting totals. The INPA data covers only dogs shot by INPA inspectors; other dog killings by local authorities are counted separately in the report."
+  },
+  "notes_from_fetch": "Article body unreachable (walla returns 301 to homepage from this network). Only the headline figures are available: 1,333 dogs shot dead, 184,000 wild animals hunted/culled. No year range or source institution visible from headline alone - audit agent must search for the underlying report.",
+  "claims": [],
+  "summary_he": "הכותרת מצטטת שני נתוני ספירה מדוח מצב בעלי החיים 2025 של עמותת \"תנו לחיות לחיות\", שמבוסס על בקשות חופש מידע: 1,333 כלבים שנורו בידי פקחי רשות הטבע והגנים, ו-184,342 חיות בר שניצודו (122,200 בציד ספורטיבי ועוד 62,142 בציד ממשקי). הנתונים תואמים את הדוח כפי שדווח ב-ynet, בישראל היום ובהארץ. הכותרת אינה טוענת למגמה, להשוואה או לפרשנות, ולכן נמצא שאין בה טענות שאפשר לפסוק לגביהן (ספירה מכנית בלבד).",
+  "audit_status": "completed"
+}

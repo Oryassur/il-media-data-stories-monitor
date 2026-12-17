@@ -1,0 +1,72 @@
+{
+  "slug": "mosquito-zapper-study",
+  "date": "2026-12-17",
+  "title_he": "חוקרים ישראלים בדקו קוטלי יתושים חשמליים",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "חוקרים ישראלים בדקו קוטלי יתושים: התוצאות מדאיגות",
+      "url": "https://www.ynet.co.il/environment-science/article/hjeycbj11qx",
+      "rank": 5,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "name": "Gish M., Krüger D., Leibovitch M., Berman T.S. (2026). Electrical bug zappers indiscriminately kill a wide diversity of non-target insects. Global Ecology and Conservation 72, e04543",
+    "status": "found",
+    "doi": "10.1016/j.gecco.2026.e04543",
+    "url": "https://doi.org/10.1016/j.gecco.2026.e04543",
+    "published": "2026-11-26 (online), CC BY-NC 4.0",
+    "access": "abstract read via OpenAlex/Crossref metadata; full text on ScienceDirect returned HTTP 403 to automated fetch, so figures were checked against the abstract and the institutional press release (EurekAlert news release 1155026), not against the results tables",
+    "secondary_source": "https://www.eurekalert.org/news-releases/1155026",
+    "abstract_key_figures": "30 zappers (one fluorescent-tube and one LED model) in 15 private gardens across five villages; 2.49±0.43 mosquitoes per trap per night; metabarcoding identified 13 orders, 216 families and 751 genera; Culex/Aedes DNA detected by PCR in 40%/24% of unsorted samples but estimated mosquito numbers consistently low and metabarcoding rarely detected these genera; conclusion: zappers 'catch few mosquitoes and may threaten local insect communities, underscoring the need for further research and regulatory scrutiny'",
+    "note": "Author order in the paper: Gish is first author, Berman last; ynet presents Berman as lead. The press release says 193 families / 589 genera (matching ynet), while the abstract reports 216 families / 751 genera; the gap is not explained in the material we could read (it may be an insect-only subset, but this was not verified)."
+  },
+  "notes_from_fetch": "ynet body: two electric zapper types tested in 5 Hula Valley communities, 72 hours, 15 homes; killed at most 2.5 mosquitoes/trap/night on average; catch included 193 families/589 genera of insects (incl. pollinators, pest-predators, fireflies); Asian tiger mosquito almost absent from catch; researchers concluded devices cause more ecological harm than benefit, but explicitly note they did NOT directly measure population-level effects - check headline framing 'results concerning' (תוצאות מדאיגות) against this explicit caveat for overstatement.",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Two zapper types (fluorescent and LED) were tested over 72 hours at 15 homes in 5 Hula Valley communities",
+      "source_says": "Abstract: 30 zappers (one fluorescent-tube and one LED commercial model) in 15 private gardens across five villages. Press release: a pair of zappers outside each of 15 homes in five rural communities in and around the Hula Valley, 72 hours of sampling.",
+      "verdict": "accurate",
+      "note": "The 72-hour duration comes from the press release; the abstract does not give it."
+    },
+    {
+      "id": 2,
+      "claim": "The zappers killed at most 2.5 mosquitoes per trap per night on average",
+      "source_says": "Abstract: 'Both bug zapper types captured few mosquitoes (2.49±0.43 per trap per night).'",
+      "verdict": "accurate",
+      "note": "2.49 is the mean, rounded to 2.5. Writing 'at most' about a mean, when the SE is ±0.43, is loose but follows the press release wording and does not change the meaning."
+    },
+    {
+      "id": 3,
+      "claim": "The catch included insects from 193 families and 589 genera, including pollinators, natural enemies of pests and fireflies",
+      "source_says": "Abstract: DNA metabarcoding identified '13 orders, 216 families and 751 genera'. Press release: 193 families and 589 genera, including night-active pollinators, natural enemies of agricultural and garden pests, and fireflies.",
+      "verdict": "imprecise",
+      "note": "Ynet's numbers match the press release but not the paper's abstract, which gives higher totals (216/751). The direction of the finding (very broad non-target bycatch) is the same and the article if anything understates it. The 193/589 figures may be an insect-only subset, but we could not confirm this because the full text was not accessible."
+    },
+    {
+      "id": 4,
+      "claim": "The Asian tiger mosquito was almost absent from the catch",
+      "source_says": "Abstract: targeted PCR found Aedes DNA in 24% of unsorted samples, but 'estimated mosquito numbers were consistently low, and metabarcoding rarely detected these genera.'",
+      "verdict": "accurate",
+      "note": "Consistent with the abstract at genus level (Aedes). The abstract does not name the species Aedes albopictus, so the species-level wording could not be checked against the results tables."
+    },
+    {
+      "id": 5,
+      "claim": "Researchers concluded the devices cause more ecological harm than benefit, while noting they did not directly measure population-level effects",
+      "source_says": "Abstract: zappers 'catch few mosquitoes and may threaten local insect communities, underscoring the need for further research and regulatory scrutiny'; title: 'indiscriminately kill a wide diversity of non-target insects'. Press release: effects on insect populations/ecosystems were not directly measured, and harm is suggested, not demonstrated.",
+      "verdict": "accurate",
+      "note": "The paper's own wording is hedged ('may threaten'). 'More harm than benefit' is somewhat firmer, but the comparison rests on measured quantities (few mosquitoes against broad non-target kill), and the article itself reports the no-population-measurement caveat. The reader is not misled."
+    },
+    {
+      "id": 6,
+      "claim": "Headline framing: 'התוצאות מדאיגות' (the results are concerning)",
+      "source_says": "The paper's title ('indiscriminately kill a wide diversity of non-target insects') and its conclusion ('may threaten local insect communities ... need for further research and regulatory scrutiny of misleading eco-friendly marketing claims') express concern themselves. The researchers' quotes in the press release do the same.",
+      "verdict": "accurate",
+      "note": "'Concerning' describes the measured results (low mosquito catch, broad bycatch), and the authors frame those results with concern. It does not claim a demonstrated population-level decline, so it does not go beyond the caveat. It is not overstated."
+    }
+  ],
+  "summary_he": "הכתבה ב-ynet מדייקת ברובה ונשענת על מחקר אמיתי שפורסם ב-Global Ecology and Conservation (Gish, Krüger, Leibovitch, Berman, 2026, DOI 10.1016/j.gecco.2026.e04543). הפגם העיקרי קטן: מספרי המגוון של החרקים שנקטלו (193 משפחות ו-589 סוגים) לקוחים מהודעת הדוברות. תקציר המאמר מדווח על נתונים גבוהים יותר, 216 משפחות ו-751 סוגים, ולא ברור מה מקור הפער. לכן הנתון מסווג כלא מדויק, אבל הוא אינו מגזים ואם כבר מקטין את הממצא. נתון היתושים מאומת: בתקציר 2.49±0.43 יתושים למלכודת ללילה, והכתבה עיגלה ל-2.5. גם מערך הניסוי מאומת: שני סוגי מתקנים, פלורסנטי ו-LED, ב-15 גינות פרטיות בחמישה יישובים. גם ההיעדר כמעט המוחלט של יתושי Aedes מהשלל תואם את התקציר. הכותרת 'התוצאות מדאיגות' נתמכת ישירות בלשון החוקרים עצמם, שכתבו שהמתקנים 'הורגים ללא הבחנה' ו'עלולים לאיים על קהילות חרקים מקומיות', ולא חורגת מההסתייגות שלהם. הכתבה גם מציינת במפורש שהמחקר לא מדד ישירות השפעה ברמת האוכלוסייה. הערה שולית: הכתבה מציגה את ד\"ר טלי ברמן כחוקרת המובילה, אבל במאמר ד\"ר משה גיש הוא המחבר הראשון. בדקנו מול התקציר והודעת הדוברות, כי הטקסט המלא לא היה נגיש לשליפה אוטומטית.",
+  "audit_status": "completed"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "jerusalem-water-channel-2800-years",
+  "date": "2026-12-17",
+  "title_he": "תעלת מים בת 2,800 שנה בעיר דוד",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "headline": "בלב ירושלים: התגלית שהסתתרה באדמה 2,800 שנה",
+      "url": "https://www.ynet.co.il/environment-science/article/h1esk11111qg",
+      "rank": 10,
+      "body_ok": 1
+    },
+    {
+      "outlet": "i24",
+      "headline": "A perfect discovery during Israel's rainy season: 2,800-year-old royal water channel uncovered in Jerusalem's City of David",
+      "url": "https://www.i24news.tv/en/news/israel/archeology/artc-a-perfect-discovery-during-israel-s-rainy-season-2-800-year-old-royal-water-channel-uncovered-in-city-of-david",
+      "rank": 9,
+      "body_ok": 0
+    },
+    {
+      "outlet": "kan",
+      "headline": "מפעל מים מלכותי מימי בית ראשון התגלה בעיר דוד בירושלים",
+      "url": "https://www.kan.org.il/content/kan-news/local/1130808/",
+      "rank": 3,
+      "body_ok": 0,
+      "note": "403 blocked from this network"
+    },
+    {
+      "outlet": "haaretz",
+      "headline": "מערכת מים שהתגלתה מעידה שירושלים יצאה מהחומות כבר לפני 2,800 שנה",
+      "url": "https://www.haaretz.co.il/news/local/2026-12-16/ty-article/.premium/000001a2-7e40-d2a0-a7f3-7fe4fd370000",
+      "rank": 20,
+      "body_ok": 0,
+      "note": "paywalled"
+    }
+  ],
+  "primary_source": {
+    "name": "Shalev, Bocher, Zalut Har-Tuv, Freud & Gadot, 'Domesticating Jerusalem's Central Valley: A Newly Discovered Water System Integrated in the Iron Age Cityscape', 'Atiqot 122(1), art. 8 (IAA journal, published 15 Dec 2026); plus the official announcement of 16 Dec 2026 as published by the Israel Nature and Parks Authority",
+    "status": "found",
+    "urls": [
+      "https://doi.org/10.70967/2948-040X.2622",
+      "https://publications.iaa.org.il/atiqot/vol122/iss1/8",
+      "https://www.parks.org.il/new/city-of-david-royal-water-system/"
+    ],
+    "access_note": "'Atiqot landing page (title, authors, abstract) read in full; full PDF not parsed. IAA's own site (iaa.org.il) renders client-side and returned no readable content, so the announcement text was read from the Nature and Parks Authority's copy (parks.org.il), which reports on the IAA/TAU excavation and is reproduced near-identically by multiple Hebrew outlets.",
+    "verified_facts": {
+      "age_dating": "~2,800 years; built no later than the early 8th century BCE (paper: 'early eighth century BCE at the latest'; announcement: around the reigns of Joash and Amaziah, kings of Judah); in use until the 586 BCE Babylonian destruction (announcement: 'apparently', ~200 years of use). Dating via stratigraphy, pottery and radiocarbon.",
+      "dimensions": "~1.1 m high x ~1.2 m wide (announcement; not in the abstract); 156 m traced so far, from the Temple Mount's southern wall southward along the Central (Tyropoeon) Valley floor (paper + announcement).",
+      "warren": "Charles Warren documented and crawled ~183 m of the channel in 1867; identification aided by soot arrow marks on the capstones (announcement).",
+      "dam": "Monumental dam near the Siloam Pool radiocarbon-dated to 805-795 BCE in a separate study published the previous year (2025); researchers propose dam and channel were one rainwater system feeding a southern reservoir.",
+      "royal_term": "The 'Atiqot paper does not use 'royal'. The official announcement uses 'מלכותי' in its headline and narration (hedged 'ככל הנראה' / apparently, part of a royal water system); researcher quotes refer instead to the government of the Kingdom of Judah.",
+      "urban_extent": "Paper: the find shows the Central Valley being integrated into Jerusalem's monumental Iron Age cityscape; no statement about city walls. Announcement: the valley was an integral part of the urban fabric by the early 8th c. BCE rather than a dividing line. Haaretz's own interview quotes Dr. Yiftah Shalev (IAA): 'Here there is an \"exit from the walls\"' (in quotation marks, figurative), and paraphrases the researchers dating a westward expansion to the late 9th/early 8th c. BCE."
+    },
+    "correction_to_skeleton": "The TAU co-director is Prof. Yuval Gadot (head of TAU's School of Jewish Studies), not 'Yuval Goren'. The paper lists Efrat Bocher's affiliation as the Ancient Jerusalem Research Center; spelling in the paper is 'Riki Zalut Har-Tuv'."
+  },
+  "notes_from_fetch": "ynet body gives rich detail: channel ~2,800 years old, ~1.1m high x ~1.2m wide, 156m documented length, used ~200 years until 586 BCE Babylonian destruction, related dam radiocarbon-dated 805-795 BCE (separate earlier study), first recorded by Charles Warren in 1867. i24 headline calls it a 'royal' channel - check if IAA source supports 'royal' framing or if this is an overstatement. kan headline calls it 'מפעל מים מלכותי מימי בית ראשון' (royal water project from First Temple period) - same framing to check. Haaretz headline claims it proves Jerusalem 'left the walls' 2,800 years ago - check if that specific inference is supported or a misinterpretation/overstatement of the IAA findings.",
+  "claims": [
+    {
+      "outlet": "ynet",
+      "claim_text": "Channel ~2,800 years old, ~1.1 m high x ~1.2 m wide, 156 m documented length",
+      "source_figure": "Announcement: ~2,800 years, ~1.1 m high, ~1.2 m wide, 156 m documented; 'Atiqot paper: early 8th c. BCE at the latest, traced for 156 m",
+      "verdict": "accurate",
+      "note": "All figures match the official announcement; age and length also match the peer-reviewed paper."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Used ~200 years until the Babylonian destruction in 586 BCE",
+      "source_figure": "Paper: remained in use until the 586 BCE destruction; announcement: ~200 years, 'apparently' until 586 BCE",
+      "verdict": "accurate",
+      "note": "Matches both sources. The announcement hedges with 'apparently' (ככל הנראה)."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Related dam radiocarbon-dated to 805-795 BCE (separate, earlier study)",
+      "source_figure": "Announcement: dam near Siloam Pool dated 805-795 BCE by radiocarbon in a study published the previous year",
+      "verdict": "accurate",
+      "note": "ynet correctly presents it as a separate, earlier study, not as a date for the channel itself."
+    },
+    {
+      "outlet": "ynet",
+      "claim_text": "Channel first recorded by Charles Warren in 1867",
+      "source_figure": "Announcement: Warren documented the channel in 1867, crawling ~183 m; soot arrows on the capstones support the identification",
+      "verdict": "accurate",
+      "note": "Matches the announcement."
+    },
+    {
+      "outlet": "i24",
+      "claim_text": "2,800-year-old royal water channel uncovered in Jerusalem's City of David (headline only)",
+      "source_figure": "~2,800 years (early 8th c. BCE at the latest); the official announcement calls it 'מלכותי' (royal), hedged 'apparently'; the 'Atiqot paper does not use 'royal'",
+      "verdict": "accurate",
+      "note": "The age matches. 'Royal' was not added by i24: it comes from the official announcement's headline and narration. The headline drops the announcement's 'apparently' hedge, and the peer-reviewed paper says 'monumental'/'elite' rather than 'royal'. Only the headline was audited because the body was not fetched."
+    },
+    {
+      "outlet": "kan",
+      "claim_text": "מפעל מים מלכותי מימי בית ראשון התגלה בעיר דוד בירושלים (headline only)",
+      "source_figure": "Announcement: 'מפעל מים מלכותי בן כ-2,800 שנה', 'apparently' royal; built early 8th c. BCE at the latest, used until 586 BCE, which is the First Temple period",
+      "verdict": "accurate",
+      "note": "'Royal water project' is the official announcement's own wording, and the First Temple-period dating is correct. As with i24, the 'apparently' hedge is dropped and the 'Atiqot paper does not use 'royal'. The body was 403-blocked, so only the headline was audited."
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text": "מערכת מים שהתגלתה מעידה שירושלים יצאה מהחומות כבר לפני 2,800 שנה (headline only)",
+      "source_figure": "'Atiqot paper: the Central Valley was integrated into Jerusalem's monumental Iron Age cityscape (early 8th c. BCE at the latest), with no statement about city walls. Announcement: the valley was an integral part of the urban fabric, with no mention of walls. Dr. Yiftah Shalev (IAA), quoted in Haaretz's own English article: 'Here there is an \"exit from the walls\"', with the researchers dating a westward expansion to the late 9th/early 8th c. BCE",
+      "verdict": "imprecise",
+      "note": "The core inference, that the city expanded into and around the Central Valley about 2,800 years ago, is supported: the excavation director makes it and it agrees with the paper's 'integrated into the cityscape' finding. It is not a misreading by the outlet. However, the headline turns Shalev's figurative, quote-marked 'exit from the walls' into an unattributed literal statement that the find 'attests' Jerusalem left its walls. Neither the peer-reviewed paper nor the official announcement says anything about city walls or a wall line. The body was paywalled, but Haaretz's English version of the story was readable and carries the attribution."
+    }
+  ],
+  "summary_he": "הטעות המשמעותית ביותר, והיא קלה, נמצאה בכותרת של הארץ (ציון: לא מדויק). הכותרת קובעת שמערכת המים 'מעידה שירושלים יצאה מהחומות כבר לפני 2,800 שנה'. המסקנה עצמה, שהעיר התרחבה אל הגיא המרכזי, נשענת על דברי ד\"ר יפתח שלו מרשות העתיקות ועל המאמר ב'עתיקות'. ואולם 'יציאה מהחומות' היא ביטוי ציורי ששלו עצמו שם במירכאות, והכותרת הפכה אותו לקביעה עובדתית בלי לייחס אותו לו. המאמר המדעי וההודעה הרשמית אינם עוסקים בחומות העיר כלל. הכינוי 'מלכותי' בכותרות של i24 וכאן אינו תוספת של כלי התקשורת: הוא מופיע בהודעה הרשמית, אם כי שם הוא מסויג ב'ככל הנראה' והמאמר המדעי אינו משתמש בו. גם התיארוך לתקופת בית ראשון ולגיל של כ-2,800 שנה נכון. כל הנתונים בכתבה של ynet תואמים את המקור: ממדים של כ-1.1 על 1.2 מטר, אורך מתועד של 156 מטר, שימוש עד החורבן הבבלי ב-586 לפנה\"ס, תיעוד בידי צ'רלס וורן ב-1867 ותיארוך הסכר ל-805–795 לפנה\"ס במחקר נפרד. הערה: החוקר מאוניברסיטת תל אביב הוא פרופ' יובל גדות, ולא יובל גורן כפי שנרשם בשלד.",
+  "audit_status": "completed"
+}

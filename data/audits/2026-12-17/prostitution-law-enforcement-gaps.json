@@ -1,0 +1,47 @@
+{
+  "slug": "prostitution-law-enforcement-gaps",
+  "date": "2026-12-17",
+  "title_he": "פערי האכיפה בחוק איסור צריכת זנות",
+  "cluster": [
+    {
+      "outlet": "walla",
+      "headline": "פערי האכיפה בחוק איסור צריכת זנות נחשפים: הנתונים מדאיגים",
+      "url": "https://news.walla.co.il/sheva/south-education/383966273",
+      "rank": 19,
+      "body_ok": 0
+    }
+  ],
+  "primary_source": {
+    "name": "State Comptroller special report: 'תופעות הזנות והסחר בבני אדם למטרות זנות - היבטים באכיפה ובהגנה על הקורבנות' (Tammuz 5786 / July 2026); audit fieldwork Dec 2024 - Jul 2025",
+    "publisher": "מבקר המדינה (Office of the State Comptroller)",
+    "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10632-1.aspx",
+    "summary_pdf": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Prostitution-and-Human-Trafficking/2026-Prostitution-and-Human-Trafficking-Taktzir.pdf",
+    "full_report_pdf": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Prostitution-and-Human-Trafficking/2026-Prostitution-and-Human-Trafficking-All-Report.pdf",
+    "status": "found_probable",
+    "link_confidence": "probable, not confirmed: the headline wording ('פערי האכיפה') echoes the report's own conclusion ('פערים עמוקים ביישומו של החוק'), and it is the most recent official source on enforcement of this law. Because the article body could not be read, we cannot confirm the article relies on it rather than on, e.g., new police data or a Knesset discussion.",
+    "key_figures_verified_from_summary_pdf": {
+      "fines_2022": 3004,
+      "fines_2023": 902,
+      "fines_2024": 378,
+      "fines_2025": 1061,
+      "decline_2022_to_2023": "~70%",
+      "decline_2023_to_2024": "~58%",
+      "2025_vs_2022": "~65% lower",
+      "share_of_fines_2021_2025_by_TelAviv_Center_Coastal_districts": "~99%",
+      "stations_doing_nearly_all_enforcement": "3 (Zevulun, Rishon LeZion, Sharet) out of hundreds",
+      "fines_2024_in_South_North_Jerusalem_districts": 0,
+      "suspected_prostitution_addresses_known_2024": ">1,300 (hundreds at high/medium reliability); ~40% in Tel Aviv district",
+      "brothels_closed": "13 in 2024; 29 in 2025; 60 total 2022-2025",
+      "alternative_rehab_program_completion_2022_2025": "111 people = 2% of fined (5,345 fines)",
+      "fines_imposed_2022_2024_NIS": "8.05M, of which 4.4M (55%) collected",
+      "enforcement_targets": "no targets until 2025; in 2024 info on suspected sites in 26 stations' areas, targets set for only 18",
+      "prevalence_context": "~12,000 people in prostitution as of 2014 (2016 national survey; 95% women; ~1,300 minors); minors estimated 3,000-5,000 as of 2025; consumption payments estimated ~NIS 1.3B (2014)"
+    },
+    "note_on_conflicting_police_figures": "A Walla item from May 2026 (news.walla.co.il/item/3837403, per search snippet only, not read in full) reported police figures of 1,033 fines in 2025 and 306 in 2024 (863 in 2023), with only 2 fines in the Southern district in 2025. These differ from the Comptroller's 1,061 / 378 / 902; likely different data cut or extraction date. Not verdicted."
+  },
+  "notes_from_fetch": "Article body unreachable (walla returns 301 to homepage from this network). No specific figures visible beyond the headline itself, which contains no numbers. Audit agent must search for the underlying enforcement data report this piece is based on.",
+  "claims": [],
+  "claims_note": "No claims verdicted. The article body was unreachable (301 to walla homepage; body_ok=0), and searches for the exact headline and byline (יניר יגנה) returned no syndication, cache or quotes of this article's specific figures. The headline itself contains no checkable numbers. Its general framing ('enforcement gaps', 'concerning figures') matches the State Comptroller July 2026 findings, but this is context, not a verdict.",
+  "summary_he": "לא ניתן היה לשלוף את גוף הכתבה בוואלה (body_ok=0, הפניה לדף הבית), ולא נמצא בחיפוש ציטוט או עותק של טענותיה הספציפיות. לכן לא נבדקו טענות מול טקסט הכתבה, והכותרת עצמה אינה כוללת מספרים. המקור הראשוני הסביר הוא דוח מיוחד של מבקר המדינה (יולי 2026) על הזנות והסחר בבני אדם. זהו המקור הסביר אך לא מאומת, כי אין לנו את גוף הכתבה. לפי הדוח, הקנסות לפי חוק איסור צריכת זנות ירדו מ-3,004 ב-2022 ל-902 ב-2023 ול-378 ב-2024, ועלו ל-1,061 ב-2025, עדיין כ-65% פחות מ-2022. כ-99% מהקנסות ב-2021–2025 הוטלו במחוזות תל אביב, מרכז וחוף, וכמעט כולם בשלוש תחנות בלבד. ב-2024 הוטלו אפס קנסות במחוזות דרום, צפון וירושלים, אף שהמשטרה מחזיקה מידע על למעלה מ-1,300 כתובות חשודות כזירות זנות. רק 2% מהנקנסים (111 איש) השלימו את ההליך השיקומי-חינוכי. רק 13 בתי בושת נסגרו ב-2024. כותרת הכתבה ('פערי האכיפה') תואמת את מסקנת הדוח, אך אין בכך הכרעה על טענות הכתבה. נתוני משטרה שפורסמו בוואלה במאי 2026 שונים מעט מנתוני המבקר.",
+  "audit_status": "completed"
+}
