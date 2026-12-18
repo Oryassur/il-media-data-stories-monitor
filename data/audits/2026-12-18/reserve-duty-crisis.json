@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "slug": "reserve-duty-crisis",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 6,
+      "headline": "16 אלף מילואימניקים נצחיים: כך הפך שירות המילואים למקום עבודה קבוע",
+      "url": "https://www.themarker.com/news/security/2026-12-17/ty-article-magazine/.highlight/000001a2-7ebc-de8a-abe2-7ebc93c90000"
+    },
+    {
+      "outlet": "ynet",
+      "rank": 12,
+      "headline": "גם ב-2027 כל גדודי המילואים יופעלו. צה\"ל דורש: החזירו את שירות החובה ל-3 שנים",
+      "url": "https://www.ynet.co.il/news/article/yokra14992857"
+    },
+    {
+      "outlet": "ynet",
+      "rank": 12,
+      "headline": "הרמטכ\"ל קורא ל\"חקיקה דחופה ואפקטיבית\" לגיוס - ומדגיש: \"צורכי צה\"ל לא השתנו\"",
+      "url": "https://www.ynet.co.il/news/article/syxobq1111xg"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.btl.gov.il/About/newspapers/Pages/ReserveServicemenData-2026.aspx",
+    "title": "הביטוח הלאומי: 57% ממשרתי המילואים הם שכירים, 23% לא עובדים כלל מכלל משרתי המילואים (9.6.2026)"
+  },
+  "claims": [
+    {
+      "claim_text": "16 אלף מילואימניקים נצחיים (כ-16,000 משרתי מילואים שהשירות הפך עבורם למקום עבודה קבוע)",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-17/ty-article-magazine/.highlight/000001a2-7ebc-de8a-abe2-7ebc93c90000",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "Body paywalled (isAccessibleForFree=false), so the definition/timeframe of the 16,000 figure is unknown. Hebrew and English searches (NII, IDF, Knesset FADC, Taub Center) found no primary source for a ~16,000 count of continuous/'permanent' reservists. Closest primary data (NII release 9.6.2026): 20% of reservists since Oct 2023 served 300+ cumulative days, 27% served 150-300 days - no absolute count of 16,000."
+    },
+    {
+      "claim_text": "לפי הביטוח הלאומי, 23% ממשרתי המילואים אינם עובדים כלל מחוץ לצבא",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-17/ty-article-magazine/.highlight/000001a2-7ebc-de8a-abe2-7ebc93c90000",
+      "source_figure": "NII press release 9.6.2026: 57% salaried, 10% self-employed, 10% both, 23% 'neither salaried nor self-employed' (data as of Dec 2025, reservists who served since Oct 2023); NII's own title says '23% לא עובדים כלל'. NII March 2026 release: 22%.",
+      "verdict": "imprecise",
+      "note": "Subheadline (dek), not body. Figure matches NII, but the underlying definition is 'neither salaried nor self-employed in NII records' (may include students, etc.), not literally 'not working at all outside the army'; data date (Dec 2025) and population (served since Oct 2023) omitted. Wording mirrors NII's own headline."
+    },
+    {
+      "claim_text": "גם ב-2027 כל גדודי המילואים יופעלו (גוף: 'בתוכנית ההפעלה שגובשה לשנת 2027 נכללים כל גדודי המילואים')",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/yokra14992857",
+      "source_figure": null,
+      "verdict": "source_unreadable",
+      "note": "Primary: IDF release on the updated 2027 combat chart (idf.il, Nov 2026) located but blocked to automated access (Incapsula). Secondary reports of the same 18.11.2026 IDF briefing (Times of Israel, Jerusalem Post, Kipa, Srugim) do not state that all reserve battalions are included; they describe a reduction in battalions deployed on routine lines and a cap of 58 gross/42 mission days. Body wording ('included in the plan') is softer than headline ('will be activated') but makes the same claim."
+    },
+    {
+      "claim_text": "לצה\"ל חסרים כ-12 אלף חיילים, מתוכם כ-8,000 לוחמים (נתונים שהוצגו במערכת הביטחון)",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/yokra14992857",
+      "source_figure": "Knesset FADC manpower subcommittee, 9.11.2025 (Brig. Gen. Shai Tayeb citing head of Manpower Directorate): 12,000 soldiers incl. 6,000-7,000 combat; later 2026 IDF-attributed reports: 12,000 incl. ~7,000-7,500 combat.",
+      "verdict": "imprecise",
+      "note": "Total of 12,000 matches IDF figures presented to the Knesset; the combat component (~8,000) is higher than any publicly stated IDF figure found (6,000-7,500), and the article gives no date/source document for its breakdown."
+    },
+    {
+      "claim_text": "מבצע 'שאגת הארי' הוסיף 60-40 ימי מילואים מעבר לתכנון המקורי למשרתים הרלוונטיים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/yokra14992857",
+      "source_figure": "IDF (per ynetnews/JPost reporting): 2026 plan 55 days; actual average ~90 days in 2026 (~+35 on average); Srugim: 80-100 days per reservist.",
+      "verdict": "imprecise",
+      "note": "Directionally consistent with IDF-stated overrun, but the population ('relevant servicemembers') is undefined and the 40-60 range is above the ~35-day average excess implied by IDF figures; no primary breakdown for the range found."
+    },
+    {
+      "claim_text": "צה\"ל מחזיק בפריסה כמעט כפולה מזו שהייתה לפני 7 באוקטובר",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/yokra14992857",
+      "source_figure": "IDF press briefing 18.11.2026 (as reported by Jerusalem Post): ~34-38 battalions pre-Oct 7; 2027 plan 'close to double prewar' / 'more than twice'.",
+      "verdict": "accurate",
+      "note": "Matches the IDF briefing as reported; primary IDF page itself unreadable (Incapsula), so verified via secondary report of the briefing."
+    }
+  ],
+  "summary_he": "הטענה הבולטת ביותר בכותרת של ynet – ש\"גם ב-2027 כל גדודי המילואים יופעלו\" – לא ניתנת לאימות: הודעת צה\"ל על גרף הלחימה ל-2027 אותרה באתר צה\"ל אך לא הייתה נגישה, והדיווחים על אותו תדריך מ-18.11.2026 אינם מזכירים הפעלה של כל הגדודים אלא דווקא צמצום במספר הגדודים הפרוסים בקווים. נתון הכותרת של TheMarker, \"16 אלף מילואימניקים נצחיים\", לא נמצא בשום מקור ראשוני בחיפוש בעברית ובאנגלית, וגוף הכתבה חסום בחומת תשלום כך שלא ברור כיצד הוגדר. נתון ה-23% שמיוחס לביטוח הלאומי אכן מופיע בפרסום המוסד מיוני 2026, אך שם מדובר במי שאינם שכירים ואינם עצמאים (נכון לדצמבר 2025), ולא בהכרח במי ש\"אינם עובדים כלל מחוץ לצבא\". נתון המחסור של כ-12 אלף חיילים ב-ynet תואם את מה שהציג צה\"ל בכנסת, אך הפירוט של כ-8,000 לוחמים גבוה מהנתונים הפומביים שנמצאו (6,000–7,500). הטענה ש\"שאגת הארי\" הוסיף 40–60 ימי מילואים נכונה בכיוונה, אך האוכלוסייה אינה מוגדרת והטווח גבוה מהחריגה הממוצעת (כ-35 ימים) העולה מנתוני צה\"ל. הטענה כי הפריסה כמעט כפולה מלפני 7 באוקטובר תואמת את תדריך צה\"ל כפי שדווח. כתבת הרמטכ\"ל על חוק הגיוס אינה כוללת טענות נתונים הניתנות לבדיקה. בסך הכול, הסיפור נשען על נתונים אמיתיים בחלקו, אך שתי טענות הכותרת המרכזיות נותרו ללא אימות ממקור ראשוני.",
+  "worst_verdict": "source_unreadable",
+  "note": "Primary sources: NII reservist data release 9.6.2026 (found, used for 23% claim); IDF 2027 combat-chart release on idf.il (found but unreadable - bot-blocked); Knesset FADC manpower subcommittee testimony 9.11.2025 (via report). Chief of Staff article (syxobq1111xg) contains no data/analysis claims (only event logistics and a personal 450-days anecdote) - no claims from it. TheMarker body paywalled; '~10,000 NIS minimum compensation' and 58/42-day 2027 cap treated as statutory/policy parameters, out of scope.",
+  "body_fetch": {
+    "themarker|https://www.themarker.com/news/security/2026-12-17/ty-article-magazine/.highlight/000001a2-7ebc-de8a-abe2-7ebc93c90000": {
+      "body_ok": 0,
+      "reason": "paywalled: ld+json isAccessibleForFree=false; only headline, subheadline (NII 23% figure) and opening quote available; body defining the 16,000 figure not retrievable"
+    },
+    "ynet|https://www.ynet.co.il/news/article/yokra14992857": {
+      "body_ok": 1
+    },
+    "ynet|https://www.ynet.co.il/news/article/syxobq1111xg": {
+      "body_ok": 1
+    }
+  }
+}

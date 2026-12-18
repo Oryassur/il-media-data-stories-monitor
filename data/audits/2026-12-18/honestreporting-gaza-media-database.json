@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-18",
+  "slug": "honestreporting-gaza-media-database",
+  "headline_cluster": [
+    {
+      "outlet": "i24",
+      "rank": 4,
+      "headline": "HonestReporting launches database on terror ties of Gaza media workers killed in war",
+      "url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://terroristdb.honestreporting.com/",
+    "title": "Gazan Journalists Terrorism Database (HonestReporting, beta, data as of 15 Dec 2026); launch release: https://honestreporting.com/honestreporting-launches-new-database-exposing-terrorism-ties-of-224-individuals-listed-as-journalists/ (16 Dec 2026)"
+  },
+  "claims": [
+    {
+      "claim_text": "The watchdog reviewed 358 people listed by groups including CPJ and IFJ",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "Database: '224 of 358 Gazan media workers killed in the October 7 War were linked to terrorist groups'; release: 'Of the 358 people presented to the world as journalists killed in Gaza...'",
+      "verdict": "accurate",
+      "note": "358 total matches both the database page and the launch release."
+    },
+    {
+      "claim_text": "The team reviewed lists from CPJ, IFJ, Reporters Without Borders, the Palestinian Journalists Syndicate, and UNESCO",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "Database intro and release name CPJ, IFJ, RSF, PJS and UNESCO's Observatory of Killed Journalists ('databases including').",
+      "verdict": "accurate",
+      "note": "Same five source lists; release phrasing 'including' allows that other online lists were also used, consistent with i24's 'groups including'."
+    },
+    {
+      "claim_text": "HonestReporting classified 224 of them, about 63%, as having ties to terrorist groups",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "224/358 = 62.6%; release says 'nearly 63 percent'. Database breakdown: 188 linked personally, 34 linked only via their outlet, 2 flagged with unpublished evidence; 10 under review not counted; 124 no ties found.",
+      "verdict": "accurate",
+      "note": "Faithfully reports HR's own figure, attributed to HR. i24 does not mention that 34 of the 224 are linked only through their employer and 2 rest on unpublished evidence, but HR's own headline count also includes them."
+    },
+    {
+      "claim_text": "Of those, 65 were honored in martyr notices issued by terrorist organizations",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "Release: 65 of the 224 'honored directly in official martyr notices issued by terrorist organizations'.",
+      "verdict": "accurate",
+      "note": "Matches launch release; database page itself gives no martyr-notice count."
+    },
+    {
+      "claim_text": "Evidence is rated by strength, from martyr notices issued by the groups to IDF allegations",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "Database 'How to read this' ranks evidence strongest to weakest: (1) martyr notice, (2) IDF identification, (3) group propaganda/research reports/eulogies/open-source, (4) employment at an affiliated outlet ('graded weakest').",
+      "verdict": "imprecise",
+      "note": "Evidence-strength rating exists, but i24's range 'from martyr notices to IDF allegations' implies IDF allegations are the weakest tier; in HR's scale IDF identification is second-strongest and outlet employment is the weakest tier."
+    },
+    {
+      "claim_text": "The database lets users ask outlets for corrections / users can email NGOs and outlets to request corrections",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war",
+      "source_figure": "Release: the database lets users contact media outlets that still describe these individuals as innocent victims. Database page also has a 'Request a correction' form for corrections to HR's own entries.",
+      "verdict": "accurate",
+      "note": "Outlet-contact feature is stated in HR's release; the specific email mechanism and NGO-contact element could not be confirmed from the fetched pages, but the core claim holds."
+    }
+  ],
+  "summary_he": "הדיווח של i24 על מאגר HonestReporting עמד ברובו במבחן ההשוואה למקור הראשי. הנתון המרכזי — 358 אנשים שנבדקו, מתוכם 224 (כ-63%) שסווגו כבעלי קשרים לארגוני טרור — תואם במדויק את דף המאגר ואת הודעת ההשקה של הארגון מ-16 בדצמבר 2026. גם רשימות המקור (CPJ, IFJ, RSF, איגוד העיתונאים הפלסטיני ו-UNESCO) ומספר 65 המונצחים בהודעות 'שהיד' של ארגוני טרור תואמים את חומרי הארגון. אי-הדיוק היחיד שנמצא נוגע לתיאור שיטת דירוג הראיות: i24 כתבה שהדירוג נע 'מהודעות שהיד ועד טענות צה\"ל', בעוד שבסולם של המאגר זיהוי צה\"ל הוא הדרגה השנייה בחוזקה, והדרגה החלשה ביותר היא העסקה בכלי תקשורת מזוהה. בנוסף, הכתבה לא ציינה ש-34 מתוך 224 מקושרים רק דרך מעסיקם ו-2 על סמך ראיות שלא פורסמו — אך גם הספירה של הארגון עצמו כוללת אותם. הכתבה ייחסה את הממצאים ל-HonestReporting ולא הציגה אותם כעובדה מאומתת. הביקורת הזו בוחנת רק את נאמנות הדיווח לנתוני הארגון, ולא את נכונות הטענות לגבי האנשים עצמם.",
+  "worst_verdict": "imprecise",
+  "note": "Audit checks only whether i24 faithfully reported HonestReporting's own figures and methodology; it does not adjudicate the underlying terror-tie allegations. Database is labelled beta. CEO quote ('Over 60%...') not found on fetched pages and not verdicted (quote, not data claim; figure consistent with 62.6%).",
+  "body_fetch": {
+    "i24|https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-honestreporting-launches-database-on-terror-ties-of-gaza-media-workers-killed-in-war": {
+      "body_ok": 1,
+      "note": "Fetched via WebFetch (summarized extraction). Body: 358 reviewed from CPJ/IFJ/RSF/PJS/UNESCO lists; 224 (~63%) classified as terror-tied; 65 honored in martyr notices; evidence rated by strength (martyr notices to IDF allegations); users can email NGOs/outlets for corrections."
+    }
+  }
+}

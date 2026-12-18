@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-18",
+  "slug": "meal-budget-industry",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "הענף שעקף את ההייטק בתקציב הארוחות לעובדים, ומהי המנה הכי מוזמנת?",
+      "url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000"
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "url": null,
+    "title": "Cibus Pluxee (סיבוס) annual employee meal-habits report 2026 — original report/press release not located on cibus.co.il/pluxee.co.il or elsewhere; only secondary coverage found (ynet https://www.ynet.co.il/economy/article/s16qi7ww7g ; i24NEWS https://www.i24news.tv/he/news/economic/consumption/sibus-meal-habits-report-2026, 17.12.26)"
+  },
+  "claims": [
+    {
+      "claim_text": "ענף הבנקאות, הביטוח והפיננסים עקף את ההייטק בתקציב הארוחות לעובדים בשנה האחרונה",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000",
+      "source_figure": "Secondary only (ynet, i24NEWS citing Cibus): finance/banking/insurance avg monthly budget 1,120 NIS vs high-tech 1,000 NIS",
+      "verdict": "source_not_found",
+      "note": "Primary Cibus report not located. Two independent outlets report the same ranking, consistent with the claim; prior-year ranking (needed for 'overtook') not given in secondary coverage."
+    },
+    {
+      "claim_text": "תקציב ההסעדה בהייטק עלה ב-4% בלבד",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000",
+      "source_figure": "Not found in secondary coverage (overall avg monthly budget +8.5% to ~1,000 NIS)",
+      "verdict": "source_not_found",
+      "note": "Primary report not located; the high-tech-specific +4% figure appears in no other coverage found."
+    },
+    {
+      "claim_text": "במגזר הציבורי תקציב הארוחות זינק ב-19%, ועובדי המגזר הציבורי מקבלים תקציב גבוה יותר מעובדי ההייטק",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000",
+      "source_figure": "Not found; ynet gives only public/government avg per-transaction 87 NIS, no monthly budget or % change",
+      "verdict": "source_not_found",
+      "note": "Primary report not located; neither the +19% nor a public-sector budget above high-tech's 1,000 NIS is corroborated by other coverage. Lede wording (both finance and public sector above high-tech) cannot be checked."
+    },
+    {
+      "claim_text": "עובדי ההייטק עדיין מוציאים הכי הרבה לעסקה: 97 שקל בממוצע",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000",
+      "source_figure": "Secondary only (ynet, i24NEWS citing Cibus): high-tech avg transaction 97 NIS, highest of industries listed",
+      "verdict": "source_not_found",
+      "note": "Primary report not located; secondary coverage matches the figure. Note i24 also reports a separate 97 NIS avg donation figure — unrelated."
+    },
+    {
+      "claim_text": "יותר מחמישית מהעסקאות מתבצעות מחוץ לשעות העבודה, רבות מהן בסופרמרקט",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000",
+      "source_figure": "Secondary only (ynet, i24NEWS citing Cibus): 20.9%-21% of transactions outside working hours; ~a third of those at supermarkets/grocery vouchers",
+      "verdict": "source_not_found",
+      "note": "Primary report not located; secondary figures consistent ('more than a fifth' = 20.9%, barely)."
+    }
+  ],
+  "summary_he": "הכתבה בדה מרקר מבוססת על הדוח השנתי של סיבוס (Cibus Pluxee) על הרגלי האוכל של כ-600 אלף עובדים, אך הדוח המקורי או הודעת החברה לא אותרו, ולכן כל הטענות סווגו כ'מקור לא נמצא'. הכתבה נעולה למנויים, ונבדקו רק הכותרת, תקציר הכתבה והפסקה הפותחת. הטענה המרכזית, שענף הבנקאות, הביטוח והפיננסים עקף את ההייטק בתקציב הארוחות, מתיישבת עם דיווחים של ynet ו-i24NEWS: 1,120 ש\"ח בחודש לעומת 1,000 ש\"ח בהייטק. גם הנתון שעובדי ההייטק מוציאים הכי הרבה לעסקה, 97 ש\"ח בממוצע, ושיותר מחמישית מהעסקאות (כ-20.9%) נעשות מחוץ לשעות העבודה, תואמים את הדיווחים האחרים. הנקודה החלשה ביותר היא הנתונים על המגזר הציבורי: זינוק של 19% בתקציב וטענה שתקציבו גבוה מזה של ההייטק לא הופיעו באף דיווח אחר שנמצא. גם העלייה של 4% בלבד בתקציב ההייטק לא אומתה ממקור נוסף. תשובת הכתבה לשאלה מהי המנה הכי מוזמנת לא הייתה גלויה; בדיווחים אחרים מדובר בסלט. לא נמצאה סתירה בין הכתבה לנתונים הזמינים, אך ללא הדוח המקורי לא ניתן לאמת את המספרים מול המקור הראשי.",
+  "worst_verdict": "source_not_found",
+  "note": "Article paywalled (lede only). Most-ordered-dish answer not in visible text, so not judged (secondary coverage: salad first, then schnitzel/chicken breast). All claims rely on a Cibus report whose original was not found; secondary outlets corroborate most figures except the public-sector ones.",
+  "body_fetch": {
+    "themarker|https://www.themarker.com/consumer/2026-12-17/ty-article/.premium/000001a2-7a38-d2a0-a7f3-7bbc4a540000": {
+      "body_ok": 0,
+      "reason": "paywalled (.premium); only headline variant, subhead, byline (Omer Tamari Leon) and lede retrievable. Visible: source = Cibus (סיבוס) annual report; banking/insurance/finance employees overtook high-tech; public-sector budget +19% vs high-tech +4%, public sector also above high-tech; high-tech still highest per transaction at avg 97 NIS; >1/5 of transactions outside work hours, many at supermarkets. Most-ordered dish not in visible text."
+    }
+  }
+}

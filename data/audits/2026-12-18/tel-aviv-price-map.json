@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-18",
+  "slug": "tel-aviv-price-map",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 6,
+      "headline": "פלורנטין יורדת, לב העיר מתייקר: מפת המחירים בת\"א - הנתונים הבלעדיים",
+      "url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm"
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "url": null,
+    "title": "מדד הנדל\"ן של יד2 (נובמבר 2026 מול נובמבר 2025; מחיר חציוני למ\"ר לדירות יד שנייה, מתוקנן לפי נתוני עסקאות רשות המסים) - פורסם בבלעדיות ב-N12 ב-17.12.26; לא נמצא פרסום ציבורי של יד2 עם הנתונים הרובעיים"
+  },
+  "claims": [
+    {
+      "claim_text": "פלורנטין יורדת",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Per the article body (Yad2 index), the data is for Tel Aviv District 8 as a whole (Florentin, Neve Sha'anan, Shapira, Kiryat Shalom): 5+ rooms -13.0% to 31.1k NIS/sqm; 3-room -6.4%; 4-room -5.9% (Nov 2026 vs Nov 2025). No Florentin-only figure. Primary Yad2 release not publicly found.",
+      "verdict": "overstated",
+      "note": "Headline attributes a district-level decline (four neighborhoods) to Florentin alone; the steepest number (-13%) is for 5+ room units, a segment rare in Florentin. Direction for District 8 is consistent with the body; the neighborhood-specific framing is not supported by the data as presented."
+    },
+    {
+      "claim_text": "לב העיר מתייקר",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Per the article body: District 5 (city center, Neve Tzedek, Carmel Market) small apartments (20-60 sqm) +9.6% to 67.1k NIS/sqm; 5+ rooms at 84.8k (highest in city) with no rise reported. Tel Aviv overall -2.4% to -3.4% across sizes. Primary not publicly found.",
+      "verdict": "overstated",
+      "note": "The only reported rise in the city center is for one size segment (small apartments); the headline generalizes it to the whole city center, while the article's own city-wide figures show declines across all sizes."
+    },
+    {
+      "claim_text": "כמה עולה מ\"ר בכל שכונה ובכל עיר",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Per the article body: breakdown is by Tel Aviv's 9 districts (רבעים), not individual neighborhoods, and covers 20 large cities (small-apartment data available for only 14 of them).",
+      "verdict": "imprecise",
+      "note": "'Every neighborhood and every city' overstates coverage: data is district-level (9 districts) and limited to 20 large cities."
+    },
+    {
+      "claim_text": "רובע 8 (פלורנטין, נווה שאנן, שפירא, קריית שלום): דירות 5+ חדרים ירדו ב-13.0% ל-31.1 אלף ש\"ח למ\"ר; 3 חדרים -6.4%, 4 חדרים -5.9%",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Not verifiable: Yad2 district-level index not publicly available. Context only: Bizportal (undated snippet) reported Florentin used-apartment prices around 53-56k NIS/sqm with a ~6-8% annual decline - a different measure and possibly different period.",
+      "verdict": "source_not_found",
+      "note": "Exclusive Yad2 data; no public release located in Hebrew/English searches."
+    },
+    {
+      "claim_text": "רובע 9 (יד אליהו, התקווה, נחלת יצחק, כפר שלם): דירות קטנות ירדו ב-11.5% ל-34.5 אלף ש\"ח למ\"ר; 5+ חדרים ירדו ב-7.7% ל-29.8 אלף",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Not verifiable: Yad2 district-level index not publicly available.",
+      "verdict": "source_not_found",
+      "note": "Exclusive Yad2 data; no public release located."
+    },
+    {
+      "claim_text": "רובע 7 (יפו): דירות קטנות ירדו ב-8.7% ל-44.3 אלף ש\"ח למ\"ר; 5+ חדרים עלו ב-7.4% ל-48.4 אלף",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Not verifiable: Yad2 district-level index not publicly available.",
+      "verdict": "source_not_found",
+      "note": "Exclusive Yad2 data; no public release located."
+    },
+    {
+      "claim_text": "רובע 5 (מרכז העיר, נווה צדק, שוק הכרמל): דירות קטנות עלו ב-9.6% ל-67.1 אלף ש\"ח למ\"ר; 5+ חדרים 84.8 אלף - הגבוה בעיר",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Not verifiable: Yad2 district-level index not publicly available.",
+      "verdict": "source_not_found",
+      "note": "Exclusive Yad2 data; no public release located."
+    },
+    {
+      "claim_text": "רובע 4 (הצפון החדש, כיכר המדינה, בבלי): ירידות מתונות של 1.8%-3.1%; 3 חדרים 58.3 אלף ש\"ח למ\"ר",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Not verifiable: Yad2 district-level index not publicly available.",
+      "verdict": "source_not_found",
+      "note": "Exclusive Yad2 data; no public release located."
+    },
+    {
+      "claim_text": "בתל אביב כולה המחירים ירדו ב-2.4%-3.4% בכל הגדלים; 4 חדרים 45.8 אלף ש\"ח למ\"ר (-2.7%), 3 חדרים 47.5 אלף",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm",
+      "source_figure": "Yad2 figures not publicly found. Context: CBS Tel Aviv district hedonic price index -2.1% YoY (reported by mako/N12 15.11.26, Q3 2026) - a different measure, but same direction and similar magnitude.",
+      "verdict": "source_not_found",
+      "note": "Direction is consistent with CBS data, but the Yad2 per-sqm figures themselves could not be checked against a primary release."
+    }
+  ],
+  "summary_he": "הבעיה המרכזית בכתבה היא בכותרת: \"פלורנטין יורדת\" מייחסת לשכונה אחת ירידה שנמדדה ברובע 8 כולו - פלורנטין, נווה שאנן, שפירא וקריית שלום יחד - והנתון החד ביותר (13%-) מתייחס לדירות של 5 חדרים ומעלה, פלח נדיר בפלורנטין. גם \"לב העיר מתייקר\" נשען על פלח אחד בלבד - דירות קטנות ברובע 5 שעלו ב-9.6% - בעוד שהכתבה עצמה מדווחת על ירידה של 2.4%-3.4% בכל הגדלים בתל אביב כולה. ההבטחה למחיר \"בכל שכונה\" אינה מדויקת: הפילוח הוא לפי תשעה רבעים, לא שכונות. מקור הנתונים הוא מדד יד2 (חציון מחיר למ\"ר לדירות יד שנייה, נובמבר 2026 מול נובמבר 2025, מתוקנן לפי עסקאות רשות המסים), שפורסם בבלעדיות ב-N12. לא נמצא פרסום ציבורי של יד2 עם הנתונים הרובעיים, ולכן לא ניתן היה לאמת את המספרים עצמם. מגמת הירידה הכללית בתל אביב תואמת את מדד הלמ\"ס למחוז תל אביב (2.1%- בשנה), אף שמדובר במדד שונה. אין בכתבה סתירה ישירה לנתונים שנבדקו, אך הכותרת מכלילה ממצאים חלקיים.",
+  "worst_verdict": "overstated",
+  "note": "Article body obtained via WebFetch (summarized rendering, not verbatim). Primary Yad2 index is exclusive to N12 and not publicly released; CBS 'longest annual decline in a decade' context line not audited (secondary to the story).",
+  "body_fetch": {
+    "n12|https://www.mako.co.il/news-money/real_estate/Article-642c212e34f72a1034.htm": {
+      "body_ok": 1,
+      "reason": "WebFetch returned article content (summarized, not verbatim)"
+    }
+  }
+}

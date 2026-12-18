@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "slug": "taiwan-ai-dividend",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "דיווידנד AI לכל אזרח: טייוואן משתפת את פירות הצמיחה החריגה",
+      "url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://focustaiwan.tw/business/202611270017",
+    "title": "DGBAS 2026 GDP forecast raised to 13.28% (highest since 1978), as reported by CNA/Focus Taiwan, 2026-11-27; handout: Presidential Office announcement of NT$10,000 per person, CNA https://focustaiwan.tw/politics/202608170014"
+  },
+  "claims": [
+    {
+      "claim_text": "דיווידנד AI לכל אזרח — תשלום חד-פעמי לכל אזרח (טייוואן משתפת את פירות הצמיחה)",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000",
+      "source_figure": "President Lai proposed NT$10,000 (~US$314) per person, NT$235.7bn in the 2027 budget (Aug 17, 2026). In Nov 2026 the KMT-led legislature passed a rival special act for NT$20,000 per person (50-46); amount, eligibility and timing still disputed/unconfirmed. The 2025 round covered citizens plus permanent residents and foreign spouses.",
+      "verdict": "imprecise",
+      "note": "A universal one-time handout tied to the AI growth windfall is real, but the headline states it as settled. The amount is still disputed (NT$10k vs NT$20k), the payment has not been made, and the 2026 eligibility rules are unannounced. The 2025 precedent covered residents, not only citizens. The visible lede gives no amount."
+    },
+    {
+      "claim_text": "בנק אוף אמריקה צופה צמיחה של 13% למשק השנה",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000",
+      "source_figure": "DGBAS official 2026 forecast: 13.28% (Nov 27, 2026). Latest BofA forecasts found: 8% (Feb 2026), 12% (June 2026, secondary report). No BofA 13% forecast was found.",
+      "verdict": "imprecise",
+      "note": "The ~13% figure matches the official DGBAS forecast of 13.28%. However, the attribution to Bank of America could not be confirmed: the latest BofA figures found were 8% and 12%. The official government statistic would be the better source to cite."
+    },
+    {
+      "claim_text": "הקצב המהיר ביותר מזה כמעט 50 שנה / 'הצמיחה החריגה'",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000",
+      "source_figure": "DGBAS: 13.28% in 2026 would be the highest since 1978 (13.56%), i.e. 48 years; 2025 growth was 8.63%.",
+      "verdict": "accurate",
+      "note": "The 'exceptional growth' and 'almost 50 years' framing matches the official DGBAS baseline (highest since 1978)."
+    },
+    {
+      "claim_text": "משק שבו כ-23 מיליון תושבים",
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000",
+      "source_figure": "Taiwan population ~23.3 million; NT$235.7bn / NT$10,000 implies ~23.6M recipients.",
+      "verdict": "accurate",
+      "note": "Consistent with official population and the handout's budget arithmetic."
+    }
+  ],
+  "summary_he": "הכתבה של דה-מרקר מחזיקה מעמד ברובה, אך הכותרת מציגה את 'דיווידנד ה-AI' כעובדה מוגמרת, כשבפועל מדובר בהצעה שעדיין שנויה במחלוקת. הנשיא לאי צ'ינג-טה הציע באוגוסט 2026 מענק של 10,000 דולר טייוואני (כ-314 דולר) לאדם, בתקציב של 235.7 מיליארד דולר טייוואני. בנובמבר העבירה האופוזיציה בפרלמנט חוק מתחרה של 20,000 דולר טייוואני לאדם, והסכום, תנאי הזכאות ומועד התשלום טרם הוכרעו. גם הניסוח 'לכל אזרח' אינו מדויק, שכן תנאי הזכאות טרם פורסמו, והסבב הקודם ב-2025 כלל גם תושבי קבע ובני זוג זרים. נתון הצמיחה של 13% תואם את תחזית הלשכה הסטטיסטית הרשמית (DGBAS) של 13.28%, אך ייחוסו לבנק אוף אמריקה לא אומת: התחזיות האחרונות של הבנק שנמצאו עמדו על 8% ו-12%. התיאור 'הקצב המהיר ביותר מזה כמעט 50 שנה' מדויק: זו הצמיחה הגבוהה ביותר מאז 1978. גם הנתון של כ-23 מיליון תושבים מדויק. גוף הכתבה חסום בחומת תשלום, ולכן נבדקו רק הכותרת, כותרת המשנה והפתיח.",
+  "worst_verdict": "imprecise",
+  "note": "Article body paywalled; only the headline, subtitle and lede were audited.",
+  "body_fetch": {
+    "themarker|https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-7eef-de8a-abe2-7eff95670000": {
+      "body_ok": 0,
+      "reason": "paywalled (.premium); only headline, subtitle and lede visible — lede: one-time payment per citizen, extra child allowance, Bank of America forecasts 13% growth this year (fastest in almost 50 years), ~23M residents. Dividend amount/eligibility not visible."
+    }
+  }
+}

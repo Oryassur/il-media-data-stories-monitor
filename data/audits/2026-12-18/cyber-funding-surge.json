@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-18",
+  "slug": "cyber-funding-surge",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "העולם נערך לתרחישי בלהות — ובסייבר הישראלי גרפו 1.2 מיליארד ד' ביומיים",
+      "url": "https://www.themarker.com/technation/2026-12-17/ty-article/.highlight/000001a2-8389-df23-afba-dbfdcf760000"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme",
+    "title": "Cyera raises $1 billion at $20 billion valuation, bringing 2026 funding to $2.4 billion (CTech, 2026-12-16); companion: Irregular raises $200M Series B at $1.5B valuation, https://www.calcalistech.com/ctechnews/article/peki3qp7w (CTech, 2026-12-15)"
+  },
+  "claims": [
+    {
+      "claim_text": "ובסייבר הישראלי גרפו 1.2 מיליארד ד' ביומיים (Israeli cyber raised $1.2B in two days)",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/technation/2026-12-17/ty-article/.highlight/000001a2-8389-df23-afba-dbfdcf760000",
+      "source_figure": "Cyera $1B round at $20B valuation (announced 2026-12-16; lead Cyberstarts) + Irregular $200M Series B at $1.5B valuation (announced 2026-12-15; lead Greenoaks) = $1.2B over 15-16 Dec 2026",
+      "verdict": "accurate",
+      "note": "Sum of the two announced rounds matches exactly within the stated two-day window. Caveats: body paywalled so the article's own breakdown could not be checked; ~$100-150M of Cyera's round is a secondary share sale for employees (per CTech), so new primary capital is ~$1.05-1.1B; the total is driven by a single mega-round (83% from Cyera) and is not by itself evidence of a sector-wide trend. Neither caveat changes the headline figure as conventionally reported (total round size)."
+    }
+  ],
+  "summary_he": "הנתון בכותרת של TheMarker עומד בבדיקה: 1.2 מיליארד דולר שגייס הסייבר הישראלי ביומיים תואמים בדיוק את סכום שני הגיוסים שפורסמו ב-15 וב-16 בדצמבר 2026. Cyera הודיעה ב-16 בדצמבר על גיוס של מיליארד דולר לפי שווי של 20 מיליארד דולר, בהובלת Cyberstarts. יום קודם לכן הודיעה Irregular על סבב B של 200 מיליון דולר לפי שווי של 1.5 מיליארד דולר, בהובלת Greenoaks. גוף הכתבה חסום מאחורי חומת תשלום, ולכן לא ניתן היה לבדוק את הפירוט או את טענות ההשוואה שבו, אם יש כאלה. הסתייגות אחת: לפי כלכליסט, 100 עד 150 מיליון דולר מסבב Cyera הם מכירת מניות משנית לעובדים, כך שההון החדש שנכנס לחברות קרוב יותר ל-1.05 עד 1.1 מיליארד דולר. בנוסף, כ-83% מהסכום מגיעים מעסקה אחת, ולכן הנתון לבדו אינו מעיד על מגמה רחבה בענף. עם זאת, לפי המקובל בדיווחי הון סיכון, שבהם נמנה היקף הסבב הכולל, הנתון בכותרת מדויק.",
+  "worst_verdict": "accurate",
+  "note": "Body paywalled (body_ok:0); only the headline figure was judgable. Reconstructed from the two company funding announcements of 15-16 Dec 2026.",
+  "body_fetch": {
+    "themarker|https://www.themarker.com/technation/2026-12-17/ty-article/.highlight/000001a2-8389-df23-afba-dbfdcf760000": {
+      "body_ok": 0,
+      "reason": "paywalled: only headline + standfirst visible (standfirst: fears of unprecedented cyberattack wave worldwide, Israeli hi-tech profits); no companies/deals/data source named in visible text. Author: שגיא כהן, published 2026-12-17 14:57"
+    }
+  }
+}

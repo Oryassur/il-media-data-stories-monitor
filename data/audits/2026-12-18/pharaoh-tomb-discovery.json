@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "slug": "pharaoh-tomb-discovery",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 2,
+      "headline": "תיקון טעות בת 200: התגלה קברו של אחד הפרעונים",
+      "url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://doi.org/10.1177/03075133261496303",
+    "title": "Khaled, M. I. (2026). The Discovery of the Burial Chamber of Sahura's Pyramid at Abusir: New Architectural and Archaeological Evidence. The Journal of Egyptian Archaeology 112(1-2): 45-63 (online 2026-11-30). Abstract verified via Crossref; full text 403. The Egyptian Ministry of Tourism and Antiquities announced it on about 2026-12-11; the announcement was not directly retrieved (Ahram 403)."
+  },
+  "claims": [
+    {
+      "claim_text": "תיקון טעות בת 200 (the error being corrected is 200 years old)",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "Perring identified the central room as the burial chamber in 1837, which is 189 years before the 2026 publication. Euronews says 'nearly 190 years'.",
+      "verdict": "imprecise",
+      "note": "The error is real. The paper says the central chamber 'functioned as an antechamber'. The age is rounded up from 189 to 200, by about 6%."
+    },
+    {
+      "claim_text": "The tomb belongs to Pharaoh Sahure (5th Dynasty), in his pyramid at Abusir, and was found by an Egyptian-German team during conservation work.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: 'Recent conservation and archaeological work within the pyramid of Sahura at Abusir'. The author is at the University of Würzburg and Egypt's Supreme Council of Antiquities.",
+      "verdict": "accurate",
+      "note": "Matches the paper's title, abstract and author affiliations."
+    },
+    {
+      "claim_text": "In 1837 British engineer John Shae Perring identified another chamber as Sahure's burial chamber. It was actually a vestibule leading to the real chamber, and sarcophagus remains in it misled him.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: 'Clearance of the central chamber demonstrated that it functioned as an antechamber, and the actual burial chamber occupied a separate, previously unexplored space to its west.' Press reports from the paper say Perring found basalt fragments in the central room in 1837 and took them for the coffin.",
+      "verdict": "accurate",
+      "note": "The Perring 1837 detail and the fragments come from secondary reports of the paper (Euronews, Gizmodo, archaeology.wiki). The core correction comes from the abstract."
+    },
+    {
+      "claim_text": "The basalt sarcophagus was deliberately destroyed, apparently by robbers in antiquity. Significant fragments of the sarcophagus and its lid were recovered.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: 'substantial remains of the royal basalt sarcophagus. Two principal fragments belong respectively to the sarcophagus chest and lid ... preliminary evidence for its destruction.' Euronews: 'looted and damaged in ancient times'.",
+      "verdict": "accurate",
+      "note": "The fragments match the abstract. Who destroyed the sarcophagus is only 'preliminary evidence' in the paper, and ynet hedges it with 'apparently'."
+    },
+    {
+      "claim_text": "A niche for a canopic chest (holding the jars for the mummified organs) was found.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: 'a canopic-chest pit'. Euronews: 'a square pit cut into the limestone floor'.",
+      "verdict": "accurate",
+      "note": "The source says a pit in the floor, not a niche. That wording difference is negligible."
+    },
+    {
+      "claim_text": "The chamber's limestone walls, floor and ceiling survived in remarkably good condition.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: 'surviving sections of its fine limestone walls and original floor, elements of its three-layered gabled ceiling'. Gizmodo: only the western third is well preserved.",
+      "verdict": "imprecise",
+      "note": "The source describes partial survival (sections and elements). Calling it remarkably good condition overall is broader than that. The ynet body was obtained as a model paraphrase, so the exact wording is uncertain."
+    },
+    {
+      "claim_text": "The findings give new insight into the pyramid's internal structure.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": "JEA abstract: the work 'has fundamentally revised the reconstruction of its internal apartments'.",
+      "verdict": "accurate",
+      "note": "Directly supported by the abstract."
+    },
+    {
+      "claim_text": "The walls were undecorated, and the limestone was quarried at Tura.",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/environment-science/article/bkhfap0l7g",
+      "source_figure": null,
+      "verdict": "source_unreadable",
+      "note": "Neither detail is in the abstract, and the paper's full text returned 403. Unadorned walls fit Old Kingdom practice before Unas. Not verified."
+    }
+  ],
+  "summary_he": "הכתבה ב-ynet עמדה ברובה בבדיקה מול המקור הראשוני, מאמר של מוחמד איסמאעיל ח'אלד בכתב העת The Journal of Egyptian Archaeology (נובמבר 2026). הבעיה הבולטת היא בכותרת: ה'טעות בת 200' היא למעשה בת 189 שנים. ג'ון פרינג זיהה את החדר המרכזי כחדר הקבורה בשנת 1837, ודיווחים אחרים מדברים על 'כמעט 190 שנה'. התיקון עצמו אמיתי. המאמר קובע שהחדר המרכזי שימש כחדר מבוא, וחדר הקבורה האמיתי נמצא ממערב לו. זיהוי הפרעה סחורע, המיקום באבוסיר ומעורבות הצוות המצרי-גרמני תואמים את המקור. גם שברי ארון הבזלת והמכסה ובור לתיבת הכלים הקנופיים מתוארים במקור. התיאור של קירות, רצפה ותקרה ששרדו 'במצב טוב להפליא' רחב מהמקור, שמדבר על חלקים ששרדו בלבד. לא היה אפשר לאמת את הפרטים על קירות חסרי עיטור ואבן מטורה, כי הטקסט המלא של המאמר לא היה נגיש. בסך הכול, הסיפור המדעי מדויק והכותרת עיגלה כלפי מעלה את גיל הטעות.",
+  "worst_verdict": "source_unreadable",
+  "note": "The ynet body came from WebFetch as a model summary, not verbatim text. Claims were checked against the JEA abstract (via Crossref) and secondary coverage. The full paper and the Ahram/Ministry pages returned 403. Quotes attributed to Live Science and the pharaoh's regnal dates were not judged.",
+  "body_fetch": {
+    "ynet|https://www.ynet.co.il/environment-science/article/bkhfap0l7g": {
+      "body_ok": 1,
+      "method": "WebFetch (model-summarized body, not verbatim); subject: Sahure pyramid burial chamber, Abusir"
+    }
+  }
+}

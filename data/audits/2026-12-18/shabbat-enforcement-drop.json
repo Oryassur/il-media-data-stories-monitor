@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-18",
+  "slug": "shabbat-enforcement-drop",
+  "headline_cluster": [
+    {
+      "outlet": "ch14",
+      "rank": 7,
+      "headline": "הנתונים נחשפים: צניחה של כ-70% באכיפת חוקי השבת - האם יהדות התורה תפעל?",
+      "url": "https://www.c14.co.il/article/2001444"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/avoda_ans_42/he/repository-of-answers_ministry-of-labor_מענה%20לפניה%2042.pdf",
+    "title": "משרד העבודה – מענה לבקשת חופש מידע 538530 (8/2/26), 'העסקת עובדים ביום המנוחה השבועי', מיום 29/03/2026",
+    "note": "Probable source (article body unreadable, so attribution not confirmed). Administrative enforcement cases opened under the Hours of Work and Rest Law: 2023 = 396+149+196 = 741; 2025 = 94+69+62 = 225 (-69.6%). Same 741->225 figures were reported earlier by News1 from an FOI response. Covers Labor Ministry employment-on-rest-day enforcement only, not municipal Shabbat-commerce bylaws."
+  },
+  "claims": [
+    {
+      "claim_text": "צניחה של כ-70% באכיפת חוקי השבת",
+      "claim_origin": "headline",
+      "outlet": "ch14",
+      "article_url": "https://www.c14.co.il/article/2001444",
+      "source_figure": "Labor Ministry FOI (29/03/2026): administrative enforcement cases on weekly-rest-day employment fell from 741 (2023) to 225 (2025), -69.6%. 2023 is the peak of the 2022-2025 series: 2022 total is at most ~426 and 2024 at most ~408 (one category's cells are ambiguous in text extraction), so 2022->2025 drop is at most ~47%. Only 1 criminal case in the whole period (2022). A further 170 inspections that found nothing are not counted as cases.",
+      "verdict": "imprecise",
+      "note": "The ~70% figure reproduces exactly from the probable primary source (2023 vs 2025), but the headline gives neither the period nor the scope. 'Shabbat laws' generalizes from one metric (Labor Ministry administrative cases on employing workers on the weekly rest day), excluding municipal commerce bylaws. The baseline year 2023 is the series peak; against 2022 the drop is at most ~47%. Article body was 403-blocked, so it is unknown whether the body discloses the years; if it does not, this would lean toward cherry_picked."
+    }
+  ],
+  "summary_he": "הכותרת של ערוץ 14 על \"צניחה של כ-70% באכיפת חוקי השבת\" נשענת ככל הנראה על נתון אמיתי, אך מוצגת ללא הקשר. לפי תשובת משרד העבודה לבקשת חופש מידע (29/03/2026), מספר תיקי האכיפה המינהלית בגין העסקת עובדים במנוחה השבועית ירד מ-741 ב-2023 ל-225 ב-2025, כלומר ירידה של כ-69.6%. עם זאת, שנת 2023 היא שנת השיא בסדרה 2022–2025: בהשוואה ל-2022 הירידה מגיעה לכל היותר לכ-47%. בנוסף, הנתון מתייחס רק לאכיפת משרד העבודה על העסקה ביום המנוחה לפי חוק שעות עבודה ומנוחה, ולא לאכיפת חוקי העזר העירוניים על פתיחת עסקים בשבת, כך ש\"חוקי השבת\" בכותרת רחב מהנתון עצמו. גוף הכתבה לא היה נגיש (חסימת 403), ולכן לא ניתן לאמת אם הכתבה מציינת את שנות ההשוואה ואת מקור הנתונים. אם הכתבה אינה מציינת שההשוואה היא מול שנת שיא, ההצגה עלולה להיות בררנית. יצוין גם שבכל התקופה נוהל תיק פלילי אחד בלבד (2022), ו-170 ביקורות נוספות לא הבשילו לתיקים. הדירוג הכולל: לא מדויק (imprecise).",
+  "worst_verdict": "imprecise",
+  "note": "Article body 403-blocked (WebFetch and curl); headline claim audited against probable primary source. Attribution of ch14 to this FOI is inferred from the exact match of the ~70% figure.",
+  "body_fetch": {
+    "ch14|https://www.c14.co.il/article/2001444": {
+      "body_ok": 0,
+      "reason": "HTTP 403 Forbidden on both WebFetch and curl (2026-12-18); article body not retrieved"
+    }
+  }
+}

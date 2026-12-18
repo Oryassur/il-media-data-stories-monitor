@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "slug": "rail-committee-report",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 3,
+      "headline": "טרנר: מודאגת מהבטיחות, העיכוב בפרויקטים והניהול ברכבת ישראל",
+      "url": "https://www.haaretz.co.il/tmr/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000"
+    },
+    {
+      "outlet": "haaretz",
+      "rank": 11,
+      "headline": "איפה המסמכים? הוועדה של רגב לא הצליחה לחקור לעומק את התאונה ברכבת",
+      "url": "https://www.haaretz.co.il/tmr/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000"
+    },
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "טרנר נגד הרכבת: \"מודאגת מהבטיחות, הפרויקטים המתעכבים והניהול\"",
+      "url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000"
+    },
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "איפה המסמכים? הוועדה של רגב לא הצליחה לחקור לעומק את התאונה ברכבת",
+      "url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000"
+    },
+    {
+      "outlet": "n12",
+      "rank": 3,
+      "headline": "המחדל שהשבית את הרכבות - והלקחים שלא הוטמעו: הדוח החמור של ועדת הבדיקה",
+      "url": "https://www.mako.co.il/news-israel/2026_q4/Article-c545952caf282a1034.htm"
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "url": null,
+    "title": "Final report of the Transport Ministry external inquiry committee (chair Prof. Aviad Hacohen) into the 14-15 Aug 2025 Israel Railways freight-train infrastructure damage, submitted Dec 2026 (85 pp., 17 recommendations per N12). Not published; no gov.il/Knesset copy located in Hebrew or English searches. Only the separate Sept 2025 interim report of the Israel Railways board committee (chair Yehuda Bar-On, 20 pp.) is online: https://img.haarets.co.il/bs/00000199-965a-df33-a5dd-967f90be0000/be/17/0c43778e4556a89b0888b4e4724e/vaada.pdf (a different committee and document, so not used to judge the claims). The Government Companies Authority report cited for staffing/wage figures is internal and was not located either."
+  },
+  "claims": [
+    {
+      "claim_text": "לפי דו\"ח רשות החברות הממשלתיות, מספר העובדים ברכבת ישראל גדל בשנים 2019–2025 ב-37%, מ-3,749 ל-5,145, והוצאות השכר גדלו ב-60%, מ-1.04 מיליארד שקל ליותר מ-1.6 מיליארד שקל",
+      "claim_origin": "body",
+      "outlet": "haaretz, themarker",
+      "article_url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The Government Companies Authority report is internal and could not be located. The figures are internally consistent: 3,749 to 5,145 is +37.2%, and 1.04 to 1.66bn is +59.6%. They match secondary reporting (Bizportal: NIS 1.66bn, the Authority claims a surplus of about 1,171 employees). Israel Railways said it rejects most of the report's findings, and the article does not mention this. The article's added framing that 'no new lines opened' in 2019-2025 was not verified."
+    },
+    {
+      "claim_text": "דו\"ח הוועדה מצא כשלים חמורים (תפקידים בכירים לא מאוישים, ניהול מידע, פערים בנהלים ובבדיקות בטיחות); הוועדה לא הצליחה לשחזר את מלוא השתלשלות האירועים, בין היתר בשל מסמכים קריטיים חסרים, ולא קבעה ממצאים אישיים",
+      "claim_origin": "body",
+      "outlet": "haaretz, themarker",
+      "article_url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The final report is not public. N12 and Calcalist independently report the same findings: documents needed to reconstruct the approval chain were not preserved, and no personal responsibility was assigned."
+    },
+    {
+      "claim_text": "איפה המסמכים? הוועדה של רגב לא הצליחה לחקור לעומק את התאונה ברכבת (כותרת משנה: מחסור בתיעוד ומסמך קריטי שנעלם הקשו על הוועדה; הדו\"ח אינו קובע אחריות אישית)",
+      "claim_origin": "headline",
+      "outlet": "haaretz, themarker",
+      "article_url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The body is paywalled, so only the headline and subheadline were judged. The final report is not public. N12 and Calcalist report the same finding about missing documentation and no personal findings."
+    },
+    {
+      "claim_text": "תאונה נוספת שאירעה ביוני האחרון מלמדת שהמסקנות הראשוניות לא יושמו כהלכה",
+      "claim_origin": "headline",
+      "outlet": "haaretz, themarker",
+      "article_url": "https://www.themarker.com/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "This is subheadline wording. The report is not public. N12 quotes the chair as saying the June 2026 incident 'raises doubts' about whether earlier recommendations were fully implemented and effective. 'Shows they were not implemented' is a firmer conclusion than that quoted wording, so it may be overstated. This cannot be confirmed without the primary text."
+    },
+    {
+      "claim_text": "המחדל שהשבית את הרכבות - והלקחים שלא הוטמעו: הדוח החמור של ועדת הבדיקה",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-israel/2026_q4/Article-c545952caf282a1034.htm",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The report is not public. N12's own body attributes doubt to the committee ('raises doubts whether fully implemented and effective'), while the headline states non-implementation as fact. The gap is mild, and the primary text is needed to judge it."
+    },
+    {
+      "claim_text": "דוח בן 85 עמודים; הוועדה גיבשה 17 המלצות; הנזק הישיר הוערך בתחילה ב-12 עד 13 מיליון שקלים",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-israel/2026_q4/Article-c545952caf282a1034.htm",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The report is not public. Calcalist independently reports 17 recommendations and direct damage of NIS 12-13m attributed to the report. The 85-page length is uncorroborated."
+    },
+    {
+      "claim_text": "בחטיבת הבטיחות כיהנו בתוך שנה שלושה מנהלים ובחטיבת התשתיות שני מנהלים; תפקידים בכירים (מנכ\"ל, משנה למנכ\"ל, ראש חטיבת המשא, ראש אחזקת חשמל) אוישו בממלאי מקום",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-israel/2026_q4/Article-c545952caf282a1034.htm",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "The report is not public. Calcalist confirms in general terms that senior posts were unfilled or held by acting officials, but gives no counts. The specific 3 and 2 manager counts are uncorroborated."
+    }
+  ],
+  "summary_he": "לא נמצאה בסיפור טעות נתונים מאומתת. אף נתון לא נמצא סותר את המקור, אבל גם לא ניתן היה לאמת אף נתון מול מקור ראשוני. הדוח הסופי של ועדת הבדיקה בראשות פרופ' אביעד הכהן (85 עמודים, 17 המלצות לפי N12) לא פורסם, וחיפוש בעברית ובאנגלית לא איתר עותק שלו באתר gov.il או בכנסת. לכן כל הטענות סווגו כ'מקור לא נמצא'. הממצאים המרכזיים מדווחים באופן עקבי גם בכלכליסט: היעדר תיעוד ומסמכים חסרים, אי-קביעת אחריות אישית, 17 המלצות ונזק ישיר של 12–13 מיליון שקל. נקודה לתשומת לב: כותרת המשנה ב-TheMarker/הארץ ('מלמדת שהמסקנות לא יושמו כהלכה') וכותרת N12 ('הלקחים שלא הוטמעו') מנוסחות כקביעה. לעומתן, יו\"ר הוועדה כתב, כפי שמצוטט ב-N12, שהאירוע ביוני 2026 'מעורר ספק' אם ההמלצות יושמו במלואן. ייתכן שזו הגזמה קלה, אך אי אפשר לקבוע זאת בלי הטקסט המקורי. נתוני כוח האדם והשכר מדוח רשות החברות הממשלתיות (גידול של 37% במספר העובדים ושל 60% בהוצאות השכר) עקביים חשבונית ותואמים דיווחים נוספים. הדוח עצמו פנימי ולא אותר, והכתבה אינה מציינת שרכבת ישראל דחתה את עיקר ממצאיו. גוף הכתבה 'איפה המסמכים?' חסום מאחורי חומת תשלום, ולכן נבדקו רק הכותרת וכותרת המשנה שלה.",
+  "worst_verdict": "source_not_found",
+  "note": "All in-scope claims rest on unpublished reports: the Hacohen committee's final report and an internal Government Companies Authority report. Corroboration is secondary only (Calcalist, Bizportal). Excluded as out of scope: the minister's quoted concerns (event/framing), the CEO vacancy of 1 year 4 months (appointment tally), and the June 2026 incident counts (10 pipes, 13 passenger and 7 freight trains cancelled) and ~6 km of damage (single-incident measurements).",
+  "body_fetch": {
+    "haaretz|https://www.haaretz.co.il/tmr/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000": {
+      "body_ok": 1
+    },
+    "haaretz|https://www.haaretz.co.il/tmr/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000": {
+      "body_ok": 0,
+      "reason": "premium paywall: only headline, subheadline and summary visible"
+    },
+    "themarker|https://www.themarker.com/news/transport/2026-12-17/ty-article/000001a2-845a-d3e4-adb3-f5db86ce0000": {
+      "body_ok": 1
+    },
+    "themarker|https://www.themarker.com/news/transport/2026-12-17/ty-article/.premium/000001a2-83d9-df23-afba-dbfda6b00000": {
+      "body_ok": 0,
+      "reason": "premium paywall: only headline, subheadline and summary visible"
+    },
+    "n12|https://www.mako.co.il/news-israel/2026_q4/Article-c545952caf282a1034.htm": {
+      "body_ok": 1
+    }
+  }
+}

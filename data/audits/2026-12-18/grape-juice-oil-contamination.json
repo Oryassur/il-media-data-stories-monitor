@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-18",
+  "slug": "grape-juice-oil-contamination",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 6,
+      "headline": "סכנה בריאותית: שמן מכונות התגלה בשקיות משקה ענבים; ילד בן 9 אושפז ואלפי אריזות נתפסו",
+      "url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm"
+    },
+    {
+      "outlet": "walla",
+      "rank": 9,
+      "headline": "משרד הבריאות מזהיר: שמן מכונות אותר במשקה המדמה טרופית ענבים",
+      "url": "https://news.walla.co.il/healthy/health-news/383966512"
+    },
+    {
+      "outlet": "walla",
+      "rank": 18,
+      "headline": "שמן מנוע נמצא במשקה ענבים: ילד אושפז ואלפי אריזות אותרו ברהט",
+      "url": "https://news.walla.co.il/sheva/south-news/383966531"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.gov.il/he/pages/17122026-02",
+    "title": "אזהרה חמורה לציבור: משקה קל בטעם ענבים GOLD שנמצא עם שמן מכונות במוצר בעקבות צריכת המוצר אושפז ילד בבית חולים סורוקה",
+    "access_note": "Direct fetch of gov.il returned Cloudflare 403. Notice located and title/content confirmed via search index of the gov.il page; full text verified via its verbatim reproduction in the walla health article (383966512). Notice content: product 'משקה קל ענבים GOLD', brand GOLDEN TROPI, 200 ml pouch, barcode 7290011463311; found in Rahat following an Israel Police referral; a child hospitalized (Soroka per title) after consuming it; lab tests confirmed machine oil; do not consume regardless of batch/dates; manufacturer details are 'as they appear on the packaging' and 'the actual manufacturer identity is not known at this stage to the Ministry'. The notice gives NO package count and NO child age. The 'thousands of packages' figure is attributed by outlets to a police/Rahat-municipality operation; no police primary release was located."
+  },
+  "claims": [
+    {
+      "claim_text": "ילד בן 9 אושפז",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH notice: a child was hospitalized (Soroka) after consuming the product; no age given in the notice",
+      "verdict": "accurate",
+      "note": "Hospitalization matches the MoH notice. Age (9 years 9 months) is not in the notice; it comes from Soroka/hospital reporting and is consistent across outlets."
+    },
+    {
+      "claim_text": "אלפי אריזות נתפסו",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH notice gives no package count; figure attributed to a police/Rahat-municipality operation, police primary release not located",
+      "verdict": "source_not_found",
+      "note": "No exact count anywhere. Body says police 'located' a warehouse with thousands of packages that were passed to the MoH for testing; the headline's 'seized' (נתפסו) is slightly stronger than the body's 'located' (אותרו)."
+    },
+    {
+      "claim_text": "זהות היצרן אינה ידועה",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH: 'על אף הפרטים המופיעים על גבי האריזה, זהות היצרן בפועל אינה ידועה בשלב זה למשרד הבריאות'",
+      "verdict": "accurate",
+      "note": "Matches the MoH notice."
+    },
+    {
+      "claim_text": "ילד בן 9 ותשעה חודשים פונה לסורוקה ואושפז להשגחה; מצבו טוב",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH notice: child hospitalized at Soroka after consuming the product",
+      "verdict": "accurate",
+      "note": "Consistent with the MoH notice; age and condition details are attributed to the hospital, not the MoH."
+    },
+    {
+      "claim_text": "על האריזה מופיע 'גולדין טרופי, אום אל-פחם', אך זהות היצרן בפועל אינה ידועה",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH: manufacturer details are as printed on the packaging; actual identity unknown",
+      "verdict": "accurate",
+      "note": "Correctly preserves the MoH caveat."
+    },
+    {
+      "claim_text": "המשטרה איתרה מחסן ברהט עם אלפי אריזות משקה חשודות",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm",
+      "source_figure": "MoH notice confirms the product was found in Rahat (police referral) but gives no count; no police release located",
+      "verdict": "source_not_found",
+      "note": "Rahat location is supported by the MoH notice; the 'thousands' figure could not be traced to a primary source."
+    },
+    {
+      "claim_text": "משרד הבריאות מזהיר: שמן מכונות אותר במשקה המדמה טרופית ענבים",
+      "claim_origin": "headline",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/healthy/health-news/383966512",
+      "source_figure": "MoH warning against 'משקה קל בטעם ענבים GOLD' after lab tests found machine oil",
+      "verdict": "accurate",
+      "note": "Matches the MoH notice."
+    },
+    {
+      "claim_text": "המוצר נמצא ברהט בעקבות פניית המשטרה; ילד אושפז; זהות היצרן בפועל אינה ידועה",
+      "claim_origin": "body",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/healthy/health-news/383966512",
+      "source_figure": "MoH notice text (reproduced near-verbatim)",
+      "verdict": "accurate",
+      "note": "Body reproduces the MoH notice, including the manufacturer caveat; no package count claimed."
+    },
+    {
+      "claim_text": "ילד אושפז",
+      "claim_origin": "headline",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/sheva/south-news/383966531",
+      "source_figure": "MoH notice: child hospitalized at Soroka",
+      "verdict": "accurate",
+      "note": "Matches the MoH notice."
+    },
+    {
+      "claim_text": "אלפי אריזות אותרו ברהט",
+      "claim_origin": "headline",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/sheva/south-news/383966531",
+      "source_figure": "MoH notice: product found in Rahat, no count; body attributes 'thousands' to a police/municipality operation (photo credit: police spokesperson); no police primary release located",
+      "verdict": "source_not_found",
+      "note": "Location is supported; the count is not traceable to a primary source."
+    },
+    {
+      "claim_text": "לפי הודעת משרד הבריאות... היצרן הוא חברת גולדין טרופי לייצור משקאות קלים מאום אל־פחם",
+      "claim_origin": "body",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/sheva/south-news/383966531",
+      "source_figure": "MoH: these are only the manufacturer details printed on the packaging; 'זהות היצרן בפועל אינה ידועה בשלב זה למשרד הבריאות'",
+      "verdict": "contradicted",
+      "note": "The body attributes to the MoH a definite manufacturer identification, but the MoH notice says the opposite: the packaging names Goldin Tropi, yet the actual manufacturer is unknown. This also names a real company as the producer of a contaminated product, which the MoH did not do. Walla's own health article (383966512) keeps the caveat correctly."
+    },
+    {
+      "claim_text": "ילד בן 9 ותשעה חודשים מבאר שבע אושפז בסורוקה ושוחרר לאחר בדיקות תקינות",
+      "claim_origin": "body",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/sheva/south-news/383966531",
+      "source_figure": "MoH notice: child hospitalized at Soroka; no age or discharge info",
+      "verdict": "accurate",
+      "note": "Hospitalization matches the MoH notice; age and discharge come from the hospital. (n12 says he 'will be discharged' after normal results; Walla says he was discharged. That is a timing difference, not a MoH figure.)"
+    }
+  ],
+  "summary_he": "הטעות המשמעותית ביותר באשכול נמצאת בגוף הכתבה של וואלה (מדור דרום, 383966531): נכתב בה ש'לפי הודעת משרד הבריאות' היצרן הוא חברת גולדין טרופי מאום אל-פחם. ההודעה הרשמית אומרת את ההפך: אלה רק הפרטים המודפסים על האריזה, וזהות היצרן בפועל אינה ידועה למשרד בשלב זה. כך יוחסה לחברה מסוימת אחריות שמשרד הבריאות לא קבע. הכתבה המקבילה של וואלה במדור הבריאות (383966512) מעתיקה את ההודעה כמעט מילה במילה ושומרת על ההסתייגות, וכך גם N12. הנתון 'אלפי אריזות' אינו מופיע בהודעת משרד הבריאות. כלי התקשורת מייחסים אותו לפעילות משטרה ועיריית רהט, ולא אותרה הודעה ראשונית של המשטרה, ולכן הוא סווג כמקור שלא נמצא. המיקום ברהט נתמך בהודעת המשרד, שלפיה המוצר נמצא שם בעקבות פניית המשטרה. אשפוז הילד בסורוקה תואם להודעה. גילו (9 ותשעה חודשים) מגיע מבית החולים ועקבי בין הכלים. בכותרת N12 נכתב 'נתפסו', בעוד שבגוף הכתבות נכתב 'אותרו' והועברו לבדיקה, הבדל ניסוחי קל.",
+  "worst_verdict": "contradicted",
+  "note": null,
+  "body_fetch": {
+    "n12|https://www.mako.co.il/news-lifestyle/2026_q4/Article-8beeeeb116482a1034.htm": {
+      "body_ok": 1,
+      "reason": "fetched via WebFetch; body text rendered (article title on page: 'ילד בן 9 אושפז לאחר ששתה טרופית שהכילה שמן מכונות; אלפי משקאות אותרו ברהט')"
+    },
+    "walla|https://news.walla.co.il/healthy/health-news/383966512": {
+      "body_ok": 1,
+      "reason": "news.walla.co.il URL 301-redirects to homepage; same path on www.walla.co.il returned full article HTML, body paragraphs extracted"
+    },
+    "walla|https://news.walla.co.il/sheva/south-news/383966531": {
+      "body_ok": 1,
+      "reason": "news.walla.co.il URL 301-redirects to homepage; same path on www.walla.co.il returned full article HTML, body paragraphs extracted"
+    }
+  }
+}

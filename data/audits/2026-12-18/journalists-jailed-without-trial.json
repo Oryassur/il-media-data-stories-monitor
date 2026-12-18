@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-18",
+  "slug": "journalists-jailed-without-trial",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 12,
+      "headline": "דו\"ח: ישראל כולאת עיתונאים בלי משפט יותר מכל מדינה אחרת",
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/",
+    "title": "Number of jailed journalists climbs to 341 in 2026, the majority on anti-state charges (CPJ prison census, snapshot as of 2026-12-01)"
+  },
+  "claims": [
+    {
+      "claim_text": "ישראל כולאת עיתונאים בלי משפט יותר מכל מדינה אחרת",
+      "claim_origin": "headline",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+      "source_figure": "CPJ: Israel 'held the most journalists without charge — 24 in total' (administrative detention), Eritrea second on that measure; census snapshot 2026-12-01",
+      "verdict": "imprecise",
+      "note": "The ranking holds for CPJ's measure 'without charge' (administrative detention). The headline says 'without trial', which is broader: it also covers people charged but awaiting trial or verdict, and CPJ did not rank countries that way. It is also a single-day snapshot, not a count for the whole year. The body correctly says 'without indictment'."
+    },
+    {
+      "claim_text": "ישראל מחזיקה 37 עיתונאים בכלא ומדורגת במקום השני בעולם",
+      "claim_origin": "body",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+      "source_figure": "CPJ 2026 census: Israel 37 jailed (all Palestinian), 2nd behind China 45, ahead of Russia 31",
+      "verdict": "accurate",
+      "note": "Matches CPJ exactly."
+    },
+    {
+      "claim_text": "24 מהם במעצר מנהלי ללא כתב אישום",
+      "claim_origin": "body",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+      "source_figure": "CPJ: 24 held without charge under administrative detention",
+      "verdict": "accurate",
+      "note": "Matches CPJ exactly."
+    },
+    {
+      "claim_text": "13 הורשעו או ממתינים לגזר דין",
+      "claim_origin": "body",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+      "source_figure": "37 - 24 = 13 (arithmetic residual of CPJ totals)",
+      "verdict": "accurate",
+      "note": "The number fits CPJ's totals. The CPJ news release does not itself say these 13 were 'convicted or awaiting verdict'; that detail probably comes from CPJ's per-journalist database, which was not checked."
+    },
+    {
+      "claim_text": "סין מחזיקה 45 עיתונאים ומדורגת ראשונה; המדינה היחידה שכלאה יותר עיתונאים מישראל",
+      "claim_origin": "body",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
+      "source_figure": "CPJ: China 45 (1st, fourth straight year), Israel 37 (2nd)",
+      "verdict": "accurate",
+      "note": "Matches CPJ. 'This year' should be read as on the census date, 2026-12-01."
+    }
+  ],
+  "summary_he": "הכתבה בהארץ מבוססת על מפקד העיתונאים הכלואים השנתי של הוועדה להגנת עיתונאים (CPJ), שפורסם ב-16 בדצמבר 2026, והנתונים המספריים בה תואמים את המקור. הליקוי העיקרי הוא בכותרת: היא אומרת \"בלי משפט\", ואילו CPJ מדרג מדינות לפי עיתונאים המוחזקים \"ללא כתב אישום\" (מעצר מנהלי). זו הגדרה צרה יותר. \"בלי משפט\" יכול לכלול גם עצורים שהואשמו וממתינים למשפט, ולפי מדד כזה CPJ לא דירג מדינות. לפי CPJ, ישראל אכן מחזיקה את המספר הגדול ביותר של עיתונאים ללא כתב אישום, 24, ואריתריאה שנייה במדד זה. גם הנתונים על 37 עיתונאים כלואים והמקום השני בעולם, אחרי סין עם 45, מדויקים. הפילוח של 13 העיתונאים הנותרים (הורשעו או ממתינים לגזר דין) תואם את החשבון, אבל לא מופיע במפורש בהודעת CPJ. כדאי לזכור שהמפקד הוא תמונת מצב ליום 1 בדצמבר 2026, ולא ספירה של כל השנה. גוף הכתבה מנוסח נכון יותר מהכותרת (\"ללא כתב אישום\").",
+  "worst_verdict": "imprecise",
+  "note": "Article paywalled; audited claims visible in headline, subheadline and lede only.",
+  "body_fetch": {
+    "haaretz|https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000": {
+      "body_ok": 1,
+      "reason": "paywalled (.premium); only headline, subheadline and lede visible. Lede cites CPJ annual report (2026-12-16): Israel 37 jailed (2nd), 24 administrative detention without indictment, 13 convicted/awaiting verdict; China 45 (1st)"
+    }
+  }
+}

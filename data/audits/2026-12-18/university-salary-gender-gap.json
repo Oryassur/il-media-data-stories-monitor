@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "slug": "university-salary-gender-gap",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 14,
+      "headline": "שכר הבכירים באוניברסיטאות מגיע ל-47 אלף שקל; רק רבע מהם נשים",
+      "url": "https://www.themarker.com/news/education/2026-12-17/ty-article/000001a2-8393-d3e4-adb3-f7db05cd0000"
+    }
+  ],
+  "primary_source": {
+    "status": "unreadable",
+    "url": "https://www.cbs.gov.il/he/mediarelease/Pages/2026/סגל-אקדמי-במוסדות-להשכלה-גבוהה-בישראל,-תשפו-(202526).aspx",
+    "title": "הלמ\"ס — סגל אקדמי במוסדות להשכלה גבוהה בישראל, תשפ\"ו (2025/26) (הודעה לתקשורת)"
+  },
+  "claims": [
+    {
+      "claim_text": "שכר הבכירים באוניברסיטאות מגיע ל-47 אלף שקל",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/education/2026-12-17/ty-article/000001a2-8393-d3e4-adb3-f7db05cd0000",
+      "source_figure": "Per article body: 47.2K NIS/month for full professors (פרופסור מן המניין) at universities, 2024 salary data, attributed to CBS. CBS release page located but its content is JS-rendered/not retrievable and no PDF link found; figure not independently verified.",
+      "verdict": "source_unreadable",
+      "note": "'מגיע ל' fits the top rank only (associate prof 36.5K, senior lecturer 32.2K per body). Body does not state average vs median. Salary year is 2024, while gender shares are 2025/26 — headline joins two different reference years."
+    },
+    {
+      "claim_text": "רק רבע מהם נשים",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/education/2026-12-17/ty-article/000001a2-8393-d3e4-adb3-f7db05cd0000",
+      "source_figure": "Per article body (CBS-attributed): women = 25.4% of university full professors; women = 36.9% of all university senior academic staff (סגל בכיר); 44.4% of all academic staff. Primary CBS release not readable, figures not independently verified.",
+      "verdict": "imprecise",
+      "note": "Headline subject is 'הבכירים' — in Israeli academia 'סגל בכיר' is a defined category in which women are 36.9% per the article's own figures (over a third, not a quarter). The ~25% applies only to the top rank (full professors). Body is internally correct; the headline label blurs the population. 25.4% vs 'quarter' rounding is fine."
+    }
+  ],
+  "summary_he": "הכותרת של TheMarker מציגה את שני הנתונים כאילו הם מתייחסים לאותה אוכלוסייה, \"הבכירים\", אך לפי גוף הכתבה עצמו שניהם נוגעים רק לדרגה העליונה — פרופסורים מן המניין באוניברסיטאות. שיעור הנשים בכלל הסגל האקדמי הבכיר באוניברסיטאות עומד, לפי אותה כתבה, על 36.9% — יותר משליש ולא רבע; הנתון 25.4% נכון לפרופסורים מן המניין בלבד. לכן נתון המגדר בכותרת סווג כלא מדויק (imprecise): המספר עצמו תקין, אך תווית האוכלוסייה מטשטשת. נתון השכר, 47.2 אלף שקל בחודש, מתייחס גם הוא לפרופסורים מן המניין בלבד ולשנת 2024, בעוד נתוני המגדר הם לשנת תשפ\"ו (2025/26) — הכותרת מצמידה שתי שנות ייחוס שונות. הכתבה אינה מציינת אם מדובר בשכר ממוצע או חציוני. המקור הראשי הוא הודעה לתקשורת של הלמ\"ס על הסגל האקדמי בתשפ\"ו; דף ההודעה אותר אך תוכנו לא היה קריא, ולכן לא ניתן היה לאמת את המספרים מול המקור (source_unreadable). גוף הכתבה עקבי ומפרט נכון את הדרגות, והבעיה מרוכזת בניסוח הכותרת.",
+  "worst_verdict": "source_unreadable",
+  "note": "Primary CBS release (2025/26 academic staff) located but its page content is JS-rendered and no PDF was retrievable; figures checked only for internal consistency against the article body.",
+  "body_fetch": {
+    "themarker|https://www.themarker.com/news/education/2026-12-17/ty-article/000001a2-8393-d3e4-adb3-f7db05cd0000": {
+      "body_ok": 1,
+      "reason": "Body fetched via WebFetch (summarised, not verbatim). Body attributes data to CBS (למ\"ס) release of Thu 17.12.2026; 47.2K NIS/month = full professors (פרופסור מן המניין) at universities, 2024 salary data; women = 25.4% of university full professors; women = 36.9% of all university senior academic staff (סגל בכיר). Body does not say average vs median."
+    }
+  }
+}
