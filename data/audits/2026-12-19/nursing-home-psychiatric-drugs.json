@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "slug": "nursing-home-psychiatric-drugs",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 2,
+      "headline": "כך מטשטשים את דיירי המוסדות הסיעודיים: עדויות של בני משפחה, מחקרים ודוחות מצביעים על שימוש נרחב בתרופות פסיכיאטריות לדיירי המוסדות הסיעודיים",
+      "url": "https://www.ynet.co.il/health/article/s1g00c1wb7e"
+    }
+  ],
+  "primary_source": [
+    {
+      "status": "found",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793527",
+      "title": "Frankenthal D, Zandman-Goddard G, Ben-Muvhar Y, Porat-Katz BS. The impact of facility characteristics on the use of antipsychotic medications in nursing homes: a cross-sectional study. Israel Journal of Health Policy Research 2016;5:12 (doi:10.1186/s13584-016-0070-y)",
+      "claim_covered": "Israeli study: 2,372 residents / 44 facilities / 37.3% / range 14.8-70.6% / correlates"
+    },
+    {
+      "status": "found",
+      "url": "https://oig.hhs.gov/reports/all/2026/nursing-homes-inappropriate-use-of-antipsychotic-drugs-poses-a-risk-to-residents",
+      "title": "HHS OIG, OEI-02-23-00200, 'Nursing Homes' Inappropriate Use of Antipsychotic Drugs Poses a Risk to Residents' (issued 16 Mar 2026); companion report OEI-02-23-00201 'Nursing Homes Inappropriately Diagnosed Residents With Schizophrenia To Mask the Misuse of Antipsychotic Drugs' (Mar 2026). Both based on 40 focused CMS inspections.",
+      "claim_covered": "US oversight agency, two March reports, 40 facilities, antipsychotics to dementia residents without medical need"
+    },
+    {
+      "status": "found",
+      "url": "https://www.hrw.org/report/2018/02/05/they-want-docile/how-nursing-homes-united-states-overmedicate-people-dementia",
+      "title": "Human Rights Watch, 'They Want Docile: How Nursing Homes in the United States Overmedicate People with Dementia' (5 Feb 2018). Est. >179,000 US nursing-home residents/week given antipsychotics without an approved diagnosis; 109 facilities visited in 6 states.",
+      "claim_covered": "HRW 2018 documented antipsychotics given to residents with dementia"
+    },
+    {
+      "status": "not_found",
+      "url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
+      "title": "Israeli MOH inspections database (מאגר בקרות משרד הבריאות) — returned HTTP 403 to fetch; the specific 2022 southern-facility report was not located via Hebrew/English search. The article itself links only to a Kan news item (https://www.kan.org.il/content/kan-news/local/309068, also 403), not to the MOH report.",
+      "claim_covered": "MOH 2022 report 21/36 'chemical restraint'; boilerplate 'תקין' line in other reports"
+    },
+    {
+      "status": "not_found",
+      "url": null,
+      "title": "MOH geriatric-consultation-hours reform — no circular/announcement located.",
+      "claim_covered": "Ministry response: reform ~1 year ago"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "outlet": "ynet",
+      "claim_text": "מחקר ישראלי שפורסם ב-2016 ובחן 2,372 דיירים ב-44 מוסדות גריאטריים מצא ש-37.3% מהם קיבלו תרופות אנטי-פסיכוטיות. הפערים בין המוסדות היו עצומים: מ-14.8% באחד ועד 70.6% באחר.",
+      "source_figure": "Frankenthal et al. 2016 (IJHPR 5:12): 44 nursing homes in the Tel Aviv district (randomly sampled from 60), 2,372 residents; overall antipsychotic prevalence 37.3%, facility range 14.8%-70.6%. Data collected in 2011.",
+      "verdict": "accurate",
+      "explanation": "All figures (2,372 / 44 / 37.3% / 14.8%-70.6%) and publication year 2016 match the paper exactly. Context omitted by the article (not affecting the verdict on the numbers): the data were collected in 2011 (~15 years before the article) and cover only the Tel Aviv district, so the study cannot be read as a current national rate."
+    },
+    {
+      "id": "c2",
+      "outlet": "ynet",
+      "claim_text": "שיעורי השימוש הגבוהים נקשרו, בין היתר, למוסדות שפועלים למטרות רווח, למחסור בעובדים סוציאליים ובמרפאים בעיסוק ולמיעוט פעילויות פנאי.",
+      "source_figure": "Multiple linear regression: greater APM use associated with for-profit ownership, mostly self-pay residents, a 'mentally frail' unit, a non-geriatrician medical director, shortages of social workers and occupational therapists, unsafe/unfitting equipment, inadequate/non-diversified recreational activities. Discussion: 'Shortages of occupational therapists and social workers were found to be associated with a greater use of APMs.'",
+      "verdict": "accurate",
+      "explanation": "The article's list of correlates matches the paper's findings and is framed as association ('נקשרו', 'בין היתר'), consistent with the cross-sectional design. Note: the published coefficients for for-profit/self-pay carry negative signs in the table, which appears to be a coding convention; the paper's text states explicitly that for-profit facilities had higher use, and the article follows the text."
+    },
+    {
+      "id": "c3",
+      "outlet": "ynet",
+      "claim_text": "ב-2022 היו 21 מתוך 36 הדיירים במחלקה של מוסד סיעודי בדרום תחת הגבלה כימית [לפי דוח בקרה של משרד הבריאות]; הדוח לא מסביר באילו קריטריונים ובאילו נסיבות קיבלו את התרופות יותר ממחצית דיירי המחלקה.",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "explanation": "Searched Hebrew ('הגבלה כימית' + דוח בקרה/משרד הבריאות, '21 מתוך 36') and the MOH inspections DB (HTTP 403). The article does not link the report; its only MOH-related link is a Kan item (403). Internally consistent arithmetic: 21/36 = 58%, matching 'more than half'. Cannot confirm the figure, year or the 'no criteria explained' characterization."
+    },
+    {
+      "id": "c4",
+      "outlet": "ynet",
+      "claim_text": "ברוב דוחות הבקרה האחרים מופיעה רק השורה 'הוראות מתן תרופות אנטי-פסיכוטיות - רישום, דיון ונימוק: תקין'.",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "explanation": "Characterization of a body of MOH inspection reports; the inspection DB was inaccessible (403) and the exact line was not found by search. A 2011 MOH geriatric inspection checklist PDF located on gov.il contains no antipsychotic item, so it neither supports nor contradicts the claim about current reports."
+    },
+    {
+      "id": "c5",
+      "outlet": "ynet",
+      "claim_text": "דוח של ארגון זכויות האדם Human Rights Watch מ-2018 תיעד מתן תרופות אנטי-פסיכוטיות לדיירים עם דמנציה [בבתי אבות בארה\"ב].",
+      "source_figure": "HRW, 'They Want Docile' (Feb 2018): >179,000 US nursing-home residents per week given antipsychotics without an approved diagnosis, mostly people with dementia.",
+      "verdict": "accurate",
+      "explanation": "Year, organization and subject match. Article gives no figures, so nothing numeric to misstate."
+    },
+    {
+      "id": "c6",
+      "outlet": "ynet",
+      "claim_text": "שני דוחות שפרסם במרץ השנה גוף הביקורת של משרד הבריאות האמריקני, שנשען על ממצאי פיקוח מ-40 מוסדות סיעודיים, קבע שבמקרים מסוימים ניתנו לדיירים עם דמנציה תרופות אנטי-פסיכוטיות לא לצורך רפואי.",
+      "source_figure": "HHS OIG OEI-02-23-00200 (16 Mar 2026) + OEI-02-23-00201 (Mar 2026), based on 40 focused CMS nursing-home inspections: 'Nursing homes gave antipsychotic drugs to residents with dementia to manage their behavior for the benefit of staff'; second report: inappropriate schizophrenia diagnoses used to mask misuse.",
+      "verdict": "accurate",
+      "explanation": "Agency (HHS OIG), timing (March 2026 = 'this year'), number of reports (two), basis (40 inspections) and the hedged finding ('in some cases') all match. Note: the pipeline's first-pass note said '2025' — that was an extraction error, not the article's; the article is correct. Minor nuance: OIG describes 40 inspections (purposive sample, not generalizable), which the article reasonably renders as 40 facilities."
+    },
+    {
+      "id": "c7",
+      "outlet": "ynet",
+      "claim_text": "[תגובת משרד הבריאות:] לפני כשנה הונהגה רפורמה המחייבת שעות ייעוץ גריאטרי בכל מסגרת.",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "explanation": "Attributed ministry statement, not an independent claim by the outlet. No MOH circular or announcement about mandatory geriatric-consultation hours per facility was located. Ministry's other statements (clinical judgment, medical-director responsibility) are positions, not data claims, and were not verdicted."
+    }
+  ],
+  "status": "complete",
+  "notes": "All 7 data claims verdicted (4 accurate, 3 source_not_found). Not verdicted by design: family testimonies, editorial language, ministry opinion statements. Context flag on c1: Israeli study data are from 2011 and Tel Aviv district only. Correction to fetched_body_notes: the US oversight reports are HHS OIG March 2026, not 2025.",
+  "fetched_body_notes": {
+    "ynet": "body_ok=1 (via summary extraction): cites Israeli study (2016, published ~2016): of 2,372 residents in 44 geriatric institutions, 37.3% received antipsychotics, facility range 14.8%-70.6%, linked to for-profit status and staff shortages. Ministry of Health 2022 report: one southern facility ward had 21/36 residents under 'chemical restraint'. Cites 2018 Human Rights Watch report on US nursing homes and a 2025 US government oversight finding. Ministry response: cites clinical judgment, facility medical director responsibility, and a geriatric-consultation reform introduced ~1 year earlier.",
+    "ynet_refetch_2026-12-19": "Article links the Israeli study to a Springer PDF (no authors named). MOH: 'ב-2022 היו 21 מתוך 36 הדיירים במחלקה של מוסד סיעודי בדרום תחת הגבלה כימית', report doesn't explain criteria. Other reports: boilerplate 'הוראות מתן תרופות אנטי-פסיכוטיות - רישום, דיון ונימוק: תקין'. HRW 2018 documented antipsychotics to residents with dementia (no title/figures). US: 'שני דוחות שפרסם במרץ השנה גוף הביקורת של משרד הבריאות האמריקני', based on inspection findings from 40 nursing homes, found antipsychotics in some cases given to residents with dementia without medical need. NOTE: article says 'March this year' — not 2025 as in first-pass notes."
+  }
+}

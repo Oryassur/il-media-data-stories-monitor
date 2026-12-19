@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "slug": "women-government-leadership",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 10,
+      "headline": "באוצר וגם בקריה: הנשים ששברו כל תקרת זכוכית - ומובילות מהפך בצמרת",
+      "url": "https://www.ynet.co.il/news/article/sjs8k11g11xe"
+    }
+  ],
+  "primary_source": [
+    {
+      "status": "found",
+      "url": "https://www.idi.org.il/articles/67587",
+      "title": "IDI (Prof. Ofer Kenig), 10 Dec 2026 — 38th government composition",
+      "claim_covered": "23 ministers incl. PM, historic record 10 women (43%), one more than Bennett-Lapid; outgoing gov 5 women of 33 (15%)"
+    },
+    {
+      "status": "found",
+      "url": "https://www.idi.org.il/articles/51045",
+      "title": "IDI (Shapira, Aviram-Nitzan, Gabay, Abu Asla), 2 Jul 2025 — women DGs in government ministries 2003-2025",
+      "claim_covered": "38 women of 246 DG appointments (~15%) 2003–Jul 2025; 36th (Bennett-Lapid) gov 11 women ≈39% (highest); 37th gov 2 of 48 (~4%), no woman serving as permanent DG"
+    },
+    {
+      "status": "found",
+      "url": "https://www.idi.org.il/articles/58557",
+      "title": "IDI statement, 25 Feb 2025 — on HCJ ruling (Women's Lobby, Na'amat, Forum Dvora)",
+      "claim_covered": "Feb 2025 HCJ ruling: government breached duty of adequate representation of women in senior posts, incl. ministry DGs; 6-month guidelines order. Earlier IDI count: 38 of 235 (16%)"
+    },
+    {
+      "status": "found",
+      "url": "https://www.idi.org.il/articles/58701",
+      "title": "IDI, 7 Mar 2025 — cites HCJ 1363/23 ruling dated 24 Feb 2025",
+      "claim_covered": "Case number and date of the Feb 2025 ruling"
+    },
+    {
+      "status": "found",
+      "url": "https://en.idi.org.il/articles/67767",
+      "title": "IDI (EN), 14 Dec 2026 — 'Israel Has a Record Number of Women in Government. Now Comes the Real Test'",
+      "claim_covered": "WEF Global Gender Gap Report 2026: Israel 71st overall, 93rd of 145 on Political Empowerment; 43% women ministers first time; 2 women in security cabinet; reports of 3 planned women DGs (Communications, Tourism, Economy)"
+    },
+    {
+      "status": "source_unreadable",
+      "url": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026",
+      "title": "WEF Global Gender Gap Report 2026 — Benchmarking gender gaps (primary)",
+      "claim_covered": "Israel rank 71/145 and Political Empowerment 93 — WEF site returned HTTP 403; figures corroborated via IDI EN 67767 and third-party tables (statranker, statspanda)"
+    },
+    {
+      "status": "found",
+      "url": "https://www.idi.org.il/policy/world-comparison/indexes/gender-gap-index/",
+      "title": "IDI gender-gap index page (2025 edition table)",
+      "claim_covered": "2025 edition: Israel 76th of 148 — confirms ynet used the newer 2026 edition (145 economies), not 2025"
+    },
+    {
+      "status": "found",
+      "url": "https://www.jns.org/news/israel-news/eisenkot-unveils-eight-member-security-cabinet-ahead-of-swearing-in",
+      "title": "JNS — Eisenkot unveils eight-member Security Cabinet",
+      "claim_covered": "8 members incl. Finance Min. Avisar Ben-Horin and Transport Min. Keren Terner (2 women)"
+    },
+    {
+      "status": "found",
+      "url": "https://www.timesofisrael.com/israels-first-female-finance-minister-designate-faces-broad-conflict-of-interest-hurdle/",
+      "title": "Times of Israel — Israel's first female finance minister-designate",
+      "claim_covered": "Avisar Ben Horin first female finance minister (also ynetnews bjhsibneql, i24news)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "10 of 23 ministers in the 38th (Eisenkot) government are women = 43.5%, an all-time record in both number and share",
+      "source_quote": "עשר שרות מכהנות בממשלה בראשות גדי איזנקוט, שבה 23 שרים ושרות בסך הכול ... מדובר בנתון שיא בתולדות המדינה - הן במספר השרות והן בשיעורן מכלל חברי הממשלה, שעומד על 43.5%",
+      "primary_figure": "IDI (10 Dec 2026): 23 ministers at swearing-in, 'שיא היסטורי של 10 נשים' (43%), one more than Bennett-Lapid; outgoing gov 5 of 33 (15%)",
+      "verdict": "accurate",
+      "notes": "10/23=43.48% → 43.5% is correct rounding (IDI rounds to 43%). Record in count confirmed by IDI; record in share follows since 9 women was the prior max count and no earlier gov approached 43%. Minor caveat: some pre-swearing-in reports gave 24-25 ministers; ynet's count excludes the Shas chair serving as deputy minister with minister status, consistent with IDI's 23."
+    },
+    {
+      "id": "c2",
+      "claim": "Previous record: 9 women ministers in the Bennett-Lapid government",
+      "source_quote": "השיא הקודם נרשם בממשלת בנט-לפיד, שבה כיהנו תשע שרות.",
+      "primary_figure": "IDI (10 Dec 2026): 10 is 'אחד יותר ממספרן בממשלת בנט-לפיד' → 9",
+      "verdict": "accurate",
+      "notes": "Implied 9 by IDI; consistent with the commonly reported 9 women ministers in the 36th government."
+    },
+    {
+      "id": "c3",
+      "claim": "Bennett-Lapid government appointed 11 women DGs, ~39% of its DG appointments",
+      "source_quote": "בממשלת בנט-לפיד למשל מונו 11 מנכ\"ליות של משרדי ממשלה - כ-39% מכלל מינויי המנכ\"לים באותה ממשלה.",
+      "primary_figure": "IDI (2 Jul 2025): '11 מינויים, שהם כ-39% מכלל המינויים לתפקיד זה, היו של נשים'",
+      "verdict": "accurate",
+      "notes": "Matches IDI exactly."
+    },
+    {
+      "id": "c4",
+      "claim": "IDI: 246 DGs appointed 2003-2025, only 38 women; almost a third of them in the Bennett-Lapid gov",
+      "source_quote": "לפי נתוני המכון הישראלי לדמוקרטיה, בין 2003 ל-2025 מונו 246 מנכ\"לים ורק 38 מהם היו נשים ... כמעט שליש מהן כאמור בממשלת השינוי הקודמת",
+      "primary_figure": "IDI (2 Jul 2025): 38 of 246 (~15%), 30th gov (2003) through early July 2025",
+      "verdict": "accurate",
+      "notes": "Exact match. 11/38 = 29% → 'כמעט שליש' acceptable. Note IDI's Feb 2025 release gave 38 of 235; ynet uses the later July 2025 count. Data ends July 2025, so '2003–2025' slightly overstates coverage but immaterially."
+    },
+    {
+      "id": "c5",
+      "claim": "Liran Avisar Ben Horin is the first woman in Israel's history to serve as Finance Minister",
+      "source_quote": "הפכה לירן אבישר בן חורין לאישה הראשונה בתולדות המדינה שמכהנת כשרת האוצר",
+      "primary_figure": "Times of Israel, ynetnews, i24news: 'Israel's first female finance minister'; took office ~13 Dec 2026",
+      "verdict": "accurate",
+      "notes": "Consistent across multiple outlets; no prior female finance minister in Israel."
+    },
+    {
+      "id": "c6",
+      "claim": "Security cabinet: 2 of 8 members are women = 25%",
+      "source_quote": "בקבינט המצומצם של איזנקוט, שבו חברים שמונה שרים ושרות בלבד ... מכהנות אומנם שתי נשים בלבד - אבישר בן חורין וטרנר ... ל-25%",
+      "primary_figure": "JNS/i24: 8-member security cabinet incl. Avisar Ben-Horin and Keren Terner; IDI EN: 'two of them serve in the security cabinet'",
+      "verdict": "accurate",
+      "notes": "2/8=25%. Membership per pre-swearing-in announcement; no official gov.il roster for the 38th gov found yet."
+    },
+    {
+      "id": "c7",
+      "claim": "Ayelet Shaked expected to become Defense Ministry DG — first woman in that role (with former MK Sharon Nir alongside)",
+      "source_quote": "בכפוף לאישור הממשלה, תהיה שקד האישה הראשונה שתכהן בתפקיד.",
+      "primary_figure": "No independent report of the Shaked nomination found; prior Defense Ministry DGs (e.g. Eyal Zamir, 25th DG; Amir Eshel) all men",
+      "verdict": "unsupported",
+      "notes": "The 'first woman' historical part is consistent with the all-male list of past DGs, but the nomination itself is ynet's own reporting and could not be corroborated in Hebrew/English search. Sharon Nir's role not named in the re-fetched text extraction; not independently verified."
+    },
+    {
+      "id": "c8",
+      "claim": "37th (Netanyahu) gov: of 31 ministries only 1 female DG at the time; female DG share ranged 0–5% over its term; only 3 permanent female DG appointments over 4 years; none by Nov 2025",
+      "source_quote": "מתוך 31 משרדי הממשלה כיהנה באותה העת מנכ\"לית אחת בלבד ... נע שיעור המנכ\"ליות בין 0 ל-5% בלבד ... שלוש המנכ\"ליות שמונו במינויי קבע לאורך כל ארבע שנות כהונת הממשלה היוצאת",
+      "primary_figure": "IDI (Jul 2025): 2 women of 48 DG appointments (~4%), no woman serving as permanent DG; IDI (Feb 2025): 2 women (5%); HCJ-era coverage: 0 of 29 serving DGs",
+      "verdict": "imprecise",
+      "notes": "Direction and magnitude (0–5%, none serving by late 2025) match IDI. But IDI counts 2 permanent female DG appointments (Information Ministry; Status of Women ministry) through July 2025, while ynet says 3; a third after July 2025 was not found. The '31 ministries / 1 woman' snapshot is attributed to ynet's own earlier reporting and was not independently located."
+    },
+    {
+      "id": "c9",
+      "claim": "At least 7 women selected/nominated as DGs within a week of the swearing-in (more than double the outgoing gov's 3)",
+      "source_quote": "בתוך שבוע בלבד מהשבעת ממשלת איזנקוט, פורסם על בחירתן או מועמדותן של לפחות שבע נשים",
+      "primary_figure": "IDI EN (14 Dec 2026): 'reports ... of plans to appoint three women as directors general of the Communications, Tourism, and Economy ministries'; Kipa (14 Dec): Keren Levy appointed Economy DG",
+      "verdict": "unsupported",
+      "notes": "Only 3 named women DG nominations corroborated (IDI, 14 Dec); ynet's count of ≥7 (incl. reported/candidate names) may reflect later reports but could not be verified. Not contradicted, since IDI predates ynet by several days. The 'more than double' comparison inherits the 3-vs-2 discrepancy in c8."
+    },
+    {
+      "id": "c10",
+      "claim": "Women's representation at the top political and professional echelons may jump ~300%",
+      "source_quote": "ייצוג הנשים בצמרת הדרג הפוליטי והמקצועי עשוי לזנק בכ-300%",
+      "primary_figure": "No basis stated. Computable comparisons: ministers 5→10 (+100%), share 15%→43% (~+190%); DGs 1→7+ (+600%) or 3→7 (+133%)",
+      "verdict": "unsupported",
+      "notes": "No baseline or calculation given in the article; none of the available figures yields ~300%. Projection-style claim, not judged as false."
+    },
+    {
+      "id": "c11",
+      "claim": "February 2025 HCJ ruling: government violated duty of adequate representation, applying also to DG appointments",
+      "source_quote": "בפברואר 2025 קיבל בג\"ץ את עתירתן של שדולת הנשים, נעמת ופורום דבורה ... הורה למדינה לגבש בתוך שישה חודשים הנחיות",
+      "primary_figure": "HCJ 1363/23 Women's Lobby v. Government of Israel, ruling 24 Feb 2025 (IDI 58701; IDI 58557 dated 25 Feb 2025); holding covers ministry DG and tender-exempt posts; 6-month guidelines order",
+      "verdict": "accurate",
+      "notes": "Petitioners, date, scope and remedy all match. Court ordered guidelines rather than voiding appointments; ynet's wording ('קיבל את עתירתן') is a fair summary."
+    },
+    {
+      "id": "c12",
+      "claim": "WEF Global Gender Gap report (published in the past year): Israel 71st of 145 overall, 93rd in political empowerment",
+      "source_quote": "דירג את ישראל במקום ה-71 בעולם מתוך 145 מדינות ... במקום ה-93 בעולם",
+      "primary_figure": "WEF GGGR 2026: Israel 71st overall (71.7%), 93rd of 145 Political Empowerment — per IDI EN 14 Dec 2026 and third-party tables; 2025 edition had Israel 76th of 148",
+      "verdict": "accurate",
+      "notes": "Correct (2026) edition. WEF primary page blocked (403), so figures rest on IDI's citation plus third-party reproductions. Context point (not an error): the 2026 index reflects the outgoing gov's data (15% women ministers), so the low political-empowerment rank predates — and is not in tension with — the new record; ynet presents it as background, not as a contradiction."
+    }
+  ],
+  "status": "complete",
+  "fetched_body_notes": {
+    "ynet": "body_ok=1 (via summary extraction): Liran Avishar Ben Horin = first woman Finance Minister. Ayelet Shaked expected to become first woman Defense Ministry director-general. 10 of 23 ministers in current government are women = 43.5%, described as an all-time record (previous record: 9 women in Bennett-Lapid government). Security cabinet: 2 of 8 ministers are women (25%). Claims Israel Democracy Institute data: 246 director-generals appointed 2003-2025, of whom 38 were women. WEF Global Gender Gap report: Israel ranked 71st of 145 countries overall, 93rd in political empowerment. Bennett-Lapid government appointed 11 women director-generals (~39% of appointments)."
+  },
+  "article_refetch": {
+    "status": "ok",
+    "url": "https://www.ynet.co.il/news/article/sjs8k11g11xe",
+    "author": "אופיר יונתן",
+    "notes": "Re-fetched 2026-12-19. Confirms all first-pass figures. Additional claims: 'ייצוג הנשים ... עשוי לזנק בכ-300%'; Netanyahu (37th) gov started with 5 women ministers; 3 permanent female DG appointments in outgoing gov over 4 years; Nov 2025 zero female DGs; 'כמעט שליש' of IDI's 38 women DGs were in Bennett-Lapid gov (11/38=29%). DG figures for 37th gov attributed to ynet's own earlier reporting. WEF report described as 'שהתפרסם בשנה האחרונה' (no year named). Sharon Nir not named in WebFetch extraction (only 'a colleague' expected on 14th floor) — not judged."
+  },
+  "notes": "All 12 claims verdicted. Residual caveats: WEF 2026 primary page returned 403 (figures corroborated via IDI EN 67767 + third-party tables); Shaked/Defense DG nomination and the '≥7 women DGs' count could not be independently corroborated; ynet's '3 permanent female DGs in 37th gov' vs IDI's 2 (as of Jul 2025) unresolved; '300%' has no stated basis.",
+  "verdict_summary": {
+    "accurate": 8,
+    "imprecise": 1,
+    "unsupported": 3
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-19",
+  "slug": "real-estate-north-jump",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "המרכז קפוא, הדרום התייקר — ודווקא פה יש זינוק של 50%",
+      "url": "https://www.themarker.com/realestate/2026-12-18/ty-article-magazine/.highlight/000001a2-8333-d2a0-a7f3-9bb7e0640000"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "publisher": "הלשכה המרכזית לסטטיסטיקה (CBS Israel)",
+    "title": "דירות בעסקאות נדל\"ן - אוגוסט-אוקטובר 2026 (הודעה לתקשורת 398/2026)",
+    "date": "2026-12-10",
+    "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/398/04_26_398b.pdf",
+    "read": "full PDF downloaded and text-extracted (pdftotext)",
+    "key_figures": {
+      "north_district_new_dwellings_aug_oct_2026": 1363,
+      "north_district_new_dwellings_change_vs_may_jul_2026_pct": 51.1,
+      "north_district_new_dwellings_may_jul_2026_implied": 902,
+      "north_district_secondhand_change_pct": -9.7,
+      "other_districts_new_dwellings_change_pct": {
+        "ירושלים": 7.0,
+        "חיפה": 8.5,
+        "המרכז": -3.0,
+        "תל אביב": -45.1,
+        "הדרום": -23.2,
+        "יו\"ש": -24.3
+      },
+      "national_new_dwellings_change_pct": -11.9,
+      "national_new_dwellings_change_seasonally_adjusted_pct": -6.3,
+      "akko_new_dwellings": {
+        "aug_oct": 443,
+        "may_jul": 104,
+        "change_pct": 326.0
+      },
+      "nahariya_new_dwellings": {
+        "aug_oct": 162,
+        "may_jul": 118,
+        "change_pct": 37.3
+      },
+      "national_october_2026_only": {
+        "total": 6930,
+        "new": 3160
+      }
+    },
+    "notes": "The 51.1% is a THREE-MONTH vs THREE-MONTH comparison (Aug-Oct 2026 vs May-Jul 2026), raw (not seasonally adjusted), counting transactions (sales volume), not prices. The release contains no October-only regional figure. Secondary confirmation: nadlancenter.co.il/article/16080 (10.12.26) reports the same 51.1%/1,363 for the Northern district. No Ministry of Finance Chief Economist regional figure needed — CBS is the originating source.",
+    "secondary_sources": [
+      "https://www.nadlancenter.co.il/article/16080"
+    ]
+  },
+  "claims": [
+    {
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "claim_text": "ודווקא פה יש זינוק של 50% — metric unnamed, juxtaposed with 'הדרום התייקר' (a price claim)",
+      "aspect": "what the figure measures (sales volume vs price)",
+      "source_figure": "CBS 398/2026: Northern district new-dwelling SALES (transaction count) +51.1%, Aug-Oct vs May-Jul 2026",
+      "verdict": "imprecise",
+      "reasoning": "The number corresponds to a real CBS figure, but it is a count of new-apartment transactions, not a price change. The homepage headline names no metric and sets it right after 'הדרום התייקר', a price statement, so a reader can easily take it as a 50% price jump. Nothing is fabricated; the metric is just left out, and the framing invites a price reading. The article-page headline drops the 50% entirely, and the lede names the metric correctly.",
+      "confidence": "high",
+      "id": "c1"
+    },
+    {
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "claim_text": "זינוק של 50% (headline) vs 51% (lede)",
+      "aspect": "numeric rounding",
+      "source_figure": "51.1%",
+      "verdict": "accurate",
+      "reasoning": "50% is a conservative round-down of the CBS 51.1%, and 51% in the lede is the standard rounding. The difference is immaterial and does not inflate the figure.",
+      "confidence": "high",
+      "id": "c2"
+    },
+    {
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "claim_text": "הצפון רשם באוקטובר זינוק של 51% במכירות של דירות חדשות",
+      "aspect": "timeframe",
+      "source_figure": "CBS: +51.1% is Aug-Oct 2026 (three months, 1,363 units) vs May-Jul 2026 (~902); the release has no October-only regional figure",
+      "verdict": "imprecise",
+      "reasoning": "The metric (new-apartment sales) and the number (51%) match CBS, but CBS reports the figure for a three-month window (Aug-Oct vs the previous three months), not for October. Placing it 'in October' mislabels the period. Caveat: the paywalled body might contain a separate October-only figure that I could not see. nadlancenter reports 620 new units sold in the North in October, but that is not in the CBS press-release text. Even so, the exact 51% matches the three-month comparison.",
+      "confidence": "medium-high",
+      "id": "c3"
+    },
+    {
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "claim_text": "המרכז קפוא, הדרום התייקר — ודווקא פה יש זינוק של 50%: the North's jump framed as a regional trend comparable to the others",
+      "aspect": "single month vs trend / selection",
+      "source_figure": "CBS district table: North +51.1% (largest rise of any district); Center -3.0%; Tel Aviv -45.1%; South -23.2% (new-dwelling sales, Aug-Oct vs May-Jul, raw). National new-dwelling change -11.9% raw, -6.3% seasonally adjusted",
+      "verdict": "accurate",
+      "reasoning": "The figure is not cherry-picked. It is CBS's own standard three-month district comparison, and the North really is the outlier, the only district with a large rise in new-home sales. It also covers three months, not a single month, so it is more durable than the 'October' wording suggests. Limits the reader is not told: the comparison is raw (not seasonally adjusted); the base is low (about 902 units in May-Jul); and the rise comes mostly from one city (see c5). The lede itself caveats 'עדיין לא מדובר בפריחה'. Out of scope and not verified: whether 'הדרום התייקר' (prices) holds in CBS price data. In sales terms, the South fell.",
+      "confidence": "medium-high",
+      "id": "c4"
+    },
+    {
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "claim_text": "הנתונים החזקים נובעים בעיקר משכונות חדשות בעכו ובנהריה",
+      "aspect": "attribution / concentration",
+      "source_figure": "CBS Table B: Akko new dwellings 443 (vs 104, +326%); Nahariya 162 (vs 118, +37.3%). North district increase ≈ 1,363 − 902 = ~461 units; Akko +339 (~74% of the increase), Nahariya +44 (~10%), together ~83%",
+      "verdict": "accurate",
+      "reasoning": "CBS city data confirms the North's jump comes overwhelmingly from Akko, with Nahariya a smaller contributor. Together they account for about 83% of the district's increase (my calculation from the CBS tables). Taken together with the headline, this means the regional '50%' rests largely on one city's new neighborhoods, which supports the lede's 'not yet a boom'. CBS gives city-level totals only, so the 'new neighborhoods' detail cannot be checked against CBS, but it is plausible: these are new-dwelling sales.",
+      "confidence": "high",
+      "id": "c5"
+    },
+    {
+      "claim_origin": "body",
+      "outlet": "themarker",
+      "claim_text": "Photo caption: שכונת רמות ים במזרח עכו — ~8,000 דירות ו~30,000 תושבים",
+      "aspect": "project scale (not the 50% claim)",
+      "source_figure": "Secondary coverage (nadlancenter.co.il/article/1377, /article/6589; calcalist) of the east-Akko VATMAL plan (approved by the Haifa district committee): ~8,000 housing units, ~30,000 residents, branded 'שערי עכו' / Akko East",
+      "verdict": "imprecise",
+      "reasoning": "The scale (8,000 units / 30,000 residents for the new east-Akko neighborhood) matches the planning coverage. I found no source tying the name 'רמות ים' to the whole 8,000-unit plan: it appears as a project or area location on Yad2, and the plan is usually called 'שערי עכו'. The name may be a newer branding (a branding process for the neighborhood was reported). Low stakes and unrelated to the 50% claim. No primary planning document was read.",
+      "confidence": "low-medium",
+      "id": "c6"
+    }
+  ],
+  "status": "complete",
+  "fetched_body_notes": {
+    "themarker": "body_ok=0 (article paywalled, only lead paragraph visible). Visible lead states: 'הצפון רשם באוקטובר זינוק של 51% במכירות של דירות חדשות' (North recorded a 51% jump in new-apartment SALES in October) — note headline says 'זינוק של 50%' and frames it ambiguously (could be read as a price jump rather than a sales-volume jump); body figure is 51%, about sales volume for one month (October), concentrated mainly in new neighborhoods in Akko/Nahariya. Lead explicitly says 'עדיין לא מדובר בפריחה' (not yet a boom).",
+    "themarker_refetch_2026-12-19": "Re-fetch still paywalled: only lede, photo caption and a truncated 'summary' box (about a HaShomer HaTzair group buying 16 apartments in Osishkin neighborhood, Nahariya). No data source cited in accessible text. NOTE: article-page headline differs from homepage teaser: 'השוק במרכז קפוא, הדרום התייקר — היה לנו ברור שהביקוש ינדוד לצפון' (the '50%' appears only in the homepage headline). Byline: Shlomit Tsur, 2026-12-18 06:03."
+  },
+  "audit_summary": {
+    "verdicts": {
+      "c1": "imprecise",
+      "c2": "accurate",
+      "c3": "imprecise",
+      "c4": "accurate",
+      "c5": "accurate",
+      "c6": "imprecise"
+    },
+    "bottom_line": "The 50% is a real CBS figure (North district new-dwelling SALES +51.1%, Aug-Oct vs May-Jul 2026), but the homepage headline leaves out the metric and invites a price reading (imprecise). The lede misplaces it as 'in October' (imprecise; it is a three-month comparison). The rise is about 83% driven by Akko and Nahariya, mostly Akko."
+  }
+}

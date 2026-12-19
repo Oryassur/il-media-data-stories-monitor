@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-19",
+  "slug": "bondi-sydney-inquiry",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 5,
+      "headline": "דוח טבח סידני קבע: \"מודיעינית, אי אפשר היה למנוע\" 350 עדויות, אלף עמודים: שנה אחרי טבח חנוכה, פורסמו מסקנות הוועדה. \"הצבת עוד שוטרים לא הייתה משנה את התוצאה\"",
+      "url": "https://www.ynet.co.il/news/article/bjgz9zgwqe"
+    },
+    {
+      "outlet": "walla",
+      "rank": 4,
+      "headline": "הטבח בקהילה היהודית בבונדי: פורסמו ממצאי ועדת החקירה",
+      "url": "https://news.walla.co.il/news/world/383966610"
+    },
+    {
+      "outlet": "n12",
+      "rank": 18,
+      "headline": "ועדת החקירה קבעה: לא היה כשל מודיעיני בפיגוע הרצחני",
+      "url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+    "title": "Royal Commission on Antisemitism and Social Cohesion delivers final report — as it happened (ABC News, 18 Dec 2026)",
+    "note": "Official report site asc.royalcommission.gov.au returned HTTP 403; ABC Australia live coverage quoting the report verbatim used as primary-quality source."
+  },
+  "claims": [
+    {
+      "claim_text": "הצבת עוד שוטרים לא הייתה משנה את התוצאה",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"not clear whether the attack would have unfolded differently with more officers present\" (Bell, quoted by ABC)",
+      "verdict": "overstated",
+      "note": "The report says the effect of more officers is unclear; the ynet homepage headline turns that into a categorical 'would not have changed the outcome'. The ynet body itself is closer ('לא בהכרח'), so headline and body diverge."
+    },
+    {
+      "claim_text": "שוטרים נוספים לא בהכרח היו משנים את התוצאה, כי אקדחיהם לא היו מענה הולם לרובי התוקפים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"not clear whether the attack would have unfolded differently with more officers present\"; pistols \"were no match for the shooters' rifles\"",
+      "verdict": "accurate",
+      "note": "Body wording ('not necessarily') matches the report's uncertainty and the pistols-vs-rifles reasoning."
+    },
+    {
+      "claim_text": "מודיעינית, אי אפשר היה למנוע",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"no reasonable basis\" for concluding the attack might have been prevented \"but for some intelligence failure\"",
+      "verdict": "overstated",
+      "note": "The report found no reasonable basis to conclude intelligence failure made the attack preventable — an absence-of-basis finding. The headline recasts it as an affirmative 'it could not have been prevented'; a ~200-page confidential section remains unpublished and ABC notes questions remain about security agencies."
+    },
+    {
+      "claim_text": "ועדת החקירה קבעה - לא היה כשל מודיעיני בפיגוע בסידני",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"no reasonable basis\" ... \"but for some intelligence failure\"; ABC Listen: \"no intelligence failure was identified\"",
+      "verdict": "overstated",
+      "note": "The report did not identify an intelligence failure (public volume) and found no basis to say one caused the attack; it did not affirmatively rule out any failure. Mild overstatement of certainty (article title as currently published)."
+    },
+    {
+      "claim_text": "ועדת החקירה קבעה: לא היה כשל מודיעיני בפיגוע הרצחני",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm",
+      "source_figure": "\"no reasonable basis\" ... \"but for some intelligence failure\"; ABC Listen: \"no intelligence failure was identified\"",
+      "verdict": "overstated",
+      "note": "Same as ynet title: 'no failure identified / no basis to say preventable' becomes categorical 'there was no intelligence failure'. The mako article headline ('לא נגרם בגלל כשל מודיעיני') and body quote the finding correctly."
+    },
+    {
+      "claim_text": "אין בסיס סביר לקבוע כי ניתן היה למנוע את המתקפה בבונדיי אלמלא כשל מודיעיני כלשהו",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"no reasonable basis\" for concluding the attack might have been prevented \"but for some intelligence failure\"",
+      "verdict": "accurate",
+      "note": "Faithful Hebrew rendering of Bell's finding."
+    },
+    {
+      "claim_text": "הפיגוע לא נגרם בגלל כשל מודיעיני; אין בסיס סביר להאמין שניתן היה למנוע אלמלא כשל מודיעיני; לא ניתן לקבוע שמשאבי סיכול נוספים היו מונעים",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm",
+      "source_figure": "no reasonable basis that more counter-terrorism resources for ASIO, the AFP or NSW Police would have detected and prevented it",
+      "verdict": "accurate",
+      "note": "Matches both the intelligence and the resourcing findings as reported by ABC."
+    },
+    {
+      "claim_text": "350 עדויות, אלף עמודים",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"nearly 350 witnesses\"; report of \"more than 1,000 pages\"",
+      "verdict": "accurate",
+      "note": "Within normal rounding."
+    },
+    {
+      "claim_text": "יותר מ-20,000 פניות, כ-350 עדים, 1,000 עמודים, 74 המלצות",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"More than 20,000 written submissions, nearly 350 witnesses\"; 74 recommendations; more than 1,000 pages",
+      "verdict": "accurate",
+      "note": "All four figures match ABC's reporting of the report."
+    },
+    {
+      "claim_text": "מעל 1,000 עמודים, יותר מ-20,000 מסמכים, קרוב ל-350 עדים (במקום אחר 'מאות'), 60 ימי דיונים, 74 המלצות",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm",
+      "source_figure": "more than 1,000 pages; >20,000 submissions; nearly 350 witnesses; 60 hearing days (ABC elsewhere: 62); 74 recommendations",
+      "verdict": "accurate",
+      "note": "All figures match; 'hundreds' is consistent with ~350. ABC gives both 60 and 62 hearing days, so 60 is within rounding."
+    },
+    {
+      "claim_text": "הצבתם של ארבעה שוטרים בלבד באירוע חנוכה הייתה בלתי מספקת",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"The planned allocation of police to attend Chanukah by the Sea\" inadequate; four armed police at the scene when the first shot was fired",
+      "verdict": "accurate",
+      "note": "Matches the inadequacy finding and the four-officer count."
+    },
+    {
+      "claim_text": "פריסת המשטרה באירוע הייתה בלתי מספקת, אך לא ברור אם שוטרים נוספים היו משנים את התוצאה",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm",
+      "source_figure": "allocation inadequate; \"not clear whether the attack would have unfolded differently with more officers present\"",
+      "verdict": "accurate",
+      "note": "Matches the report's wording, including the uncertainty."
+    },
+    {
+      "claim_text": "בתוך 29 שניות מרגע הירי הראשון נפגעו 11 בני אדם, 10 מהם באופן קטלני",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "\"Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally.\"",
+      "verdict": "accurate",
+      "note": "Exact match to Bell's report as quoted by ABC."
+    },
+    {
+      "claim_text": "ליקויים בתהליך מתן רישיון הנשק לאחד היורים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjgz9zgwqe",
+      "source_figure": "processes that led to Sajid Akram obtaining a licence \"flawed\"; \"The failure was one of process and not that of any individual\"",
+      "verdict": "accurate",
+      "note": "Matches; ynet's added 'police did not act with maximum efficiency' is consistent with the process-failure finding."
+    },
+    {
+      "claim_text": "תהליכי הרישוי היו פגומים; ההחלטה הנכונה הייתה לסרב לרישיון",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-b3195e0154682a1033.htm",
+      "source_figure": "\"the correct decision would have been to refuse to grant the licence\"",
+      "verdict": "accurate",
+      "note": "Exact match. (Report adds that whether refusal would have prevented the attack 'is unknown' — not claimed otherwise by mako.)"
+    }
+  ],
+  "status": "complete",
+  "outlet_access": {
+    "ynet": {
+      "body_ok": 1
+    },
+    "n12": {
+      "body_ok": 1
+    },
+    "walla": {
+      "body_ok": 0,
+      "note": "Article URL 301-redirects to walla.co.il homepage; only homepage headline text available. Headline ('פורסמו ממצאי ועדת החקירה') carries no judgable data claim."
+    }
+  },
+  "scope_exclusions": "Not verdicted: attack casualty figures (15 killed, 57 injured — single-incident event measurement; note ABC cites an AFP statement referring to 16 deaths, likely including an attacker); Albanese's AUD 310m ASIO pledge and 'supports in principle' (government announcement/logistics, though ABC confirms both); dates, chair identity, framing. walla: no body access, headline has no data claim."
+}

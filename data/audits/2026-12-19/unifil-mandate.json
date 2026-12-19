@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-19",
+  "slug": "unifil-mandate",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 11,
+      "headline": "מועצת הביטחון אישרה: מנדט יוניפי\"ל בלבנון יסתיים בסוף החודש",
+      "url": "https://news.walla.co.il/news/world/383966667"
+    },
+    {
+      "outlet": "haaretz",
+      "rank": 2,
+      "headline": "מועצת הביטחון של האו\"ם אישרה הארכת חלק מהסמכויות של יוניפי\"ל בלבנון",
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-8a11-deb3-adbe-ced53b820000"
+    },
+    {
+      "outlet": "n12",
+      "rank": 5,
+      "headline": "סוף עידן בלבנון: ההכרעה של מועצת הביטחון ההחלטה האחרונה של האו\"ם בנוגע ליוניפי\"ל? \"נסיגה הדרגתית - בשנה הבאה\"",
+      "url": "https://www.mako.co.il/news-world/2026_q4/Article-7d80b5cf54a82a1033.htm"
+    },
+    {
+      "outlet": "ynet",
+      "rank": 14,
+      "headline": "האו\"ם אישר את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
+      "url": "https://www.ynet.co.il/news/article/hksdblqzqg"
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "title": "Adopting Resolution 2844 (2026), Security Council Authorizes United Nations Interim Force in Lebanon to Carry Out More Tasks during Its Drawdown, Withdrawal",
+    "type": "UN press release (meetings coverage), read via verbatim mirror; press.un.org original and peacekeeping.un.org (403) not directly fetchable",
+    "symbol": "S/RES/2844 (2026)",
+    "urls": [
+      "https://www.nationaltribune.com.au/adopting-resolution-2844-2026-security-council-authorizes-united-nations-interim-force-in-lebanon-to-carry-out-more-tasks-during-its-drawdown-withdrawal",
+      "https://peacekeeping.un.org/en/news/lebanon-warns-of-vacuum-we-must-avoid-as-un-peacekeepers-prepare-to-leave",
+      "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+    ],
+    "key_facts": {
+      "adopted": "2026-12-18, French draft",
+      "vote": "13 in favour, 0 against, 2 abstentions (China, Russian Federation)",
+      "mandate_end": "31 Dec 2026 (unchanged from res. 2790 of Aug 2025)",
+      "withdrawal": "gradual through 2027, completed by 31 Dec 2027; liquidation to begin no later than 31 Dec 2027; Council to decide on follow-on support by 31 Mar 2027",
+      "tasks_during_drawdown": "demining/EOD and engineering support to LAF south of Litani; maritime support incl. counter-smuggling; humanitarian convoy escort / civilian protection; liaison with LAF and IDF limited to de-conflicting UNIFIL's own activities; informing Council of major developments south of Litani as transitional measure",
+      "extension_language": "these activities 'do not constitute an extension of its mandate' (UN press release); earlier drafts' 1701 monitoring role removed at US insistence (Arab News)"
+    }
+  },
+  "claims": [
+    {
+      "outlet": "n12",
+      "claim": "ההחלטה התקבלה פה אחד – כל 15 חברות המועצה הצביעו בעד",
+      "claim_type": "vote_count",
+      "source_value": "13 בעד, 0 נגד, 2 נמנעות (סין, רוסיה)",
+      "verdict": "contradicted",
+      "explanation": "The UN press release and Arab News both report 13-0-2 with China and Russia abstaining; ynet reported this correctly. Unanimous 15-0 is wrong."
+    },
+    {
+      "outlet": "haaretz",
+      "claim": "Headline: מועצת הביטחון אישרה הארכת חלק מהסמכויות של יוניפי\"ל",
+      "claim_type": "resolution_substance",
+      "source_value": "Tasks during drawdown 'do not constitute an extension of its mandate'; mandate still ends 31 Dec 2026",
+      "verdict": "misinterpreted",
+      "explanation": "The resolution text explicitly says the drawdown tasks are not an extension of the mandate, and some (convoy escort, maritime counter-smuggling) are new authorizations, not prolonged ones. Haaretz's own lede ('להשאיר בידי יוניפי\"ל חלק מסמכויותיו גם אחרי סיום המנדט') is closer to the text, but the headline frames it as an extension."
+    },
+    {
+      "outlet": "haaretz",
+      "claim": "Body: UNIFIL keeps a role of updating the Council south of the Litani re: Res. 1701 implementation and coordinating between LAF and IDF",
+      "claim_type": "resolution_substance",
+      "source_value": "Transitional duty to inform the Council of 'major developments south of the Litani'; liaison limited to de-conflicting UNIFIL's own activities; 1701 monitoring role removed from final text",
+      "verdict": "imprecise",
+      "explanation": "The reporting and liaison functions exist but are narrower than described. The final text dropped the earlier draft's 1701 monitoring role, and liaison only de-conflicts UNIFIL's own withdrawal."
+    },
+    {
+      "outlet": "ynet",
+      "claim": "Headline: האו\"ם אישר את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
+      "claim_type": "resolution_substance",
+      "source_value": "Limited, conditional tasks during a withdrawal ending 31 Dec 2027; not a mandate extension",
+      "verdict": "imprecise",
+      "explanation": "The headline suggests ongoing operation in general. The resolution only lets the force carry out limited tasks while it withdraws. Ynet's body is accurate: it gives the vote as 13-0-2, the 2027 drawdown and the specific tasks."
+    },
+    {
+      "outlet": "walla",
+      "claim": "Headline: מנדט יוניפי\"ל בלבנון יסתיים בסוף החודש",
+      "claim_type": "date",
+      "source_value": "Mandate ends 31 Dec 2026, unchanged",
+      "verdict": "accurate",
+      "explanation": "Literally correct. The resolution does not change the 31 Dec 2026 mandate end. The headline leaves out that the force stays through 2027 to withdraw and carry out limited tasks. Only the headline was checked: the article URL redirects to the homepage."
+    },
+    {
+      "outlet": "n12",
+      "claim": "Lede/headline: נסיגה הדרגתית של כוחות יוניפי\"ל – בשנה הבאה (במהלך 2027)",
+      "claim_type": "date",
+      "source_value": "Gradual withdrawal through 2027, completed by 31 Dec 2027",
+      "verdict": "accurate",
+      "explanation": "Matches the resolution timeline."
+    },
+    {
+      "outlet": "ynet",
+      "claim": "מספר ההחלטה 2844; 13 בעד, אפס נגד, סין ורוסיה נמנעו",
+      "claim_type": "vote_count",
+      "source_value": "S/RES/2844 (2026); 13-0-2 (China, Russia)",
+      "verdict": "accurate",
+      "explanation": "Matches the UN press release."
+    }
+  ],
+  "status": "complete",
+  "notes": "Not excluded under detect-exclusion: the outlets do not mechanically restate the resolution. They diverge on its substance: Walla says the mandate ends, Haaretz calls it an extension of powers (the text explicitly says it is not an extension), ynet says UNIFIL will continue operating, and N12 says gradual withdrawal. They also diverge on a hard number: N12 says unanimous 15-0, ynet and the UN say 13-0-2. The best match to the text is N12's lede (gradual withdrawal through 2027, apart from its wrong vote count) and ynet's body. Haaretz's headline is the most misleading. Barrot's quote ('good news', orderly withdrawal through 2027 without a security vacuum) appears the same in ynet and N12 and was not verdicted (quote/framing). Primary: UN press release on S/RES/2844 (2026), read via a verbatim mirror, since press.un.org/peacekeeping.un.org were not directly fetchable (403). Haaretz is paywalled, so its body was read only partially."
+}

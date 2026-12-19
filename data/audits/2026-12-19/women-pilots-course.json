@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-19",
+  "slug": "women-pilots-course",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 5,
+      "headline": "שיא של 15 שנה לנשים בקורס טיס - ונתוני ההצלחה לראשונה מ-2011, חמש נשים יקבלו כנפיים. שתי טייסות סיפרו על הדרך, הקשיים והאתגרים: \"לומדות להתמודד גם עם כישלון\"",
+      "url": "https://www.ynet.co.il/news/article/yokra14994442"
+    },
+    {
+      "outlet": "walla",
+      "rank": 8,
+      "headline": "חמש טייסות יסיימו את הקורס: אז למה בצה\"ל מצננים את ההתלהבות?",
+      "url": "https://news.walla.co.il/news/military/383966641"
+    }
+  ],
+  "primary_source": {
+    "status": "source_not_found",
+    "summary": "No IDF Spokesperson / IAF Flight Academy release with course-193 (Dec 2026) intake or completion figures was found online (Hebrew + English searches). ynet itself attributes the success-rate figures to its own check ('בדיקת ynet ו\"ידיעות אחרונות\"'), not to the IDF; IAF is credited only for photos. Historical figures were cross-checked against earlier reporting (same publisher group, so corroborating but not independent):",
+    "corroborating_sources": [
+      {
+        "url": "https://www.ynet.co.il/yedioth/article/yokra14436320",
+        "date": "2025-07-10",
+        "supports": "Course 190: 23 women/240 men started; 3 women/34 men finished; 13% vs 14%. Also: over last 10 courses 'ממוצע הבוגרות שמסיימות את הקורס עומד על 7%' (ambiguous metric)."
+      },
+      {
+        "url": "https://www.ynetnews.com/article/h1atxkh7zx",
+        "date": "2026-07 (ceremony ~2026-07-08, per photo paths)",
+        "supports": "Course 192: 215 men/12 women started; 38 men/2 women finished; 17.6% vs 16.6%. Identifies the 'July 2026' course in the Dec-2026 article as course 192."
+      },
+      {
+        "url": "https://www.jta.org/2011/12/29/israel/five-israeli-women-get-their-wings",
+        "date": "2011-12-29",
+        "supports": "'A record five women were awarded their pilots wings' in Dec 2011 — baseline for 'first since 2011'."
+      }
+    ],
+    "not_found": "Course 191 figures (18.18% vs 14.35%) and course 193 (current) intake/completion counts: no independent or official source located.",
+    "article_fetch": {
+      "ynet": "body_ok=1, re-fetched 2026-12-19 via WebFetch; article dated 18.12.26 00:00 (not 19.12)",
+      "walla": "body_ok=0 — re-fetch 2026-12-19 returned 301 to https://www.walla.co.il/ ; headline-only check"
+    }
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "outlet": "ynet",
+      "location": "lede + headline",
+      "claim": "Women's success rate in the current course is double the men's (כפולים משל הגברים), presented as the story's data finding.",
+      "verdict": "cherry_picked",
+      "severity": "high",
+      "evidence": "Arithmetic for the current course alone holds: 33.3% (5/15) vs 15.5% (~34/220), ratio ≈2.15. But the same article reports the three preceding consecutive courses: 190: 13.0% vs 14.2% (women lower); 191: 18.18% vs 14.35%; 192: 16.7% vs 17.7% (women lower). Pooling the three courses with known counts (190, 192, current): women 10/50 = 20% vs men 106/675 = 15.7% — ratio ~1.3, not 2. The 'double' rests on 5 graduates out of 15; one fewer graduate would make it 26.7%. One-sided Fisher exact test 5/15 vs 34/220: p≈0.08 (not significant at 5%). Self-selection caveat (service compulsory for men, voluntary for women) appears only deep in the article via a quoted officer. Headline/lede elevate the single outlier course; the body's own multi-course data show near-parity (~1 pp gap in two of four courses).",
+      "sources": [
+        "https://www.ynet.co.il/news/article/yokra14994442",
+        "https://www.ynet.co.il/yedioth/article/yokra14436320",
+        "https://www.ynetnews.com/article/h1atxkh7zx"
+      ]
+    },
+    {
+      "id": "c2",
+      "outlet": "ynet",
+      "location": "lede",
+      "claim": "For the first time since 2011, five women will receive wings (לראשונה מ-2011, חמש נשים יקבלו כנפיים); last time five women aircrew finished was 2011.",
+      "verdict": "accurate",
+      "severity": "none",
+      "evidence": "JTA 2011-12-29: 'A record five women were awarded their pilots wings' (Dec 2011). Intervening courses reported fewer (e.g. 4 in course 182/2021, 4 in 183, 2 in Dec 2022, 3 in 190, 2 in 192). '5 women' is consistent with 15 starters × 33.3%. Caveat: the 2026 count of 5 itself is not confirmed by an official IDF source; ynet's own body says 'נשות צוות אוויר' (aircrew) — could include navigators.",
+      "sources": [
+        "https://www.jta.org/2011/12/29/israel/five-israeli-women-get-their-wings",
+        "https://www.ynet.co.il/news/article/yokra14994442"
+      ]
+    },
+    {
+      "id": "c3",
+      "outlet": "ynet",
+      "location": "headline",
+      "claim": "'שיא של 15 שנה לנשים בקורס טיס - ונתוני ההצלחה לראשונה מ-2011' — a 15-year high, with the success data 'first since 2011'.",
+      "verdict": "imprecise",
+      "severity": "medium",
+      "evidence": "What reached a 15-year level is the NUMBER of women graduates (5, tying — not exceeding — the 2011 record). The headline attaches 'first since 2011' to 'נתוני ההצלחה' (success data/rate), but the article provides no success-rate series back to 2011; the only 2011 reference in the body is the count of five graduates. 'שיא' (record) is loose: it equals the 2011 figure. Number of women participants (15) is not a 15-year high either — course 190 had 23.",
+      "sources": [
+        "https://www.ynet.co.il/news/article/yokra14994442",
+        "https://www.jta.org/2011/12/29/israel/five-israeli-women-get-their-wings"
+      ]
+    },
+    {
+      "id": "c4",
+      "outlet": "ynet",
+      "location": "body",
+      "claim": "Current course (193): 220 men started (15.5% success), 15 women started (33.3% success).",
+      "verdict": "source_not_found",
+      "severity": "low",
+      "evidence": "Attributed to ynet/Yedioth's own check; no IDF Spokesperson or IAF release with course-193 intake/completion counts found online in Hebrew or English searches (spokesperson figures may have been press-only). Internally consistent: 5/15 = 33.3%; 15.5% × 220 ≈ 34 men.",
+      "sources": [
+        "https://www.ynet.co.il/news/article/yokra14994442"
+      ]
+    },
+    {
+      "id": "c5",
+      "outlet": "ynet",
+      "location": "body",
+      "claim": "Course 190 (ended Jul 2025): 23 women started, 3 finished (13%); 240 men started, 34 finished (14%).",
+      "verdict": "accurate",
+      "severity": "none",
+      "evidence": "Matches ynet/Yedioth 2025-07-10 exactly: 'את קורס 190 התחילו 23 נשים ו-240 גברים ... 3 נשים ו-34 גברים'; '13% ... ו-14%'. Exact: 13.0% vs 14.2%. (Same publisher; not an official IDF document.)",
+      "sources": [
+        "https://www.ynet.co.il/yedioth/article/yokra14436320"
+      ]
+    },
+    {
+      "id": "c6",
+      "outlet": "ynet",
+      "location": "body",
+      "claim": "Course a year later (Jul 2026): 12 women started, 2 finished (16%); 215 men started, 38 finished (17%); one-point gap.",
+      "verdict": "imprecise",
+      "severity": "low",
+      "evidence": "Counts match ynetnews Jul 2026 report on Flight Course 192 (215 men/38; 12 women/2). Percentages are truncated: 2/12 = 16.7%, 38/215 = 17.7% (ynetnews: 16.6% / 17.6%); conventional rounding would be 17% vs 18%. The ~1 pp gap is correct. Article does not name it as course 192, obscuring that 190–193 are four consecutive courses.",
+      "sources": [
+        "https://www.ynetnews.com/article/h1atxkh7zx"
+      ]
+    },
+    {
+      "id": "c7",
+      "outlet": "ynet",
+      "location": "body",
+      "claim": "Course 191: women 18.18% success vs men 14.35% ('joined this trend').",
+      "verdict": "source_not_found",
+      "severity": "low",
+      "evidence": "No independent or official figures for course 191 located. Note internal inconsistency: the article says 191 'joined this trend' (the ~1 pp parity of 190/192), but 18.18% vs 14.35% is a 3.8 pp gap in women's favour. Start/finish counts not given (18.18% implies e.g. 2/11 or 4/22 — very small base).",
+      "sources": [
+        "https://www.ynet.co.il/news/article/yokra14994442"
+      ]
+    },
+    {
+      "id": "c8",
+      "outlet": "walla",
+      "location": "headline only (body_ok=0)",
+      "claim": "חמש טייסות יסיימו את הקורס (five women pilots will finish the course); IDF is 'cooling the enthusiasm'.",
+      "verdict": "accurate",
+      "severity": "none",
+      "evidence": "Body unreadable (301 redirect to walla homepage on 2026-12-19 re-fetch). The count of five matches ynet's independent report of the same event (5 of 15 women). Unverifiable beyond that: no official source; ynet calls them 'נשות צוות אוויר' (aircrew), so 'טייסות' (pilots) may be loose if any are navigators. The 'cooling enthusiasm' angle is consistent with the multi-course near-parity data but its content could not be read.",
+      "sources": [
+        "https://news.walla.co.il/news/military/383966641",
+        "https://www.ynet.co.il/news/article/yokra14994442"
+      ]
+    }
+  ],
+  "status": "complete",
+  "fetched_body_notes": {
+    "ynet": "body_ok=1 (via summary extraction): current course 220 men/15.5% success, 15 women/33.3% success; course 190 (Jul 2025): 23 women started/3 finished (13%), 240 men/34 finished (14%); course 191: women 18.18% vs men 14.35%; next course (Jul 2026): 12 women/2 finished (16%), 215 men/38 finished (17%). Article notes men-vs-women gap was just one percentage point in two of the cited courses, and flags that male service is compulsory while female is not, affecting intake size.",
+    "walla": "body_ok=0 (fetch redirected to homepage, could not retrieve)"
+  },
+  "verdict_summary": {
+    "accurate": 3,
+    "imprecise": 2,
+    "cherry_picked": 1,
+    "source_not_found": 2
+  },
+  "lead_finding": "The 'double the men's success rate' headline finding is cherry-picked from the one outlier course (5 of 15 women); across four consecutive courses 190–193 in the article's own data, women were below men in two, and pooled known courses give ~20% vs ~15.7%."
+}
