@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "slug": "taxpayer-30b-us-jobs",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 6,
+      "headline": "משלם המסים הישראלי הוזמן לתרום 30 מיליארד שקל למקומות עבודה בארה\"ב",
+      "url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8ec4-d329-a1a6-bfcecd1e0000",
+      "body_ok": 0,
+      "body_note": "Paywalled (.premium). The URL's in-page headline is different: 'טראמפ מקדם עסקות נשק ב–7 מיליארד דולר. הפעם ישראל עלולה לשלם מכיסה' (Hagai Amit, 2026-12-19 18:52). The page's sidebar teaser with the homepage wording links to the same URL, so the homepage headline is an alternate teaser title for this article. Visible: subheadline (the US aid MOU ending in 2028 leaves no money for the new deals; the approval was timed before Democrats take Congress) and the first paragraph (cites the NYT on $7B in sales; the notification 'says nothing about their actual implementation'). The NIS 30B figure does not appear in the visible text."
+    }
+  ],
+  "primary_source": {
+    "status": "source_not_found",
+    "url": "https://www.timesofisrael.com/trump-administration-advancing-7b-arms-package-for-israel-senior-congressional-dems-object/",
+    "title": "US State Department congressional notification of proposed arms sales to Israel, 2026-12-18 (official notice not located; best available is multi-outlet reporting citing State Dept documents and a spokesman)",
+    "note": "This is part of the same arms-sales package, not a separate investment commitment. English searches of dsca.mil, state.gov and the Federal Register found no Dec 2026 notice (likely not yet published or indexed). Hebrew searches found no Finance Ministry statement. Times of Israel, political.org, Euronews and others, all citing the NYT, State Dept documents and a spokesman, agree on these figures: 13 proposed cases worth $7.775B across 4 countries. Israel's share is about $7B: $2.8B for 40,000 2,000-lb bombs and 20,000 bunker-penetrating warheads, about $3.2B for Boeing guided munitions, and $1B for interceptors. These are notified, proposed foreign military sales that Israel would fund, separate from FMF aid. The State Dept said the sales 'benefit our Defense Industrial Base'. No jobs figure was published. The USD/ILS rate in late 2026 was roughly 3.0-3.4, so $7B is about NIS 21-24B."
+  },
+  "claims": [
+    {
+      "claim_text": "30 מיליארד שקל (the amount the Israeli taxpayer is asked to pay)",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8ec4-d329-a1a6-bfcecd1e0000",
+      "source_figure": "Israel portion of the 2026-12-18 notification: about $7B ($2.8B + about $3.2B + $1B), within $7.775B total across 4 countries; at about 3.0-3.4 ILS/USD that is about NIS 21-24B (whole 4-country package: about NIS 23-26B).",
+      "verdict": "unsupported",
+      "note": "No reachable source gives NIS 30B. Converting the reported $7B gives about NIS 21-24B, so the headline is about 25-40% higher. The paywalled body may build the figure differently (for example by adding other commitments), and we could not check that."
+    },
+    {
+      "claim_text": "The Israeli taxpayer (not US aid) would fund the purchase",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8ec4-d329-a1a6-bfcecd1e0000",
+      "source_figure": "Reports citing State Dept documents describe the cases as foreign military sales that Israel would fund, separate from the about $3.8B/yr FMF aid. Trump has said US military aid ends by end of 2026.",
+      "verdict": "accurate",
+      "note": "This matches multi-outlet reporting of the notification, and the article's own subheadline argues that remaining MOU funds cannot cover the deals. It is corroborated by secondary reports only, not the official notice."
+    },
+    {
+      "claim_text": "'הוזמן לתרום ... למקומות עבודה בארה\"ב' (invited to contribute to US jobs) as the characterization of the mechanism",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8ec4-d329-a1a6-bfcecd1e0000",
+      "source_figure": "The mechanism is a US congressional notification of proposed FMS cases (non-binding, with no contract confirmed) for munitions and interceptors to replenish Israeli stockpiles. The State Dept says the sales 'benefit our Defense Industrial Base'. No US jobs figure was published.",
+      "verdict": "imprecise",
+      "note": "'Invited' fits the non-binding nature of a notification, and the money would indeed flow to US industry. But calling a purchase of weapons for Israel a 'contribution to US jobs' leaves out what the money buys. No jobs figure exists to support the framing."
+    }
+  ],
+  "hebrew_summary": "הבעיה העיקרית בכותרת היא הסכום: \"30 מיליארד שקל\" לא מופיע באף מקור שנמצא בחיפוש. לפי דיווחים שמצטטים את הודעת משרד החוץ האמריקני לקונגרס מ-18.12.2026, החלק הישראלי בעסקה הוא כ-7 מיליארד דולר (2.8+3.2+1 מיליארד), שבשער החליפין של סוף 2026 (כ-3.0–3.4 ש\"ח לדולר) שווה לכ-21–24 מיליארד שקל - כלומר הכותרת גבוהה בכ-25%-40% מהסכום הנתמך, ולכן סווגה כ-unsupported. זו למעשה אותה עסקת נשק שמככבת בכותרת הנפרדת \"טראמפ מקדם עסקת נשק ב-7 מיליארד דולר\" שסוקרה בשבעה כלי תקשורת אחרים באותו יום - לא מדובר בהתחייבות השקעה נפרדת. הטענה שישראל (ולא סיוע ביטחוני אמריקני) תממן את הרכש נמצאה מדויקת, בהתאם לדיווחים שמתארים את העסקאות כמכירות שישראל צריכה לממן בעצמה, נפרד מהסיוע השנתי שאמור להסתיים ב-2028. לעומת זאת המסגור \"הוזמן לתרום למקומות עבודה בארה\"ב\" סווג imprecise: משרד החוץ האמריקני אמר רק שהעסקאות \"מיטיבות עם הבסיס התעשייתי הביטחוני\" שלו, ולא פורסם שום נתון על מספר משרות."
+}

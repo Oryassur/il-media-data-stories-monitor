@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-20",
+  "slug": "service-taxi-industry-collapse",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 2,
+      "headline": "המצוקה של הנוסעים בדרך להביא אותן לקאמבק אחרי קריסה של 97% בענף, באגף התקציבים באוצר מקדמים מהלך מהיר להחזרת מוניות השירות - בלי מכרזים ובלי סבסוד",
+      "url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "body_ok": 1,
+      "body_note": "Raw curl of the URL returned a different ynet article (JSON-LD/og:url bjalktmb7e, US Census migration story), likely cache/edge variance. The service-taxi body was obtained via WebFetch (title 'התגעגעתם? הקאמבק של המוניות הצהובות'); body figures below are model-extracted quotes from that fetch, not a verbatim JSON-LD articleBody."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/2024.11-75A-PartB-205-Taxi.pdf",
+    "title": "מבקר המדינה, דוח שנתי 75א חלק ב (נובמבר 2024) - משרד התחבורה: ענף המוניות בישראל, שער שני: מוניות השירות",
+    "note": "Chart 13 ('מספר מוניות השירות בשנים 2005-2023'), based on National Public Transport Authority data processed by the Comptroller: licensed service taxis fell from 2,289 (2005) to 844 (2017, eve of reform) to 59 (end of 2023). Summary (taktzir) headline figure: 'צנח ב-93% - מ-844 בשנת 2017 ל-59 בשנת 2023'. Reform target was ~2,500 taxis. Summary PDF: https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/2024.11-75A-PartB-205-Taxi-taktzir.pdf"
+  },
+  "claims": [
+    {
+      "claim_text": "קריסה של 97% בענף [מוניות השירות]",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "source_figure": "מספר מוניות השירות ברישיון ירד מ-2,289 בשנת 2005 ל-844 בשנת 2017. בסוף שנת 2023 הוא עמד על 59 מוניות בלבד (2,289 to 59 = -97.4%)",
+      "verdict": "accurate",
+      "note": "97% matches the Comptroller's 2005-2023 series (-97.4%). The headline gives no baseline year, and the Comptroller's own headline figure is 93% (from 2017). The data runs to end of 2023, three years before this story, but the body states the 2005 baseline and source, so the figure is not distorted."
+    },
+    {
+      "claim_text": "מספר מוניות השירות ברישיון צנח מ-2,289 בשנת 2005 ל-59 בלבד ב-2023 - ירידה של כ-97.4% (לפי דוח מבקר המדינה, נובמבר 2024)",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "source_figure": "Chart 13: 2,289 (2005), 844 (2017), 59 (end 2023); attributed to Israel National Public Transport Authority data processed by the State Comptroller",
+      "verdict": "accurate",
+      "note": "The counts, years and attribution all match the report. 97.4% is correctly computed from them."
+    },
+    {
+      "claim_text": "ירידה של כ-93% בין 2017 ל-2023",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "source_figure": "מספר מוניות השירות צנח ב-93%, מ-844 ב-2017 ל-59 ב-2023",
+      "verdict": "accurate",
+      "note": "Matches the Comptroller verbatim. The article reportedly credits a Knesset research center document, and the same figure is in the Comptroller report."
+    },
+    {
+      "claim_text": "יותר מ-2,200 מוניות נעלמו מהכבישים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "source_figure": "2,289 - 59 = 2,230 licensed service taxis (2005 to end 2023)",
+      "verdict": "accurate",
+      "note": "2,230 supports 'more than 2,200'. These are licensed vehicles, so unlicensed operators are not counted."
+    },
+    {
+      "claim_text": "הרפורמה (2018) נועדה להגדיל את הצי מכ-844 מוניות לכ-2,500 כלי רכב",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bk00fafaexe",
+      "source_figure": "ערב הרפורמה... הציב משרד התחבורה יעד להגדלת מספר מוניות השירות, מ-844 מוניות שפעלו באותה עת לכ-2,500 מוניות",
+      "verdict": "accurate",
+      "note": "Matches the report. Some other outlets (e.g., a Walla item) misread the 2,500 target as a historical fleet count; ynet does not."
+    }
+  ],
+  "note": "Fiscal-plan claims (Budget Division fast-track, no tenders, no subsidy) are policy reporting and out of scope. A separate April 2024 ICE/TheMarker count of 83 service taxis and a 2,300 (2010) baseline differ from the Comptroller series, probably because of different dates or definitions; the Comptroller series is used as primary.",
+  "hebrew_summary": "הכתבה עומדת היטב בבדיקה: לא נמצאה טעות מהותית בנתונים. נתון \"קריסה של 97%\" בכותרת נשען על דוח מבקר המדינה מנובמבר 2024, שלפיו מספר מוניות השירות ברישיון ירד מ-2,289 בשנת 2005 ל-59 בלבד בסוף 2023 (ירידה של 97.4%). בגוף הכתבה הנתון מוצג נכון: אותם מספרים, אותן שנים וייחוס נכון למבקר המדינה. גם \"יותר מ-2,200 מוניות נעלמו\" וגם הירידה של 93% בין 2017 ל-2023 תואמות את הדוח מילה במילה. יעד הרפורמה (מ-844 לכ-2,500 מוניות) מוצג נכון ככוונת מדיניות ולא כגודל צי שהיה בעבר - טעות שנמצאה בכלי תקשורת אחרים אך לא כאן. ההסתייגות היחידה היא שהכותרת עצמה לא מציינת שנת בסיס (המבקר מדגיש בתקצירו את הנתון המתון יותר, 93% מאז 2017), אך גוף הכתבה משלים זאת במפורש כך שהנתון אינו מסולף. טענות המדיניות על מהלך אגף התקציבים הן דיווח עיתונאי שלא נבדק כחלק מהביקורת."
+}

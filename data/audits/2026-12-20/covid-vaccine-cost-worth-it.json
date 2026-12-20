@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20",
+  "slug": "covid-vaccine-cost-worth-it",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 5,
+      "headline": "חיסוני הקורונה עלו כ־79 מיליארד דולר. האם זה היה שווה את זה?",
+      "url": "https://www.themarker.com/magazine/2026-12-19/ty-article-magazine/.premium/000001a2-2363-d0a2-afb7-737bea2b0000"
+    }
+  ],
+  "primary_source": {"status": "pending"},
+  "claims": [],
+  "audit_failed": true,
+  "note": "Audit subagent launch was blocked by the session's auto-mode permission classifier on two attempts; could not be run in this cycle. Not included in red-flag or digest findings."
+}

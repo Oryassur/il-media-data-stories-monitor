@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "slug": "us-net-migration-reversal",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 11,
+      "headline": "לראשונה בהיסטוריה: יותר מהגרים עזבו את ארה\"ב, מאשר הגיעו אליה | כל הנתונים",
+      "url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "body_ok": 1,
+      "body_note": "articleBody extracted from JSON-LD; published 2026-12-19T09:18Z; article attributes figures to US Census Bureau (via BBC)."
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+    "title": "US Census Bureau: Nation's Net International Migration Hits Historic Low (Vintage 2026 National and State Population Estimates, released 2026-12-17)",
+    "note": "Census Vintage 2026 release (2026-12-17, revised 12-18): pop +507,881 (0.15%) Jul 2025-Jul 2026; NIM -28,344; natural increase +536,225; 'For the first time in decades, the nation's net international migration turned negative.' Census working paper pop-wp110 (https://www2.census.gov/library/working-papers/2026/demo/pop-wp110.pdf): NIM negative ~10 times 1911-2026 (1918-19, 1932-36, 1953-54, 2026); most recent prior occurrence 1954. Census story https://www.census.gov/library/stories/2026/12/whats-driving-population.html: 'record-low pace of 0.15%'; 2021 low ~520,000 (0.16%); 2027 projected +0.05% with declines only in 5 months."
+  },
+  "claims": [
+    {
+      "claim_text": "לראשונה בהיסטוריה: יותר מהגרים עזבו את ארה\"ב, מאשר הגיעו אליה",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census release: 'For the first time in decades, the nation's net international migration turned negative' (-28,344). Census working paper pop-wp110: 'the United States has experienced negative NIM ten times, including 2026; however, the most recent occurrence was 72 years ago (1954).' Earlier occurrences: 1918-19, 1932-36, 1953-54.",
+      "verdict": "contradicted",
+      "note": "The net-outflow figure is real, but the Census Bureau's own historical analysis lists nine earlier negative-NIM years (WWI/flu, Great Depression, 1953-54 deportation campaign). 'First in history' directly conflicts with the source; the article's own body correctly says 'first in decades'."
+    },
+    {
+      "claim_text": "לראשונה מספר המהגרים מארצות הברית עלה על מספר הנכנסים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Same as above: negative NIM ten times since 1911; last prior occurrence 1954.",
+      "verdict": "contradicted",
+      "note": "Appears in the article subhead/description (treated as body). The unqualified 'for the first time' conflicts with the Census working paper."
+    },
+    {
+      "claim_text": "מאזן ההגירה של ארצות הברית היה שלילי ועמד על מינוס 28,344 איש. מדובר במאזן הגירה אמריקני שלילי לראשונה זה עשורים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census release: 'a net loss of 28,344 migrants'; 'For the first time in decades, the nation's net international migration turned negative.' Period July 1, 2025 to June 30, 2026.",
+      "verdict": "accurate",
+      "note": "Figure and the 'first in decades' qualifier match the primary source exactly. This qualified wording contradicts the article's own headline."
+    },
+    {
+      "claim_text": "על פי הנתונים בתקופה זו [יולי 2025 עד יולי 2026] גדלה אוכלוסיית ארצות הברית בכ-507 אלף איש בלבד",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census release: population 'grew by 507,881 people, or 0.15%' from July 1, 2025 to July 1, 2026.",
+      "verdict": "accurate",
+      "note": "Matches within rounding; the period is correctly stated."
+    },
+    {
+      "claim_text": "אוכלוסיית ארצות הברית צמחה בשיעור הנמוך ביותר בהיסטוריה מאז שהחלו המדידות בשנת 1900 / הנתון הנמוך ביותר מאז החלו המדידות בשנת 1900",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census story: 'record-low pace of 0.15%'; prior low 2021 'around 520,000, or 0.16%'. The Census pages reviewed name no 1900 start year.",
+      "verdict": "imprecise",
+      "note": "The record-low growth rate is supported. The subhead turns it into a record-low headcount, and the '1900' baseline does not appear in the Census release or story; it likely comes from wire coverage. Direction is right, but the metric and baseline are loosely defined."
+    },
+    {
+      "claim_text": "קצב הצמיחה של האוכלוסייה אף נמוך יותר מאשר במהלך מגפת הקורונה, אז הוא עמד על 522 אלף איש",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census story: growth fell to a 'historic low of around 520,000, or 0.16%, in 2021'.",
+      "verdict": "accurate",
+      "note": "522K is consistent with Census's rounded 'around 520,000' for 2021."
+    },
+    {
+      "claim_text": "אם מגמה זו תימשך גם בשנה הבאה, ייתכן שאוכלוסיית ארה\"ב תצטמצם לראשונה מאז החל התיעוד הרשמי",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "Census story: 'If the trends play out over 2027', population would decline in five months (Jan, Feb, Mar, Nov, Dec) but still grow overall from 342.5M to 342.7M (~0.05%).",
+      "verdict": "overstated",
+      "note": "Census's own continuation scenario projects slight annual growth with only monthly declines, not an annual shrinkage. The conditional 'may shrink' outruns the source's projection."
+    },
+    {
+      "claim_text": "שיעור הפריון ... ירד מ-2.1 בשנת 2007, ל-1.60 בשנת 2024; שיעור הפריון בשפל של כל הזמנים",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "CDC/NCHS final 2024 natality data (via AP/CBS/NBC reporting, July 2025): TFR 1.599 in 2024, an all-time low; about 2.1 in 2007.",
+      "verdict": "accurate",
+      "note": "Figures match the NCHS data as widely reported. Note this comes from CDC, not the Census release the article attributes the story to; verified via secondary reporting of NCHS."
+    },
+    {
+      "claim_text": "ארה\"ב עשויה להצטרף בקרוב ל-64 מדינות אחרות שכבר מתמודדות עם ירידה במספר התושבים, ... אחד מכל שלושה בני אדם בעולם חי במדינה שבה האוכלוסייה מצטמצמת",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source_figure": "UN World Population Prospects 2024: population peaked before 2024 in 63 countries/areas, home to ~28% of world population (UN: about 1 in 4); Our World in Data (UN medium variant): 64 countries/territories past peak in 2026.",
+      "verdict": "overstated",
+      "note": "The count of ~64 countries is supported, but the UN share is ~28% (about one in four), not one in three. Also, 'past peak' (per UN projections) is not identical to 'currently declining'."
+    }
+  ],
+  "claims_out_of_scope_note": "White House spokesperson quote (3M+ illegal residents left; 'largest drop in violent crime in history') is an attributed political statement, not an article data claim, so it was not judged. Economists' pension concerns are opinion/framing.",
+  "hebrew_summary": "הטעות המשמעותית ביותר היא בכותרת \"לראשונה בהיסטוריה: יותר מהגרים עזבו את ארה\"ב מאשר הגיעו אליה\", והיא נסתרת ישירות על ידי המקור הראשוני. לשכת מפקד האוכלוסין האמריקנית כותבת בהודעתה מ-17.12.2026 שמאזן ההגירה נעשה שלילי \"לראשונה זה עשורים\", לא לראשונה אי-פעם. נייר העבודה של הלשכה מפרט שמאזן ההגירה הבינלאומית נטו היה שלילי כעשר פעמים מאז 1911: ב-1918–1919, ב-1932–1936 (השפל הגדול) וב-1953–1954, כך שהמקרה הקודם היה לפני 72 שנה בלבד, לא לראשונה בהיסטוריה. גוף הכתבה עצמו מנוסח נכון (\"לראשונה זה עשורים\"), כך שהכותרת ותקציר המשנה סותרים את הכתבה שמתחתם. המספרים המרכזיים בגוף מדויקים: גידול של 507,881 תושבים (0.15%), מאזן הגירה של מינוס 28,344, ונתוני הפריון (2.1 ב-2007, 1.60 ב-2024). שתי טענות גוף נוספות הוגזמו: התחזית שהאוכלוסייה \"עלולה להצטמצם בשנה הבאה\" (הלשכה עצמה צופה צמיחה שנתית קלה ל-2027), והנתון ש\"אחד מכל שלושה\" בני אדם בעולם חי במדינה מצטמצמת (לפי האו\"ם מדובר בכ-28%, קרוב יותר לאחד מכל ארבעה)."
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "slug": "defense-ministry-budget-hole",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 6,
+      "headline": "בור של עד 25 מיליארד שקל: הירושה של ברעם לאיילת שקד במשרד הביטחון",
+      "url": "https://www.haaretz.co.il/tmr/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
+      "body_ok": 0
+    },
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "בור של עד 25 מיליארד שקל: הירושה של ברעם לאיילת שקד במשרד הביטחון",
+      "url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source": {
+    "status": "source_not_found",
+    "url": "",
+    "title": "",
+    "note": "Same article on both domains: identical article ID 000001a2-8d99-dbce-a3e2-fffd16de0000 and byline (Sami Peretz, TheMarker, 19.12.2026). haaretz.co.il/tmr is TheMarker's section inside Haaretz. Both copies are paywalled (.premium). Only the headline, standfirst and summary could be read. The live article headline now reads 'המבחן הראשון של איילת שקד במשרד הביטחון: לסגור את הבור שהשאיר אמיר ברעם', and its standfirst gives the gap as '20–25 מיליארד שקל' with no visible attribution. Hebrew and English searches turned up no Finance Ministry, Defense Ministry, State Comptroller, Knesset or Bank of Israel document stating a 20–25B Defense Ministry shortfall. The closest figures come from secondary press only. Globes (23.11.2026, Idan Arz) puts total defense-establishment debt to state-owned defense industries at 'approaching 20 billion NIS', of which IAI's share is 6.5B; the 6.5B comes from an IAI board letter and the total has no named source. ynetnews reports about 15.5B owed to the three largest manufacturers. Bizportal reports about 20B of 2026 deficit that may roll into 2027. Calcalist (09.12.2026) mentions unbudgeted 2026 defense deficits and industry debts without a figure."
+  },
+  "claims": [
+    {
+      "claim_text": "בור של עד 25 מיליארד שקל במשרד הביטחון, שהותיר המנכ\"ל היוצא אמיר ברעם למנכ\"לית הנכנסת איילת שקד",
+      "claim_origin": "headline",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/tmr/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
+      "source_figure": "No primary source found. Secondary press: defense debts to state-owned industries 'approaching 20 billion NIS' (Globes, 23.11.2026, no named source); about 15.5B owed to the three largest manufacturers (ynetnews); about 20B of 2026 deficit may roll into 2027 (Bizportal).",
+      "verdict": "unsupported",
+      "note": "No official document corroborates the 'up to 25B' ceiling or says what it covers (which year, debt versus overrun). Secondary reports put the industry debt alone at about 15.5–20B, so the order of magnitude is plausible. 'Up to' signals the upper end of an estimate (the standfirst says 20–25B), not a confirmed shortfall. The body was unreadable (paywall), so the article's own sourcing could not be checked."
+    },
+    {
+      "claim_text": "בור של עד 25 מיליארד שקל במשרד הביטחון, שהותיר המנכ\"ל היוצא אמיר ברעם למנכ\"לית הנכנסת איילת שקד",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
+      "source_figure": "No primary source found. Secondary press: defense debts to state-owned industries 'approaching 20 billion NIS' (Globes, 23.11.2026, no named source); about 15.5B owed to the three largest manufacturers (ynetnews); about 20B of 2026 deficit may roll into 2027 (Bizportal).",
+      "verdict": "unsupported",
+      "note": "This is the same article as the Haaretz copy and gets the same assessment. The 20–25B range shows in the readable standfirst with no attribution, and no reachable official source confirms it. Press reports say the debts built up in 2026 without being budgeted, which roughly fits the 'inheritance' framing, but this audit does not judge who is to blame."
+    }
+  ],
+  "hebrew_summary": "הבעיה המרכזית: המספר \"עד 25 מיליארד שקל\" עומד במרכז הכותרת בשני כלי התקשורת, אך לא נמצא לו מקור רשמי כלשהו. חיפוש בעברית ובאנגלית לא העלה שום מסמך של משרד האוצר, משרד הביטחון, מבקר המדינה, הכנסת או בנק ישראל שמאשר פער כזה, ולכן הטענה סווגה כ-unsupported בשני הכלים. מדובר למעשה באותה כתבה בדיוק (מאת סמי פרץ, TheMarker, 19.12.2026) המתפרסמת הן בדה-מרקר והן במדור TheMarker בתוך אתר הארץ, וגוף הכתבה חסום בחומת תשלום בשני האתרים כך שלא ניתן היה לבדוק את מקורותיה הפנימיים. בתת-הכותרת הנגישה הסכום מופיע כטווח \"20–25 מיליארד שקל\" ללא ייחוס גלוי. דיווחים משניים (גלובס, ynet, ביזפורטל) מצביעים על סדר גודל קרוב - חובות מערכת הביטחון לתעשיות הביטחוניות \"מתקרבים ל-20 מיליארד שקל\" - כך שהסכום סביר, אך אי אפשר לאמת אותו מול מקור ראשוני או לדעת בדיוק מה הוא כולל: חוב לתעשיות, חריגת תקציב 2026, או שילוב של השניים. שאלת האחריות (\"ירושת\" ברעם) היא מחוץ לתחום הביקורת ולא נבדקה."
+}

@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-20",
+  "slug": "us-arms-deal-7b",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 10,
+      "headline": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
+      "url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "body_ok": 1
+    },
+    {
+      "outlet": "walla",
+      "rank": 6,
+      "headline": "טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר",
+      "url": "https://news.walla.co.il/news/world/383966692",
+      "body_ok": 0
+    },
+    {
+      "outlet": "n12",
+      "rank": 18,
+      "headline": "דיווח: טראמפ מקדם עסקאות נשק בכ-7 מיליארד דולר לישראל",
+      "url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "body_ok": 1
+    },
+    {
+      "outlet": "haaretz",
+      "rank": 4,
+      "headline": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל ב־7 מיליארד דולר",
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "body_ok": 0
+    },
+    {
+      "outlet": "i24",
+      "rank": 3,
+      "headline": "Trump administration advances nearly $7 billion in arms sales to Israel over Democratic objections – report. Proposed sales include 40,000 heavy bombs, 20,000 bunker-busting warheads and $1 billion in interceptor missiles",
+      "url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "body_ok": 1
+    },
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל ב־7 מיליארד דולר",
+      "url": "https://www.themarker.com/hrtz/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "body_ok": 0
+    },
+    {
+      "outlet": "ch14",
+      "rank": 11,
+      "headline": "לפני שהחלון נסגר: טראמפ מקדם חימוש לישראל בכ-7 מיליארד דולר",
+      "url": "https://www.c14.co.il/article/2001605",
+      "body_ok": 0
+    }
+  ],
+  "primary_source": {
+    "status": "source_unreadable",
+    "url": "https://www.dsca.mil/press-media/major-arms-sales",
+    "title": "State Department / DSCA formal congressional notifications of proposed Foreign Military Sales to Israel (13 cases, 18 Dec 2026)",
+    "note": "Primary transmittals located by description (formal AECA notification, 18 Dec 2026) but not retrievable: dsca.mil returns HTTP 403, no DSCA release for these cases is indexed, and Federal Register reprints lag weeks. Verdicts below are provisional, checked against consistent independent reporting of the State Dept documents (NYT via The Defense Post https://thedefensepost.com/2026/12/19/us-advances-nearly-7-billion-in-israel-arms-sales-despite-democratic-holds/ ; State Dept spokesperson to Reuters via i24; Al Jazeera https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel). Reference: Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera). $2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds). $3.2B Boeing guided munitions for fighter jets. $1B air-defense interceptors. Process: Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'. Note AFP/SCMP report $6B for Israel (likely excluding interceptors or a subset) — unresolved without the DSCA text."
+  },
+  "claims": [
+    {
+      "claim_text": "עסקת נשק עם ישראל ב-7 מיליארד דולר",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "~$7B matches the summed Israel cases; 'deal' singular is really three sales, which the body clarifies."
+    },
+    {
+      "claim_text": "תוך עקיפת הקונגרס",
+      "claim_origin": "headline",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "misinterpreted",
+      "note": "The administration formally notified Congress, which keeps its 15-day statutory window; what was circumvented was the informal committee holds. The body itself says lawmakers have 15 days to block, contradicting the literal headline."
+    },
+    {
+      "claim_text": "40 אלף פצצות כבדות ו-20 אלף ראשי נפץ חודרי בונקרים, בשווי של כ-2 מיליארד דולר",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "$2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds).",
+      "verdict": "unsupported",
+      "note": "Quantities match, but every reachable report (incl. n12, i24, Defense Post) gives $2.8B, not ~$2B; no source supports $2B for these cases."
+    },
+    {
+      "claim_text": "חימוש מונחה למטוסי קרב של בואינג, בשווי של 3.8 מיליארד דולר",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "$3.2B Boeing guided munitions for fighter jets.",
+      "verdict": "unsupported",
+      "note": "Reports consistently give $3.2B; $3.8B matches the annual US aid figure cited later in the same article and looks like a transposition."
+    },
+    {
+      "claim_text": "מיירטים ומערכות הגנה מפני טילים בשווי של כמיליארד דולר",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "$1B air-defense interceptors.",
+      "verdict": "accurate",
+      "note": "Matches $1B."
+    },
+    {
+      "claim_text": "למחוקקים המתנגדים יש רק 15 ימים כדי לנסות ולבלום את המהלך",
+      "claim_origin": "body",
+      "outlet": "ynet",
+      "article_url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "accurate",
+      "note": "Matches the AECA 15-calendar-day review period for Israel."
+    },
+    {
+      "claim_text": "טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר",
+      "claim_origin": "headline",
+      "outlet": "walla",
+      "article_url": "https://news.walla.co.il/news/world/383966692",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "~$7B matches. Body unreadable: article URL 301-redirects to walla.co.il homepage."
+    },
+    {
+      "claim_text": "עסקאות נשק בכ-7 מיליארד דולר לישראל",
+      "claim_origin": "headline",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "Matches; correctly plural."
+    },
+    {
+      "claim_text": "פצצות כבדות וראשי קרב חודרי בונקרים - 2.8 מיליארד דולר: 40 אלף פצצות במשקל של כ-900 ק\"ג ו-20 אלף ראשי קרב חודרי בונקרים",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "source_figure": "$2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds).",
+      "verdict": "accurate",
+      "note": "Value and quantities match (2,000 lb ≈ 907 kg)."
+    },
+    {
+      "claim_text": "חימוש מונחה למטוסי קרב (בואינג) - 3.2 מיליארד דולר",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "source_figure": "$3.2B Boeing guided munitions for fighter jets.",
+      "verdict": "accurate",
+      "note": "Matches."
+    },
+    {
+      "claim_text": "טילי יירוט - כמיליארד דולר",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "source_figure": "$1B air-defense interceptors.",
+      "verdict": "accurate",
+      "note": "Matches."
+    },
+    {
+      "claim_text": "משרד החוץ מסר לקונגרס הודעה רשמית; 15 ימים קלנדריים לחסימה; ההסתייגויות בבדיקה הלא רשמית אינן מחייבות בחוק",
+      "claim_origin": "body",
+      "outlet": "n12",
+      "article_url": "https://www.mako.co.il/news-world/2026_q4/Article-e4b993ff93c82a1033.htm",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "accurate",
+      "note": "Correctly describes formal notification, informal holds and the 15-day window; the most precise process description in the cluster."
+    },
+    {
+      "claim_text": "מקדם מכירת נשק לישראל ב־7 מיליארד דולר",
+      "claim_origin": "headline",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "Matches ~$7B."
+    },
+    {
+      "claim_text": "ממשל טראמפ עוקף את הקונגרס",
+      "claim_origin": "headline",
+      "outlet": "haaretz",
+      "article_url": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "misinterpreted",
+      "note": "Congress was formally notified and retains its 15-day review; only informal holds were overridden. The visible lede itself says State notified Congress. Body paywalled (.premium); only lede readable, so body_ok 0."
+    },
+    {
+      "claim_text": "מקדם מכירת נשק לישראל ב־7 מיליארד דולר",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/hrtz/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "Matches ~$7B."
+    },
+    {
+      "claim_text": "ממשל טראמפ עוקף את הקונגרס",
+      "claim_origin": "headline",
+      "outlet": "themarker",
+      "article_url": "https://www.themarker.com/hrtz/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "misinterpreted",
+      "note": "Congress was formally notified and retains its 15-day review; only informal holds were overridden. The visible lede itself says State notified Congress. Body paywalled (.premium); only lede readable, so body_ok 0."
+    },
+    {
+      "claim_text": "advances nearly $7 billion in arms sales to Israel over Democratic objections",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera). Holds by Shaheen/Meeks.",
+      "verdict": "accurate",
+      "note": "Total and the Democratic-objection framing match; 'report' attribution to NYT is stated."
+    },
+    {
+      "claim_text": "40,000 heavy bombs",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "$2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds).",
+      "verdict": "accurate",
+      "note": "40,000 2,000-lb bombs."
+    },
+    {
+      "claim_text": "20,000 bunker-busting warheads",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "$2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds).",
+      "verdict": "accurate",
+      "note": "Matches reported 20,000 bunker-penetrating warheads (exact type, e.g. BLU-109, unconfirmed without DSCA text)."
+    },
+    {
+      "claim_text": "$1 billion in interceptor missiles",
+      "claim_origin": "headline",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "$1B air-defense interceptors.",
+      "verdict": "accurate",
+      "note": "Matches."
+    },
+    {
+      "claim_text": "$2.8 billion worth of munitions ... separate $3.2 billion deal with Boeing ... Another $1 billion ... air defense interceptors",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "$2.8B: 40,000 2,000-lb bombs + 20,000 bunker-penetrating warheads (mixed US aid/Israeli funds). $3.2B Boeing guided munitions for fighter jets. $1B air-defense interceptors.",
+      "verdict": "accurate",
+      "note": "All three components match and sum to ~$7B."
+    },
+    {
+      "claim_text": "State Department formally notified Congress ... effectively circumvented holds placed on the bomb sale by Shaheen and Meeks",
+      "claim_origin": "body",
+      "outlet": "i24",
+      "article_url": "https://www.i24news.tv/en/news/international/americas/artc-trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel-over-democratic-objections-report",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'.",
+      "verdict": "accurate",
+      "note": "Correctly locates the circumvention at the informal holds, not formal review."
+    },
+    {
+      "claim_text": "טראמפ מקדם חימוש לישראל בכ-7 מיליארד דולר",
+      "claim_origin": "headline",
+      "outlet": "ch14",
+      "article_url": "https://www.c14.co.il/article/2001605",
+      "source_figure": "Israel share ≈ $7.0B (2.8 + 3.2 + 1.0) of 13 cases ≈ $7.8B across Israel, UAE, El Salvador, Georgia (State Dept, per NYT/Reuters as relayed by Defense Post, i24, Al Jazeera).",
+      "verdict": "accurate",
+      "note": "~$7B matches. Body unreadable (c14.co.il HTTP 403 to all fetch attempts)."
+    },
+    {
+      "claim_text": "לפני שהחלון נסגר",
+      "claim_origin": "headline",
+      "outlet": "ch14",
+      "article_url": "https://www.c14.co.il/article/2001605",
+      "source_figure": "Formal AECA congressional notification (State Dept, Fri 18 Dec 2026); Congress has 15 calendar days to pass blocking legislation. What was bypassed was the informal pre-notification 'tiered review' holds by Shaheen/Meeks (not legally binding, traditionally honored since Sept). No emergency determination reported for these cases (unlike Feb/Mar 2025-26 emergency sales). State Dept says Congress was 'fully consulted'. The 15-day clock is reported to expire shortly before Democrats take both chambers on 3 Jan.",
+      "verdict": "imprecise",
+      "note": "Plausibly refers to the 15-day review closing before the 3 Jan change of control, but the headline does not say which window; body unreadable to confirm."
+    }
+  ],
+  "hebrew_summary": "הטעות המשמעותית ביותר באשכול היא המסגור \"עוקף את הקונגרס\" בכותרות של הארץ, דה-מרקר ו-ynet. משרד החוץ האמריקני שלח לקונגרס הודעה רשמית לפי חוק פיקוח על יצוא נשק (AECA), והקונגרס עדיין יכול לחסום את העסקאות בחקיקה בתוך 15 יום - מה שנעקף בפועל הוא רק ההסתייגויות הלא-מחייבות שהטילו הסנאטורית שהין וחבר הקונגרס מיקס, ולא הופעל הליך חירום. גוף הכתבה של ynet עצמו מציין את חלון 15 הימים, ובכך סותר את כותרתו-שלו. ynet גם שגתה בשני מספרים בגוף הכתבה: עסקת הפצצות הוצגה כ\"כ-2 מיליארד דולר\" במקום 2.8 מיליארד, וחימוש בואינג הוצג כ-3.8 מיליארד במקום 3.2 מיליארד - כנראה בלבול עם נתון הסיוע השנתי המופיע בהמשך אותה כתבה. הסכום הכולל, כ-7 מיליארד דולר, מדויק בכל שבעת כלי התקשורת. i24 נשאה את הטענות המפורטות ביותר כבר בכותרת (40 אלף פצצות, 20 אלף ראשי נפץ חודרי בונקרים, מיליארד דולר למיירטים) וכולן נמצאו תואמות. N12 הייתה המדויקת ביותר באשכול - פירוט מלא ונכון של שלוש העסקאות ותיאור נכון של ההליך המשפטי. המקור הרשמי (הודעת ה-DSCA לקונגרס) לא היה נגיש ישירות, כך שההכרעות מבוססות על דיווחי רויטרס, ה-NYT ואל-ג'זירה שמצטטים אותו באופן עקבי, ונותרות זמניות עד שהנוסח הרשמי יתפרסם."
+}
