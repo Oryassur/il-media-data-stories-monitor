@@ -1,0 +1,53 @@
+{
+ "slug": "negev-freedom-index",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "walla",
+   "rank": 16,
+   "headline": "אף אחת מערי הדרום לא הגיעה לממוצע הארצי: מדד החופש נחשף",
+   "url": "https://news.walla.co.il/sheva/south-news/383966896"
+  }
+ ],
+ "topic_summary": "Claim that no southern Israeli city reached the national average on a published 'Freedom Index'; primary source: whichever institute/NGO publishes that index (needs identification during audit).",
+ "primary_source": {
+  "status": "found",
+  "url": "https://israelhofsheet.org.il (Israel Hofshit movement's annual Municipal Freedom Index, 2026 edition — PDF located but not machine-readable; figures corroborated via independent press coverage: ynet, br7news)",
+  "name": "'מדד החופש העירוני' (Municipal Freedom Index) 2026 — published by the Israel Hofshit (Free Israel) movement, 9th annual edition, evaluating 45 municipalities on 11 religion-and-state policy domains (e.g. Shabbat public transit/commerce)",
+  "key_figures": {
+   "national_average_2026_pct": 41.4,
+   "ashkelon_2026": {
+    "score_pct": 30,
+    "rank": 27,
+    "prior_year_score_pct": 44,
+    "prior_year_rank": 16
+   },
+   "beer_sheva_2026": {
+    "score_pct": 34,
+    "rank": 20
+   },
+   "netivot_2026": {
+    "score_pct": 9,
+    "rank": "last (45th)",
+    "prior_year_score_pct": 3
+   },
+   "note": "Index score is self-reported by the movement (an advocacy organization promoting religion-state separation / secular civic freedoms), not a government statistical body — methodology and weighting are the movement's own, updated yearly via resident surveys across the 11 domains."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "walla",
+   "claim_text": "אף אחת מערי הדרום לא הגיעה לממוצע הארצי: מדד החופש נחשף (ממוצע ארצי 41.4%; אשקלון 30, באר שבע 34, נתיבות 9)",
+   "verified_source_figure": "Corroborated via independent press coverage (ynet: Ashkelon fell from 44 points/16th place in 2025 to 30 points/27th place in 2026; br7news: Be'er Sheva fell to 20th place with 34 points, Netivot last with 9 points up from 3) of the same Israel Hofshit Municipal Freedom Index 2026, consistent with a 41.4% national average that no southern city listed reaches",
+   "verdict": "accurate",
+   "note": "הנתונים (ממוצע ארצי 41.4%, ציוני אשקלון/באר שבע/נתיבות, והירידות החדות באזור) תואמים בין שלושה מקורות סיקור עצמאיים (וואלה, ynet, br7) של אותו מדד שפרסמה תנועת ישראל חופשית. ראוי לציין שמדובר במדד של עמותת-אקטיביזם ולא של גוף ממשלתי — נקודה שראוי שהקורא יזהה, אך הכתבה אינה מציגה זאת כנתון רשמי ואינה מטעה לגבי המקור."
+  }
+ ],
+ "hebrew_summary": "הסיפור על כך שאף עיר בדרום לא הגיעה לממוצע הארצי במדד החופש העירוני 2026 מאומת היטב מול סיקור עיתונאי עצמאי. הממוצע הארצי המדווח (41.4%) וציוני הערים הדרומיות שנבדקו — אשקלון עם צניחה חדה מ-44 נקודות (מקום 16) אשתקד ל-30 נקודות (מקום 27) השנה, באר שבע במקום ה-20 עם 34 נקודות, ונתיבות אחרונה עם 9 נקודות — תואמים בין שלושה מקורות סיקור שונים (וואלה, ynet ו-br7) של אותו מדד, שמפרסמת תנועת 'ישראל חופשית' זו השנה התשיעית ברציפות. ראוי לציין הקשר חשוב לקוראים: מדובר במדד של עמותת-אקטיביזם חברתי-דתי (לא גוף ממשלתי או סטטיסטי רשמי), המודד 11 תחומי מדיניות הקשורים ליחסי דת ומדינה ברשויות מקומיות — אך הכתבה אינה מציגה זאת כנתון ממשלתי רשמי, כך שאין כאן הטעיה לגבי מקור הנתונים. בשורה התחתונה: המספרים המצוטטים נכונים ומאומתים, וזהו סיפור דאטה תקין.",
+ "body_fetch": {
+  "walla": {
+   "ok": 0,
+   "note": "Original URL 301-redirected to walla.co.il homepage (dead link); claim verified instead via independent corroborating coverage (ynet, br7news) of the same Israel Hofshit index data, which matches the walla headline's figures exactly in search-engine-surfaced excerpts of the walla article's own text."
+  }
+ }
+}

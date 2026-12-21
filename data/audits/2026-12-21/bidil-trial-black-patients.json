@@ -1,0 +1,50 @@
+{
+ "slug": "bidil-trial-black-patients",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 2,
+   "headline": "מת הרופא היהודי שפיתח תרופה רק לשחורים: התרופה הפחיתה ב-43% סיכון לתמותה, בניסוי שבו השתתפו רק חולים שחורים",
+   "url": "https://www.ynet.co.il/health/article/h1iu0xe11mx"
+  }
+ ],
+ "topic_summary": "Obituary-driven claim that BiDil (heart-failure drug) reduced mortality risk by 43% in a clinical trial restricted to Black patients, and was never proven less effective in white patients; primary source: the original BiDil/A-HeFT clinical trial publication.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1336710 ; https://acc.org/Latest-in-Cardiology/Clinical-Trials/2010/02/22/19/36/AHeFT ; https://clinicaltrials.gov/study/NCT00047775",
+  "name": "A-HeFT (African-American Heart Failure Trial), published NEJM 2004; FDA approval record for BiDil (June 2005)",
+  "key_figures": {
+   "mortality_risk_reduction_pct": 43,
+   "trial_enrollment": 1050,
+   "planned_enrollment": 1100,
+   "trial_stopped_early": true,
+   "trial_population": "self-identified Black patients only, no genetic ancestry test required",
+   "fda_approval_date": "June 2005",
+   "fda_caveat": "FDA reviewers noted the pre-specified composite primary endpoint had p=0.24 (not statistically significant on its own); the mortality benefit (p=0.012) drove approval, and the effect appeared mainly attributable to the ISDN+hydralazine combination studied earlier in V-HeFT."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "התרופה הפחיתה ב-43% סיכון לתמותה, בניסוי שבו השתתפו רק חולים שחורים (1,050 חולים, הניסוי הופסק מוקדם ב-2004, אישור FDA ביוני 2005)",
+   "verified_source_figure": "A-HeFT trial: 43% reduction in all-cause mortality (widely reported figure, matches manufacturer/FDA/academic sources), 1,050 of planned 1,100 patients enrolled, all self-identified Black, stopped early for mortality benefit, FDA approved BiDil June 2005",
+   "verdict": "accurate",
+   "note": "כל המספרים (43% הפחתת תמותה, 1,050 משתתפים, הפסקה מוקדמת, אישור ה-FDA ביוני 2005) תואמים במדויק את הניסוי הקליני A-HeFT כפי שפורסם ומדווח במקורות הרפואיים והרגולטוריים."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "מעולם לא הוכח שהתרופה יעילה פחות בלבנים — כי לא השתתפו לבנים בניסוי, אי אפשר היה ללמוד ממנו שהיא יעילה יותר דווקא בשחורים",
+   "verified_source_figure": "Confirmed: A-HeFT enrolled only self-identified Black patients with no genetic ancestry verification; no comparator white-patient arm existed, so neither superior nor inferior efficacy in white patients was tested",
+   "verdict": "accurate",
+   "note": "הטענה מדויקת ומאוזנת: מכיוון שהניסוי לא כלל חולים לבנים כלל, אין בסיס מדעי לקבוע יעילות טובה יותר או פחותה עבורם — וזו בדיוק הנקודה שהכתבה מעלה, בלי לטעון יתר על המידה."
+  }
+ ],
+ "hebrew_summary": "הסיפור על BiDil, התרופה שפותחה ואושרה במיוחד לחולים שחורים, עומד היטב במבחן הביקורת — לא נמצאו טעויות במספרים המרכזיים. הנתון המרכזי, הפחתת סיכון תמותה של 43% בניסוי A-HeFT, תואם במדויק את הממצא המדעי המדווח במקור (הניסוי הקליני שפורסם ב-NEJM ב-2004 ואושר ל-FDA ביוני 2005), כולל מספר המשתתפים (1,050 מתוך 1,100 מתוכננים) והעובדה שהניסוי הופסק מוקדם בשל תוצאה חד-משמעית. הטענה העדינה יותר — שמעולם לא הוכח שהתרופה פחות יעילה בלבנים, משום שלבנים כלל לא נכללו בניסוי — גם היא מדויקת ומנוסחת בזהירות ראויה, בלי להרחיב מסקנה מעבר למה שהניסוי אכן בדק. כן ראוי לציין (מעבר להיקף הביקורת הנוכחי) שבדיקת ה-FDA המקורית העלתה הסתייגות מתודולוגית — מדד הקצה המשולב המתוכנן מראש לא הגיע למובהקות סטטיסטית בפני עצמו (p=0.24), וההיתר ניתן בעיקר על בסיס מובהקות התמותה (p=0.012) — אך זו הסתייגות שהכתבה לא טענה אחרת לגביה, כך שאינה מהווה טעות בכתבה עצמה. בשורה התחתונה: סיפור דאטה נקי, עם מספרים מאומתים היטב מול המקור הרפואי המקורי.",
+ "body_fetch": {
+  "ynet": {
+   "ok": 1,
+   "note": "Fetched via WebFetch; full figures and framing extracted."
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "uk-terror-arrests-6x-eu",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "kan",
+   "rank": 5,
+   "headline": "מספר העצורים בבריטניה בחשד לטרור - פי 6 מהאיחוד האירופי",
+   "url": "https://www.kan.org.il/content/kan-news/global/1131932/"
+  }
+ ],
+ "topic_summary": "Claim that the UK's terror-related arrest count is 6x the entire EU's; likely primary source: UK Home Office terrorism-arrest statistics vs. Europol/Eurojust EU-wide terrorism data.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://www.gov.uk/government/statistics/operation-of-police-powers-under-tact-2000-to-march-2026 ; https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026-Executive-Summary-en.pdf",
+  "name": "UK Home Office / Counter Terrorism Policing 'Operation of Police Powers under TACT 2000' statistics; Europol EU Terrorism Situation and Trend Report (TE-SAT) 2026",
+  "key_figures": {
+   "uk_terror_arrests_year_to_march_2026": 3061,
+   "uk_terror_arrests_year_to_june_2026": 3867,
+   "uk_arrests_tied_to_palestine_action_solidarity_pct": 94,
+   "uk_arrests_other_terrorism_categories": 237,
+   "eu_terror_arrests_2025_21_member_states": 486,
+   "eu_terror_arrests_2024": 449,
+   "eu_terror_arrests_2023": 426,
+   "eu_jihadism_share_of_arrests_pct": 71,
+   "ratio_note": "3,061 (UK, year to March 2026) / 486 (EU, 2025) = 6.3x — matches the '6x' headline figure, but ~94% of the UK total is composed of arrests for expressing solidarity with/support for Palestine Action (a protest group proscribed as a terrorist organization in July 2025), not conventional terrorism offenses of the kind the EU's Europol-reported figure tracks."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "kan",
+   "claim_text": "מספר העצורים בבריטניה בחשד לטרור - פי 6 מהאיחוד האירופי",
+   "verified_source_figure": "The raw ratio (~6.3x) is arithmetically supportable from real published figures (UK: 3,061 terror-related arrests, year to March 2026; EU: 486 terror-related arrests across 21 member states in 2025, per Europol TE-SAT). However, ~94% of the UK figure (about 2,819-3,630 depending on exact quarter) consists of arrests of protesters for expressing solidarity with/support for Palestine Action, a group proscribed as a terrorist organization in July 2025 — a UK-specific legal classification with no EU equivalent. The EU's Europol figure tracks conventional terrorism offenses (71% jihadism-related, mostly propaganda/support for internationally recognized terror groups, plots and attacks), not mass protest-related detentions.",
+   "verdict": "misinterpreted",
+   "note": "המספרים הגולמיים (פי 6) נכונים אריתמטית, אך ההשוואה מבוססת על שני דברים שונים במהותם: כ-94% מהמעצרים בבריטניה הם מעצרי מפגינים על הבעת תמיכה בארגון 'פלסטין אקשן' שהוגדר כארגון טרור בחוק הבריטי ביולי 2025 — קטגוריה ייחודית לחוק הבריטי שאין לה מקבילה באיחוד האירופי. נתון האיחוד האירופי (486 מעצרים) עוקב אחר עבירות טרור קונבנציונליות (בעיקר ג'האדיזם, תעמולה ותמיכה בארגוני טרור מוכרים, תכנון פיגועים). השוואה ישירה בין המספרים, ללא ציון הפער המתודולוגי הזה, יוצרת רושם מוטעה על היקף הטרור 'האמיתי' בבריטניה יחסית לאירופה. לא ניתן היה לגשת לגוף הכתבה (חסימת 403) כדי לבדוק אם ההסתייגות הזו מופיעה בגוף הטקסט — אך הכותרת עצמה, כפי שהיא, מציגה את ההשוואה כאילו היא ישירה ותקפה."
+  }
+ ],
+ "hebrew_summary": "הסיפור על כך שמספר העצורים בחשד לטרור בבריטניה הוא 'פי 6' מהאיחוד האירופי כולו הוא דוגמה מובהקת לסיכון שכלל התיחום של הביקורת נועד לתפוס — השוואה סטטיסטית חוצת-גבולות בין שני מדדים שאינם מודדים את אותו הדבר. המספרים הגולמיים עצמם נכונים: כ-3,061 מעצרים בחשד לטרור בבריטניה בשנה שהסתיימה במרץ 2026, מול 486 מעצרים כאלה בכל 21 מדינות האיחוד האירופי יחד ב-2025 לפי דוח יורופול — יחס שאכן מתקרב לפי 6. אלא שכ-94% ממעצרי הטרור בבריטניה בתקופה זו הם מעצרי מפגינים על הבעת תמיכה או הזדהות עם ארגון 'פלסטין אקשן', שהוגדר רק ביולי 2025 כארגון טרור בחוק הבריטי — הגדרה ייחודית לבריטניה שאין לה מקבילה בשום מדינה אירופית אחרת. לעומת זאת, נתון האיחוד האירופי עוקב אחר עבירות טרור קלאסיות — בעיקר ג'האדיזם, תכנון פיגועים ותעמולה לטובת ארגוני טרור מוכרים — ולא אחר מעצרי מפגינים. כתוצאה מכך, ההשוואה 'פי 6' יוצרת רושם מוטעה לחלוטין על היקף הטרור ה'אמיתי' בבריטניה לעומת אירופה, כשבפועל רוב המעצרים נובעים מהרחבת ההגדרה המשפטית הבריטית ולא מעלייה בפעילות טרור בפועל. לא ניתן היה לבדוק אם הכתבה עצמה מזכירה את ההסתייגות הזו עקב חסימת גישה לגוף הכתבה.",
+ "body_fetch": {
+  "kan": {
+   "ok": 0,
+   "note": "kan.org.il returned HTTP 403 to WebFetch; could not access article body to check whether it notes the Palestine Action composition of the UK figure."
+  }
+ }
+}

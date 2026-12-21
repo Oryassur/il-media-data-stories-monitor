@@ -1,0 +1,52 @@
+{
+ "slug": "bar-ilan-school-violence-13pct",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 5,
+   "headline": "13% מהתלמידים בישראל היו קורבן לאלימות — מחקר של אוניברסיטת בר אילן חושף זינוק חד באלימות בני נוער בשטח בית הספר בשנים האחרונות",
+   "url": "https://www.ynet.co.il/news/article/yokra14995028"
+  }
+ ],
+ "topic_summary": "Bar-Ilan University study claims 13% of Israeli students were victims of violence and a sharp recent rise in school-grounds youth violence; primary source: the university's own study/survey.",
+ "primary_source": {
+  "status": "unreadable",
+  "url": "Study: 'The Impact of the COVID Period and the Swords of Iron War on the Lives of Israeli Teenagers' — WHO HBSC 2025 Israel wave, Bar-Ilan University (Harel-Fisch, Walsh, Boniel-Nissim). No public report URL/PDF located.",
+  "name": "Bar-Ilan HBSC (Health Behaviour in School-aged Children) 2025 Israel survey",
+  "key_figures": {
+   "sample_size": 7424,
+   "grades": "7-12",
+   "researchers": [
+    "Yossi Harel-Fisch",
+    "Sophie Walsh",
+    "Meyran Boniel-Nissim"
+   ],
+   "corroborated_elsewhere": "ynetnews (English) and Maariv both report on this same dataset's distress/PTSD figures (27.2% distress symptoms, 22.3% PTSD-level symptoms, students with 4+ fights 5.39x more likely at risk of heavy drinking) but neither gives the 13% physical-violence-victim figure specifically",
+   "note": "The study's existence, sample size, and lead researcher are solidly corroborated across Ynet, Ynetnews and Maariv coverage of the same 2025 HBSC wave. No public report/press-release document could be located to independently verify the specific year-over-year violence percentages (2.5% in 2019, 7% in 2023, 13% in 2025)."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "13% מהתלמידים בישראל היו קורבן לאלימות פיזית (מכות, בעיטות, דחיפות, נעילה בחדר) בשנת 2025, לעומת 7% ב-2023 ו-2.5% ב-2019 — זינוק חד, כמעט הכפלה תוך שנתיים",
+   "verified_source_figure": "Could not independently verify the exact percentages — the underlying study (Bar-Ilan/HBSC 2025, same 7,424-student sample, same lead researcher Harel-Fisch) is confirmed to exist and matches the article's description, but no accessible version of the report/press release was found to check the specific violence figures",
+   "verdict": "source_unreadable",
+   "note": "קיומו של המחקר, גודל המדגם (7,424 תלמידים) והחוקר הראשי (פרופ' יוסי הראל-פיש) מאומתים היטב מול סיקור מקביל ב-Ynetnews ובמעריב על אותו גל מחקר (HBSC 2025), אך לא אותר דוח או הודעה לעיתונות נגישים לציבור שמאפשרים לאמת ישירות את האחוזים המדויקים (13%/7%/2.5%) או את מגמת ה'הכפלה תוך שנתיים'. "
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "שיעור ההצקות/בריונות ב-2023 מדווח כ-8.4% בחלק אחד של הכתבה וכ-8.3% בחלק אחר",
+   "verified_source_figure": "N/A — internal inconsistency within the article itself",
+   "verdict": "imprecise",
+   "note": "הכתבה עצמה מציגה לאותה שנת בסיס (2023) שני מספרים שונים במעט (8.4% מול 8.3%) לאותו מדד הצקות/בריונות — חוסר עקביות פנימי קטן שמצביע על רשלנות עריכה, לא בהכרח על טעות מהותית."
+  }
+ ],
+ "hebrew_summary": "לא ניתן היה לאמת באופן מלא את הנתונים המרכזיים בסיפור על מחקר האלימות של אוניברסיטת בר-אילן, אך גם לא נמצאה עדות לכך שהם שגויים. קיומו של המחקר עצמו מאומת היטב: מדובר בגל 2025 של מחקר HBSC הבינלאומי בחסות ארגון הבריאות העולמי, בהובלת פרופ' יוסי הראל-פיש מאוניברסיטת בר-אילן, על מדגם מייצג של 7,424 תלמידים בכיתות ז'-י\"ב — פרטים שתואמים בדיוק סיקור מקביל של אותו מחקר ב-Ynetnews ובמעריב (שם התמקדו בנתוני מצוקה נפשית מאותו מדגם, לא באלימות). עם זאת, לא אותר דוח או הודעה לעיתונות נגישים לציבור שמציגים את האחוזים המדויקים לאלימות פיזית (13% ב-2025 מול 7% ב-2023 ו-2.5% ב-2019) או את הפילוח המגדרי שהכתבה מצטטת. בנוסף, הכתבה עצמה מציגה חוסר עקביות פנימי קטן — שיעור ההצקות/בריונות לשנת 2023 מדווח פעם כ-8.4% ופעם כ-8.3% — שמעיד על חוסר תשומת לב בעריכה, אך לא על עיוות מהותי. בהיעדר גישה למקור הראשי המלא, הפסיקה היא 'מקור לא קריא' (המקור אותר וזוהה, אך לא ניתן לגישה לאימות מלא) ולא פסיקה חמורה יותר — אין בסיס לחשוד שהמספרים שגויים, רק שלא ניתן היה לאשר אותם ישירות.",
+ "body_fetch": {
+  "ynet": {
+   "ok": 1,
+   "note": "Fetched via WebFetch; full breakdown of claimed percentages extracted."
+  }
+ }
+}

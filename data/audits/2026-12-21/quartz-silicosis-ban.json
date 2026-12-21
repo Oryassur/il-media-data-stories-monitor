@@ -1,0 +1,90 @@
+{
+ "slug": "quartz-silicosis-ban",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 5,
+   "headline": "אחרי 41 מתים: קליפורניה אוסרת על משטחי קוורץ כמו \"אבן קיסר\"",
+   "url": "https://www.ynet.co.il/health/article/syarfxbzxl"
+  },
+  {
+   "outlet": "themarker",
+   "rank": 11,
+   "headline": "אחרי פשיטת הרגל של אבן קיסר: קליפורניה אוסרת על התקנת משטחי קוורץ",
+   "url": "https://www.themarker.com/wallstreet/2026-12-20/ty-article/000001a2-92d9-d329-a1a6-bbdb221d0000"
+  },
+  {
+   "outlet": "themarker",
+   "rank": 4,
+   "headline": "קרוב ל-900 תביעות: אבן קיסר הגישה בקשה להקפאת הליכים בישראל",
+   "url": "https://www.themarker.com/law/2026-12-20/ty-article/.premium/000001a2-93a3-d92c-a9e3-dba312120000"
+  }
+ ],
+ "topic_summary": "California's quartz/engineered-stone installation ban is tied to a reported 41 silicosis deaths among stoneworkers, and Caesarstone's (Even Kessem) bankruptcy filing cites ~900 pending lawsuits; likely primary source: California DIR/Cal-OSHA silicosis surveillance data and Caesarstone's own court filing.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://dir.ca.gov/DIRNews/2026/2026-104.html ; https://laist.com/news/health/california-prohibits-artificial-stone-countertops-after-silicosis-disease-cases ; https://www.businessinsurance.com/stonemaker-files-for-bankruptcy-in-wake-of-silicosis-suits/",
+  "name": "Cal/OSHA (Dept. of Industrial Relations) official press release + CDPH-sourced LAist report (silicosis case/death counts); Business Insurance report on Caesarstone's Chapter 11 filing (lawsuit count, jury verdict)",
+  "key_figures": {
+   "silicosis_cases_ca": 715,
+   "deaths_ca": 41,
+   "lung_transplants_ca": 78,
+   "silica_threshold_ban": "1% or more crystalline silica by weight",
+   "ban_timeline_days": {
+    "fabrication_ban": 60,
+    "transition_exception_ends": 180,
+    "installation_ban": 360
+   },
+   "caesarstone_lawsuits_total": 870,
+   "caesarstone_lawsuits_us": 670,
+   "la_jury_verdict_usd": 67700000,
+   "caesarstone_liability_share_usd": 47700000
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "אחרי 41 מתים: קליפורניה אוסרת על משטחי קוורץ — 715 מקרי סיליקוזיס, 78 השתלות ריאה, 153 מקרים חדשים מאז מאי",
+   "verified_source_figure": "CDPH/Cal-OSHA-sourced count: 715 silicosis cases, 41 deaths statewide (LAist, citing CDPH)",
+   "verdict": "accurate",
+   "note": "המספרים (715 מקרים, 41 מתים) תואמים בדיוק את הנתונים שמקורם במשרד הבריאות הציבורי של קליפורניה (CDPH), כפי שצוטטו גם ב-LAist; פערים קטנים בדיווחים אחרים (31-35 מתים) נובעים מתאריכי חיתוך שונים של הסקר."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "תיאור היקף האיסור: רף של 1% סיליקה גבישית, 60/180/360 ימים למדרגות האכיפה השונות",
+   "verified_source_figure": "Cal/OSHA press release: 1% crystalline silica by weight threshold; day 60 fabrication ban, day 180 end of transition exception, day 360 installation ban",
+   "verdict": "accurate",
+   "note": "פרטי התקנה (סף האחוז וציר הזמן) תואמים במדויק את הודעת הרשות הרגולטורית הרשמית בקליפורניה."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "כתבה מתורגמת מה-NYT: 715 מקרי סיליקוזיס; פסק דין של 67.3 מיליון דולר נגד אבן קיסר",
+   "verified_source_figure": "715 cases confirmed; actual LA jury verdict was $67.7 million (Caesarstone's own stated liability share: $47.7M)",
+   "verdict": "imprecise",
+   "note": "ספירת מקרי הסיליקוזיס (715) מדויקת, אך סכום פסק הדין מדווח כ-67.3 מיליון דולר בעוד שהמקור (ובכתבות אחרות על אותו פסק דין) מדווח 67.7 מיליון דולר — ככל הנראה שגיאת תרגום/עיגול קטנה."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "קרוב ל-900 תביעות: אבן קיסר הגישה בקשה להקפאת הליכים בישראל",
+   "verified_source_figure": "Caesarstone's own November financial filing: ~870 lawsuits worldwide (~670 in the US)",
+   "verdict": "imprecise",
+   "note": "המספר המדויק שמופיע בדיווחי החברה עצמה הוא כ-870 תביעות ברחבי העולם, לא 900 — הכותרת מעגלת כלפי מעלה למספר עגול שלא נתמך במדויק על ידי המקור."
+  }
+ ],
+ "hebrew_summary": "הסיפור על איסור הקוורץ בקליפורניה ועל פשיטת הרגל של אבן קיסר מתבסס על מקור ראשי מזוהה וניתן לאימות — הודעת רשות הבטיחות התעסוקתית הקליפורנית (Cal/OSHA) ונתוני משרד הבריאות הציבורי של המדינה (CDPH). הנתון המרכזי של ynet, 41 מתים מתוך 715 מקרי סיליקוזיס, מדויק ותואם בדיוק את המקור, כולל פרטי האכיפה המדורגת (60/180/360 יום) ורף הסיליקה של 1%. לעומת זאת, שתי הכתבות של TheMarker מכילות אי-דיוקים קלים בנתונים הכספיים והמשפטיים: סכום פסק הדין נגד אבן קיסר דווח כ-67.3 מיליון דולר במקום 67.7 מיליון דולר כפי שנמסר במקור, ומספר התביעות נגד החברה דווח ככ-900 בעוד שהדיווח הפיננסי העדכני ביותר של החברה עצמה מצביע על כ-870 תביעות בלבד. שתי הסטיות הללו קטנות ואינן משנות את התמונה הכוללת של הסיפור — התפרצות מחלת ריאות תעסוקתית חמורה שהובילה לאיסור חסר תקדים ולקריסה משפטית וכלכלית של אחד מיצרני הקוורץ הגדולים בעולם — אך הן דוגמה לנטייה לעגל מספרים כלפי מעלה למספרים 'עגולים' יותר מהמדויקים.",
+ "body_fetch": {
+  "ynet": {
+   "ok": 1,
+   "note": "Fetched via WebFetch; full figures extracted."
+  },
+  "themarker_wallstreet": {
+   "ok": 1,
+   "note": "NYT-translated piece, partially paywalled but key figures extracted."
+  },
+  "themarker_law": {
+   "ok": 0,
+   "note": "Paywalled — only subtitle/opening paragraph visible; lawsuit-count headline figure still judgable from that excerpt."
+  }
+ }
+}

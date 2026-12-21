@@ -1,0 +1,54 @@
+{
+ "slug": "israel-ma-deals-95bn-record",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 10,
+   "headline": "95 מיליארד דולר: היקף עסקות המיזוגים והרכישות בישראל הגיע לשיא ב-2026",
+   "url": "https://www.themarker.com/markets/2026-12-20/ty-article/.premium/000001a2-8899-d329-a1a6-bb9bccce0000"
+  }
+ ],
+ "topic_summary": "Claim that Israeli M&A deal volume hit a record $95B in 2026; likely primary source: an annual M&A report (e.g., IVC, PwC, or a law-firm/bank league-table report).",
+ "primary_source": {
+  "status": "not_found",
+  "url": null,
+  "name": "Article attributes commentary to Eyal Schwartz (partner, head of investment banking, Deloitte Israel) but does not name a specific report in the visible (non-paywalled) text; no matching Deloitte Israel report with these exact figures ($95.4B / 308 deals, 2026) was found via genuine search",
+  "key_figures": {
+   "closest_comparable_reports_2025": {
+    "grant_thornton_israel": {
+     "total_usd": 97600000000,
+     "deal_count": 616,
+     "year": 2025
+    },
+    "pwc_israel_exit_report": {
+     "total_usd": 58800000000,
+     "deal_count": 84,
+     "year": 2025
+    },
+    "startup_nation_central": {
+     "total_usd": 74300000000,
+     "deal_count": 150,
+     "year": 2025
+    }
+   },
+   "note": "None of the reports found by a genuine Hebrew+English search match the article's cited $95.4B/308-deal figure for 2026 exactly. The figure may come from a very recent (year-end 2026) Deloitte Israel report not yet indexed/covered elsewhere online, or from a different methodology than the three comparable reports found."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "themarker",
+   "claim_text": "95 מיליארד דולר: היקף עסקות המיזוגים והרכישות בישראל הגיע לשיא ב-2026 — 95.4 מיליארד דולר ב-308 עסקאות; לדברי אייל שוורץ, שותף וראש חטיבת הבנקאות להשקעות בדלויט ישראל, הערך הוכפל גם ללא ווייז וסייבר-ארק",
+   "verified_source_figure": "No Deloitte Israel report matching these exact figures ($95.4B, 308 deals, 2026) was located via genuine Hebrew+English search. Comparable 2025 industry reports exist with materially different totals (Grant Thornton: $97.6B/616 deals; PwC: $58.8B/84 deals; Startup Nation Central: $74.3B/150 deals), none of which match 2026's cited $95.4B/308 figure.",
+   "verdict": "source_not_found",
+   "note": "לא אותר דוח של דלויט ישראל (או כל דוח אחר) שמאמת את המספרים המדויקים שמופיעים בכתבה (95.4 מיליארד דולר, 308 עסקאות, לשנת 2026) חרף חיפוש מקיף בעברית ובאנגלית. קיימים דוחות דומים (אך לא זהים) של גופים אחרים לשנת 2025 עם מספרים שונים מהותית. ייתכן שמדובר בדוח טרי של דלויט שטרם סוקר במקורות אחרים, ולא בהכרח בטעות — אך לא ניתן היה לאמת זאת."
+  }
+ ],
+ "hebrew_summary": "לא הצלחתי לאתר את המקור הראשי המדויק שעליו מתבססת הכתבה על שיא עסקות המיזוגים והרכישות בישראל ב-2026 (95.4 מיליארד דולר ב-308 עסקאות), חרף חיפוש מקיף בעברית ובאנגלית. הכתבה מצטטת את אייל שוורץ, שותף וראש חטיבת הבנקאות להשקעות בדלויט ישראל, אך גוף הכתבה הנעול אינו חושף את שם הדוח או מקור הנתונים באופן מפורש, ולא נמצא דוח מקביל של דלויט עם מספרים אלה. נמצאו דוחות דומים של גופים אחרים לשנת 2025 (לא 2026) עם נתונים שונים מהותית — גרנט תורנטון ישראל דיווחה על 97.6 מיליארד דולר ב-616 עסקאות, PwC על 58.8 מיליארד דולר ב-84 עסקאות, וסטארט-אפ ניישן סנטרל על 74.3 מיליארד דולר ב-150 עסקאות — מה שממחיש כמה רגישה התעשייה הזו להבדלי מתודולוגיה (עסקאות שהוכרזו מול הושלמו, הכללת גיוסי הון והנפקות או אי-הכללתן). מכיוון שמדובר כנראה בדוח טרי שפורסם ממש לקראת סוף השנה וטרם זכה לסיקור מקביל, אי-האפשרות לאתר אותו אינה בהכרח מעידה על שגיאה בכתבה — אלא רק על כך שלא ניתן היה לאמת את המספרים המדויקים מול מקור עצמאי. הפסיקה היא 'מקור לא נמצא', ולא פסיקה חמורה יותר.",
+ "body_fetch": {
+  "themarker": {
+   "ok": 0,
+   "note": "Paywalled; only headline, lead ($95.4B / 308 deals) and Schwartz quote subheading visible."
+  }
+ }
+}

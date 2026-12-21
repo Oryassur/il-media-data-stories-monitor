@@ -1,0 +1,51 @@
+{
+ "slug": "haredi-yeshiva-employment-50pct",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "haaretz",
+   "rank": 3,
+   "headline": "50% מהחרדים שאמורים ללמוד בישיבות, עובדים. איזנקוט יצליח לגייס אותם?",
+   "url": "https://www.haaretz.co.il/tmr/news/politics/2026-12-20/ty-article/.premium/000001a2-93b1-d329-a1a6-bbbb46320000"
+  },
+  {
+   "outlet": "themarker",
+   "rank": 2,
+   "headline": "50% מהחרדים שאמורים ללמוד בישיבות, עובדים. איזנקוט יצליח לגייס אותם?",
+   "url": "https://www.themarker.com/news/politics/2026-12-20/ty-article/.premium/000001a2-93b1-d329-a1a6-bbbb46320000"
+  }
+ ],
+ "topic_summary": "Claims that 50% of Haredi men officially enrolled in yeshivas are actually working, framed against the draft-exemption ('torat-ha'ovdim') debate; likely primary source: CBS or Haredi Institute for Policy Studies labor-force survey.",
+ "primary_source": {
+  "status": "not_found",
+  "url": "https://www.idi.org.il/articles/55006 (closest related study found, not confirmed as the article's actual source)",
+  "name": "No source is cited in the accessible (non-paywalled) portion of the Haaretz/TheMarker article. The closest related academic finding: Israel Democracy Institute (IDI) analysis of yeshiva-age Haredi men's labor-market participation, citing an unpublished Assaf Malchi study.",
+  "key_figures": {
+   "idi_finding_employed_subset_violating_law_pct": 50,
+   "idi_finding_note": "Of yeshiva students aged 17-23 who DO have reported employment, ~half work in violation of the draft-exemption law — a different metric from 'half of all yeshiva-registered men work'.",
+   "regular_yeshiva_working_pct_ages_17_23": 21,
+   "soft_yeshiva_working_pct_ages_17_23": 75,
+   "overall_haredi_male_employment_rate_2026_q1_q3": 55.8
+  }
+ },
+ "claims": [
+  {
+   "outlet": "haaretz / themarker",
+   "claim_text": "כ-50% מהחרדים עובדים ולא לומדים בישיבות / 50% מהחרדים שאמורים ללמוד בישיבות, עובדים",
+   "verified_source_figure": "No primary source corroborating a flat '50% of yeshiva-registered men work' figure was found in a genuine Hebrew+English search. The closest related, but structurally different, academic finding (IDI, citing an unpublished Assaf Malchi study) is that of yeshiva-age men who DO have REPORTED employment, about half are doing so in violation of the draft-exemption law — not that half of all those registered in yeshivas work. The same research breaks working rates down very differently by yeshiva type: ~21% for 'regular' yeshivas vs. ~75% for 'soft' yeshivas (ages 17-23).",
+   "verdict": "unsupported",
+   "note": "לא אותר מקור ראשי התומך בנתון שטוח של '50% מהרשומים בישיבה עובדים'. המחקר הקרוב ביותר שאותר (מכון ישראלי לדמוקרטיה, בהסתמך על עבודה לא-מפורסמת של אסף מלחי) מתאר תמונה שונה ומפורטת בהרבה — 21% מהלומדים בישיבות 'רגילות' מול 75% בישיבות 'רכות' עובדים, וכן קביעה נפרדת ש'מחצית מהלומדים המועסקים בדיווח עובדים בניגוד לחוק' (מדד שונה לחלוטין מ'מחצית מכלל הרשומים עובדים'). לא ניתן היה לגשת לגוף הכתבה הנעול כדי לבדוק אם זהו המקור שצוטט, ואם כן — האם בוצע כאן בלבול בין שני המדדים."
+  }
+ ],
+ "hebrew_summary": "הכותרת הבולטת של הסיפור — כ-50% מהחרדים ה'אמורים ללמוד בישיבה' בפועל עובדים — היא הטענה הבעייתית ביותר שנמצאה היום: חיפוש מקיף בעברית ובאנגלית לא איתר מקור ראשי שתומך במספר שטוח כזה. המחקר הרלוונטי ביותר שנמצא, של המכון הישראלי לדמוקרטיה (בהתבסס על עבודה לא-מפורסמת), מציג תמונה שונה לחלוטין ומפוצלת: רק כ-21% מלומדי הישיבות ה'רגילות' בגילי 17-23 עובדים, לעומת כ-75% מלומדי ה'ישיבות הרכות' — טווח רחב שאינו מצטמצם בקלות ל-50% אחיד. יש גם ממצא נפרד ושונה מהותית באותו מחקר: שמחצית מהלומדים שיש להם תעסוקה מדווחת כלשהי עושים זאת תוך הפרת חוק הפטור — מדד שמתייחס לתת-קבוצה אחרת לגמרי (המועסקים בלבד) ולא לכלל הרשומים בישיבה. קיים חשש סביר שהכתבה (או המקור שעליו היא מסתמכת) מבלבלת בין שני המדדים הללו, אך מכיוון שגוף הכתבה נעול מאחורי חומת תשלום ולא ניתן היה לאמת את המקור המדויק שצוטט, הפסיקה היא 'לא נתמך' ולא 'פרשנות שגויה' — הנתון פשוט אינו מאומת, לא בהכרח שגוי במתכוון. זו דוגמה קלאסית למה שכלל התיחום של הביקורת נועד לתפוס: אחוז בודד שמוצג ללא בסיס אוכלוסייה, מתודולוגיה או תאריך ברורים, ומסתיר שונות פנימית גדולה בין תתי-קבוצות.",
+ "body_fetch": {
+  "haaretz": {
+   "ok": 0,
+   "note": "Paywalled — only headline/subheading/byline visible via WebFetch, no body text or source citation accessible."
+  },
+  "themarker": {
+   "ok": 0,
+   "note": "Same article syndicated to TheMarker; same paywall limitation."
+  }
+ }
+}

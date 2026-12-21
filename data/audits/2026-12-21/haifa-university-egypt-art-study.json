@@ -1,0 +1,42 @@
+{
+ "slug": "haifa-university-egypt-art-study",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 3,
+   "headline": "הגודל לא קובע: הסודות בציורי מצרים העתיקה — מחקר חדש של אוניברסיטת חיפה, שניתח 441 דמויות בשני קברים בני כ-4,000 שנה, מאתגר את התפיסה על גודל הדמויות",
+   "url": "https://www.ynet.co.il/environment-science/article/sjwnn4vzml"
+  }
+ ],
+ "topic_summary": "University of Haifa study analyzing 441 figures across two ~4,000-year-old Egyptian tombs, challenging the assumption that figure size in ancient Egyptian art signals social status; primary source: the published archaeology paper.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://www.nature.com/articles/s41599-026-08907-0 ; https://tafs.uz/en/2026/12/17/scientists-find-that-ancient-egyptian-artists-broke-the-main-rule-of-representational-art",
+  "name": "'A matter of size: quantitative analysis of human and animal depictions in Egyptian Middle Kingdom tomb paintings' — Humanities and Social Sciences Communications (Nature Portfolio), University of Haifa researchers",
+  "key_figures": {
+   "total_records_analyzed": 684,
+   "standing_human_figures_analyzed": 441,
+   "figures_tomb_amenemhat": 245,
+   "figures_tomb_khnumhotep_ii": 196,
+   "tombs": "Beni Hasan, Middle Kingdom (~4,000 years old): tombs of Amenemhat/Ameny and Khnumhotep II",
+   "main_finding": "Canonical size-hierarchy convention applied more flexibly/context-sensitively than previously assumed — not abandoned, but not rigid either; Amenemhat's tomb more strongly hierarchical, Khnumhotep's more uniform"
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "מחקר של אוניברסיטת חיפה, שניתח 441 דמויות בשני קברים בני כ-4,000 שנה, מאתגר את התפיסה על גודל הדמויות",
+   "verified_source_figure": "Confirmed: 441 standing human figures (245+196) across the two Beni Hasan tombs (~4,000 years old, Middle Kingdom), University of Haifa-led study published in Humanities and Social Sciences Communications (Nature Portfolio); press coverage of the paper itself frames it as challenging the assumption of strict size-hierarchy adherence",
+   "verdict": "accurate",
+   "note": "מספר הדמויות (441), הקברים, הגיל והאוניברסיטה תואמים במדויק את המחקר שפורסם, וגם מסגור הכתבה ('מאתגר את התפיסה') תואם את האופן שבו המחקר עצמו מתואר בסיקור עליו — המחקר מצא שהעיקרון ההיררכי יושם בגמישות ותלוי-הקשר, לא תמיד בנוקשות כפי שהונח בעבר, אך גם לא נזנח לחלוטין."
+  }
+ ],
+ "hebrew_summary": "הסיפור על מחקר אוניברסיטת חיפה בציורי הקברים בבני חסן עומד היטב במבחן הביקורת. מספר הדמויות המדויק (441 דמויות עומדות, מתוך 684 רשומות כוללות, מחולקות ל-245 ו-196 בין שני הקברים), זהות האוניברסיטה וגיל הקברים (כ-4,000 שנה, הממלכה התיכונה) — כל אלה תואמים במדויק את המחקר שפורסם בכתב העת Humanities and Social Sciences Communications של קבוצת Nature. גם המסגור המרכזי של הכתבה — שהממצאים 'מאתגרים את התפיסה' שגודל הדמות משקף ישירות מעמד חברתי — תואם את האופן שבו החוקרים עצמם ומקורות סיקור על המחקר מתארים את הממצא: העיקרון ההיררכי יושם בגמישות רבה יותר ותלוי-הקשר מכפי שהונח בעבר, ולא באופן נוקשה ואחיד. לא נמצאו אי-דיוקים או הגזמות בכתבה — זהו סיפור דאטה נקי המבוסס היטב על המקור האקדמי.",
+ "body_fetch": {
+  "ynet": {
+   "ok": 1,
+   "note": "Fetched via WebFetch; full figures and researcher names extracted."
+  }
+ }
+}

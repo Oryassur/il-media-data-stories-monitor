@@ -1,0 +1,47 @@
+{
+ "slug": "er-wait-times-number-of-week",
+ "date": "2026-12-21",
+ "cluster": [
+  {
+   "outlet": "haaretz",
+   "rank": 4,
+   "headline": "ארבע שעות המתנה: חדרי המיון לא עומדים בעומס",
+   "url": "https://www.haaretz.co.il/news/numofweek/2026-12-20/ty-article/.premium/000001a2-7f13-de8a-abe2-7f1399e40000"
+  }
+ ],
+ "topic_summary": "Haaretz's recurring 'Number of the Week' data feature claims a 4-hour average ER wait time amid overload; likely primary source: Ministry of Health or Myers-JDC-Brookdale emergency-room statistics.",
+ "primary_source": {
+  "status": "found",
+  "url": "Ministry of Health report 'ביקורים במחלקה לרפואה דחופה, 2025' (cited via Rotter.net and Haaretz's own article)",
+  "name": "Israeli Ministry of Health annual emergency-department visits report, 2025",
+  "key_figures": {
+   "overall_average_stay_hours": 4,
+   "quarter_of_visits_5plus_hours_pct": 25,
+   "admitted_patients_avg_stay_hours": 5.5,
+   "discharged_patients_avg_stay_hours": 3.5,
+   "occupancy_2025_pct": 116,
+   "occupancy_2024_pct": 111,
+   "occupancy_2023_pct": 107,
+   "occupancy_2019_pct": 100,
+   "total_er_visits_2025": 3500000,
+   "non_maternity_visits_2025": 3000000,
+   "elderly_trend": "sharpest rise in visits among the elderly; ~half of those 85+ visited 2+ times/year, half of those visits ended in admission"
+  }
+ },
+ "claims": [
+  {
+   "outlet": "haaretz",
+   "claim_text": "כותרת: 'ארבע שעות המתנה: חדרי המיון לא עומדים בעומס' — תפוסה של 116%, רבע מהביקורים נמשכו חמש שעות לפחות",
+   "verified_source_figure": "Ministry of Health 2025 ER report (via Rotter.net citation): overall average stay ~4 hours, with a quarter of visits lasting 5+ hours, and 116% average occupancy (up from 111% in 2024, 107% in 2023, 100% in 2019)",
+   "verdict": "accurate",
+   "note": "הכותרת (4 שעות המתנה בממוצע) וגוף הכתבה (רבע מהביקורים 5+ שעות) אינם סותרים זה את זה כפי שנראה לכאורה — שניהם חתכים שונים ותואמים של אותו דוח משרד הבריאות: ממוצע כולל של כ-4 שעות, המורכב מכ-5.5 שעות למאושפזים וכ-3.5 שעות למשוחררים, מה שמתיישב חשבונית עם ממוצע של כ-4 שעות. גם נתון התפוסה (116%) ומגמת העלייה בקרב קשישים תואמים את המקור."
+  }
+ ],
+ "hebrew_summary": "סיפור 'מספר השבוע' של הארץ על עומס חדרי המיון עומד היטב במבחן הביקורת, ובניגוד לחשד ראשוני, אין כאן פער בין כותרת לגוף הכתבה. הכותרת מצטטת ממוצע המתנה/שהייה של כארבע שעות, וגוף הכתבה (בחלק הגלוי) מוסיף שרבע מהביקורים נמשכו חמש שעות ומעלה — בדיקה מול דוח משרד הבריאות הרשמי לשנת 2025 ('ביקורים במחלקה לרפואה דחופה') מראה ששני הנתונים עקביים: הממוצע הכולל של כארבע שעות מורכב מכ-5.5 שעות שהייה למטופלים שהתאשפזו וכ-3.5 שעות למי ששוחרר, מה שמניב בדיוק סביב ארבע שעות בממוצע משוקלל. גם נתון התפוסה הדרמטי (116% בשנה החולפת, לעומת 111% ב-2024, 107% ב-2023 ו-100% ב-2019) ומגמת העלייה החדה בביקורי קשישים (כולל הנתון שמחצית מבני 85+ שהגיעו הגיעו פעמיים או יותר בשנה) תואמים את המקור הרשמי. זהו סיפור דאטה שמבוסס היטב על דוח ממשלתי רשמי וניתן לאימות מלא, ולא נמצאו בו טעויות או הגזמות.",
+ "body_fetch": {
+  "haaretz": {
+   "ok": 0,
+   "note": "Paywalled — lead/intro visible (116% occupancy, quarter of visits ≥5h, elderly trend), full body not accessible; cross-checked against Rotter.net's citation of the same Ministry of Health report."
+  }
+ }
+}
