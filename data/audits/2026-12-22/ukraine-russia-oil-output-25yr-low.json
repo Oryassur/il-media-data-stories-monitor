@@ -1,0 +1,79 @@
+{
+ "slug": "ukraine-russia-oil-output-25yr-low",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 15,
+   "headline": "שפל של קרוב לרבע מאה: אוקראינה ממוטטת את תפוקת הנפט של רוסיה",
+   "url": "https://www.themarker.com/wallstreet/2026-12-21/ty-article/.premium/000001a2-98d7-d55e-a7ae-bfff04be0000"
+  }
+ ],
+ "topic_summary": "TheMarker (via Bloomberg, byline Julian Lee) reports Russian crude oil output fell to its lowest level in nearly 25 years, attributed to intensified Ukrainian strikes on Russian refineries since the start of 2026, leaving Russia short of its OPEC+ quota amid limited storage and weaker Asian demand.",
+ "primary_source": {
+  "status": "found_secondary",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+  "name": "Bloomberg, 'Refinery attacks force Russia to cut oil output to 23-year low' (21 Dec 2026), based on OPEC and JODI data",
+  "key_figures": {
+   "russia_crude_output_nov_2026_bpd_opec": 8488000,
+   "russia_crude_output_nov_2026_bpd_iea": 8060000,
+   "record": "lowest since 2003 (about 23 years), per Bloomberg calculation on OPEC/JODI data",
+   "change_yoy_bpd": -900000,
+   "change_mom_bpd_opec": -218000,
+   "change_mom_bpd_iea": -760000,
+   "opec_plus_quota_bpd": 9949000,
+   "shortfall_vs_quota_bpd": 1461000,
+   "refinery_runs_nov_2026_bpd_iea": 3300000,
+   "refinery_runs_record": "post-Soviet low, per IEA",
+   "crude_exports_nov_2026_bpd_iea": 5400000,
+   "attacks_on_russian_oil_facilities_2026": "at least 230 (Bloomberg count), almost two-thirds on refineries",
+   "india_imports_of_russian_crude_bpd": "about 1.7m in Nov vs almost 2.5m in Jun-Jul (Bloomberg tanker tracking)"
+  },
+  "secondary_urls": [
+   "https://en.lb.ua/news/2026/12/21/55630_bloomberg_russian_oil_production.html",
+   "https://united24media.com/war-in-ukraine/russian-oil-output-falls-to-23-year-low-as-ukrainian-strikes-cripple-refineries-25423",
+   "https://www.thenationalnews.com/business/energy/2026/12/21/russian-crude-output-falls-to-lowest-since-2003-as-ukraine-strikes-refineries/",
+   "https://tass.com/economy/2234733",
+   "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+   "https://finance.yahoo.com/energy/articles/russia-crude-export-routes-strain-150630867.html"
+  ],
+  "note": "The Bloomberg article and the IEA report page returned 403, and the OPEC/JODI historical tables were not opened. Figures come from secondary reports quoting them, so the 'since 2003' record is Bloomberg's calculation as relayed by several outlets, not recomputed here. Julian Lee's byline appears on TheMarker's page only. OPEC and IEA differ by about 430,000 bpd on November output."
+ },
+ "claims": [
+  {
+   "outlet": "themarker",
+   "claim_text": "תפוקת הנפט הגולמי של רוסיה צנחה לשפל של כמעט רבע מאה",
+   "verified_source_figure": "8.48-8.49m bpd in November 2026 (OPEC), lowest since 2003 per Bloomberg, i.e. about 23 years; IEA estimate is lower still, 8.06m bpd",
+   "verdict": "accurate",
+   "note": "השיא השלילי נוגע לתפוקת הנפט הגולמי עצמה, ולא רק לזיקוק או ליצוא, ולכן אין כאן בלבול בין המדדים. 'קרוב לרבע מאה' הוא עיגול כלפי מעלה של כ-23 שנה. הזיקוק נמצא בשפל נפרד ועמוק יותר: כ-3.3 מיליון חביות ביום, הרמה הנמוכה מאז התפרקות ברית המועצות לפי IEA. הנתון ההיסטורי אומת דרך דיווחים משניים על בלומברג, לא מול טבלאות OPEC/JODI."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "אוקראינה ממוטטת את תפוקת הנפט של רוסיה, באמצעות תקיפות על בתי זיקוק מאז תחילת 2026",
+   "verified_source_figure": "Output down about 900,000 bpd year on year (roughly 10%); refinery runs about half of nominal capacity; at least 230 attacks on oil facilities in 2026, almost two-thirds on refineries",
+   "verdict": "imprecise",
+   "note": "הקשר הסיבתי נתמך: IEA ובלומברג מייחסים את הירידה בעיקר לתקיפות. אבל הפגיעה בתפוקה עקיפה: בתי הזיקוק קולטים פחות נפט, והיצוא והאחסון אינם סופגים את כל העודף. 'ממוטטת' מתאים יותר לזיקוק, שפועל בכמחצית מהקיבולת, מאשר לתפוקה, שירדה בכ-10% בשנה. כותרת המשנה והפתיח מסבירים את המנגנון; הכותרת לא."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "רוסיה מפגרת אחרי מכסת התפוקה שלה באופ\"ק+",
+   "verified_source_figure": "November output 8.488m bpd vs quota of 9.949m bpd: shortfall of 1.461m bpd (OPEC December report, via TASS)",
+   "verdict": "accurate",
+   "note": "הפער גדול, כ-15% מהמכסה. חלק ממנו נובע מכך שהמכסה עצמה עלתה בכ-500 אלף חביות ביום בשנה האחרונה, ולא רק מירידת התפוקה. המכסה אינה מסבירה את השפל, משום שרוסיה מפיקה הרבה מתחתיה."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "יכולת אחסון מוגבלת וביקוש חלש יותר באסיה מחריפים את המשבר, ורוסיה מתקשה לייצא או לאחסן את הנפט שאינו מגיע לזיקוק",
+   "verified_source_figure": "India's imports of Russian crude about 1.7m bpd in November vs almost 2.5m in June-July; limited storage cited in reports of the Bloomberg article; Russian crude exports nevertheless rose to about 5.4m bpd in November (IEA)",
+   "verdict": "accurate",
+   "note": "שני הגורמים מופיעים בדיווחים על כתבת בלומברג. הנתון שנמצא על ביקוש באסיה נוגע להודו; לא נמצא נתון מקביל לסין. היצוא הרוסי דווקא עלה בנובמבר, כך שהקושי הוא לספוג את כל העודף, לא ירידה ביצוא. לא נמצא נתון כמותי על קיבולת האחסון."
+  }
+ ],
+ "hebrew_summary": "הטענה המרכזית נכונה: תפוקת הנפט הגולמי של רוסיה ירדה בנובמבר לכ-8.48 מיליון חביות ביום, הרמה הנמוכה מאז 2003 לפי חישוב של בלומברג על בסיס נתוני אופ\"ק ו-JODI. מדובר בכ-23 שנה, ולכן \"קרוב לרבע מאה\" הוא עיגול סביר. הכותרת אינה מבלבלת בין תפוקה לזיקוק: שני המדדים נמצאים בשפל, והזיקוק, כ-3.3 מיליון חביות ביום, ירד לרמה הנמוכה מאז התפרקות ברית המועצות לפי סוכנות האנרגיה הבינלאומית (IEA). אי-הדיוק הוא בפועל \"ממוטטת\". התקיפות פוגעות בעיקר בבתי הזיקוק, והתפוקה יורדת בעקיפין, כשאין די יצוא ואחסון לנפט שלא זוקק; הירידה בתפוקה היא כ-900 אלף חביות ביום בשנה, כ-10%. גם הפיגור אחרי מכסת אופ\"ק+ מאומת: כ-1.46 מיליון חביות ביום מתחת למכסה של 9.949 מיליון, אם כי חלק מהפער נובע מהעלאת המכסה עצמה. היחלשות הביקוש באסיה נתמכת בנתוני היבוא של הודו, שירד מכמעט 2.5 מיליון חביות ביום ביוני-יולי לכ-1.7 מיליון בנובמבר; לסין לא נמצא נתון מקביל. ה-IEA מעריכה את תפוקת נובמבר בכ-8.06 מיליון חביות ביום, נמוך מנתון אופ\"ק, כך שגודל הירידה תלוי במקור. כתבת בלומברג ודוח ה-IEA היו חסומים לקריאה, והנתונים אומתו דרך דיווחים משניים שמצטטים אותם.",
+ "body_fetch": {
+  "themarker": {
+   "ok": 1,
+   "note": "paywalled beyond lede. Claim: Russian crude output at lowest in ~25 years, due to Ukrainian refinery strikes escalating since start of 2026; Russia behind OPEC+ quota; limited storage + weaker Asian demand cited as compounding factors. Byline Julian Lee / Bloomberg, published 2026-12-21 18:22. No specific barrels/day figure or named dataset (IEA/EIA/OPEC monthly report) visible -- need web search for the underlying production data. Audit re-fetch 2026-12-22: headline, subheadline, byline and lead readable; body still paywalled. Search located the underlying data (OPEC/JODI via Bloomberg)."
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "palmachim-tourism-visits-2026",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 6,
+   "headline": "כ-1.6 מיליון ביקורים: זה אתר הטיולים הפופולרי בארץ חוף פלמחים שומר על הפסגה עם פי 3.3 ביקורים מהסחנה שטיפס למקום השני, המג'רסה זינקה ב-53% והבניאס כבר לא בעשירייה",
+   "url": "https://www.ynet.co.il/vacation/flights/article/rk0sjtiwxx"
+  }
+ ],
+ "topic_summary": "Ynet reports Israel Nature and Parks Authority 2026 annual visit data: Palmachim Beach #1 with ~1.6M visits (3.3x the #2 site); national park/reserve visits projected at ~7.9M for 2026, down 13% from 2025 (~9.1M) and down 38% from 2019 (~12.8M); attributed mainly to the Iran war closures (late Feb-early Apr, covering Passover) and later northern-site closures.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://www.ias.co.il/%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA/%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%91%D7%A6%D7%9C-%D7%94%D7%A9%D7%9C%D7%9B%D7%95%D7%AA-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%98%D7%91%D7%A2-%D7%95%D7%94%D7%92%D7%A0/",
+  "name": "רשות הטבע והגנים — סיכום שנת 2026 (הודעת הרשות כפי שפורסמה ב-IAS; לא אותר עותק באתר הרשות עצמו)",
+  "key_figures": {
+   "paid_site_visits_2026_projected": "~7.9M",
+   "vs_2025": "-13%",
+   "vs_2023": "-22%",
+   "vs_2019": "-39%",
+   "visits_2024": "~6.9M",
+   "israelis_2026": "~7.67M",
+   "foreign_tourists": {
+    "2026": "~245K",
+    "2023": "~2.16M",
+    "2019": "~3.75M"
+   },
+   "free_entry_visits_2026": "~8.5M",
+   "campers": "~347K vs ~480K in 2025 (-28%)",
+   "regions_2026": "Center 43.5%, North 39.1%, South 12.7%",
+   "authority_2025_summary": {
+    "url": "https://www.parks.org.il/new/press-conference-2025/",
+    "published": "2025-12-08",
+    "basis": "full-year projection",
+    "total_2025": 8778000,
+    "foreign_tourists_2025": 198000,
+    "total_2019": 12891144,
+    "foreign_tourists_2019": 3747329,
+    "sites_2025": {
+     "Palmachim": 1591403,
+     "Tel Ashkelon": 491449,
+     "Gan HaShlosha": 421982,
+     "Tel Afek": 391024,
+     "Caesarea": 369899,
+     "Banias": 274040,
+     "Ein Gedi": 254634,
+     "Masada": 252350
+    }
+   },
+   "corroborating_coverage": [
+    "https://www.mako.co.il/travel-news/israel/Article-7f511285f4982a1033.htm",
+    "https://www.maariv.co.il/lifestyle/travel/article-1400989",
+    "https://www.ice.co.il/tourism/news/article/1142185",
+    "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239382-0/"
+   ],
+   "note": "The 2026 text was read in full on IAS, a trade site. No 2026 release was found on parks.org.il. The 2025 baselines used in 2026 differ from the Authority's own Dec 2025 projections; no published explanation was found. 2025 page figures were extracted via WebFetch (direct download returned 403)."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "חוף פלמחים הוא האתר המבוקר ביותר של הרשות ב-2026 עם כ-1.6 מיליון ביקורים, פי 3.3 מהסחנה שבמקום השני",
+   "verified_source_figure": "~1.6M (release); 1,595,000 (mako); Gan HaShlosha 484,000; ratio 3.30",
+   "verdict": "accurate",
+   "note": "הדירוג והמספר מופיעים בהודעת הרשות, והיחס נכון חשבונית (1,595/484=3.30). לפי mako אין שינוי לעומת 2025; הכתבה אינה מציינת זאת."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "כ-7.9 מיליון ביקורים צפויים ב-2026: ירידה של 13% לעומת כ-9.1 מיליון ב-2025, ושל כ-38% לעומת כ-12.8 מיליון ב-2019",
+   "verified_source_figure": "~7.9M projected, -13% vs 2025, -39% vs 2019 (release); 2019 total 12,891,144, so about -38.7%",
+   "verdict": "accurate",
+   "note": "האחוזים תואמים להודעת הרשות; הפער בין 38% ל-39% נובע מעיגול, וגם mako מדווח 38%. המספר 9.1 מיליון לא נמצא במקור נוסף, אך נגזר מהירידה של 13%. הוא גבוה מתחזית הרשות מדצמבר 2025 (8.778 מיליון), שלפיה הירידה היא כ-10%. ההודעה מבהירה שמדובר באתרים בתשלום ומציינת גם יותר ממיליון ביקורים מעל 2024, הקשר שחסר בכתבה."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "כ-245 אלף ביקורי תיירים מחו\"ל ב-2026, לעומת כ-3.75 מיליון ב-2019 — צניחה של 93%",
+   "verified_source_figure": "~245K vs ~3.75M; computed -93.5%",
+   "verdict": "accurate",
+   "note": "המספרים מופיעים בהודעת הרשות והחישוב תקין."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "ב-2025 נרשמו כ-277 אלף ביקורי תיירים מחו\"ל, כלומר ירידה ב-2026",
+   "verified_source_figure": "277K not found elsewhere; the Authority's Dec 2025 summary projected 198,000 for 2025",
+   "verdict": "source_not_found",
+   "note": "המספר 277 אלף לא אותר בהודעת 2026 או בסיקור המקביל שנבדק. בסיכום 2025 פרסמה הרשות תחזית של כ-198 אלף, ומולה 245 אלף הם עלייה של כ-24% ולא ירידה של כ-12%. ייתכן שהנתון עודכן בדיעבד, אך לא נמצא לכך הסבר פומבי."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "הסחנה עלה ב-22% לכ-484 אלף ביקורים",
+   "verified_source_figure": "484,000, +22% (release)",
+   "verdict": "accurate",
+   "note": "תואם להודעת הרשות. מול תחזית הרשות מדצמבר 2025 (421,982) העלייה היא כ-15% בלבד; האחוז שפורסם מניח בסיס של כ-397 אלף."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "הסחנה עקף אפילו את מספר הביקורים שנרשם בו ב-2019",
+   "verified_source_figure": "No 2019 site-level figure located",
+   "verdict": "source_not_found",
+   "note": "לא אותר נתון 2019 לאתר זה, והכתבה אינה מציגה אותו."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "תל אשקלון כ-430 אלף (11%-), תל אפק כ-345 אלף (15%-), קיסריה כ-318 אלף (22%-), מצדה כ-225 אלף (27%-)",
+   "verified_source_figure": "Identical counts and changes in mako; the first three counts and sites' ranks also in the release/Maariv",
+   "verdict": "accurate",
+   "note": "כל הנתונים תואמים לטבלה ב-mako. עם זאת, מול נתוני 2025 שפרסמה הרשות בדצמבר אשתקד הירידות בקיסריה ובמצדה קטנות יותר: כ-14% וכ-11%. ההבדל הוא בבסיס ההשוואה של 2025, שלא נמצא לו הסבר פומבי, ולא בשגיאת חישוב מוכחת של הכתבה."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "המג'רסה זינקה ב-53% לכ-202 אלף ביקורים והגיעה למקום העשירי; הבניאס ירד ב-35% לכ-196 אלף, מהמקום השישי ל-11",
+   "verified_source_figure": "Majrasa ~202K, +53%, #10; Banias -35% (release), #11 (Maariv), #6 in 2025 (Authority 2025 summary)",
+   "verdict": "accurate",
+   "note": "האחוזים והדירוגים מאומתים. המספר 196 אלף עצמו לא נמצא במקור נוסף, אך הוא מתיישב עם הדירוג מתחת למג'רסה. מול נתון 2025 שפורסם אשתקד (274,040) הירידה בבניאס היא כ-28%."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "עין גדי צנחה מהמקום השמיני למקום ה-13 עם כ-176 אלף ביקורים, ירידה של 38%",
+   "verified_source_figure": "Rank #13 confirmed (Maariv, Kipa); 176K and -38% not found elsewhere; 2025 summary: 254,634, rank #7",
+   "verdict": "source_not_found",
+   "note": "רק המקום ה-13 אומת. בסיכום 2025 דורגה עין גדי שביעית ולא שמינית, ומול הנתון שפורסם אז הירידה היא כ-31%. הכתבה מייחסת את הירידה, בשם הרשות, לסגירת מסלולים לשיקום אחרי השיטפון ב-2025, ולא רק למלחמה."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "כ-347 אלף לנו בחניוני הלילה לעומת כ-480 אלף ב-2025 (28%-); מעיין חרוד כ-60 אלף, חורשת טל כ-55 אלף (לעומת כ-76.5 אלף), אכזיב כ-37 אלף, מצדה ובארות כ-35 אלף כל אחד",
+   "verified_source_figure": "347K vs 480K, -28% (release); same five site figures in mako",
+   "verdict": "accurate",
+   "note": "הסך הכולל, האחוז ונתוני חמשת החניונים מאומתים; החישוב תקין (27.7%-)."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "חלוקת הביקורים: מרכז 43.5%, צפון 39.1%, דרום 12.7%, יהודה ושומרון 4.8%",
+   "verified_source_figure": "43.5% / 39.1% / 12.7% (release); remainder 4.7%",
+   "verdict": "accurate",
+   "note": "שלושת השיעורים הראשונים מופיעים בהודעה. שיעור יהודה ושומרון אינו מופיע בה, אך תואם ליתרה עד כדי עיגול (הסכום 100.1%)."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "ברשות מייחסים את עיקר הירידה למלחמה עם איראן, שבמהלכה נסגרו כל האתרים מסוף פברואר ועד תחילת אפריל, כולל פסח; בסוף מאי וביוני נסגרו שוב אתרים בצפון",
+   "verified_source_figure": "Release: headline on war consequences, camping drop 'following the war', some northern campsites closed about a third of the year; Maariv: decline 'mainly' from ~40 days of closure",
+   "verdict": "accurate",
+   "note": "הייחוס מוצג בכתבה כעמדת הרשות ולא כקביעה של הכתב. מעריב מייחס גם הוא את עיקר הירידה לסגירה של כ-40 יום, ו-mako למלחמה ולפסח. נוסח ההודעה ב-IAS אינו כולל את המילה 'עיקר', ומועדי הסגירה השנייה בצפון לא אומתו בנפרד. זהו הסבר סביר של הרשות, לא אומדן סיבתי מדוד."
+  }
+ ],
+ "hebrew_summary": "הנתונים המרכזיים בכתבה נכונים ותואמים להודעת הסיכום של רשות הטבע והגנים, אך חלק מההשוואות ל-2025 נשענות על בסיס שונה מזה שהרשות עצמה פרסמה לפני שנה. חוף פלמחים אכן מוביל עם כ-1.6 מיליון ביקורים, פי 3.3 מהסחנה, וגם הצפי ל-7.9 מיליון ביקורים והירידה של 13% לעומת 2025 מופיעים בהודעה. הירידה לעומת 2019 מוצגת בכתבה כ-38% ובהודעה כ-39%, הבדל של עיגול בלבד. הנתון הבעייתי ביותר הוא 277 אלף ביקורי תיירים ב-2025: הוא לא אותר בשום מקור אחר, ובדצמבר 2025 פרסמה הרשות תחזית של כ-198 אלף. לפי אותה תחזית, 245 אלף ביקורי התיירים השנה הם דווקא עלייה, ולא ירידה כפי שעולה מהכתבה. פערים דומים קיימים גם באתרים עצמם: במצדה, למשל, הירידה המדווחת היא 27%, אך מול הנתון שפורסם אשתקד היא כ-11%. ייתכן שהרשות עדכנה את נתוני 2025 בדיעבד, אך לא נמצא לכך הסבר פומבי, ולכן אין בסיס לקבוע שהכתבה שגתה. לא ניתן היה לאמת גם את הטענה שהסחנה עקף את נתוני 2019 ואת נתוני הירידה בעין גדי. ייחוס עיקר הירידה למלחמה עם איראן מוצג כראוי כעמדת הרשות, ונתמך בסיקור מקביל במעריב וב-mako. נוסח ההודעה נקרא במלואו באתר IAS; עותק באתר הרשות עצמו לא אותר.",
+ "body_fetch": {
+  "ynet": {
+   "ok": null,
+   "note": "ok - full body fetched. Source: Israel Nature and Parks Authority (רשות הטבע והגנים) 2026 annual summary (Authority's own estimate for the full-year total). Palmachim Beach #1, ~1.6M visits, 3.3x site #2. Sachne (Gan HaShlosha) #2, ~484k, +22% (surpassed its 2019 figure). Tel Ashkelon #3 ~430k (-11%). Tel Afek #4 ~345k (-15%). Caesarea #5 ~318k (-22%). Masada ~225k (-27%, rank not given directly). Majrasa #10 ~202k (+53%, biggest % gain in top 15). Banias #11 ~196k (-35%, down from #6). Ein Gedi #13 ~176k (-38%, down from #8). Nahal Snir & Tel Dan dropped out of top 15. National total 2026 est. ~7.9M (-13% vs ~9.1M in 2025; -38% vs ~12.8M in 2019). Foreign tourists ~245k (vs ~277k in 2025, ~3.75M in 2019). Campers ~347k (-28% vs ~480k). Top overnight sites: Ma'ayan Harod ~60k, Horshat Tal ~55k (down from ~76.5k), Akhziv ~37k, Masada & Be'erot ~35k each. Regional split: Center 43.5%, North 39.1%, South 12.7%, Judea&Samaria 4.8%. Attributed mainly to Iran-war closures (all sites closed late Feb-early Apr 2026, covering Passover) plus later northern closures (late May-June)."
+  }
+ }
+}

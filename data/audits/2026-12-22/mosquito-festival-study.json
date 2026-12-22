@@ -1,0 +1,86 @@
+{
+ "slug": "mosquito-festival-study",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "haaretz",
+   "rank": 4,
+   "headline": "שתית בירה, עישנת קנאביס או קיימת יחסי מין? סיכוי טוב שיתוש יעקוץ אותך",
+   "url": "https://www.haaretz.co.il/science/biology/2026-12-21/ty-article/.premium/000001a2-9834-d738-adb7-fe7ecb0b0000"
+  }
+ ],
+ "topic_summary": "Haaretz republished a NYT piece (by Taylor Mitchell Brown) on a field study at a 2023 Netherlands music festival testing what attracts mosquitoes (beer, cannabis, sex, etc.), among hundreds of participants; subtitle itself calls findings 'interesting but not entirely reliable'.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://doi.org/10.1371/journal.pntd.0014875",
+  "name": "Blanken SL, ... Bousema T, Hol FJH. Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival. PLOS Neglected Tropical Diseases, 10 Dec 2026 (preprint: bioRxiv 10.1101/2025.08.21.671470)",
+  "key_figures": {
+   "institution": "Radboud University Medical Centre, Nijmegen (Mosquito Magnet Trial, Lowlands Festival 2023)",
+   "sample_size": 465,
+   "recruited": 524,
+   "design": "Cross-sectional, self-reported questionnaire; festivalgoers' arms next to a cage of female Anopheles stephensi, which could smell but not bite. Outcome: arm-landings per mosquito, not bites",
+   "beer_last_12h": {
+    "category_model": "FC 1.45 (95% CI 1.20-1.76), PFDR<0.001",
+    "combined_model": "FC 1.35 (95% CI 1.12-1.63), PFDR=0.002"
+   },
+   "cannabis_last_48h": {
+    "category_model": "FC 1.35 (95% CI 1.09-1.67), PFDR=0.028",
+    "combined_model": "FC 1.18 (95% CI 0.97-1.44), PFDR=0.132 (not significant)"
+   },
+   "shared_bed_last_night": {
+    "category_model": "FC 1.46 (95% CI 1.24-1.71), PFDR<0.001",
+    "combined_model": "FC 1.34 (95% CI 1.14-1.58), PFDR=0.002"
+   },
+   "sunscreen_on_forearm_recently_showered": {
+    "combined_model": "FC 0.51 (95% CI 0.38-0.70), PFDR<0.001"
+   },
+   "no_significant_effect": [
+    "blood alcohol concentration",
+    "wine (after multiple-testing correction)",
+    "other drugs",
+    "sex/gender",
+    "perfume",
+    "skin microbiota diversity/composition"
+   ],
+   "sex_not_measured": "Paper reports bed-sharing only. NPR interview with co-author Felix Hol (10 Dec 2026): 'We didn't ask if anything else happened. So we can't say that, for instance, sex makes you more attractive to mosquitoes.' https://www.kuow.org/npr-news/2026-12-10/do-mosquitoes-like-beer-drinkers-shun-sunscreen-users-an-offbeat-study-dives-in",
+   "note": "Full text read. Stated limitations: loosely controlled setting, self-selected festivalgoers not representative, one mosquito species, no data on physical activity (possible confounder). Original NYT article not located; the study match rests on festival, year, country and factors."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "haaretz",
+   "claim_text": "קיימת יחסי מין? סיכוי טוב שיתוש יעקוץ אותך (כותרת)",
+   "verified_source_figure": "Sexual activity was not measured. Bed-sharing the previous night: FC 1.34 (95% CI 1.14-1.58), PFDR=0.002 in the combined model",
+   "verdict": "misinterpreted",
+   "note": "המחקר מצא קשר מובהק עם שיתוף מיטה בלילה הקודם, לא עם יחסי מין. החוקר פליקס הול אמר ל-NPR שהמשתתפים לא נשאלו אם קרה משהו נוסף, ולכן אי אפשר לומר שסקס מושך יתושים."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "עישנת קנאביס? סיכוי טוב שיתוש יעקוץ אותך (כותרת)",
+   "verified_source_figure": "FC 1.35 (95% CI 1.09-1.67), PFDR=0.028 in the substance-use model; FC 1.18 (95% CI 0.97-1.44), PFDR=0.132 in the combined model",
+   "verdict": "overstated",
+   "note": "הקשר היה מובהק במודל שבדק שימוש בחומרים בלבד, אך איבד מובהקות במודל המשולב, שכלל גם בירה, שיתוף מיטה, מקלחת וקרם הגנה. תקציר המאמר אינו מונה את הקנאביס בין הממצאים."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "שתית בירה? (כותרת) — שתיית בירה קשורה למשיכת יתושים",
+   "verified_source_figure": "FC 1.35 (95% CI 1.12-1.63), PFDR=0.002 in the combined model; no significant effect of blood alcohol concentration",
+   "verdict": "accurate",
+   "note": "הקשר לבירה מובהק גם במודל המשולב, ועקבי עם מחקרים קודמים שהמאמר מצטט. זהו מתאם ולא הוכחה לסיבתיות, ולא נמצא קשר מובהק לריכוז האלכוהול בדם."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "סיכוי טוב שיתוש יעקוץ אותך (כותרת)",
+   "verified_source_figure": "Outcome was arm-landings per mosquito in a cage where biting was impossible; results are relative fold changes, with no absolute bite probability",
+   "verdict": "overstated",
+   "note": "נמדדו נחיתות ליד הזרוע, לא עקיצות, והתוצאות הן הבדלים יחסיים בין קבוצות. המחקר אינו מספק הסתברות להיעקץ, ונערך במין יתושים אחד ובמדגם לא מייצג. כותרת המשנה מסייגת את מהימנות התשובות, אך הכותרת הראשית לא."
+  }
+ ],
+ "hebrew_summary": "הכותרת מייחסת למחקר ממצא על יחסי מין, אף שהמחקר כלל לא בדק זאת. מה שנמצא הוא קשר בין משיכת יתושים לבין שיתוף מיטה בלילה הקודם: פי 1.34 נחיתות על הזרוע, ממצא מובהק. החוקר פליקס הול אמר ל-NPR שהמשתתפים לא נשאלו אם קרה משהו נוסף, ולכן אי אפשר לומר שסקס מושך יתושים. המקור הוא מחקר של המרכז הרפואי של אוניברסיטת רדבאוד על 465 מבאי פסטיבל לואולנדס 2023, שפורסם בדצמבר 2026 בכתב העת PLOS Neglected Tropical Diseases. הטענה על בירה נתמכת בנתונים: פי 1.35 נחיתות אצל מי ששתו בירה ב-12 השעות הקודמות, אם כי לא נמצא קשר מובהק לריכוז האלכוהול בדם. הטענה על קנאביס מנוסחת בביטחון רב מדי: הקשר היה מובהק בניתוח הראשוני, אך איבד מובהקות כשנבדק יחד עם הגורמים האחרים (פי 1.18, רווח סמך 0.97–1.44). גם ההבטחה ל\"סיכוי טוב\" להיעקץ חורגת מהנתונים, משום שהיתושות יכלו להריח את הזרוע אך לא לעקוץ, והמחקר מדד הבדלים יחסיים ולא הסתברות לעקיצה. החוקרים עצמם מציינים שהמדגם אינו מייצג, שנבדק מין יתושים אחד בלבד ושלא נאספו נתונים על פעילות גופנית, שעשויה להשפיע על התוצאות. כותרת המשנה של \"הארץ\" אמנם מסייגת שהתשובות \"לא לגמרי מהימנות\", אך הסייג אינו מופיע בכותרת הראשית. גוף הכתבה חסום בתשלום, ולכן הבדיקה מתייחסת לכותרות ולפתיח בלבד, וייתכן שההבחנות האלה מופיעות בהמשך.",
+ "body_fetch": {
+  "haaretz": {
+   "ok": 0,
+   "note": "paywalled beyond lede. Byline Taylor Mitchell Brown / NYT. Setup: first-of-its-kind field experiment, summer 2023, 3-day music festival in Netherlands, hundreds of participants. Subtitle itself hedges: results 'interesting but not entirely reliable'. No researcher names, institution, specific stats visible -- need to find the original NYT piece / underlying study via web search."
+  }
+ }
+}

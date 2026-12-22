@@ -1,0 +1,78 @@
+{
+ "slug": "treasury-growth-forecast-2027-nvidia",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "haaretz",
+   "rank": 11,
+   "headline": "האוצר עדכן את תחזית הצמיחה ל-6.3% עם אנבידיה, ול-4.5% בלעדיה",
+   "url": "https://www.haaretz.co.il/tmr/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9919-d4c9-a3ef-9d194a8c0000"
+  }
+ ],
+ "topic_summary": "Finance Ministry Chief Economist division raised its growth forecast on 2026-12-21. The apparent year mismatch is resolved: 6.3%/4.5% are the 2027 figures and 6.0%/3.1% are the 2026 figures (with/without production abroad). Both sets come from the same forecast; the article does not conflate them, but the haaretz homepage headline omits the year.",
+ "primary_source": {
+  "status": "found_secondhand",
+  "url": "https://www.sponser.co.il/Article.aspx?ArticleId=124446",
+  "name": "משרד האוצר, אגף הכלכלן הראשי — עדכון תחזית הצמיחה, 21.12.2026 (לפי ציטוט ההודעה בכלי תקשורת)",
+  "key_figures": {
+   "growth_incl_production_abroad_pct": {
+    "2026": 6.0,
+    "2027": 6.3,
+    "2028": 4.9
+   },
+   "growth_excl_production_abroad_pct": {
+    "2026": 3.1,
+    "2027": 4.5,
+    "2028": 4.3
+   },
+   "scenarios_2027_pct": {
+    "moderate_growth_in_production_abroad": 5.7,
+    "baseline": 6.3,
+    "rapid_expansion": 7.3
+   },
+   "previous_forecast_june_2026_pct": {
+    "2026": 4.0,
+    "2027": 4.8,
+    "2028": 3.5
+   },
+   "previous_forecast_url": "https://www.gov.il/BlobFolder/reports/budget-plan-multi-years/he/budget-plan-multi-years_budgetplanupdate_2027-2029_publish-062026.pdf",
+   "corroboration": [
+    "https://www.ynet.co.il/economy/article/byfa63ibme",
+    "https://www.calcalist.co.il/local_news/article/bygu53uz7l",
+    "https://www.globes.co.il/news/article.aspx?did=1001568414",
+    "https://finance.walla.co.il/item/3880254"
+   ],
+   "note": "The December 2026 document itself was not located on gov.il (pages are JavaScript-rendered and returned no content; searches did not surface it). Figures come from the ministry statement as quoted by Sponser, matching Ynet, Calcalist, Globes and Walla for every year. The previous forecast was read directly in the ministry's June 2026 budget-plan PDF (p. 29 area, baseline scenario); the reported revisions of +2.0 and +1.5 points reconcile exactly with 6.0 and 6.3. The ministry wording quoted by Sponser, Ynet and Walla is 'production abroad' by Israeli companies and does not name Nvidia; the Nvidia label comes from press coverage."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "haaretz",
+   "claim_text": "בגוף הכתבה (כותרת המשנה): עבור שנת 2027 עודכנה תחזית הצמיחה ל-6.3% עם אנבידיה ול-4.5% בלעדיה",
+   "verified_source_figure": "2027: 6.3% including production abroad, 4.5% excluding it (ministry statement as quoted by five outlets; original document not read)",
+   "verdict": "accurate",
+   "note": "המספרים והשנה תואמים את הודעת האוצר כפי שצוטטה בחמישה כלי תקשורת. אין כאן בלבול בין שנים: 6.3%/4.5% הם אכן נתוני 2027."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "כותרת עמוד הבית: האוצר עדכן את תחזית הצמיחה ל-6.3% עם אנבידיה, ול-4.5% בלעדיה (ללא ציון שנה)",
+   "verified_source_figure": "6.3%/4.5% apply to 2027 only; the same forecast gives 6.0%/3.1% for 2026. The ministry's category is 'production abroad', not Nvidia alone",
+   "verdict": "imprecise",
+   "note": "המספרים נכונים, אך הכותרת אינה מציינת שמדובר ב-2027, אף שאותה תחזית כוללת נתונים שונים ל-2026 (6.0%/3.1%). בנוסף, 'בלי אנבידיה' הוא קיצור עיתונאי: האוצר מנכה 'ייצור בחו\"ל' של חברות ישראליות, קטגוריה שלפי הסיקור אנבידיה היא המרכיב המרכזי בה אך אינה זהה לה בהגדרה."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "פסקת הפתיחה: התמ\"ג צפוי לצמוח ב-2026 ב-6%, ובניכוי ייצור בחו\"ל, שעיקרו פעילות אנבידיה, ב-3.1% בלבד",
+   "verified_source_figure": "2026: 6.0% including production abroad, 3.1% excluding it",
+   "verdict": "accurate",
+   "note": "נתון נפרד ונכון לשנת 2026 מאותה תחזית, ולא סתירה לנתוני 2027. הניסוח כאן מדויק יותר מהכותרת: הוא נוקב בשנה ובקטגוריה שהאוצר מנכה, ומציג את אנבידיה כעיקרה."
+  }
+ ],
+ "hebrew_summary": "המספרים בסיפור על תחזית הצמיחה של האוצר נכונים, ואין בכתבה בלבול בין שנים, אך כותרת עמוד הבית של הארץ אינה מציינת לאיזו שנה הם מתייחסים. לפי הודעת אגף הכלכלן הראשי מ-21 בדצמבר, כפי שצוטטה בכמה כלי תקשורת, המשק צפוי לצמוח ב-2027 ב-6.3%, או ב-4.5% בניכוי ייצור בחו\"ל. פסקת הפתיחה עוסקת בשנה אחרת, 2026, וגם נתוניה תואמים את התחזית: 6.0%, או 3.1% בניכוי ייצור בחו\"ל. כותרת המשנה בכתבה מציינת במפורש את 2027, כך שהפער קיים בעיקר עבור מי שקורא רק את הכותרת. אי-דיוק נוסף נוגע לביטוי \"בלי אנבידיה\": בנוסח ההודעה שצוטט, האוצר מנכה \"ייצור בחו\"ל\" של חברות ישראליות ואינו נוקב בשם החברה. לפי הסיקור אנבידיה היא המרכיב המרכזי בקטגוריה הזאת, אך השתיים אינן זהות בהגדרתן. התחזית הקודמת, מיוני 2026, נבדקה ישירות במסמך האוצר ועמדה על 4.0% ל-2026 ו-4.8% ל-2027, בהתאמה מלאה לשיעורי העדכון שדווחו. מסמך התחזית של דצמבר עצמו לא אותר באתר הממשלתי, ולכן האימות נשען על ציטוטי ההודעה ב-Sponser, ynet, כלכליסט, גלובס וואלה, הזהים בכל הנתונים. הפסיקה: הנתונים בגוף הכתבה \"מדויקים\", והכותרת \"לא מדויקת דיה\" בשל השמטת השנה והקיצור \"בלי אנבידיה\".",
+ "body_fetch": {
+  "haaretz": {
+   "ok": true,
+   "note": "Headline, subheadline and lede readable; remainder paywalled. Subheadline explicitly says 2027 (6.3%/4.5%); lede says 2026 (6%/3.1%). Both match the ministry statement as quoted elsewhere, so there is no inconsistency."
+  }
+ }
+}

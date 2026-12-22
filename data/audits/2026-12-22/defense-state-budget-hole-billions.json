@@ -1,0 +1,157 @@
+{
+ "slug": "defense-state-budget-hole-billions",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 11,
+   "headline": "שרת האוצר חשפה: \"נפער בור תקציבי של מיליארדים בתקציב הביטחון, המשימה הראשונה - לתחקר\"",
+   "url": "https://www.ynet.co.il/news/article/rjq4mrizxg"
+  },
+  {
+   "outlet": "haaretz",
+   "rank": 12,
+   "headline": "שרת האוצר: גיליתי בור תקציבי גדול שפרץ בחוסר אחריות את תקציב המדינה",
+   "url": "https://www.haaretz.co.il/tmr/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9974-d4c9-a3ef-9d7434f70000"
+  },
+  {
+   "outlet": "themarker",
+   "rank": 6,
+   "headline": "שרת האוצר: גיליתי בור תקציבי גדול שפרץ בחוסר אחריות את תקציב המדינה",
+   "url": "https://www.themarker.com/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9974-d4c9-a3ef-9d7434f70000"
+  }
+ ],
+ "topic_summary": "Finance Minister Liran Avishar Ben Horin told the Knesset she found a large irresponsible budget hole; Ynet frames it specifically as a defense-budget overrun (citing ~20bn NIS overrun, compensation-fund figures, a ~25bn NIS multi-year funding gap, supplier debts nearing 20bn), while Haaretz/TheMarker's lede frames her statement more generally as breaking into 'the state budget' without specifying defense. Possible headline/body divergence in scope (defense budget vs. general state budget) is itself an auditable claim per spec.",
+ "primary_source": {
+  "status": "found_partial",
+  "url": "https://www.gov.il/BlobFolder/reports/budget-execution-reports-2025/he/files_budget-execution-reports_budget-execution-reports-2025-report.pdf",
+  "name": "Accountant General, 2025 budget execution report and 2025 State of Israel financial statements (compensation-fund figures). The official Knesset transcript of the 21.12.2026 speech was NOT located; the minister's words are taken from matching verbatim quotes in several outlets.",
+  "key_figures": {
+   "minister_quote": "גיליתי בור תקציבי גדול - חריגה של מיליארדים רבים בתקציב הביטחון, בור שפרץ בחוסר אחריות משווע את תקציב המדינה המעוגן בחוק",
+   "minister_quote_sources": [
+    "https://www.ynet.co.il/news/article/rjq4mrizxg",
+    "https://www.i24news.tv/he/news/economic/avishar-ben-horin-defense-budget-overrun",
+    "https://www.globes.co.il/news/article.aspx?did=1001568426"
+   ],
+   "framing_resolution": "Both: the overrun is in the defense budget, and it breached the state budget law. Haaretz/TheMarker's visible subtitle and first paragraph do say 'חריגה בתקציב הביטחון'; only the headline omits it. This corrects the skeleton's topic_summary and body_fetch note.",
+   "compensation_fund_2025_bn_nis": {
+    "execution_report": {
+     "contributions": 12.2,
+     "expenses": 8.8
+    },
+    "financial_statements_note_34": {
+     "tax_income": 12.079,
+     "interest": 0.067,
+     "expenses": 8.746,
+     "balance_end_2024": 7.176,
+     "balance_end_2025": 10.576
+    }
+   },
+   "financial_statements_url": "https://www.gov.il/BlobFolder/reports/financial-reports-2025-main/he/financial-reports_financial-reports-2025-UnAccessibleFile.pdf",
+   "compensation_fund_2026_jan_sep_expenses_bn_nis": 10.1,
+   "government_debt_interest_2025_bn_nis": 49.2,
+   "note": "No official document quantifying the defense overrun was located; those figures rest on press corroboration only."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "ynet",
+   "claim_text": "הוצאות קרן הפיצויים בשנת 2025 עמדו על כמעט 10 מיליארד שקל, מול הכנסות של כ-2 מיליארד שקל בלבד",
+   "verified_source_figure": "2025: contributions ~12.2bn, expenses ~8.8bn (budget execution report); 12.079bn tax income, 8.746bn expenses, balance up from 7.176bn to 10.576bn (financial statements, note 34)",
+   "verdict": "contradicted",
+   "note": "לפי דוחות החשב הכללי, הקרן סיימה את 2025 בעודף ולא בגירעון של כ-8 מיליארד שקל: ההפרשות היו כ-12.2 מיליארד וההוצאות כ-8.8 מיליארד. שיעור ההפרשה ב-2025 כבר היה 100%. ייתכן שהנתונים שייכים ל-2026 (10.1 מיליארד הוצאות עד ספטמבר, שיעור הפרשה של 25%), אך זו השערה שלא אומתה."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "הבור התקציבי שעליו דיווחה השרה הוא בתקציב הביטחון (כותרת)",
+   "verified_source_figure": "Minister, quoted identically by several outlets: 'חריגה של מיליארדים רבים בתקציב הביטחון'",
+   "verdict": "accurate",
+   "note": "הציטוט מופיע גם ב-i24NEWS ובגלובס. פרוטוקול המליאה הרשמי לא אותר."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "הבור התקציבי 'פרץ בחוסר אחריות את תקציב המדינה' (כותרת, ללא אזכור הביטחון)",
+   "verified_source_figure": "Minister: the overrun is in the defense budget and 'פרץ... את תקציב המדינה המעוגן בחוק'",
+   "verdict": "accurate",
+   "note": "הכותרת נאמנה לדברי השרה, אך משמיטה שמקור החריגה הוא תקציב הביטחון. כותרת המשנה והפסקה הראשונה, הגלויות לקורא, מציינות זאת במפורש, ולכן אין סתירה עם ynet."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "מערכת הביטחון חורגת בכ-20 מיליארד שקל מהמסגרת שנקבעה בחוק (לפי פרסומים)",
+   "verified_source_figure": "Globes: ~20bn beyond the approved budget; Calcalist 30.11.26: ~720bn needed vs ~699bn allowed by law",
+   "verdict": "accurate",
+   "note": "ynet מייחס את הנתון לפרסומים ולא לשרה, שדיברה רק על 'מיליארדים רבים'. הסכום נתמך בגלובס ובכלכליסט, אך לא אותר מסמך רשמי שמכמת אותו."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "העלאת שיעור ההפרשה לקרן הפיצויים ב-2026 מ-25% ל-100% תוסיף לה כ-8 מיליארד שקל",
+   "verified_source_figure": "25% to 100%, ~8bn NIS, per reports on the bill and its explanatory notes",
+   "verdict": "accurate",
+   "note": "הנתונים תואמים את הדיווחים על התזכיר ועל הצעת החוק בכלכליסט, ב-TheMarker ובמבזק לייב. נוסח התזכיר עצמו לא נקרא ישירות."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "בקרן ממתינות תביעות של כ-10 מיליארד שקל על נזקי המלחמה מול איראן שטרם הוכרעו",
+   "verified_source_figure": "No source found for the pending-claims amount",
+   "verdict": "source_not_found",
+   "note": "גלובס (6.10.26) מאשר שחלק מהתביעות עדיין בטיפול, אך ללא סכום. לא נמצא מקור ל-10 מיליארד."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "תקציב הביטחון ל-2027 צפוי לעמוד על 185 מיליארד שקל לפחות לפי ההסכמות הקואליציוניות, ולשמש בסיס לתוכנית רב-שנתית 2028-2032",
+   "verified_source_figure": "Globes on the coalition agreement: 185bn base for 2027, base for the 2028-2032 plan",
+   "verdict": "accurate",
+   "note": "תואם את תיאור ההסכם הקואליציוני בגלובס. נוסח ההסכם עצמו לא נקרא ישירות, וזו התחייבות קואליציונית ולא תקציב מאושר."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "הממשלה הגדילה את תקציב הביטחון ל-2026 ל-143 מיליארד שקל; סוכם על תוספת של 40 מיליארד, הועברו 15 בלבד, ונותר פער של כ-25 מיליארד",
+   "verified_source_figure": "Walla 2.7.26: base 143bn, gap ~40bn, immediate increase ~15bn, rest in tranches; Walla 23.9.26: Finance Committee approved ~15bn",
+   "verdict": "accurate",
+   "note": "הסכומים נתמכים בדיווחי וואלה, והפער הוא חישוב פשוט (40 פחות 15). וואלה מתאר הסכמה בין משרדי האוצר והביטחון; הייחוס לסיכום של נתניהו ב-30 ביוני מופיע רק ב-ynet."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "מערכת הביטחון דרשה בתחילת 2026 תקציב של 144 מיליארד שקל, ובהמשך ביקשה 177 מיליארד",
+   "verified_source_figure": "144bn initial demand corroborated in press; 177bn found only in Ynet's own 10.11.26 article",
+   "verdict": "source_not_found",
+   "note": "דרישת ה-144 מיליארד מופיעה בדיווחים נוספים. ל-177 מיליארד לא נמצא מקור מחוץ ל-ynet; וואלה מדווח על דרישה של 183-188 מיליארד ביולי."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "החובות לתעשיות הביטחוניות מתקרבים ל-20 מיליארד שקל",
+   "verified_source_figure": "Calcalist 30.11.26: ~20bn in payments being deferred to 2027; Walla: ~15.5bn owed to the three large firms as of August",
+   "verdict": "accurate",
+   "note": "סדר הגודל נתמך בכלכליסט ובוואלה. לא אותר נתון רשמי של משרד הביטחון או החשב הכללי."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "עלות החזר החוב והריבית שווה לתקציביהם של חמישה משרדי ממשלה משמעותיים (ציטוט השרה)",
+   "verified_source_figure": "Government debt interest was 49.2bn NIS in 2025; the five ministries are not named",
+   "verdict": "unsupported",
+   "note": "הריבית על החוב הממשלתי הסתכמה ב-2025 ב-49.2 מיליארד שקל, אך לא צוין באילו משרדים מדובר או מה הסכום, ולכן אי אפשר לבדוק את ההשוואה. הטענה היא של השרה, ו-ynet מביא אותה ללא פירוט."
+  },
+  {
+   "outlet": "ynet",
+   "claim_text": "אחרי מלחמת יום כיפור הוצאות הביטחון היו 30% מהתוצר, עלייה של פי 1.5 (ציטוט השרה)",
+   "verified_source_figure": "20.37% (1972), 27.86% (1973), 27.66% (1974), 30.46% (1975), 29.25% (1976): x1.50 from 1972 to 1975",
+   "verdict": "accurate",
+   "note": "תואם לסדרה המיוחסת לבנק העולמי, כפי שהיא מוצגת באתר historysaid. השיא היה ב-1975; נתוני הבנק העולמי לא נבדקו ישירות."
+  }
+ ],
+ "hebrew_summary": "הממצא המרכזי בבדיקה נוגע לקרן הפיצויים: ynet כתב שב-2025 הוציאה הקרן כמעט 10 מיליארד שקל מול הכנסות של כ-2 מיליארד בלבד, אך דוחות החשב הכללי מראים תמונה הפוכה. לפי הדוחות, הופרשו לקרן באותה שנה כ-12.2 מיליארד שקל והוצאו ממנה כ-8.8 מיליארד, כך שיתרתה גדלה. ייתכן שהנתונים בכתבה שייכים ל-2026, אך הדבר לא אומת. הפער לכאורה בין ynet, שכתב על בור בתקציב הביטחון, לבין הארץ ו-TheMarker, שכתבו על פריצת תקציב המדינה, אינו סתירה. השרה אמרה את שני הדברים: חריגה של \"מיליארדים רבים בתקציב הביטחון\", שפרצה את \"תקציב המדינה המעוגן בחוק\". כותרת הארץ אמנם משמיטה את הביטחון, אך כותרת המשנה מציינת אותו במפורש. החריגה של כ-20 מיליארד שקל נתמכת בדיווחי גלובס וכלכליסט, אך השרה עצמה לא נקבה בסכום ולא אותר מסמך רשמי שמכמת אותו. גם בסיס של 185 מיליארד שקל לתקציב הביטחון ב-2027 והפער של כ-25 מיליארד ב-2026 נתמכים בדיווחים נוספים. לעומת זאת, לא נמצא מקור עצמאי לתביעות ממתינות של כ-10 מיליארד שקל ולדרישת תקציב של 177 מיליארד, וההשוואה לתקציבי חמישה משרדים הובאה בלי פירוט שמאפשר לבדוק אותה. פרוטוקול המליאה הרשמי לא אותר, ולכן דברי השרה נבדקו לפי ציטוטים זהים בכמה כלי תקשורת.",
+ "body_fetch": {
+  "ynet": {
+   "ok": null,
+   "note": "ok - full body fetched. Minister Liran Avishar Ben Horin to Knesset plenum: found large budget hole in DEFENSE budget specifically, overrun ~20bn NIS beyond law; compensation fund: law would raise transfer from property/purchase taxes 25%->100% in 2026 (+~8bn); ~10bn NIS pending war-damage claims from Iran; fund spent ~10bn in 2025 vs revenue only ~2bn; 2027 defense budget expected >=185bn NIS w/ multi-year plan 2028-2032; funding gap ~25bn (defense asked 144bn then 177bn, govt set 143bn; Netanyahu agreed +40bn extra but only 15bn transferred); supplier debts nearing 20bn threatening munitions/interceptor production; debt-interest cost 'equals budgets of five government ministries'; historical comparison to post-Yom Kippur War defense spending reaching ~30% of GDP (1.5x increase) contributing to fiscal crisis."
+  },
+  "haaretz": {
+   "ok": null,
+   "note": "paywalled beyond lede - speaker/date confirmed (same Dec 21 2026 Knesset plenum speech), but visible text frames it as a STATE BUDGET (not specifically defense) overrun: 'שפרץ... את תקציב המדינה', 'מסוכנת לכלכלה הישראלית', compared to 'מדינת עולם שלישי'. No figures visible."
+  },
+  "themarker": {
+   "ok": null,
+   "note": "same paywalled article as haaretz (cross-posted), same limited visible text."
+  }
+ }
+}

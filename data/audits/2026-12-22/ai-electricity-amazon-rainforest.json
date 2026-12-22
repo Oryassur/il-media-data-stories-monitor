@@ -1,0 +1,49 @@
+{
+ "slug": "ai-electricity-amazon-rainforest",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "walla",
+   "rank": 5,
+   "headline": "הבינה המלאכותית צמאה לחשמל - ויערות האמזונס משלמים את המחיר",
+   "url": "https://news.walla.co.il/tech/tech-news/383966940"
+  }
+ ],
+ "topic_summary": "Walla headline claims AI's electricity demand is causing the Amazon rainforest to 'pay the price' -- likely tied to data-center buildout/hydropower or land-use pressure in the Amazon basin. Body fetch failed (site redirected/blocked both attempts); content and any cited source/report could not be verified from the homepage headline alone.",
+ "primary_source": {
+  "status": "found_probable",
+  "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+  "name": "Probable (unconfirmed) source: Associated Press, Gabriela Sá Pessoa, 'Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand', 2026-12-20",
+  "key_figures": {
+   "match_basis": "Inferred, not confirmed. AP story ran 2026-12-20; Walla headline appears in the raw archive 2026-12-21T05:57Z. Same topic, and the Tribune (India) reprint is headlined 'In Brazil, AI's thirst for power leaves Amazon communities high & dry', close to Walla's wording. Walla's body, and so its actual source, was never seen.",
+   "reprint_url": "https://www.tribuneindia.com/news/world/in-brazil-ais-thirst-for-power-leaves-amazon-communities-high-dry",
+   "belo_monte": "operating since 2016; about 10% of Brazil's electricity; cuts Xingu flow by up to 80% along about 130 km (Volta Grande)",
+   "data_centers": "electricity use in Brazil up 59% 2020-2025 (NIC.br, as cited by AP); all data centers, not AI only",
+   "forest": "no deforestation figure in AP; independent monitoring group MATI says disrupted floods harm fisheries and floodplain forests",
+   "note": "AP text was read through a summarising fetch tool, not verbatim. NIC.br study not checked directly."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "walla",
+   "claim_text": "תוכן הכתבה עצמה (נתונים, ציטוטים ומקור)",
+   "verified_source_figure": "N/A: article body never retrieved",
+   "verdict": "source_unreadable",
+   "note": "גוף הכתבה לא נגיש: כל נוסחי הכתובת שנוסו הופנו לדף הבית של וואלה, ובארכיון האינטרנט לא נמצא עותק. לא ידוע אילו נתונים או מקור הכתבה מציגה."
+  },
+  {
+   "outlet": "walla",
+   "claim_text": "הבינה המלאכותית צמאה לחשמל - ויערות האמזונס משלמים את המחיר (כותרת בלבד)",
+   "verified_source_figure": "Probable source (AP, 2026-12-20): Belo Monte dam, operating since 2016, cuts Xingu flow by up to 80% over about 130 km; data centers are cited as one driver of rising power demand. Harm described is mainly to the river, fish and Indigenous communities, plus floodplain forests; no deforestation figure and no AI-specific share of demand.",
+   "verdict": "imprecise",
+   "note": "פסיקה מותנית, בהנחה שהכתבה מבוססת על דיווח AP (התאמה סבירה אך לא מאומתת). הקשר בין הביקוש לחשמל לפגיעה באמזונס קיים בדיווח, אך הנזק נובע מסכר שפועל מאז 2016, מרכזי הנתונים הם רק אחד מגורמי הביקוש, והנפגעים העיקריים הם הנהר והקהילות הילידיות ולא 'היערות' בכללותם. ייתכן שגוף הכתבה מבהיר זאת."
+  }
+ ],
+ "hebrew_summary": "לא ניתן היה לאמת את הכתבה של וואלה עצמה: גוף הכתבה לא נגיש, משום שכל נוסחי הכתובת שנוסו הופנו לדף הבית, ובארכיון האינטרנט לא נמצא עותק. לכן הבדיקה נשענת על הכותרת בלבד, ואין לדעת אילו נתונים או מקור הכתבה מציגה. המקור הסביר ביותר הוא דיווח של סוכנות AP מ-20 בדצמבר 2026, יום לפני הופעת הכותרת בוואלה, על משבר המים סביב סכר בלו מונטה באמזונס הברזילאי. ההתאמה מבוססת על הנושא, המועד והניסוח, ולא אומתה מול הכתבה. לפי AP, הסכר מפחית עד 80% מזרימת נהר השינגו לאורך כ-130 ק\"מ, וגורמים רשמיים בברזיל מציינים את מרכזי הנתונים כאחד הגורמים לעלייה בביקוש לחשמל. צריכת החשמל של מרכזי הנתונים בברזיל עלתה ב-59% בין 2020 ל-2025, אך הנתון כולל את כלל מרכזי הנתונים ולא רק בינה מלאכותית. אם זהו אכן המקור, הכותרת אינה מדויקת: הסכר פועל מאז 2016, והפגיעה המתוארת היא בעיקר בנהר, בדגה ובקהילות הילידיות. פגיעה ביערות ההצפה מוזכרת בדיווח, אך אין בו נתון על כריתת יערות או על חלקה של הבינה המלאכותית בנזק. הפסיקה היא 'מקור לא קריא' לגבי הכתבה, ו'לא מדויק' באופן מותנה לגבי הכותרת. ייתכן שגוף הכתבה מבהיר את הדברים.",
+ "body_fetch": {
+  "walla": {
+   "ok": 0,
+   "note": "body_ok=0 -- WebFetch redirected (301) to walla.co.il homepage on two attempts, could not retrieve article body or byline. Only the homepage headline is available. Primary-source search should proceed from the headline's claim alone (AI electricity demand -> Amazon rainforest impact); if no further article text can be obtained, claims may need source_unreadable/source_not_found verdicts depending on what the primary source search turns up. Audit retry 2026-12-22: three URL variants (news/tech subdomains, /item/ path) via curl all redirected to the homepage; no Wayback snapshot. Raw archive headline carries byline: רעות גולדמן."
+  }
+ }
+}

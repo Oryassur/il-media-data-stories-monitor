@@ -1,0 +1,223 @@
+{
+ "slug": "socio-economic-index-2026",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "n12",
+   "rank": 4,
+   "headline": "בודדים בצמרת: אלו שני היישובים הכי חזקים בישראל 13 ערים גדולות ירדו בדירוג החברתי-כלכלי – בדקו מה עם העיר שלכם",
+   "url": "https://www.mako.co.il/news-money/2026_q4/Article-f760da4033892a1034.htm"
+  },
+  {
+   "outlet": "haaretz",
+   "rank": 4,
+   "headline": "המדד החברתי־כלכלי: סביון וכפר שמריהו בראש; חיפה, חולון ובת ים צוללות",
+   "url": "https://www.haaretz.co.il/tmr/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9806-d9ee-afe3-9847842e0000"
+  },
+  {
+   "outlet": "themarker",
+   "rank": 2,
+   "headline": "הערים הגדולות שהתרסקו — ויישובי העשירים בראש",
+   "url": "https://www.themarker.com/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9806-d9ee-afe3-9847842e0000"
+  },
+  {
+   "outlet": "kan",
+   "rank": 3,
+   "headline": "13 מתוך 17 הערים הגדולות בישראל ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה",
+   "url": "https://www.kan.org.il/content/kan-news/local/1132367/"
+  }
+ ],
+ "topic_summary": "CBS (הלמ\"ס) published its updated 2023 socio-economic index (מדד חברתי-כלכלי) of 257 local authorities; 13 of 17 large cities (100k+ residents) dropped at least one cluster, none rose; Haifa/Holon/Bat Yam led declines; Kfar Shmaryahu & Savyon remain top cluster 10; strong gains in Judea/Samaria and some Haredi authorities, linked to a methodology change (now counting yeshiva study years as education).",
+ "primary_source": {
+  "status": "found",
+  "url": "https://files.i24news.co.il/2026/12/21/fad003b0-fd30-11f1-9c69-855230299571_.xlsx",
+  "additional_urls": [
+   "https://www.cbs.gov.il/he/mediarelease/DocLib/2024/230/24_24_230b.pdf"
+  ],
+  "name": "הלמ\"ס, לוח א1: רשויות מקומיות לפי סדר עולה של המדד החברתי-כלכלי 2023 — ערך מדד, דירוג, עשירון ואשכול, ושינויים לעומת 2021 (פורסם 21/12/2026)",
+  "access_note": "The CBS-headed Excel table (header 'Central Bureau of Statistics, Published 21/12/2026') was read from a copy hosted by i24NEWS, not from cbs.gov.il; the CBS press-release text and the variables table (A2) for 2023 were not located. Counts below were computed directly from table A1. Methodology items come from concordant news reports (Maariv, Calcalist, i24NEWS, Arutz 7, emess), not from CBS text. The 2021-vs-2019 comparison is from the CBS 29/07/2024 release.",
+  "key_figures": {
+   "authorities_ranked": 257,
+   "clusters": 10,
+   "comparable_with_2021": 255,
+   "cluster_unchanged": 159,
+   "cluster_down": 67,
+   "cluster_down_by_1": 61,
+   "cluster_down_by_2": 6,
+   "cluster_up": 29,
+   "cluster_up_by_1": 28,
+   "cluster_up_by_2": 1,
+   "cluster_10": [
+    "כפר שמריהו (257, 3.32)",
+    "סביון (256, 3.32)"
+   ],
+   "large_cities_100k_plus": {
+    "total": 17,
+    "cluster_down": 13,
+    "cluster_same": [
+     "הרצלייה",
+     "ירושלים",
+     "בני ברק",
+     "בית שמש"
+    ],
+    "cluster_up": 0,
+    "rank_down": 15,
+    "rank_up": [
+     "בני ברק 14->20",
+     "בית שמש 15->31"
+    ]
+   },
+   "large_cities_2019_to_2021": "all 17 large cities of that release kept the same cluster (0 down, 0 up)",
+   "moves_format": "cluster 2021->2023; rank 2021 (of 255)->2023 (of 257), 1 = lowest",
+   "moves": {
+    "חיפה": "7->5; 164->134",
+    "חולון": "7->5; 162->143",
+    "בת ים": "5->3; 109->56",
+    "קריית ים": "5->3; 106->55",
+    "קריית מוצקין": "7->5; 166->142",
+    "נשר": "7->5; 177->145",
+    "תל אביב-יפו": "8->7; 227->210",
+    "רמת גן": "8->7; 211->197",
+    "פתח תקווה": "7->6; 175->155",
+    "ראשון לציון": "7->6; 189->170",
+    "רחובות": "7->6; 182->166",
+    "נתניה": "6->5; 140->115",
+    "חדרה": "6->5; 148->132",
+    "אשדוד": "5->4; 107->99",
+    "באר שבע": "5->4; 117->102",
+    "אשקלון": "5->4; 114->104",
+    "ירושלים": "2->2; 25->22",
+    "הרצלייה": "8->8; 232->229",
+    "בני ברק": "2->2; 14->20",
+    "בית שמש": "2->2; 15->31",
+    "אלעד": "2->3; 17->47",
+    "קריית יערים": "2->4; 26->71",
+    "ביתר עילית": "2->2; 10->15",
+    "מודיעין עילית": "1->2; 7->11",
+    "רכסים": "2->2; 13->19",
+    "אריאל": "6->5; 154->126",
+    "מעלה אדומים": "6->5; 156->148"
+   },
+   "judea_samaria": {
+    "comparable": 23,
+    "rank_up": 20,
+    "cluster_up": 8,
+    "cluster_down": 2,
+    "note": "אלפי מנשה (216->217) moved only because a new authority entered below it; on a constant 255-authority base 19 rose"
+   },
+   "methodology_change_per_press": "10 variables instead of 14; yeshiva study years counted in schooling (capped at 21); capital income added to per-capita income; removed: earners above twice the average wage, families with 4+ children, dependency ratio, median age. CBS cautions that comparison with earlier indices is limited."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "n12",
+   "claim_text": "13 מתוך 17 הערים שמעל 100 אלף תושבים ירדו לפחות אשכול אחד ואף אחת לא עלתה (גוף הכתבה; הכותרת: \"13 ערים גדולות ירדו בדירוג\")",
+   "verified_source_figure": "CBS table A1: 13 of 17 down at least one cluster, 4 unchanged, 0 up. By numerical rank: 15 down, 2 up",
+   "verdict": "accurate",
+   "note": "ספירה ישירה בלוח א1 מאשרת: 13 ירדו באשכול, ארבע (הרצלייה, ירושלים, בני ברק ובית שמש) נותרו במקומן ואף אחת לא עלתה. הכותרת נוקטת \"דירוג\" במקום \"אשכול\", אך גוף הכתבה מבהיר שמדובר באשכולות."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "כפר שמריהו וסביון הן היחידות באשכול 10",
+   "verified_source_figure": "Both in cluster 10 (ranks 257, 256; index value 3.32 each); no other authority",
+   "verdict": "accurate",
+   "note": "הנתון תואם את לוח א1. השתיים היו היחידות באשכול העליון גם במדד 2021."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "מתוך 255 רשויות בנות השוואה 159 נותרו באשכול, 67 ירדו ו-29 עלו",
+   "verified_source_figure": "159 / 67 (61 by one, 6 by two) / 29 (28 by one, 1 by two)",
+   "verdict": "accurate",
+   "note": "שלושת המספרים תואמים במדויק את עמודת ההפרש בלוח א1."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "מהלכי ערים: חיפה, חולון, קריית מוצקין ונשר 7 ל-5; בת ים (109 ל-56) וקריית ים (106 ל-55) 5 ל-3; תל אביב 8 ל-7 (227 ל-210); פתח תקווה, ראשון לציון ורחובות 7 ל-6; ירושלים נשארה באשכול 2 (25 ל-22)",
+   "verified_source_figure": "All identical in CBS table A1",
+   "verdict": "accurate",
+   "note": "כל האשכולות והדירוגים שצוטטו נבדקו מול לוח א1 ונמצאו זהים."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "ביו\"ש 20 מתוך 23 רשויות עלו בדירוג, שמונה מהן עלו אשכול, ורק אריאל ומעלה אדומים ירדו אשכול (6 ל-5)",
+   "verified_source_figure": "20 of 23 higher rank number; 8 up a cluster; 2 down a cluster (Ariel, Maale Adumim)",
+   "verdict": "accurate",
+   "note": "הנתונים תואמים את לוח א1. הסתייגות זניחה: העלייה של אלפי מנשה במקום אחד (216 ל-217) נובעת רק מהצטרפות רשות חדשה לדירוג."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "עליות ברשויות חרדיות: קריית יערים מאשכול 2 ל-4, אלעד ממקום 17 ל-47, בני ברק +6, רכסים +6, ביתר עילית +5, מודיעין עילית +4",
+   "verified_source_figure": "Kiryat Yearim 2->4 (26->71); Elad 17->47; Bnei Brak 14->20; Rechasim 13->19; Beitar Illit 10->15; Modiin Illit 7->11",
+   "verdict": "accurate",
+   "note": "כל הנתונים תואמים את לוח א1. העליות החדות הן בקריית יערים ובאלעד; בני ברק וביתר עילית עלו מעט ונשארו באשכול 2."
+  },
+  {
+   "outlet": "n12",
+   "claim_text": "העליות ברשויות החרדיות וביו\"ש קשורות לספירת שנות לימוד בישיבה ולהסרת משתנים שבהם דורגו נמוך; ובחיפה שיעור בעלי ההכנסה מעבודה ירד מהמקום ה-106 ל-70",
+   "verified_source_figure": "The methodology change is reported identically by several outlets (Calcalist, Maariv, i24NEWS, Walla), but the CBS variables table and explanatory text were not accessible; table A1 gives no causes",
+   "verdict": "source_unreadable",
+   "note": "עצם שינוי השיטה מדווח באופן זהה בכמה כלי תקשורת, וההסבר סביר: בוואלה דווח על 18.2–20.3 שנות לימוד בממוצע ברשויות החרדיות, לעומת 13.8 בארץ. אולם לוח א1 אינו מפרק את השינוי לגורמים, ולוח המשתנים של הלמ\"ס לא אותר, ולכן לא ניתן לאמת את משקל ההסבר ואת נתון חיפה. N12 עצמה מציינת שהלמ\"ס מסייגת את ההשוואה לשנים קודמות."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "סביון וכפר שמריהו בראש המדד (כותרת)",
+   "verified_source_figure": "Kfar Shmaryahu rank 257, Savyon 256; the only two in cluster 10",
+   "verdict": "accurate",
+   "note": "שתי הרשויות אכן בראש. כפר שמריהו עקפה בהפרש זעיר את סביון, שהובילה ב-2021, אך הכותרת אינה טוענת לסדר ביניהן."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "חיפה, חולון ובת ים צוללות (כותרת), ודירוגן היחסי של כמעט כל הערים הגדולות הידרדר בין 2021 ל-2023 (פתיח)",
+   "verified_source_figure": "The only three large cities down two clusters; rank: Haifa -30, Holon -19, Bat Yam -53. 15 of 17 large cities fell in rank, 13 of 17 in cluster",
+   "verdict": "accurate",
+   "note": "שלוש הערים הן היחידות מבין הגדולות שירדו שני אשכולות, ו-15 מתוך 17 ירדו בדירוג המספרי. במקומות בדירוג נתניה (25-) ופתח תקווה (20-) ירדו יותר מחולון (19-), אך לפי אשכולות התיאור נכון."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "ההידרדרות הרוחבית של הערים הגדולות חריגה ביחס לנתוני המדד בשנים קודמות (כותרת משנה)",
+   "verified_source_figure": "2019->2021: 0 of 17 large cities changed cluster (CBS release 29/07/2024); 2021->2023: 13 of 17 down. Earlier rounds not checked",
+   "verdict": "accurate",
+   "note": "בהשוואה למדד הקודם הטענה נתמכת היטב: בין 2019 ל-2021 אף אחת מ-17 הערים הגדולות לא שינתה אשכול. סבבים מוקדמים יותר לא נבדקו. החריגות חלה במקביל להחלפת שיטת החישוב, ולא ניתן לראות בחלק הגלוי של הכתבה אם הדבר מוסבר."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "הערים הגדולות \"התרסקו\" (כותרת)",
+   "verified_source_figure": "13 of 17 down in cluster: 10 by one cluster, 3 by two; 4 unchanged. CBS cautions on comparability because the variable set changed (per press reports)",
+   "verdict": "overstated",
+   "note": "כיוון הירידה נכון, אך 10 מתוך 13 הערים ירדו אשכול אחד בלבד, ורק חיפה, חולון ובת ים ירדו שניים. \"התרסקות\" מתאימה לכל היותר לבת ים (53- מקומות), והיא מוצגת בכותרת בלי הסייג שהשיטה הוחלפה וההשוואה ל-2021 מוגבלת. גוף הכתבה חסום, וייתכן שהסייג מופיע בו."
+  },
+  {
+   "outlet": "themarker",
+   "claim_text": "יישובי העשירים בראש המדד (כותרת)",
+   "verified_source_figure": "Kfar Shmaryahu and Savyon in cluster 10; per-capita monthly income about NIS 26,346 and 26,521 vs a 7,548 average (Maariv, citing CBS)",
+   "verdict": "accurate",
+   "note": "הטענה נכונה, אך אינה שינוי: שתי הרשויות היו היחידות באשכול 10 גם ב-2021."
+  },
+  {
+   "outlet": "kan",
+   "claim_text": "13 מתוך 17 הערים הגדולות ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה (כותרת)",
+   "verified_source_figure": "By cluster: 13 down, 4 unchanged, 0 up. By rank: 15 down, 2 up (Bnei Brak 14->20, Beit Shemesh 15->31)",
+   "verdict": "imprecise",
+   "note": "המספרים נכונים לגבי אשכולות, אך הכותרת מייחסת אותם ל\"דירוג\", שהוא נתון נפרד אצל הלמ\"ס. בדירוג עצמו ירדו 15 ערים ושתיים עלו: בני ברק ב-6 מקומות ובית שמש ב-16. גוף הכתבה חסום, וייתכן שהוא מבהיר זאת."
+  }
+ ],
+ "hebrew_summary": "הממצא המרכזי בסיקור נכון: לפי לוח א1 של הלמ\"ס, 13 מתוך 17 הערים שמעל 100 אלף תושבים ירדו לפחות אשכול אחד בין מדד 2021 למדד 2023, ואף אחת לא עלתה אשכול. אי-הדיוק הבולט הוא בכותרת של כאן, שלפיה 13 ערים ירדו \"בדירוג\" ואף אחת לא עלתה: הנתון נכון לאשכולות, אך בדירוג המספרי ירדו 15 ערים ושתיים עלו, בני ברק (ממקום 14 ל-20) ובית שמש (מ-15 ל-31). כותרת דה-מרקר, \"הערים הגדולות שהתרסקו\", מוגזמת: עשר מתוך 13 הערים ירדו אשכול אחד בלבד, ורק חיפה, חולון ובת ים ירדו שניים. הכותרת גם אינה מזכירה ששיטת החישוב הוחלפה, ושלפי הדיווחים הלמ\"ס עצמה מסייגת את ההשוואה לשנים קודמות. נתוני הערים והרשויות שנבדקו בכתבת N12 נמצאו זהים ללוח הלמ\"ס, ובהם 159 רשויות שנותרו באשכול, 67 שירדו ו-29 שעלו, וכן העליות של קריית יערים ואלעד. גם טענת הארץ שהירידה הרוחבית חריגה נתמכת בהשוואה למדד הקודם: בין 2019 ל-2021 אף אחת מ-17 הערים הגדולות לא שינתה אשכול. ההסבר לעליית הרשויות החרדיות, ספירת שנות לימוד בישיבה והסרת משתנים כמו גיל חציוני, סביר ומדווח בכמה כלי תקשורת, אך לוח המשתנים של הלמ\"ס לא אותר ולכן משקלו לא אומת. הבדיקה נעשתה מול קובץ הלמ\"ס כפי שפורסם באתר i24NEWS, ולא מול אתר הלמ\"ס. הכתבות של הארץ, דה-מרקר וכאן נבדקו לפי הכותרות והחלקים הגלויים בלבד, משום שגוף הכתבות חסום.",
+ "body_fetch": {
+  "n12": {
+   "ok": 1,
+   "note": "ok - full body fetched via WebFetch. CBS 2023 index, 257 authorities, 10 clusters. 159 same/67 dropped/29 rose (vs 2021, 255 comparable). Kfar Shmaryahu+Savyon only cluster-10. Bottom: Neve Midbar, Al-Kasom, Tel Sheva. Bat Yam 109->56, Kiryat Yam 106->55 (both -2 clusters). Haifa/Holon/Kiryat Motzkin/Nesher -2 clusters (7->5); Haifa work-income rank 106->70. 13/17 cities >100k dropped >=1 cluster, 0 rose. Tel Aviv 8->7 (227->210). Petah Tikva/Rishon/Rehovot 7->6. Jerusalem stayed cluster 2, 25->22. J&S: 20/23 authorities rose, 8 by full cluster (Arvot HaYarden +37 places, Har Hevron/Givat Zeev/Beit El +32); Ariel & Maale Adumim fell 6->5. Haredi: Kiryat Yearim 2->4 (26th-from-bottom->71st), Elad 17->47, Bnei Brak +6, Rechasim +6, Beitar Illit +5, Modiin Illit +4 -- attributed partly to new index now counting yeshiva study years as education, and dropping variables like median age / 4+-child families where these towns ranked low. 2023 index uses 10 variables (added capital income per capita); 2021 used 14. Changes follow a committee led by Prof. Momi Dahan. CBS itself made the 2021-2023 comparison despite methodology caveat; next release will show scores/ranking/deciles not clusters."
+  },
+  "haaretz": {
+   "ok": 0,
+   "note": "paywalled beyond lede - confirms CBS published the index, declines sharpest in Haifa/Holon/Bat Yam, Savyon+Kfar Shmaryahu named in headline only as top. Subtitle also visible: breadth of large-city decline described as unusual vs previous index years."
+  },
+  "themarker": {
+   "ok": 0,
+   "note": "same paywalled article as haaretz (cross-posted); subtitle confirms 'wealthy localities at top', body not visible."
+  },
+  "kan": {
+   "ok": 0,
+   "note": "fetch blocked (403) on two further retries; only the headline was judged."
+  }
+ }
+}

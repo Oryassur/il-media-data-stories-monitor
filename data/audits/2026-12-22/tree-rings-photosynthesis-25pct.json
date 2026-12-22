@@ -1,0 +1,79 @@
+{
+ "slug": "tree-rings-photosynthesis-25pct",
+ "date": "2026-12-22",
+ "cluster": [
+  {
+   "outlet": "haaretz",
+   "rank": 7,
+   "headline": "בטבעת זו: התגובה הדרמטית של העצים לפליטת גזי החממה",
+   "url": "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-9314-d71b-a5ff-9fd53b580000"
+  }
+ ],
+ "topic_summary": "Haaretz (via Guardian, byline Ajit Niranjan) reports a tree-ring study across 144 species worldwide finding photosynthesis increased ~25% since 1901 in response to rising greenhouse-gas concentrations, alongside improving water-use efficiency.",
+ "primary_source": {
+  "status": "found",
+  "url": "https://doi.org/10.1126/sciadv.aem9401",
+  "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885376/",
+  "name": "Haagsma et al., 'Tree rings show global CO2-driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901', Science Advances 12(51), eaem9401, 18 Dec 2026",
+  "key_figures": {
+   "lead_author": "Marja Haagsma (Oregon State University); senior author Christopher J. Still; 14 authors",
+   "period": "1901-2014",
+   "species": 140,
+   "tree_ring_chronologies": 497,
+   "leaf_net_photosynthesis_change_pct": "+25.2 ± 7.7 (mean ± SD)",
+   "co2_effects_removed_photosynthesis_change_pct": "+6.5 ± 8.5 (climate only)",
+   "co2_driven_component_pct": 18.7,
+   "photosynthesis_change_under_strongest_acclimation_scenario_pct": 19.6,
+   "stomatal_conductance_change_pct": "-12.3 ± 12.0",
+   "transpiration_change_pct": "-5.4 ± 14.7",
+   "photosynthesis_share_of_WUE_gain": "more than 60%",
+   "CLM5_model_leaf_photosynthesis_change_pct": "-3.0 ± 6.8",
+   "method": "Tree-ring carbon isotopes (d13C) + 3-hourly climate reanalysis + mechanistic photosynthesis model (FvCB); a model-based reconstruction, not a direct measurement",
+   "note": "Full open-access text read via Europe PMC. Authors say the baseline 'likely represents an upper bound' on the increase, because photosynthetic capacity is assumed constant through time. Coverage of Africa and Australia is limited. The result is per unit leaf area, with only limited agreement with tree-growth records. The 144-species figure also appears in Eurasia Review coverage; the paper and the University of Washington release say 140."
+  }
+ },
+ "claims": [
+  {
+   "outlet": "haaretz",
+   "claim_text": "קצב הפוטוסינתזה בעצים גבר ב-25% מאז שנת 1901",
+   "verified_source_figure": "+25.2% ± 7.7 (mean ± SD), leaf-level net photosynthesis, 1901-2014; +19.6% under the strongest acclimation scenario",
+   "verdict": "accurate",
+   "note": "הנתון תואם את המאמר. שלושה סייגים אינם מופיעים בחלק הגלוי של הכתבה: התקופה מסתיימת ב-2014 ולא בימינו; המדד הוא פוטוסינתזה ליחידת שטח עלה, ולא גידול העצים או אגירת פחמן; והחוקרים מציינים שהאומדן הוא ככל הנראה גבול עליון, משום שהמודל מניח שכושר הפוטוסינתזה של העלים לא השתנה."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "המחקר בחן טבעות עצים מ-144 מינים ברחבי העולם",
+   "verified_source_figure": "140 species, 58 genera, 27 families; 497 tree-ring chronologies",
+   "verdict": "imprecise",
+   "note": "במאמר עצמו, הן בתקציר והן בפרק השיטות, מופיעים 140 מינים, וכך גם בהודעת אוניברסיטת וושינגטון. המספר 144 מופיע גם בסיקור אחר של המחקר (Eurasia Review), ולכן ייתכן שאינו טעות של הארץ; מקורו לא אותר. הפער קטן ואינו משנה את המסקנה. הכיסוי עולמי ברובו, אך הנתונים מאפריקה ומאוסטרליה מוגבלים."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "'התגובה הדרמטית של העצים לפליטת גזי החממה' — הגידול בפוטוסינתזה הוא תגובה לעלייה בריכוז גזי החממה",
+   "verified_source_figure": "CO2-driven component 18.7%; with CO2 effects removed, climate alone gives +6.5% ± 8.5. Authors: rising CO2 was 'the dominant driver'",
+   "verdict": "imprecise",
+   "note": "הייחוס המרכזי נכון: החוקרים קובעים שהעלייה בפחמן הדו-חמצני היא הגורם הדומיננטי, וזו גם כותרת המאמר. אבל לא כל 25 האחוזים נובעים ממנה ישירות: כ-18.7% מיוחסים לה, והיתר לשינויי אקלים כמו התחממות. המחקר בדק פחמן דו-חמצני ולא את כלל גזי החממה, ולא כלל בניתוח מגבלות חנקן וזרחן. 'דרמטית' היא לשון הכותרת, לא של המאמר."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "מגמת השיפור ביעילות צריכת המים של עצים קשורה אף היא להתגברות בפוטוסינתזה",
+   "verified_source_figure": "Photosynthesis accounted for more than 60% of gains in both intrinsic and actual water-use efficiency; stomatal conductance fell 12.3% ± 12.0",
+   "verdict": "accurate",
+   "note": "תואם את המאמר: יותר מ-60% מהשיפור מיוחס להגברת הפוטוסינתזה, והיתר לירידה במוליכות הפיוניות ובאיבוד המים. החוקרים מציינים שגודל התרומה תלוי בהנחות המודל."
+  },
+  {
+   "outlet": "haaretz",
+   "claim_text": "הנתונים מטבעות עצים מאפשרים לשחזר את השפעת העלייה בגזי החממה על תהליכי חילופי הפחמן הדו-חמצני והמים בין העצים לאטמוספרה",
+   "verified_source_figure": "Reconstruction from tree-ring carbon isotopes combined with 3-hourly climate reanalysis and a mechanistic photosynthesis model",
+   "verdict": "accurate",
+   "note": "תיאור נכון של השיטה. בחלק הגלוי לא מוסבר שמדובר בשחזור מבוסס מודל, המשלב איזוטופים של פחמן בטבעות עם נתוני אקלים, ולא במדידה ישירה של פוטוסינתזה."
+  }
+ ],
+ "hebrew_summary": "הנתון המרכזי בכתבה נכון: מחקר שפורסם ב-18 בדצמבר 2026 בכתב העת Science Advances, בהובלת מריה האגסמה מאוניברסיטת אורגון סטייט, מצא שקצב הפוטוסינתזה בעלי העצים עלה בכ-25% (25.2%, עם סטיית תקן של 7.7 נקודות) בין 1901 ל-2014. גם הקישור לפליטות נתמך במחקר, שקובע כי העלייה בריכוז הפחמן הדו-חמצני היא הגורם הדומיננטי. עם זאת, לא כל העלייה נובעת ממנה ישירות: כ-18.7% מיוחסים לפחמן הדו-חמצני, והיתר לשינויי אקלים כמו התחממות. מספר המינים אינו מדויק: בכתבה נכתב 144, ואילו במאמר עצמו מופיעים 140; המספר 144 מופיע גם בסיקור אחר של המחקר, והפער אינו משנה את המסקנה. הטענה על יעילות צריכת המים נכונה, ויותר מ-60% מהשיפור מיוחס להגברת הפוטוסינתזה. מדובר בשחזור מבוסס מודל, המשלב איזוטופים של פחמן בטבעות העצים עם נתוני אקלים, ולא במדידה ישירה. החוקרים מציינים כי האומדן הוא ככל הנראה גבול עליון, ובתרחיש המחמיר ביותר שבדקו העלייה היא 19.6%. הממצא נוגע לפוטוסינתזה ליחידת שטח עלה, ואין להסיק ממנו שהעצים גדלו או אגרו פחמן באותו שיעור. הבדיקה מתייחסת רק לחלק הגלוי של הכתבה, שהמשכה חסום למנויים, ולכן ייתכן שחלק מהסייגים מופיעים בה.",
+ "body_fetch": {
+  "haaretz": {
+   "ok": null,
+   "note": "paywalled beyond lede. Claim: tree rings from 144 species worldwide show photosynthesis up 25% since 1901; linked to improving water-use efficiency; method = tree-ring reconstruction of CO2/water exchange processes. Byline Ajit Niranjan / Guardian, published 2026-12-20 14:30. No journal or lead-author named in visible text -- need web search for the underlying study."
+  }
+ }
+}
