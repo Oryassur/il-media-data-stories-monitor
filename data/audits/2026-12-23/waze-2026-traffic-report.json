@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-23",
+  "slug": "waze-2026-traffic-report",
+  "headline_cluster": "סיכום תנועה 2026 של Waze — הפקקים והכבישים העמוסים ביותר",
+  "outlets": [
+    {
+      "outlet": "haaretz",
+      "rank": 6,
+      "headline": "נתוני ווייז מוכיחים: ב-2026 הפקקים היו גרועים יותר. ומה היום הכי עמוס?",
+      "url": "https://www.haaretz.co.il/tmr/news/transport/2026-12-22/ty-article/000001a2-9ceb-d8db-a7f3-9debe6da0000"
+    },
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "נתוני ווייז מוכיחים: ב-2026 הפקקים היו גרועים יותר. ומה היום הכי עמוס?",
+      "url": "https://www.themarker.com/news/transport/2026-12-22/ty-article/000001a2-9ceb-d8db-a7f3-9debe6da0000"
+    },
+    {
+      "outlet": "kan",
+      "rank": 2,
+      "headline": "השעה העמוסה בכבישים ומוקדי הדיווח על תאונות: Waze פרסמה את סיכום 2026",
+      "url": "https://www.kan.org.il/content/kan-news/local/1132724/"
+    },
+    {
+      "outlet": "n12",
+      "rank": 7,
+      "headline": "ב-Waze מגלים: השעה הכי קשה על הכביש - והיום הכי עמוס כביש 4 באזור ראשל\"צ",
+      "url": "https://www.mako.co.il/news-israel/2026_q4/Article-685025027fc92a1034.htm"
+    },
+    {
+      "outlet": "n12",
+      "rank": 19,
+      "headline": "הנתונים נחשפים: אלה הכבישים הפקוקים ביותר בישראל",
+      "url": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-8b3f405606d92a1033.htm"
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "source_name": "Waze — סיכום שנת 2026 בישראל (הודעה לתקשורת, כפי שפורסמה באשדוד אונליין)",
+    "source_url": "https://ashdodonline.co.il/192898/%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%A9%D7%A0%D7%AA-2026-%D7%91-waze-%D7%9E%D7%A1%D7%A4%D7%A8-%D7%94%D7%A0%D7%A1%D7%99%D7%A2%D7%95%D7%AA-%D7%A2%D7%9C%D7%94-%D7%9E%D7%94%D7%99%D7%A8%D7%95%D7%AA-%D7%94/",
+    "notes": "No copy was found on Waze/Google sites. The text is read as the press release from a republication that appears to carry it in full (CEO quote, methodology footnote); this is an inference. Globes, INN, The Verifier and Poenta report the same figures. Underlying data is not public. Basis: anonymous aggregated Waze users in Israel, Jan-Nov 2026 vs Jan-Nov 2025; national, not city-specific.",
+    "key_figures": {
+      "avg_speed": "36.5 km/h on regular days excluding holidays, about -2%",
+      "navigated_trips": "about +15%",
+      "navigated_km": "about +10%",
+      "peak_hour": "16:00, ~7% of daily traffic, speed ~7% below daily average",
+      "morning_peak": "08:00",
+      "busiest_day": "Thursday; all ten busiest days; peak 22 Oct, second 10 Sep",
+      "slowest_days": "Mon/Tue 35.4 km/h",
+      "fri_sat": "39 / 44.1 km/h",
+      "busiest_segments": "Segments used by the MOST WAZE DRIVERS: Route 4 Rishon LeZion/Ganot; Ayalon North/Glilot; Ben Shemen-Kfar Daniel. No congestion metric or order of rank given",
+      "accident_reports": "Route 6, then 4, 1, 2, Ayalon, 40, 65, 5, 444, Begin Blvd (50); driver reports only, reflects road length and volume, not safety",
+      "international": "Spain 58.5, France 53.5, US 53.1, UK 42.7; Brazil and Mexico lower than Israel"
+    }
+  },
+  "claims": [
+    {
+      "outlet": "n12",
+      "claim_text_he": "כביש 4 באזור ראשל\"צ הכי פקוק",
+      "claim_source": "headline",
+      "verified_figure": "Release: segments 'שבהם עוברים הכי הרבה נהגי Waze' — a volume measure, three areas, no congestion metric",
+      "verdict": "misinterpreted",
+      "note_he": "Waze דירגה מקטעים לפי מספר הנהגים שעוברים בהם, לא לפי חומרת הפקק. כביש 4 הוא אחד משלושה אזורים, וההודעה אינה אומרת שהוא הפקוק מכולם. כותרת המשנה בהודעה עצמה (\"העמוסות ביותר\") מזמינה את הבלבול."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "אלו שלושת המקטעים הכי פקוקים ועמוסים בנהגי Waze בישראל בשנת 2026",
+      "claim_source": "body",
+      "verified_figure": "Release: segments 'שבהם עוברים הכי הרבה נהגי Waze' — a volume measure, three areas, no congestion metric",
+      "verdict": "misinterpreted",
+      "note_he": "שלושת האזורים נכונים, ו\"עמוסים בנהגי Waze\" נכון. \"הכי פקוקים\" אינו נתמך: נפח נהגים אינו מדד להאטה או לעיכוב."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "השנה נסענו בכ-15% יותר נסיעות לעומת 2025, וצברנו כ-10% יותר קילומטרים",
+      "claim_source": "body",
+      "verified_figure": "Waze-navigated trips +15%, navigated km +10%. Context: CBS total vehicle-km +2.6% in 2025 (via Maariv)",
+      "verdict": "overstated",
+      "note_he": "העלייה היא בנסיעות עם ניווט ב-Waze, לא בכלל הנסיעות של הישראלים, וייתכן שחלקה נובע משימוש גובר באפליקציה. להשוואה, הנסועה הכוללת לפי הלמ\"ס עלתה ב-2.6% ב-2025 (שנה קודמת)."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "כל עשרת הימים הכי פקוקים של 2026 נפלו על יום חמישי, והשיא ב-22 באוקטובר",
+      "claim_source": "body",
+      "verified_figure": "Ten busiest days all Thursdays, peak 22 Oct; Globes describes the measure as traffic volume; lowest speeds are Mon/Tue",
+      "verdict": "imprecise",
+      "note_he": "הימים והתאריך נכונים, אך המדד הוא נפח תנועה ולא פקקים. המהירות הנמוכה ביותר נרשמה בשני ושלישי, כפי שהכתבה עצמה מציינת. הנתונים מכסים ינואר-נובמבר בלבד, והכתבה אינה מציינת זאת."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "השעה הכי קשה היא 16:00: כ-7% מהתנועה היומית; כ-27% מהנסיעות מתחילות בין 15:00 ל-19:00",
+      "claim_source": "body",
+      "verified_figure": "16:00, ~7%, lowest speed; 27% of navigated trips start 15:00-19:00",
+      "verdict": "accurate",
+      "note_he": "תואם להודעה: זו גם שעת שיא הנפח וגם שעת המהירות הנמוכה ביותר."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "המהירות הממוצעת בימים רגילים ירדה בכ-2% ל-36.5 קמ\"ש",
+      "claim_source": "body",
+      "verified_figure": "36.5 km/h, about -2%, regular days excluding holidays",
+      "verdict": "accurate",
+      "note_he": "תואם, כולל הסייג \"בימים רגילים\"."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "כביש 6 מוביל בדיווחי נהגים על תאונות",
+      "claim_source": "body",
+      "verified_figure": "Route 6 first; driver reports only, reflects length and volume, not safety",
+      "verdict": "accurate",
+      "note_he": "תואם, והכתבה מביאה את הסייג של Waze במלואו."
+    },
+    {
+      "outlet": "n12",
+      "claim_text_he": "ספרד 58.5, צרפת 53.5, ארה\"ב 53.1, בריטניה 42.7 מול 36.5 בישראל; רק ברזיל ומקסיקו נמוכות יותר",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים. ההודעה אינה מפרטת את תמהיל הנסיעות העירוניות והבינעירוניות, ולכן הפער אינו בהכרח מדד לפקקים."
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "נתוני ווייז מוכיחים: ב-2026 הפקקים היו גרועים יותר",
+      "claim_source": "headline",
+      "verified_figure": "Average speed about -2% on regular days; trips +15%, km +10%. No year-over-year congestion or delay figure in the release",
+      "verdict": "overstated",
+      "note_he": "הכיוון סביר, אבל ירידה של כ-2% במהירות הממוצעת של משתמשי Waze אינה \"הוכחה\" להחמרת הפקקים. הנסיעות עלו ב-15% והקילומטרים רק ב-10%, כלומר הנסיעה הממוצעת התקצרה בכ-4% (חישוב שלנו), ושינוי בתמהיל עשוי להסביר חלק מהירידה. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "מהירות הנסיעה הממוצעת בכבישי ישראל ירדה בכ-2% ל-36.5 קמ\"ש",
+      "claim_source": "body",
+      "verified_figure": "36.5 km/h, about -2%, regular days excluding holidays",
+      "verdict": "imprecise",
+      "note_he": "המספרים נכונים, אך הושמט שהם מתייחסים לימים רגילים בלבד, ללא חגים. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "יום חמישי הוא העמוס ביותר, שיא ב-22 באוקטובר; 16:00 שעת השיא; שני ושלישי האיטיים ביותר (35.4 קמ\"ש)",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "תואם להודעה, וההבחנה בין היום העמוס לימים האיטיים נשמרת. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "המקטעים שבהם עוברים הכי הרבה נהגי ווייז: כביש 4 בראשל\"צ וגנות, איילון צפון וגלילות, בן שמן עד כפר דניאל",
+      "claim_source": "body",
+      "verified_figure": "Same wording in release",
+      "verdict": "accurate",
+      "note_he": "הכתבה שומרת על ההגדרה המדויקת של המדד. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "כביש 6 מוביל במספר הדיווחים על תאונות",
+      "claim_source": "body",
+      "verified_figure": "Route 6 first; driver reports only, reflects length and volume, not safety",
+      "verdict": "accurate",
+      "note_he": "תואם. צוין שמדובר בדיווחי נהגים בלבד, אך הושמט שהדירוג אינו משקף את רמת הבטיחות. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "ספרד 58.5, צרפת 53.5, ארה\"ב 53.1, בריטניה 42.7 מול 36.5 בישראל",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים להודעה. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "מספר הנסיעות בניווט עלה בכ-15% והקילומטרים בכ-10%",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "נוסח נכון: \"נסיעות בניווט\", ולא כלל הנסיעות. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "haaretz",
+      "claim_text_he": "כיום ישנם יותר מ-4.4 מיליון כלי רכב על הכביש",
+      "claim_source": "body",
+      "verified_figure": "4,370,695 motor vehicles in 2025, CBS as reported by Maariv (CBS file not opened)",
+      "verdict": "imprecise",
+      "note_he": "לא נתון של Waze, ומובא ללא מקור או תאריך. קרוב לנתון 2025 (כ-4.37 מיליון) וסביר לסוף 2026, אך לא נמצא פרסום שמאשר אותו. (אותה כתבה כמו ב-TheMarker.)"
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "נתוני ווייז מוכיחים: ב-2026 הפקקים היו גרועים יותר",
+      "claim_source": "headline",
+      "verified_figure": "Average speed about -2% on regular days; trips +15%, km +10%. No year-over-year congestion or delay figure in the release",
+      "verdict": "overstated",
+      "note_he": "הכיוון סביר, אבל ירידה של כ-2% במהירות הממוצעת של משתמשי Waze אינה \"הוכחה\" להחמרת הפקקים. הנסיעות עלו ב-15% והקילומטרים רק ב-10%, כלומר הנסיעה הממוצעת התקצרה בכ-4% (חישוב שלנו), ושינוי בתמהיל עשוי להסביר חלק מהירידה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "מהירות הנסיעה הממוצעת בכבישי ישראל ירדה בכ-2% ל-36.5 קמ\"ש",
+      "claim_source": "body",
+      "verified_figure": "36.5 km/h, about -2%, regular days excluding holidays",
+      "verdict": "imprecise",
+      "note_he": "המספרים נכונים, אך הושמט שהם מתייחסים לימים רגילים בלבד, ללא חגים."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "יום חמישי הוא העמוס ביותר, שיא ב-22 באוקטובר; 16:00 שעת השיא; שני ושלישי האיטיים ביותר (35.4 קמ\"ש)",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "תואם להודעה, וההבחנה בין היום העמוס לימים האיטיים נשמרת."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "המקטעים שבהם עוברים הכי הרבה נהגי ווייז: כביש 4 בראשל\"צ וגנות, איילון צפון וגלילות, בן שמן עד כפר דניאל",
+      "claim_source": "body",
+      "verified_figure": "Same wording in release",
+      "verdict": "accurate",
+      "note_he": "הכתבה שומרת על ההגדרה המדויקת של המדד."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "כביש 6 מוביל במספר הדיווחים על תאונות",
+      "claim_source": "body",
+      "verified_figure": "Route 6 first; driver reports only, reflects length and volume, not safety",
+      "verdict": "accurate",
+      "note_he": "תואם. צוין שמדובר בדיווחי נהגים בלבד, אך הושמט שהדירוג אינו משקף את רמת הבטיחות."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "ספרד 58.5, צרפת 53.5, ארה\"ב 53.1, בריטניה 42.7 מול 36.5 בישראל",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים להודעה."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "מספר הנסיעות בניווט עלה בכ-15% והקילומטרים בכ-10%",
+      "claim_source": "body",
+      "verified_figure": "Same figures in release",
+      "verdict": "accurate",
+      "note_he": "נוסח נכון: \"נסיעות בניווט\", ולא כלל הנסיעות."
+    },
+    {
+      "outlet": "themarker",
+      "claim_text_he": "כיום ישנם יותר מ-4.4 מיליון כלי רכב על הכביש",
+      "claim_source": "body",
+      "verified_figure": "4,370,695 motor vehicles in 2025, CBS as reported by Maariv (CBS file not opened)",
+      "verdict": "imprecise",
+      "note_he": "לא נתון של Waze, ומובא ללא מקור או תאריך. קרוב לנתון 2025 (כ-4.37 מיליון) וסביר לסוף 2026, אך לא נמצא פרסום שמאשר אותו."
+    }
+  ],
+  "body_fetch": {
+    "haaretz": {
+      "body_ok": 1,
+      "url": "https://www.haaretz.co.il/tmr/news/transport/2026-12-22/ty-article/000001a2-9ceb-d8db-a7f3-9debe6da0000",
+      "figures": "36.5 km/h (-2%); Spain 58.5, France 53.5, US 53.1, UK 42.7; Thursday busiest, peak 22 Oct; 16:00 peak (~7% of daily traffic, speed ~7% below daily average); Mon/Tue 35.4, Fri 39, Sat 44.1 km/h; navigated trips +15%, km +10%; Route 6 tops driver accident reports",
+      "note": "Not paywalled. Same article text as TheMarker (page diff showed only site chrome)."
+    },
+    "themarker": {
+      "body_ok": 1,
+      "url": "https://www.themarker.com/news/transport/2026-12-22/ty-article/000001a2-9ceb-d8db-a7f3-9debe6da0000",
+      "figures": "36.5 km/h (-2%); Spain 58.5, France 53.5, US 53.1, UK 42.7; Thursday busiest, peak 22 Oct; 16:00 peak (~7% of daily traffic, speed ~7% below daily average); Mon/Tue 35.4, Fri 39, Sat 44.1 km/h; navigated trips +15%, km +10%; Route 6 tops driver accident reports",
+      "note": "Original of the syndicated article; not paywalled."
+    },
+    "kan": {
+      "body_ok": 0,
+      "url": "https://www.kan.org.il/content/kan-news/local/1132724/",
+      "note": "HTTP 403; no copy found through search. Headline has no figure."
+    },
+    "n12": {
+      "body_ok": 1,
+      "url": "https://www.mako.co.il/news-israel/2026_q4/Article-685025027fc92a1034.htm",
+      "figures": "36.5 km/h (-2%); Spain 58.5, France 53.5, US 53.1, UK 42.7; Thursday busiest, peak 22 Oct; 16:00 peak (~7% of daily traffic, speed ~7% below daily average); Mon/Tue 35.4, Fri 39, Sat 44.1 km/h; navigated trips +15%, km +10%; Route 6 tops driver accident reports; plus Netivei Israel Hanukkah figures",
+      "note": "Full body read. On-page title: \"אלו האזורים הכי פקוקים בארץ\". The skeleton headline is truncated; the archived homepage text reads \"...והיום הכי עמוס כביש 4 באזור ראשל\"צ הכי פקוק, ואיפה מדווחים על תאונות?\"."
+    },
+    "n12_shorts": {
+      "body_ok": 0,
+      "url": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-8b3f405606d92a1033.htm",
+      "note": "WebFetch returned headline and site chrome only; direct download returned a bot-block page."
+    }
+  },
+  "summary_he": "הטעות המרכזית היא ב-N12: הכותרת קובעת שכביש 4 באזור ראשל\"צ הוא \"הכי פקוק\", והגוף מציג את \"שלושת המקטעים הכי פקוקים\", אבל Waze דירגה מקטעים לפי מספר הנהגים שעוברים בהם, לא לפי חומרת הפקק. N12 גם הציג עלייה של 15% בנסיעות עם ניווט כאילו הישראלים נסעו 15% יותר. בהארץ וב-TheMarker (אותה כתבה) הכותרת \"מוכיחים\" שהפקקים החמירו נשענת על ירידה של כ-2% במהירות הממוצעת, והושמט שהנתון אינו כולל חגים. שאר נתוני Waze שנבדקו תואמים להודעה, למעט ניסוח לא מדויק ב-N12 לגבי הימים \"הפקוקים\". גוף הכתבות בכאן ובמבזק של N12 לא היה נגיש. ההודעה נקראה בפרסום חוזר; לא נמצא עותק באתרי Waze או גוגל.",
+  "status": "complete",
+  "note": "Kan and the N12 short carry no figure or named road in their headlines, and their bodies were unavailable, so no claim was verdicted for them. Not verdicted: Netivei Israel Hanukkah figures in the N12 body (separate source, outside the Waze report; one search found no corroboration)."
+}

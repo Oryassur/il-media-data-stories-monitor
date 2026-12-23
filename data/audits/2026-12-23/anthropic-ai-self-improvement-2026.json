@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-23",
+  "slug": "anthropic-ai-self-improvement-2026",
+  "headline_cluster": "הערכת אנת'רופיק: בינה מלאכותית תשפר את עצמה ללא מעורבות אדם עד הקיץ",
+  "outlets": [
+    {
+      "outlet": "kan",
+      "rank": 4,
+      "headline": "אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אדם\"",
+      "url": "https://www.kan.org.il/content/kan-news/global/1132687/"
+    }
+  ],
+  "primary_source_search": {
+    "status": "found_via_secondary",
+    "name": "Financial Times, 2026-12-22: Anthropic expects self-improving AI to arrive by next summer (internal company estimates/documents)",
+    "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+    "match_basis": "Inferred: Kan's body was not read, but date, timeframe and wording match the FT report closely.",
+    "access_note": "FT text itself not accessible; content reconstructed from Reuters and other outlets, read through a summarising fetch tool. Reuters said it could not immediately verify the report. Anthropic reportedly declined to comment on internal discussions (Clash Report).",
+    "key_figures": {
+      "forecast": "AI systems capable of significantly improving themselves without human intervention, as early as next summer (2027) - Reuters citing FT, citing internal estimates",
+      "related_target": "models capable of most economically valuable / white-collar-equivalent work by mid-2027",
+      "oversight": "Türkiye Today's account of the FT: models in the projections 'would still operate under human oversight'; a source said RSI should 'have some form of human oversight'",
+      "public_statement": "Anthropic Institute, 'When AI builds itself' (June 2026): recursive self-improvement 'is not inevitable', 'We are not there yet', 'could come sooner than most institutions are prepared for'; no summer-2027 date found in it",
+      "jack_clark": "Reported: full RSI likely to become possible in 2027 (previously thought 2028)"
+    },
+    "secondary_urls": [
+      "https://www.globalbankingandfinance.com/anthropic-expects-self-improving-ai-arrive-next-summer-ft/",
+      "https://www.turkiyetoday.com/region/anthropic-expects-self-improving-ai-as-soon-as-next-summer-report-3235071",
+      "https://clashreport.com/world/articles/anthropic-expects-ai-to-build-and-improve-itself-by-next-summer-ft-reports-4wu3f8a3mg7",
+      "https://dealroom.co/news/other-h85kgv-anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+      "https://www.anthropic.com/institute/recursive-self-improvement"
+    ]
+  },
+  "claims": [
+    {
+      "outlet": "kan",
+      "claim_text_he": "אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אדם\"",
+      "claim_source": "headline",
+      "verified_figure": "FT via Reuters (2026-12-22): Anthropic expects AI systems capable of significantly improving themselves without human intervention as early as next summer, per internal estimates.",
+      "verdict": "accurate",
+      "note_he": "היכולת, לוח הזמנים והניסוח 'ללא מעורבות אדם' תואמים את הדיווח. הסתייגויות: מדובר בהערכות פנימיות שדווחו ב-FT ולא בהצהרה פומבית, ולכן המירכאות בכותרת עלולות להיקרא כציטוט רשמי; 'כבר בקיץ' הוא המועד המוקדם האפשרי; ולפי אחד הסיקורים המשניים, המודלים בתחזית עדיין יפעלו תחת פיקוח אנושי. ייתכן שגוף הכתבה, שלא נקרא, מבהיר זאת."
+    }
+  ],
+  "body_fetch": {
+    "kan": {
+      "body_ok": 0,
+      "note": "HTTP 403 (אתגר Cloudflare) גם ב-WebFetch וגם ב-curl; לא התקבל טקסט כלשהו ולא articleBody. ארכיון האינטרנט אינו נגיש מכלי השליפה. הבדיקה על סמך הכותרת בלבד."
+    }
+  },
+  "summary_he": "הכותרת של כאן תואמת בעיקרה את הדיווח שעליו היא ככל הנראה מבוססת, ולכן הפסיקה היא 'מדויק'. המקור הסביר הוא דיווח של הפייננשל טיימס מ-22 בדצמבר 2026: לפי רויטרס, שציטטה אותו, אנת'רופיק צופה מערכות שיוכלו לשפר את עצמן באופן משמעותי ללא התערבות אנושית כבר בקיץ הבא. היכולת, המועד והיעדר המעורבות האנושית מופיעים אפוא בדיווח עצמו, ולא נוספו בכותרת. ההסתייגות העיקרית היא הייחוס: מדובר בהערכות פנימיות שדווחו בעיתון ולא בהצהרה פומבית של החברה, והמירכאות בכותרת עלולות להיקרא כציטוט רשמי. בנוסף, קיץ 2027 הוא המועד המוקדם האפשרי ולא תאריך ודאי. לפי סיקור משני אחד של הדיווח, המודלים בתחזית עדיין יפעלו תחת פיקוח אנושי, הבחנה שאינה מופיעה בכותרת. במאמר פומבי מיוני 2026 כתבה החברה ששיפור עצמי רקורסיבי 'אינו בלתי נמנע' ושעדיין לא הגענו לשם, ולא נמצא בו מועד של קיץ 2027. מגבלות: גוף הכתבה של כאן נחסם (403) ולכן נבדקה הכותרת בלבד; גם הפייננשל טיימס לא היה נגיש, ותוכנו שוחזר מסיקורים משניים. רויטרס ציינה שלא יכלה לאמת את הדיווח באופן מיידי.",
+  "status": "complete"
+}

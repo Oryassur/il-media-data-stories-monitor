@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-23",
+  "slug": "civil-service-report-strike-threat",
+  "headline_cluster": "דו\"ח נציבות שירות המדינה ואיום שיבושים מההסתדרות",
+  "outlets": [
+    {
+      "outlet": "themarker",
+      "rank": 13,
+      "headline": "הסתדרות עובדי המדינה מאיימת בשיבושים בעקבות דו\"ח נציבות שירות המדינה",
+      "url": "https://www.themarker.com/news/macroeconomics/2026-12-22/ty-article/.premium/000001a2-9e84-dcd0-adbf-9e95636c0000"
+    }
+  ],
+  "primary_source_search": {
+    "status": "not_found",
+    "source_name": "דו\"ח משותף על ניהול ההון האנושי בשירות המדינה — נציבות שירות המדינה, אגף התקציבים באוצר ומשרד ראש הממשלה (פורסם 21.12.2026)",
+    "source_url": null,
+    "notes": "The report exists and was identified through secondary coverage, but the document itself was not located on gov.il or linked from the coverage read. Details known only second-hand: News1 https://www.news1.co.il/Archive/001-D-528120-00.html ; Davar https://www.davar1.co.il/714378/ (names the Treasury wage division rather than the budget division as partner) ; N12 https://www.mako.co.il/news-money/2026_q4/Article-3384ccc655992a1034.htm ; Maariv https://www.maariv.co.il/economy/israel/article-1401133 . Reported figures, not checked against the original: 59 dismissals for unsuitability in 2024 (~0.06%); term limits extended to all ~2,480 senior staff, ~1,220 of them without one today; 7-year terms (+2 optional) for mid-level managers, subject to consent of current staff; central unit in the Commission to support dismissals. The March 2026 'entry gate' report on gov.il is a different document."
+  },
+  "claims": [],
+  "body_fetch": {
+    "themarker": {
+      "body_ok": false,
+      "notes": "Paywalled: only headline, subtitle and first paragraph visible. No report figures in the visible text."
+    }
+  },
+  "summary_he": "לא נמצאו טענות נתונים לשיפוט. הכותרת, כותרת המשנה והפסקה הראשונה עוסקות בתגובת הסתדרות עובדי המדינה ואינן מצטטות אף נתון מהדו\"ח; יתר הכתבה חסום בתשלום ולא נבדק. התיאור האיכותי של ההמלצות (הרחבת קציבת הכהונה, הקלת הליכי הפיטורים ויחידה ייעודית) תואם את הסיקור בדבר, ב-N12 ובמעריב, אך מסמך הדו\"ח עצמו לא אותר ולכן ההתאמה לא אומתה מול המקור.",
+  "status": "complete",
+  "note": "אין טענות נתונים בתחום הבדיקה: בחלק הגלוי של הכתבה אין אף נתון מהדו\"ח, אלא תגובת ההסתדרות ותיאור איכותי של ההמלצות; גוף הכתבה המלא חסום בתשלום ולא נבדק."
+}
