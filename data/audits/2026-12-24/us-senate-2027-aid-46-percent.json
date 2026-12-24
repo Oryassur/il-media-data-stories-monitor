@@ -1,0 +1,36 @@
+{
+  "slug": "us-senate-2027-aid-46-percent",
+  "date": "2026-12-24",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "טראמפ יוצא בהצהרות, אך הקונגרס כבר אישר כחצי מכספי הסיוע לישראל ל–2027",
+      "url": "https://www.themarker.com/news/security/2026-12-23/ty-article/.premium/000001a2-a369-dba8-a5f6-affbc6c90000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_search_status": "found_probable: the article's visible text names no source, but 46.5% matches the share of FY2027 covered by the enacted continuing resolution (H.R. 1520, through 2027-03-19). The link is the auditor's inference; the paywalled body was not read.",
+  "claims": [
+    {
+      "claim": "Headline: Congress has already approved about half of the 2027 aid money to Israel",
+      "source_figure": "H.R. 1520 (Senate 82-14 on 2026-12-11, signed 2026-12-12) extends FY2026-rate funding to 2027-03-19: 170 of 365 days of FY2027 = 46.6%. No FY2027 full-year State/foreign operations or Defense appropriation found enacted; the Senate committee draft proposes $3.3B FMF for Israel.",
+      "verdict": "imprecise",
+      "note": "Congress did enact funding covering close to half the fiscal year, and rounding 46.5% to 'about half' is fair. But it is a temporary, time-limited extension of last year's rates, not a dedicated approval of half of Israel's 2027 aid: the enrolled text does not mention Israel. Section 109 of the underlying law (P.L. 119-103) also bars high initial or complete distributions, including to foreign countries, so the time share is not necessarily money available for transfer. The link between 46.5% and the CR is inferred from the arithmetic. Sources: https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm ; https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm"
+    },
+    {
+      "claim": "Lead: 46.5% of 2027 security aid has already been approved in the Senate and is in the bureaucratic pipeline",
+      "source_figure": "170/365 = 46.58% of FY2027 (2026-10-01 to 2027-03-19). Pro rata illustration: about $1.77B of $3.8B (auditor's calculation, not an official allocation to Israel).",
+      "verdict": "imprecise",
+      "note": "The figure closely matches (46.58%, i.e. 46.5% if truncated) the share of the year covered by the CR; no official source was found stating 46.5% of Israel's aid. The visible text does not explain that it is a time proportion. 'Approved in the Senate' is incomplete: the measure passed both chambers and was signed into law. The Senate's full-year FY2027 foreign operations bill, by contrast, was found only as a committee draft. Actual transfer status was not verified; a Jerusalem Post report, relayed by The Defense Post on 2026-12-09, said transfers were frozen, without official US confirmation."
+    },
+    {
+      "claim": "About NIS 12.5 billion is at stake",
+      "source_figure": "$3.8B a year under the 2016 MOU ($3.3B FMF + $0.5B missile defense) x NIS 3.308/$ (Bank of Israel, 2026-12-23) = NIS 12.57B",
+      "verdict": "accurate",
+      "note": "The amount matches the full annual aid package, not the 46.5% portion (which would be roughly NIS 5.9B pro rata). The visible text does not say so explicitly; this reading rests on the auditor's conversion."
+    }
+  ],
+  "summary_he": "הנתון 46.5% תואם כמעט במדויק את חלקה של שנת התקציב האמריקאית 2027 שמכסה חוק המימון הזמני, ולא נמצא אישור ייעודי של מחצית מהסיוע לישראל. החוק (H.R. 1520) עבר בסנאט ב-11 בדצמבר ברוב של 82 מול 14, נחתם למחרת, ומאריך את המימון ברמות של 2026 עד 19 במרץ 2027: 170 מתוך 365 ימים, כ-46.6%. הקישור בין הנתון לחוק הוא הסקה שלנו מהחישוב; בחלק הגלוי של הכתבה לא מצוין מקור, וגוף הכתבה חסום למנויים ולא נקרא. הכותרת, שלפיה הקונגרס אישר כמחצית מכספי הסיוע, מוגדרת לא מדויקת: מדובר בהארכה זמנית, ונוסח החוק אינו מזכיר את ישראל. בנוסף, סעיף 109 בחוק המימון המקורי מגביל חלוקה מוקדמת או מלאה של כספים, לרבות למדינות זרות, ולכן החלק היחסי אינו בהכרח סכום שזמין להעברה. גם הניסוח \"אושר בסנאט\" חלקי, משום שהחוק עבר בשני הבתים ונחתם. לעומת זאת, הצעת התקציב השנתית המלאה לסיוע חוץ, הכוללת 3.3 מיליארד דולר לישראל, אותרה בסנאט כטיוטה של ועדת ההקצבות בלבד. הסכום של כ-12.5 מיליארד שקל תואם את מלוא הסיוע השנתי, 3.8 מיליארד דולר לפי שער של 3.308 שקל לדולר, ולא את החלק שאושר.",
+  "notes": "Article still paywalled on re-fetch (body_ok stays 0); only headline, subheading and teaser were visible. Visible subheading also says the US arms industry supports 2.1 million jobs; not audited. Other sources: CRS R49353 on P.L. 119-103 (pro rata apportionment under CRs) https://www.everycrsreport.com/reports/R49353.html ; Senate SFOPS FY27 summary https://www.appropriations.senate.gov/imo/media/doc/sfops_fy27-_bill_summary.pdf ; Senate vote https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/ ; signing https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/federal-funding-update-dec-2026 ; transfer freeze report https://thedefensepost.com/2026/12/09/us-freezes-military-aid-israel/ ; exchange rate https://boi.org.il/PublicApi/GetExchangeRates"
+}

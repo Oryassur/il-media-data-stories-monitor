@@ -1,0 +1,65 @@
+{
+  "slug": "democracy-index-2026-trust-scores",
+  "date": "2026-12-24",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 13,
+      "headline": "הרמטכ\"ל קיבל את הציון הגבוה ביותר, המפכ\"ל את הכי נמוך",
+      "url": "https://www.mako.co.il/news-israel/2026_q4/Article-4b4d339f4c0a2a1034.htm",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search_status": "found — IDI Israeli Democracy Index 2026: full Hebrew report PDF (https://www.idi.org.il/media/33724/the-israeli-democracy-index-2026-full-hebrew-version.pdf; pp. 96-98, Figures 2.37-2.39, Appendix 1 Q14-21 pp. 229-231), key findings (https://www.idi.org.il/articles/67890 ; https://en.idi.org.il/articles/67913) and English selected findings (https://en.idi.org.il/media/33723/the-israeli-democracy-index-2026-english-selected-findings.pdf). Officeholder scores come from the main survey: 26 Apr-27 May 2026, n=1,567 (1,215 Hebrew, 352 Arabic), max. error ±2.48%, Midgam/Afkar. Follow-ups: Nov 2026 (n=1,059, ±3.01%; trust in institutions) and 15-16 Dec 2026 (n=600, ±4.00%, iPanel; officeholder performance).",
+  "claims": [
+    {
+      "claim": "כותרת: הרמטכ\"ל קיבל את הציון הגבוה ביותר והמפכ\"ל את הנמוך ביותר",
+      "source_figure": "ציון ממוצע, כלל המדגם (תרשים 2.37): זמיר 3.47; ראש הרשות המקומית 3.22; זיני 3.10; נתניהו 2.58; עמית 2.58; הרצוג 2.55; בהרב-מיארה 2.52; לוי 2.44",
+      "verdict": "accurate",
+      "note": "Matches the report for the total sample, among the 8 officeholders asked about. It is a job-performance rating, not a trust measure; the N12 body says so. Among Arab respondents Zamir is not first (2.02, sixth of 8) and Levy's mean (1.85) is above Netanyahu's (1.72), though Levy has the lowest share of positive ratings (8%). The gaps at the bottom are small (2.44 vs 2.52 and 2.55); the report gives no significance test for them."
+    },
+    {
+      "claim": "ציון הרמטכ\"ל אייל זמיר: 3.47",
+      "source_figure": "3.47 (כלל המדגם); יהודים 3.71; ערבים 2.02",
+      "verdict": "accurate",
+      "note": "Exact match (Fig. 2.37; Appendix 1 Q17). 51% rated him good or excellent (4-5)."
+    },
+    {
+      "claim": "ציון מפכ\"ל המשטרה דני לוי: 2.44",
+      "source_figure": "2.44 (כלל המדגם); יהודים 2.56; ערבים 1.85",
+      "verdict": "accurate",
+      "note": "Exact match (Fig. 2.37; Appendix 1 Q19). 19% rated him good or excellent (4-5)."
+    },
+    {
+      "claim": "לראשונה התבקשו הנשאלים לדרג את תפקודם של בעלי תפקידים בסולם 1 עד 5",
+      "source_figure": "הדוח (עמ' 96): \"השנה לראשונה התבקשו המרואיינים להעריך את תפקודם\" של 8 בעלי תפקידים; 1=גרוע, 5=מצוין",
+      "verdict": "accurate",
+      "note": "Being new, the item has no earlier years for comparison."
+    },
+    {
+      "claim": "הציונים מוצגים ללא מועד הסקר, לצד נתוני אמון מנובמבר 2026",
+      "source_figure": "הציונים נמדדו באפריל-מאי 2026. בסקר דצמבר 2026 שיעור ההערכה החיובית: רמטכ\"ל 44% (לעומת 51%), מפכ\"ל 14% (לעומת 19%)",
+      "verdict": "imprecise",
+      "note": "The article states no date or sample size for the scores and omits the newer December results, which IDI published in the same key-findings release. In the December figures IDI published, the Chief of Staff is still highest and the Commissioner lowest, but no December means, and no December figures for local authority heads or the Shin Bet head, were found."
+    },
+    {
+      "claim": "המשטרה רשמה את נתון האמון הנמוך ביותר מאז החל פרסום המדד ב-2003 (יהודים 32%; ערבים ירידה מ-25% ל-15%)",
+      "source_figure": "המכון: 32% בקרב יהודים — \"הנמוך ביותר בעשור האחרון\". ערבים: 20% במאי, 15% בנובמבר; 13% ב-2022",
+      "verdict": "overstated",
+      "note": "The percentages match IDI, but the 2026 publications checked claim a decade low among Jews, not a low since 2003. IDI's 2003-2023 chart (2023 Index, Fig. 3.13) shows about 31% among Jews in 2008 (read off the chart, no printed label) and a labelled 13% among Arabs in 2022. For the total sample (30% in May 2026) a record low since 2003 was neither confirmed nor ruled out."
+    },
+    {
+      "claim": "בית המשפט העליון במקום השני באמון, כ-40% בקרב יהודים וערבים",
+      "source_figure": "סקר מאי, כלל המדגם: צה\"ל 75%, הרשות המקומית 54%, בית המשפט העליון 40%",
+      "verdict": "imprecise",
+      "note": "The ~40% figure is correct, but in the full report local authorities are second and the Court third (Table 2.5). The Court is second only in IDI's selected-findings chart, which leaves out local authorities."
+    },
+    {
+      "claim": "אמון בצה\"ל בציבור היהודי: 81% לעומת 83.5% ב-2025",
+      "source_figure": "83% במאי 2026, 81% בנובמבר 2026; 83.5% ב-2025",
+      "verdict": "accurate",
+      "note": "Uses the November follow-up; the main-survey figure is 83%, which the report treats as unchanged from 2025."
+    }
+  ],
+  "summary_he": "הכותרת תואמת את המקור: בדוח המלא של מדד הדמוקרטיה הישראלית 2026 קיבל הרמטכ\"ל אייל זמיר את הציון הממוצע הגבוה ביותר, 3.47, ומפכ\"ל המשטרה דני לוי את הנמוך ביותר, 2.44. הציונים נמדדו בסולם 1 עד 5 ומתייחסים להערכת התפקוד של שמונה בעלי תפקידים, שאלה שנשאלה השנה לראשונה. לעומת זאת, הקביעה בגוף הכתבה שהאמון במשטרה הוא הנמוך ביותר מאז 2003 רחבה מזו של המכון, שכתב כי מדובר בשיעור הנמוך ביותר בעשור האחרון בקרב יהודים (32%). תרשים במדד 2023 מראה כ-31% בקרב יהודים ב-2008 (קריאה מהתרשים), ובקרב ערבים נרשמו 13% ב-2022, פחות מ-15% בנובמבר השנה. הציונים לבעלי התפקידים נאספו באפריל-מאי 2026 בקרב 1,567 משיבים, עם טעות דגימה מרבית של 2.48%, אך הכתבה אינה מציינת זאת. בסקר נוסף של המכון מאמצע דצמבר, בקרב 600 משיבים, ירד שיעור ההערכה החיובית לרמטכ\"ל מ-51% ל-44% ולמפכ\"ל מ-19% ל-14%; נתונים אלה אינם מופיעים בכתבה. הדירוג בכותרת נכון לכלל המדגם: בקרב המשיבים הערבים קיבל הרמטכ\"ל ציון 2.02 ודורג שישי מתוך שמונה. בכתבה נכתב גם שבית המשפט העליון במקום השני באמון הציבור, אך בדוח המלא הרשות המקומית שנייה (54%) ובית המשפט שלישי (40%)."
+}

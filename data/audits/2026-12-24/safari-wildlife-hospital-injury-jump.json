@@ -1,0 +1,41 @@
+{
+  "slug": "safari-wildlife-hospital-injury-jump",
+  "date": "2026-12-24",
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 8,
+      "headline": "זינוק של 87%: הנתון המדאיג של הספארי ברמת גן",
+      "url": "https://www.mako.co.il/news-science/2026_q4/Article-50fa7171c7892a1033.htm",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search_status": "Original hospital/Safari/INPA release NOT located (searched Hebrew + English, parks.org.il hospital tag and 2026 year-in-review, safari.co.il; wildlife-hospital.org.il returned 503). Hospital figures cross-checked via other outlets' coverage of the same summary: IAS (page read) and Israel Hayom (https://www.israelhayom.co.il/news/environment/article/22122255), which gives the 87% baseline (231 to 431). Israel Hayom page returned 403, so its figures were read from search-engine extracts, not the full page. These outlets relay the same hospital data and are not independent measurements.",
+  "claims": [
+    {
+      "claim": "זינוק של 87% במספר חיות הבר שהגיעו לבית החולים בעקבות החזקה בלתי חוקית (בכותרת: \"זינוק של 87%: הנתון המדאיג של הספארי ברמת גן\")",
+      "source_figure": "231 חיות ב-2025 לעומת 431 ב-2026 (נתוני בית החולים כפי שדווחו בישראל היום; ההודעה המקורית לא אותרה)",
+      "verdict": "accurate",
+      "note": "431/231 = +86.6%, rounds to 87%; same category in both years. The headline does not name the category: 87% is illegal possession only, not all injuries or total intake (+36%). N12 omits the 231 baseline. Not confirmed whether 231 covers Jan 1-Dec 15 or all of 2025. Baseline seen via search extract only."
+    },
+    {
+      "claim": "6,530 חיות בר נקלטו עד 15 בדצמבר, עלייה של 36% לעומת 4,802 בתקופה המקבילה אשתקד",
+      "source_figure": "6,530 לעומת 4,802 בתקופה המקבילה (נתוני בית החולים כפי שדווחו גם ב-IAS; ההודעה המקורית לא אותרה)",
+      "verdict": "accurate",
+      "note": "6530/4802 = +35.98%. Like-for-like period; same figures in other outlets relaying the hospital summary."
+    },
+    {
+      "claim": "431 חיות בר הוחרמו או הוחזקו בניגוד לחוק, מתוכן 275 צבי יבשה מצויים",
+      "source_figure": "431 בעלי חיים, מתוכם 275 צבי יבשה מצויים (נתוני בית החולים כפי שדווחו גם ב-IAS; ההודעה המקורית לא אותרה)",
+      "verdict": "accurate",
+      "note": "Matches other coverage of the summary. Counts animals admitted to the hospital, not all wildlife confiscated in Israel."
+    },
+    {
+      "claim": "רבות מהפגיעות הן תוצאה של פעילות אדם",
+      "source_figure": null,
+      "verdict": "source_not_found",
+      "note": "A statement by the hospital's acting director. No full breakdown of admissions by cause was found. The human-related categories N12 lists sum to 991 (about 15% of 6,530, assuming no overlap), 431 of them illegal possession; the list may not be exhaustive, so this neither confirms nor refutes 'many'."
+    }
+  ],
+  "summary_he": "לא נמצאה טעות בנתוני הכותרת: הזינוק של 87% מתיישב עם נתוני בית החולים לחיות בר בספארי, כפי שדווחו בכלי תקשורת נוספים. לפי הדיווח בישראל היום, מספר חיות הבר שהגיעו לבית החולים בעקבות החזקה בלתי חוקית עלה מ-231 ב-2025 ל-431 ב-2026, עלייה של 86.6%, ובעיגול 87%. עם זאת, הכותרת אינה מציינת שהנתון מתייחס רק להחזקה בלתי חוקית, ולא לכלל הפגיעות או לכלל החיות שנקלטו. בכתבה עצמה הקטגוריה מפורטת, אך נתון הבסיס של 2025 אינו מופיע. גם העלייה של 36% בכלל הקליטות מחושבת נכון: 6,530 חיות עד 15 בדצמבר, לעומת 4,802 בתקופה המקבילה אשתקד. הנתון על 431 חיות שהוחרמו או הוחזקו בניגוד לחוק, מהן 275 צבי יבשה מצויים, תואם אף הוא דיווחים אחרים על אותו סיכום. לאמירה שרבות מהפגיעות הן תוצאה של פעילות אדם לא נמצאה התפלגות מלאה של סיבות הקליטה, ולכן לא ניתן היה לבדוק אותה. ההודעה המקורית של בית החולים, הספארי או רשות הטבע והגנים לא אותרה, והבדיקה נשענת על כלי תקשורת שציטטו את אותם נתונים. נתון הבסיס, 231, נקרא מתוך תקציר במנוע חיפוש ולא מהכתבה המלאה, ולא התברר אם הוא מתייחס לשנת 2025 כולה או לתקופה המקבילה בלבד."
+}

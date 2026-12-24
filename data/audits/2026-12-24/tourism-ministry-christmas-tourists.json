@@ -1,0 +1,35 @@
+{
+  "slug": "tourism-ministry-christmas-tourists",
+  "date": "2026-12-24",
+  "headline_cluster": [
+    {
+      "outlet": "i24",
+      "rank": 5,
+      "headline": "Israel expects 140,000 Christian tourists in December",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-israel-expects-140-000-christian-tourists-in-december",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_search_status": "partial: the Tourism Ministry's original announcement (c. 22 Dec 2026) was not found on gov.il; its content is known only via matching reports (JNS, JPost, IAS, ice). Found and read directly: Ministry arrivals notices for Dec 2025 and Nov 2026 (gov.il), CBS table 1 of 4 Nov 2026 (28_26_345t1), and the Ministry's Q4 2025 inbound tourism survey (gov.il).",
+  "claims": [
+    {
+      "claim": "Israel expects about 140,000 Christian tourists in December (headline/lead)",
+      "source_figure": "Ministry forecast as reported by JNS/JPost/IAS/ice: ~140,000 Christian tourists. Official arrivals of ALL tourists, any religion: Dec 2025 138.8k; Oct 2026 150.1k; Nov 2026 ~127k. Christian share of tourists in the Ministry's Q4 2025 survey: 27% (H1 2025: 32%). Ministry forecast for Dec 2025: ~130,000 visitors, of whom ~40,000 Christian pilgrims.",
+      "verdict": "unsupported",
+      "note": "The attribution is sound: several outlets report the same Ministry forecast, so 'expects' correctly describes a forecast, not arrivals. The number itself has no published basis (no bookings or method found) and does not fit official data: 140k Christians would exceed all tourists of every religion in Nov 2026 or Dec 2025. Auditor's estimate: 27% of 138.8k is ~37k Christians, close to the Ministry's own ~40k forecast a year ago. Survey caveat: some respondents skipped the religion question, so the true share may be higher. The figure would be plausible as a total-tourist forecast, but a mislabelling is a hypothesis, not confirmed. Not rated 'contradicted' because December arrivals are not yet published. JNS adds an estimate of 150,000 Christian tourists last December, which exceeds the 138.8k total official tourist arrivals for that month; i24 does not repeat that comparison."
+    },
+    {
+      "claim": "The Ministry launched a 500,000-shekel domestic tourism campaign",
+      "source_figure": "NIS 500,000 (JPost, IAS and ice, 22 Dec 2026, all reporting the Ministry's announcement)",
+      "verdict": "accurate",
+      "note": "Matches the Ministry's announcement as reported consistently elsewhere. The original release and any budget document were not found, so the spending itself is not independently verified."
+    },
+    {
+      "claim": "Nazareth is reusing lights and decorations installed last year at a cost of nearly 1 million shekels",
+      "source_figure": "~NIS 1 million last year (Ministry, via JPost/IAS/ice, Dec 2026) vs. 'more than 600,000 shekels' for Nazareth infrastructure upgrades and festive decorations (Ynet, 19 Dec 2025)",
+      "verdict": "imprecise",
+      "note": "i24 matches the Ministry's current statement, but a report from last December gave a lower amount, for a category that also included infrastructure. The gap may reflect later spending or a different definition; no budget document was found to settle it."
+    }
+  ],
+  "summary_he": "התחזית שלפיה כ-140 אלף תיירים נוצרים יגיעו לישראל בדצמבר מיוחסת נכון למשרד התיירות, אך המספר אינו מתיישב עם הנתונים הרשמיים. לפי משרד התיירות והלמ\"ס, בנובמבר 2026 נרשמו כ-127 אלף כניסות של תיירים מכל הדתות, ובדצמבר 2025 כ-139 אלף. כלומר, מספר הנוצרים החזוי לבדו גבוה מכלל התיירים בכל אחד מהחודשים האלה. בסקר התיירות הנכנסת של המשרד לרבעון הרביעי של 2025 הגדירו עצמם 27% מהתיירים כנוצרים; לפי שיעור זה, בדצמבר 2025 הגיעו כ-37 אלף תיירים נוצרים (אומדן שלנו, וחלק מהמשיבים דילגו על שאלת הדת). גם תחזית המשרד לדצמבר 2025 הייתה נמוכה בהרבה: כ-130 אלף מבקרים, מהם כ-40 אלף צליינים נוצרים. ייתכן שהמספר 140 אלף מתייחס לכלל התיירים, אך לא נמצא לכך אישור. הודעת המשרד המקורית לא אותרה, ולא נמצא פירוט של שיטת החישוב או של נתוני הזמנות; נתוני הכניסות לדצמבר 2026 טרם פורסמו. עלות הקמפיין לתיירות פנים, 500 אלף שקל, תואמת את הודעת המשרד כפי שדווחה בכמה כלי תקשורת. לגבי הקישוטים בנצרת, המשרד מוסר כעת שהושקעו בהם אשתקד כמיליון שקל, אך בדצמבר 2025 דווח ב-Ynet על יותר מ-600 אלף שקל לתשתיות ולקישוטים בעיר."
+}
