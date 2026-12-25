@@ -1,0 +1,143 @@
+{
+ "slug": "hapoel-tel-aviv-budget-leak",
+ "date": "2026-12-25",
+ "headline_cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 7,
+   "headline": "273,802,987 שקל: זה התקציב המלא של הפועל ת\"א",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/sylktnkbxl",
+   "body_ok": 1
+  }
+ ],
+ "primary_source_search_status": "not found — the underlying Hapoel Tel Aviv board documents are a leak to Yedioth Ahronoth with no public version, so the line items cannot be checked at source. Full Ynet article text was read directly. PARTIAL SECONDARY CORROBORATION: (1) owner Ofer Yannay on the record, ~EUR 70M total budget 'including taxation and everything' (BasketNews 2026-10-20, https://basketnews.com/news-257709-hapoel-tel-aviv-budget-for-2026-27-season-revealed.html ; Walla https://sports.walla.co.il/item/3872897); (2) BasketNews EuroLeague budget table with separate gross/net payroll columns, published 2026-12-20 (https://basketnews.com/news-256534-euroleague-teams-budgets-2026-27-payrolls.html); (3) Sport5 league budgets 2026-10-09: Hapoel 199M NIS, Maccabi 153.1M NIS total (https://www.sport5.co.il/articles.aspx?FolderID=11840&docID=563218); (4) ONE 2026-11-24: Hapoel ~214M, Maccabi ~149M NIS (https://www.one.co.il/Article/539729.html); (5) Sport5 2026-08-28 (https://www.sport5.co.il/articles.aspx?FolderID=11840&docID=558886) and Calcalist 2026-11-18 (https://www.calcalist.co.il/local_news/article/rjfcqz50me) on the $50M share sale, versus ONE (https://www.one.co.il/Article/531840.html) and Walla (https://sports.walla.co.il/item/3863838) reporting 50M NIS; (6) Jerusalem Post 2026-11-11 citing Gazzetta dello Sport on a EUR 50-90M licence fee (https://www.jpost.com/israel-news/sports/article-914508); (7) Eurohoops citing 2Playbook on Real Madrid (https://www.eurohoops.net/en/euroleague/2032594/record-budget-revealed-for-real-madrid-in-the-2026-2027-season/); (8) Bank of Israel representative rates 2026-12-24: USD 3.309 (BOI API), EUR 3.537 (via newsru.co.il). ICE (https://www.ice.co.il/sport_news/news/article/1142674) repeated the leak on 2026-12-24 with explicit credit to Yedioth: this is pickup, not independent corroboration.",
+ "claims": [
+  {
+   "claim": "הפועל ת\"א פתחה את העונה עם תקציב של 250,727,987 שקל",
+   "source_figure": "~EUR 70M total including taxes, per Yannay on the record (Oct 2026); 250.7M NIS is ~EUR 68.7M at the article's own implied rate (~3.65). Lower press figures: 199M NIS (Sport5, Oct 2026), ~214M NIS (ONE, Nov 2026)",
+   "verdict": "accurate",
+   "note": "Accurate in magnitude only: the owner's own statement matches it. The to-the-shekel figure rests solely on the leaked documents, and two Israeli outlets published lower totals this season, with scope undefined."
+  },
+  {
+   "claim": "Headline: 273,802,987 שקל is 'the full budget' of Hapoel Tel Aviv, after last week's moves added 'about 25 million shekels'",
+   "source_figure": "No independent corroboration of the total. By the article's own numbers: 273,802,987 - 250,727,987 = 23,075,000 NIS, not ~25M; the itemised additions (EUR 2.6M + 2.4M + 0.5M = 5.5M) equal ~20M NIS at ~3.65, or ~19.5M at 3.537",
+   "verdict": "imprecise",
+   "note": "False precision. The documents went to the board several weeks earlier, so they cannot contain last week's moves. The headline total is a documented opening figure plus rounded estimates, yet is presented to the last shekel. The three versions of the increase (25M, 23.1M, ~20M) do not agree."
+  },
+  {
+   "claim": "Last season's budget was ~165M NIS; it rose 17% in the summer and now represents a 26% jump",
+   "source_figure": "From 165M: 250.7M is +52% and 273.8M is +66%. ICE, reporting the same leak, prints ~66%. The 165M base is close to the 164M attributed to Sport5 by ICE (Oct 2026)",
+   "verdict": "contradicted",
+   "note": "The percentages are contradicted by the article's own figures. They imply a base of ~214-217M NIS, which is not disclosed (~214M matches ONE's published figure, but the link is only an inference). Also, last season's salaries, coaching and administration lines alone sum to 166.3M, already above the stated 165M total before operations, so the base may not be like-for-like."
+  },
+  {
+   "claim": "The documents show 'the highest budget ever in Israeli sport and in the EuroLeague' (התקציב הגבוה אי פעם בספורט הישראלי וביורוליג)",
+   "source_figure": "Hapoel has the highest total budget among clubs with a published 2026-27 figure: ~EUR 70M vs Real Madrid EUR 67.2M (BasketNews). No historical ranking found; eight EuroLeague clubs have no total-budget figure in that table",
+   "verdict": "overstated",
+   "note": "'Highest this season among reported budgets' is supported. The all-time claim is asserted without any historical data or source. Yannay also argues the figure is inflated by tax, the Sofia base and roster rules, and puts an Athens-equivalent budget at ~EUR 55M."
+  },
+  {
+   "claim": "Player salaries of ~EUR 46M, rising to over EUR 48M, compared with Panathinaikos 34M, Real Madrid 24M, Barcelona/Fenerbahçe 18M and Maccabi Tel Aviv 15.5M; subheadline: 'the huge gap from Maccabi'",
+   "source_figure": "BasketNews NET payrolls: Panathinaikos 34M, Hapoel 29M, Real Madrid ~22-24M, Barcelona 18M, Fenerbahçe 17M, Maccabi 15.5M (EUR). GROSS: Real Madrid 44.4M (players and coaching staff), Barcelona 36M",
+   "verdict": "misinterpreted",
+   "note": "Not apples-to-apples. The rivals' figures match published net payrolls, while Hapoel's 46-48M is a budget cost line far above its reported 29M net, so it is very probably gross/club cost (inference: the article never labels it). Net to net, Hapoel trails Panathinaikos and leads Maccabi by ~1.9x, not ~3.1x. Hapoel does still outspend Maccabi substantially."
+  },
+  {
+   "claim": "Maccabi Tel Aviv is represented in the comparison only by EUR 15.5M in player salaries, next to Hapoel's ~EUR 75M total budget",
+   "source_figure": "Maccabi's total 2026-27 budget was already published: 153.1M NIS (Sport5, Oct 2026), ~149M NIS (ONE, Nov 2026)",
+   "verdict": "cherry_picked",
+   "note": "Omitting an available total leaves a budget-versus-salaries contrast. Total to total, the leaked 273.8M is ~1.8x Maccabi's; in the same-outlet comparisons the ratio was ~1.3x (Sport5) and ~1.44x (ONE). No evidence that the omission was deliberate."
+  },
+  {
+   "claim": "Maccabi Tel Aviv's player salaries are EUR 15.5M",
+   "source_figure": "EUR 15.5M net (BasketNews, citing Israeli media); $18.5M (Eurohoops citing Israel Hayom, Aug 2026, net/gross not stated)",
+   "verdict": "accurate",
+   "note": "Matches published press estimates, but the article omits that it is a net figure. Not an official club number and possibly from the same origin."
+  },
+  {
+   "claim": "Total budgets: Panathinaikos ~EUR 60M, Real Madrid ~EUR 67M, Barcelona and Fenerbahçe ~EUR 45M each",
+   "source_figure": "Panathinaikos 55-60M, Real Madrid 67.2M, Barcelona 45M, Fenerbahçe 44M (BasketNews; Real Madrid also Eurohoops/2Playbook)",
+   "verdict": "accurate",
+   "note": "Consistent with published estimates; Panathinaikos is given at the top of its range. Attributed in the article only to unnamed 'sources in Europe'. National tax differences limit comparability."
+  },
+  {
+   "claim": "Hapoel's total budget reaches ~EUR 75M",
+   "source_figure": "273.8M NIS = ~EUR 75M at the article's implied ~3.65, or ~EUR 77.4M at the 24 Dec 2026 rate of 3.537; Yannay said ~EUR 70M in October, before the latest moves",
+   "verdict": "accurate",
+   "note": "The conversion is reasonable as an approximation and plausible as an update of ~70M. The final total itself is not independently confirmed."
+  },
+  {
+   "claim": "Player salaries were 166,874,141 NIS at season start, up 23% from 135,730,568, and reach ~175M NIS with Butler",
+   "source_figure": "no independent corroboration found; only ~EUR 29M net payroll is published elsewhere",
+   "verdict": "source_not_found",
+   "note": "The arithmetic holds (+22.9%). However, the ~175M adds Butler's full EUR 2.4M, of which the article itself says EUR 1M is a transfer fee and only 1.4M is salary."
+  },
+  {
+   "claim": "Coaching staff cost rose from 20,709,534 NIS to nearly 30M NIS",
+   "source_figure": "no independent corroboration found",
+   "verdict": "source_not_found",
+   "note": "Internally plausible: 20.7M NIS + EUR 0.117M + EUR 2.6M gives ~30.6M NIS. Includes one-off severance for Itoudis."
+  },
+  {
+   "claim": "Administration costs rose from 9,846,014 to 15,709,983 NIS (~60%)",
+   "source_figure": "no independent corroboration found",
+   "verdict": "source_not_found",
+   "note": "The arithmetic is correct (+59.6%); the inputs exist only in the leaked documents."
+  },
+  {
+   "claim": "Revenue was 52,169,424 NIS last season and is projected at ~91M NIS this season",
+   "source_figure": "no independent corroboration found",
+   "verdict": "source_not_found",
+   "note": "The listed components (EUR 6.7M + 9.8M + 3M + 5.4M = 24.9M) do convert to ~91M NIS at 3.65. The 91M is a club forecast, not a result."
+  },
+  {
+   "claim": "Yannai put in 51M NIS this season and each of the three partners ~26M NIS",
+   "source_figure": "no independent corroboration found; Walla (Aug 2026) cited estimates of at least ~200M NIS a year from the owners combined",
+   "verdict": "source_not_found",
+   "note": "The leaked amounts total ~129M NIS. Walla's higher figure is an estimate of annual owner funding, so it does not directly refute sums paid in to date."
+  },
+  {
+   "claim": "Mićić earns $6.5M per season",
+   "source_figure": "~$6M (Sport5 via ICE, Oct 2026); ~$5.6M net in 2025-26 (Eurohoops); ~$6.5M (Bizportal, seen only in a search summary)",
+   "verdict": "imprecise",
+   "note": "Within the general range of press reports, but published figures differ and the article does not state net or gross."
+  },
+  {
+   "claim": "Mićić holds 1.76% of Yannai Sport Ltd., with options up to 5%",
+   "source_figure": "no independent corroboration found for either percentage",
+   "verdict": "source_not_found",
+   "note": "Yannay publicly confirmed in 2025 that the deal gives Mićić shares, so the existence of equity is corroborated but not its size. ICE's 1.76% is a repeat of this leak."
+  },
+  {
+   "claim": "Mićić's stake is worth ~13.5M NIS, and ~39M NIS if options are fully exercised",
+   "source_figure": "At a $250M valuation and the 24 Dec 2026 rate of 3.309: 1.76% = $4.4M = ~14.6M NIS; 5% = $12.5M = ~41.4M NIS",
+   "verdict": "imprecise",
+   "note": "Right order of magnitude, ~6-7% below the current rate. The two figures imply different exchange rates (~3.07 and ~3.12). It is a notional value that ignores any option exercise price."
+  },
+  {
+   "claim": "Yannai sold 20% in August for $50M, implying a $250M company valuation",
+   "source_figure": "$50M for 20% of Yannai Sport, implying $250M for that company and ~$308M for the whole club (Sport5, Calcalist); ONE and Walla reported 50M NIS",
+   "verdict": "accurate",
+   "note": "Two outlets support the dollar version, but two others reported shekels, a conflict the article does not mention. The wording '20% of his shares' is loose: he sold 20% of the company, going from 60% to 40%. The valuation is of the holding company that owns 81% of the club."
+  },
+  {
+   "claim": "The minimum EuroLeague licence entry fee is EUR 50M",
+   "source_figure": "EUR 50-90M range (Jerusalem Post/Walla citing Gazzetta dello Sport, Nov 2026)",
+   "verdict": "accurate",
+   "note": "Matches press reports of the range. No official EuroLeague fee document was found."
+  },
+  {
+   "claim": "The proposed franchise fee for Hapoel's licence is estimated at EUR 85.5M",
+   "source_figure": "no independent corroboration found for 85.5M; it lies within the reported EUR 50-90M range, and Calcalist cites up to $90M",
+   "verdict": "source_not_found",
+   "note": "Plausible, and the article correctly calls it an estimate, but the exact figure appears only in this leak and in pickup of it."
+  },
+  {
+   "claim": "Yam Madar's buyout was 625,000 NIS (EUR 171,000), not EUR 300,000 as published",
+   "source_figure": "no independent corroboration found for 625,000 NIS; earlier press reports gave an exit clause of $300,000 (dollars, not euros), per search results",
+   "verdict": "source_not_found",
+   "note": "The corrected amount rests only on the leak. The earlier reports located quoted dollars, so the article may misstate the currency of the figure it corrects."
+  }
+ ],
+ "summary_he": "הכתבה מבוססת על מסמכי דירקטוריון שדלפו ל\"ידיעות אחרונות\" ואינם פומביים, ולכן לרוב הסעיפים הפנימיים (שכר, מנהלה, הכנסות, השקעות הבעלים) לא נמצא אימות עצמאי; הדיווח ב-ice הוא ציטוט של אותה הדלפה. סדר הגודל של תקציב הפתיחה, כ-250.7 מיליון שקל, מתיישב עם אמירה פומבית של עופר ינאי על תקציב של כ-70 מיליון יורו כולל מסים. לעומת זאת, הסכום שבכותרת, 273,802,987 שקל, מציג דיוק מדומה: זהו נתון הפתיחה בתוספת הערכות מעוגלות על מהלכי השבוע האחרון, שלא יכלו להופיע במסמכים שהוצגו שבועות קודם לכן. גם החשבון אינו מסתדר: ההפרש הוא כ-23 מיליון שקל ולא 25, והסעיפים שפורטו מסתכמים בכ-20 מיליון בלבד. העלייה מ-165 מיליון שקל היא כ-52% ואחר כך כ-66%, ולא 17% ו-26% כפי שנכתב. הבעיה המרכזית היא בהשוואת השכר: נתוני היריבות תואמים שכר נטו שפורסם, ואילו 46–48 מיליון היורו של הפועל הם ככל הנראה עלות ברוטו למועדון. בהשוואת נטו לנטו, לפי BasketNews, הפועל עומדת על כ-29 מיליון יורו, מתחת לפנאתינייקוס (34 מיליון) ופי 1.9 בערך ממכבי ת\"א (15.5 מיליון), ולא פי שלושה. הכתבה גם אינה מציינת את התקציב הכולל של מכבי, שכבר פורסם (כ-149–153 מיליון שקל). הפועל אכן מובילה העונה בתקציב הכולל בקרב הקבוצות שנתוניהן פורסמו, אך הטענה לתקציב \"הגבוה אי פעם\" ביורוליג ובספורט הישראלי אינה מגובה בנתונים היסטוריים. מכירת 20% תמורת 50 מיליון דולר נתמכת בערוץ הספורט ובכלכליסט, אף ש-ONE ווואלה דיווחו על 50 מיליון שקל."
+}

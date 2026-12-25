@@ -1,0 +1,119 @@
+{
+ "slug": "ynet-movie-taste-personality-study",
+ "headline_cluster": [
+  {
+   "outlet": "ynet",
+   "rank": 3,
+   "headline": "מיליון לייקים מגלים: מה הסרט שאהבתם מספר עליכם",
+   "url": "https://www.ynet.co.il/health/article/r1es0rq11xx",
+   "body_ok": 1
+  }
+ ],
+ "primary_source_search_status": "found — Nave G., Rentfrow P.J., Bhatia S. (2026), \"Movies' Content Features Predict the Personalities of Their Fans\", Psychological Science 37(12):841-859, https://doi.org/10.1177/09567976261498023 (PMC13848788, embargoed until 2027-11-24). ACCESS: only the abstract of the published version was readable (Sage returned 403). Detailed figures were checked against the full text of the authors' earlier preprint, \"We Are What We Watch: Movie Plots Predict the Personalities of Their Fans\" (https://doi.org/10.31234/osf.io/wsdu8; PDF read at https://scispace.com/pdf/we-are-what-we-watch-movie-plots-predict-the-personalities-11inmb1zu1.pdf), and against press write-ups of the published version (PsyPost, ZME Science, NY Post via Yahoo, mel.fm). Preprint and published version may differ in detail (e.g. 8 significant genres in the preprint vs 7 of 21 in the published version per PsyPost). Method: average Big Five score of the myPersonality users who liked each film (846 films, 994,175 likes); IMDb genre, metadata and plot keywords as predictors; preregistered trailer experiment, N=1,018 US adults, Openness only.",
+ "date": "2026-12-25",
+ "claims": [
+  {
+   "claim": "כותרת: \"מיליון לייקים מגלים: מה הסרט שאהבתם מספר עליכם\"; ובגוף: \"הטעם הקולנועי שלנו מסגיר לא מעט על האישיות שלנו\"",
+   "source_figure": "The unit of analysis is the film: Big Five scores averaged over all users who liked it (mean 1,172 fans per film). Most genre effects are described as \"small to medium\" (preprint). The only individual-level test covered Openness alone: +1 SD in Openness = 19% higher odds of choosing the predicted film (N=1,018).",
+   "verdict": "overstated",
+   "note": "The \"million likes\" figure is a fair rounding of 994,175. The overreach is the second-person promise that one liked film reveals the reader's own personality; the study measures audience averages. The body corrects this near the end (\"מאפיינים של קהלים ולא... אבחון פסיכולוגי של צופה בודד\"), but the headline does not."
+  },
+  {
+   "claim": "כותרת המשנה: \"דווקא אלה שנהנים מקומדיות רומנטיות מתאפיינים במשמעת עצמית גבוהה\"",
+   "source_figure": "The Conscientiousness link is to plot keywords (wedding, marriage proposal, love), not to a rom-com genre. In the preprint's genre regression, Romance has a weak coefficient (0.155) that is not significant after multiple-comparison correction, and Comedy is slightly negative (-0.135, likewise not significant after correction). No rom-com category was tested.",
+   "verdict": "overstated",
+   "note": "Turns a finding about wedding/falling-in-love plot elements into a trait of rom-com fans, and drops the audience-average framing. The body wording is more careful (separate claim below). Genre coefficients are from the preprint; the published table was not accessible."
+  },
+  {
+   "claim": "\"החוקרים מצאו קשר בין עלילות שעוסקות בהתאהבות, בהצעות נישואים ובחתונות לבין צופים בעלי משמעת עצמית גבוהה... 'מארגנת החתונות' ו'מגנוליות מפלדה'... לא נמצא קשר מובהק בין משמעת עצמית גבוהה לבין העדפה לסרטים שעוסקים בקריירה ובהישגים מקצועיים\"",
+   "source_figure": "Top Conscientiousness keywords include marriage proposal, wedding, love, marriage. Steel Magnolias (z=.22) and The Wedding Planner (z=.18) are in the top 10 films. No correlation with the Work and Achievement themes, contrary to the authors' expectations.",
+   "verdict": "accurate",
+   "note": "Matches the preprint, and ZME Science/NY Post on the published version."
+  },
+  {
+   "claim": "\"כ-3.5 מיליון בני אדם מילאו באמצעותה שאלוני אישיות והסכימו לשתף את נתוניהם... 994,175 לייקים שהעניקו המשתמשים ל-846 סרטים\"",
+   "source_figure": "About 7 million users took at least one questionnaire and roughly half shared their Facebook data for research (about 3.5M). 846 films were liked a total of 994,175 times. App active 2007-2012.",
+   "verdict": "accurate",
+   "note": "3.5M is the size of the whole database, not the number of people who liked these films; the article does not claim otherwise."
+  },
+  {
+   "claim": "\"חובבי סרטי אימה נטו בממוצע יותר לחרדה ולרגשות שליליים, והיו מופנמים יותר ונוחים פחות לבריות\"",
+   "source_figure": "Horror (standardized coefficients, preprint): Neuroticism +0.582, Extraversion -0.536, Agreeableness -0.663, all significant after correction. Same directions reported for the published version.",
+   "verdict": "accurate",
+   "note": "All three directions match and \"בממוצע\" is stated."
+  },
+  {
+   "claim": "\"סרטים עם שדים, רוחות רפאים, חושך וצרחות משכו קהל חרדתי יותר, ואילו סרטים עתירי דם ואלימות קשה משכו צופים שמתחשבים פחות בזולת\"",
+   "source_figure": "High-Neuroticism keywords include ghost, screaming, nightmare (preprint) and evil, darkness, demons (coverage of the published version). Low-Agreeableness keywords include gore, covered in blood, blood splatter, sadism.",
+   "verdict": "accurate",
+   "note": "These are plot-keyword associations across all films rather than a formal test of horror sub-types, but the described pattern matches."
+  },
+  {
+   "claim": "\"סרטים עם מרדפי מכוניות, חילופי אש וגיבורי אקשן קרי רוח, בסגנון 'משימה בלתי אפשרית', משכו קהל שנוטה פחות לחרדה ולרגשות שליליים\"",
+   "source_figure": "Low-Neuroticism keywords: machine gun, shootout, gunfight, exploding car, sniper. Mission: Impossible is among the 10 lowest-Neuroticism films, and the authors cite it as an example. Action genre coefficient on Neuroticism: -0.239 (significant after correction).",
+   "verdict": "accurate",
+   "note": "Matches the preprint; ZME Science also mentions car chases for the published version."
+  },
+  {
+   "claim": "\"חובבי סרטי פשע נמצאו מוחצנים יותר, אך גם נוחים פחות לבריות\" (ודמיון לתכונות שזוהו במחקרים על עבריינות)",
+   "source_figure": "Crime: Extraversion +0.391, Agreeableness -0.499. The authors note similarity to people who gravitate towards crime in real life, citing earlier studies.",
+   "verdict": "accurate",
+   "note": "The article adds the proper caveat that this does not show crime-film fans tend towards crime."
+  },
+  {
+   "claim": "\"דייטים, פרידות, מערכות יחסים עם בני זוג לשעבר, פלירטוטים ואפילו מועדוני חשפנות היו בין המאפיינים העלילתיים המזוהים ביותר עם קהל מוחצן\"",
+   "source_figure": "Top-20 Extraversion keywords include dating, break up, ex-boyfriend/ex-girlfriend relationship, flirting, strip club.",
+   "verdict": "accurate",
+   "note": "Every listed item appears in the preprint's top-20 table."
+  },
+  {
+   "claim": "\"מעריצי סרטי מדע בדיוני ופנטזיה התאפיינו בפתיחות רבה יותר... מופנמים יותר ופחות מסודרים\"; ובין הסרטים עם קהל מופנם במיוחד \"הטירה הנעה\", \"השכן שלי טוטורו\" ו\"הרוח במעטפת\"",
+   "source_figure": "Sci-fi: Openness +0.473, Extraversion -0.623, Conscientiousness -0.381. Fantasy: +0.453, -0.513, -0.282. The lowest-Extraversion films include Ghost in the Shell (-.59), My Neighbor Totoro (-.52) and Howl's Moving Castle (-.45).",
+   "verdict": "accurate",
+   "note": "Directions and all three film examples match."
+  },
+  {
+   "claim": "\"גם סרטים שעוסקים בבגידות בחיי הנישואים, בהזיות ובנושאים שנחשבים לטאבו משכו צופים כאלה, ובהם 'מלהולנד דרייב'... ו'מדעי החלום'\"",
+   "source_figure": "High-Openness keywords include adultery, hallucination, surrealism; the authors discuss films about taboo topics. The Science of Sleep (z=.87) and Mulholland Drive (z=.86) are in the top 10 for Openness.",
+   "verdict": "accurate",
+   "note": "Matches."
+  },
+  {
+   "claim": "\"אותם צופים נטו לאהוב סרטים שזכו לדירוגים גבוהים באתר IMDb, אך הכניסו פחות כסף בקופות... שוברי קופות, לעומתם, משכו יותר צופים מוחצנים, אחראים ונוחים לבריות\"",
+   "source_figure": "Openness: IMDb rating +0.32, box office -0.17. Box office with Conscientiousness +0.14, Agreeableness +0.12, Extraversion +0.11 (all p<.001).",
+   "verdict": "accurate",
+   "note": "Directions match. The box-office effects are small, and the article does not say so."
+  },
+  {
+   "claim": "\"הקשר הבולט ביותר בין ז'אנר לאישיות נמצא אצל חובבי סרטי הספורט\": חברותיים, מאורגנים, משתפי פעולה ויציבים יותר רגשית, ופתוחים פחות לחוויות חדשות",
+   "source_figure": "\"The genre with the strongest links to personality traits is Sports\": Extraversion +0.762, Conscientiousness +0.630, Agreeableness +0.712, Neuroticism -0.741, Openness -0.628.",
+   "verdict": "accurate",
+   "note": "All five directions and the \"strongest\" ranking match. The preprint has only 36 sports films."
+  },
+  {
+   "claim": "\"צופים מסודרים ואחראים נטו לאהוב יותר סרטים שבהם מופיעים גברים חשופי חזה, כולל חזה שעיר, וסצנות של נשיקות במהלך יחסי מין\"",
+   "source_figure": "The preprint's top-20 Conscientiousness keywords include \"hairy chest\"; bare-chested men and kissing during sex do not appear in that table. The published paper's keyword table was not accessible.",
+   "verdict": "source_unreadable",
+   "note": "Partly corroborated (hairy chest). The other two details may come from the updated keyword table in the published version, which could not be opened; this is not evidence of an error."
+  },
+  {
+   "claim": "\"168 מילים וביטויים בממוצע. על סמך מילות המפתח בלבד הצליח המודל שפיתחו להסביר בין 30% ל-45% מהבדלי האישיות בין הקהלים של הסרטים השונים\"",
+   "source_figure": "Mean 168 keywords per film; out-of-sample R² between 30% and 45% across the five traits, for variance in average fan personality between films.",
+   "verdict": "accurate",
+   "note": "Correctly describes the variance as between film audiences, not between individuals."
+  },
+  {
+   "claim": "\"צפו 1,018 אמריקנים בקדימונים של סרטים שלא ראו בעבר... הנבדקים הפתוחים יותר נטו לבחור באלה שהמודל חזה שיתאימו להם\"",
+   "source_figure": "N=1,018 US participants after excluding anyone who had seen either film. +1 SD Openness = 19% higher odds of choosing the high-Openness film (p<.01). Per ZME Science, about 55% of the most open fifth chose it vs about 41% of the least open fifth.",
+   "verdict": "accurate",
+   "note": "Correct, and limited to Openness as in the study. The modest effect size is not given."
+  },
+  {
+   "claim": "\"משתמשי האפליקציה היו צעירים יחסית, בני 23.5 בממוצע, ו-63% מהם נשים\"; המודל הופעל על \"9,067 סרטים נוספים\"",
+   "source_figure": "Mean age 23.5, 63% female. Predictions were generated for 9,067 additional movies not in the original dataset.",
+   "verdict": "accurate",
+   "note": "Exact match."
+  }
+ ],
+ "summary_he": "הפער המרכזי הוא בין המעטפת לגוף הכתבה: הכותרת מבטיחה לקורא ש\"הסרט שאהבתם\" מספר משהו עליו אישית, אבל המחקר מדד ממוצעי אישיות של קהלי סרטים ולא אבחן צופים בודדים. הכתבה עצמה מבהירה זאת, אך רק לקראת סופה. גם כותרת המשנה מרחיקה לכת כשהיא מייחסת לחובבי קומדיות רומנטיות \"משמעת עצמית גבוהה\": הקשר שנמצא הוא למילות מפתח עלילתיות כמו חתונה, הצעת נישואים ואהבה. בגרסת הטרום-פרסום של המחקר הקשר לז'אנר הרומנטי חלש ואינו מובהק לאחר תיקון להשוואות מרובות, ובקומדיה הכיוון אף שלילי מעט. לעומת זאת, גוף הכתבה מדויק ברובו המכריע. הנתונים המרכזיים תואמים למקור: 994,175 לייקים, 846 סרטים, כ-3.5 מיליון משתמשים, הסבר של 30% עד 45% מההבדלים בין הקהלים וניסוי עם 1,018 משתתפים. גם הממצאים על אימה, פשע, מדע בדיוני ופנטזיה, ספורט ושוברי קופות תואמים בכיוונם. הכתבה אינה מציינת שרוב הקשרים לז'אנרים הם בגודל קטן עד בינוני, ושבניסוי עלייה של סטיית תקן אחת בפתיחות הגדילה רק ב-19% את יחס הסיכויים לבחור בסרט שהמודל חזה. את הפרט על גברים חשופי חזה ונשיקות במהלך יחסי מין הצלחנו לאמת רק בחלקו (\"חזה שעיר\"). הסתייגות: הנוסח המלא שפורסם ב-Psychological Science לא היה נגיש לנו, ולכן הבדיקה נשענת על התקציר, על הנוסח המלא של גרסת הטרום-פרסום ועל סיקור של הגרסה שפורסמה."
+}

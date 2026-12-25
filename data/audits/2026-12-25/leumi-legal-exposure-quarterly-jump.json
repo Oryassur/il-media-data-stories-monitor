@@ -1,0 +1,59 @@
+{
+ "slug": "leumi-legal-exposure-quarterly-jump",
+ "date": "2026-12-25",
+ "headline_cluster": [
+  {
+   "outlet": "themarker",
+   "rank": 2,
+   "headline": "מחיר עושק העו\"ש: חשיפת לאומי לתביעות זינקה ב-2 מיליארד שקל",
+   "url": "https://www.themarker.com/markets/2026-12-24/ty-article/.premium/000001a2-a747-dba8-a5f6-afdf868b0000",
+   "body_ok": 0
+  }
+ ],
+ "primary_source_search_status": "found — Bank Leumi's own quarterly reports, Note 10 (contingent liabilities, legal claims): Q3 2026 https://www.leumi.co.il/leumi-hebrew/s3fs-public/newsite/financialstatement/26/q3/eng/Leumi%20Q3%202026_Financial%20report.pdf and Q2 2026 (Hebrew) https://www.leumi.co.il/leumi-hebrew/s3fs-public/newsite/financialstatement/26/q2/heb/Financial_Statements_Q2_2026.pdf. Peer banks' reports also read: Mizrahi Tefahot Q3 https://www.mizrahi-tefahot.co.il/media/w41cq22i/200012632en.pdf and Q2 https://www.mizrahi-tefahot.co.il/media/na3dmjxd/200012622en.pdf; First International Q3 https://mayafiles.tase.co.il/rpdf/1780001-1781000/P1780625-00.pdf and Q2 https://mayafiles.tase.co.il/rpdf/1762001-1763000/P1762831-00.pdf. Certification ruling: https://www.globes.co.il/news/article.aspx?did=1001557126 , https://www.calcalist.co.il/local_news/article/bjzlzlbcfl. Discount Bank's Q3 2026 report was not located. No other outlet was found reporting the Leumi exposure figure. The TheMarker article is still paywalled: only the subtitle and opening paragraph were visible.",
+ "claims": [
+  {
+   "claim": "Leumi's legal exposure to lawsuits reached about NIS 2.4 billion in Q3 2026",
+   "source_figure": "approx. NIS 2,389 million (Leumi Q3 2026 report, Note 10.B)",
+   "verdict": "accurate",
+   "note": "The line covers additional exposure from claims over NIS 2 million each whose chances of success are not remote. It is a disclosure, not a provision or an expected loss."
+  },
+  {
+   "claim": "The exposure was NIS 391 million in Q2 2026",
+   "source_figure": "approx. NIS 391 million (Leumi Q2 2026 report, Note 10)",
+   "verdict": "accurate",
+   "note": "Same definition in both quarters, so the figures are comparable."
+  },
+  {
+   "claim": "The exposure rose by about NIS 2 billion in one quarter",
+   "source_figure": "2,389 - 391 = NIS 1,998 million (auditor's calculation)",
+   "verdict": "accurate",
+   "note": "About a six-fold increase."
+  },
+  {
+   "claim": "A class action over checking-account interest against Leumi was certified in the period",
+   "source_figure": "Certified September 22, 2026, for April 2022 to May 20, 2025 (Leumi Q3 2026 report, Note 10.B.1.1)",
+   "verdict": "accurate",
+   "note": "Within Q3. Certification lets the case proceed; it does not establish liability or damages."
+  },
+  {
+   "claim": "The certified class action is the reason for the jump",
+   "source_figure": "Not stated in Leumi's note; the certification is the only item listed under 'reported changes in material legal claims'",
+   "verdict": "unsupported",
+   "note": "A plausible inference from timing and context, but the report does not attribute the increase to this case or give its amount. The paywalled text may cite a further source."
+  },
+  {
+   "claim": "Leumi reported the full amount of the claims against it, while Mizrahi, Discount and First International reported only their proportional share",
+   "source_figure": "Leumi's note gives no amount for this case. Mizrahi and First International cite a claim of over NIS 1 billion against the banks collectively; no bank-specific share was found in the passages read",
+   "verdict": "unsupported",
+   "note": "The visible text does not show the basis for this distinction. Discount's Q3 report was not located."
+  },
+  {
+   "claim": "Mizrahi, Discount and First International left their exposure line unchanged",
+   "source_figure": "First International: NIS 125 million (Q2) to 272 million (Q3). Mizrahi: NIS 34 million (Q2) to 96 million (Q3). Discount: not available",
+   "verdict": "contradicted",
+   "note": "The disclosed non-remote exposure lines of two of the three banks rose, though far less than Leumi's. Mizrahi's line excludes claims it itemizes separately. If the article means a different line, that is not visible in the unpaywalled text."
+  }
+ ],
+ "summary_he": "הנתון המרכזי בכתבה מאומת מול המקור הראשוני, הדוחות הכספיים של בנק לאומי. בדוח הרבעון השלישי של 2026 מסר הבנק על חשיפה נוספת של כ-2,389 מיליון שקל בשל תביעות שסיכוייהן אינם קלושים, לעומת כ-391 מיליון שקל בדוח הרבעון השני. הפער, 1,998 מיליון שקל, תואם את העלייה של כ-2 מיליארד שקל שבכותרת. מדובר בגילוי על חשיפה אפשרית, ולא בהפרשה או בהפסד צפוי. התובענה הייצוגית בנושא ריבית על יתרות זכות בעו\"ש אכן אושרה ב-22 בספטמבר 2026, בתוך הרבעון, אך האישור אינו קובע חבות או סכום פיצוי. דוח לאומי אינו מייחס במפורש את הזינוק לתביעה זו ואינו נוקב בסכומה, ולכן ההסבר הסיבתי סביר אך לא נתמך ישירות בדוח. טענת כותרת המשנה שמזרחי טפחות, דיסקונט והבינלאומי הותירו את סעיף החשיפה ללא שינוי אינה תואמת את הדוחות של שניים מהם: בבינלאומי עלה הסכום מ-125 ל-272 מיליון שקל, ובמזרחי טפחות מ-34 ל-96 מיליון שקל. הסכום במזרחי טפחות אינו כולל תביעות שהבנק מפרט בנפרד, ודוח הרבעון השלישי של דיסקונט לא אותר. גוף הכתבה חסום ברובו למנויים, ולכן נבדקו רק כותרת המשנה והפסקה הראשונה, וייתכן שההמשך כולל הבהרות נוספות."
+}

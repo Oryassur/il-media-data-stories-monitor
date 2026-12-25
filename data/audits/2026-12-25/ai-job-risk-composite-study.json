@@ -1,0 +1,161 @@
+{
+ "slug": "ai-job-risk-composite-study",
+ "date": "2026-12-25",
+ "headline_cluster": [
+  {
+   "outlet": "n12",
+   "rank": 7,
+   "headline": "עובדים במקצוע הזה? ה-AI עלול להחליף אתכם",
+   "url": "https://www.mako.co.il/news-money/calculators/Article-a9ab81933a6a2a1034.htm",
+   "body_ok": 1
+  }
+ ],
+ "primary_source_search_status": "found — (1) ILO Working Paper 140, Gmyrek et al., 20 May 2025 (https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) plus its task-score file (https://github.com/pgmyrek/2025_GenAI_scores_ISCO08): 29,753 tasks, 1 in 4 workers with some exposure, 3.3% in gradient 4, data entry clerks 0.70. (2) Anthropic, Labor market impacts of AI, 5 Mar 2026 (https://www.anthropic.com/research/labor-market-impacts) and the 15 Dec 2026 data update (https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/labor_market_impacts): programmers 0.7451, 391 of 756 occupations at 0, software developers 0.288 -> 0.6894. (3) Microsoft, Tomlinson et al., Working with AI (https://arxiv.org/abs/2507.07935; scores at https://github.com/microsoft/working-with-ai): 200k US Copilot conversations Jan-Sep 2024, interpreters and translators 0.492. (4) Eloundou et al., GPTs are GPTs, 2023 (https://arxiv.org/abs/2303.10130; scores at https://github.com/openai/GPTs-are-GPTs): ~80% / ~19%. (5) Israel CBS release 405/2026, Number of Job Vacancies Sep-Nov 2026, 15 Dec 2026 (https://www.cbs.gov.il/he/mediarelease/DocLib/2026/405/20_26_405b.pdf) and the CBS series API, subject 35 (https://apis.cbs.gov.il/series/), which hold all the vacancy figures. NOT READABLE — Ministry of Labor occupational wage/employment data (https://avodata.labor.gov.il/isco_group/2512 and /2643) returned HTTP 403; a search snippet showed only a 2023-based page (software development 36,211 NIS). The Bizportal original (https://www.bizportal.co.il/career/news/article/20054330) also returned 403; claims are quoted from the mako version.",
+ "claims": [
+  {
+   "claim": "נציג שירות במוקד טלפוני ומתרגם מקבלים 98 מתוך 100 (מתכנת ויועץ השקעות 96)",
+   "source_figure": "Auditor's rebuild from the four public score files: customer service rep ~98.2, translator ~97.9, programmer ~95.3, investment advisor ~95.8",
+   "verdict": "accurate",
+   "note": "The composite is Bizportal's own calculation and is not published by any of the four studies, but it reproduces to within about 1 point from their data. The rebuild uses the auditor's own ISCO-to-US-SOC matching, strict percentile ranks and the OpenAI paper's human ratings. It measures relative exposure, not the likelihood of being replaced."
+  },
+  {
+   "claim": "שרברב 29, מטפל סיעודי 26, מכונאי 22 ועובד ניקיון 13",
+   "source_figure": "Auditor's rebuild: plumber ~29.5, mechanic ~22.0, cleaner ~12.7; home-care worker not independently rebuilt",
+   "verdict": "accurate",
+   "note": "Three of the four scores reproduce. Mechanic and cleaner score 0 in Anthropic's data, as do 52% of occupations; the match requires counting that large tie as percentile 0, which pulls such jobs down. The home-care score was not checked because there is no single matching occupation across the files."
+  },
+  {
+   "claim": "ציון של 87, למשל, אומר שבממוצע המקצוע חשוף יותר מ-87% מהמקצועות שנבדקו",
+   "source_figure": "An unweighted mean of four percentile ranks drawn from different occupation lists (ILO 427, Anthropic 756, Microsoft 785, OpenAI/Penn 923 detailed occupations)",
+   "verdict": "imprecise",
+   "note": "The arithmetic description is fair, but the four inputs are neither comparable nor independent: theoretical automation potential, actual Claude use, Copilot applicability and expert ratings of time saved. Anthropic's measure already incorporates the OpenAI/Penn ratings, so that study is partly counted twice. The choice of rating also matters: with the OpenAI paper's GPT-4 ratings instead of its human ones, investment advisor falls from ~96 to ~90. No such sensitivity appears in the text retrieved."
+  },
+  {
+   "claim": "ארגון העבודה הבין-לאומי (ILO) נתן ציון לכ-30 אלף משימות",
+   "source_figure": "29,753 tasks in the Polish occupational classification",
+   "verdict": "accurate",
+   "note": "Most scores were predicted by an AI model calibrated on human ratings of a representative sample; people did not rate all the tasks."
+  },
+  {
+   "claim": "אחד מכל ארבעה עובדים בעולם עובד במקצוע עם חשיפה כלשהי ל-AI, ו-3.3% מהמועסקים נמצאים בדרגת החשיפה הגבוהה ביותר",
+   "source_figure": "One in four workers in an occupation with some GenAI exposure; 3.3% of global employment in gradient 4",
+   "verdict": "accurate",
+   "note": "Matches ILO WP140, which refers specifically to generative AI. The ILO's own conclusion is that most jobs will be transformed rather than made redundant."
+  },
+  {
+   "claim": "פקידי הקלדת נתונים בציון 0.70 מתוך 1",
+   "source_figure": "Data Entry Clerks (ISCO 4132): mean score 0.70, the highest of 427 occupations",
+   "verdict": "accurate",
+   "note": "Next highest is typists and word processing operators at 0.65."
+  },
+  {
+   "claim": "פקיד בנק מקבל מ-ILO ציון 0.58, גבוה מ-96% מהמקצועות; באנת'רופיק 2% מהמשימות",
+   "source_figure": "ILO bank tellers 0.58, above 95.8% of occupations; Anthropic Tellers 0.0231",
+   "verdict": "accurate",
+   "note": "All three figures match. A good illustration of the gap between theoretical exposure and observed use."
+  },
+  {
+   "claim": "קביעת מסלול הנסיעה מקבלת מ-ILO ציון 0.70, טעינה ופריקה רק 0.11; הכנת מערכי שיעור 0.47, שמירה על משמעת בכיתה 0.16",
+   "source_figure": "ILO task file: determining routes 0.70, loading/unloading 0.1125, preparing lesson plans 0.465, maintaining discipline 0.16",
+   "verdict": "accurate",
+   "note": "Verified in the ILO task-level data for heavy truck drivers (8332) and primary school teachers (2341)."
+  },
+  {
+   "claim": "המתכנתים בראש עם 75% מהמשימות",
+   "source_figure": "Computer Programmers: observed exposure 0.7451, first of 756 occupations",
+   "verdict": "accurate",
+   "note": "Matches Anthropic's own wording (75% coverage). The measure is weighted, with augmentative use counted at half, so it is not a plain count of tasks."
+  },
+  {
+   "claim": "ביותר ממחצית המקצועות שם, 391 מתוך 756, השימוש בפועל עומד על אפס",
+   "source_figure": "391 of 756 occupations have an observed_exposure score of 0 in the December 2026 file (411 in the March file)",
+   "verdict": "imprecise",
+   "note": "The count is exact, but a zero score is not zero use. Anthropic explains that zero coverage means the tasks appeared too infrequently in its data to meet the minimum threshold. It also covers Claude only, not AI in general."
+  },
+  {
+   "claim": "הציון של מפתחי התוכנה עלה בבת-אחת מ-29% ל-69%",
+   "source_figure": "Software Developers: 0.288 (March 2026 file) -> 0.6894 (December 2026 file)",
+   "verdict": "accurate",
+   "note": "The article attributes the jump to a change in calculation method, and that is right: Anthropic re-matched tasks between O*NET editions using the same August and November 2025 usage data. It does not show increased AI use."
+  },
+  {
+   "claim": "מפתח תוכנה, למשל, נמצא באנת'רופיק במקום גבוה מ-99% מהמקצועות, ובמחקר של OpenAI רק מעל 75% מהם",
+   "source_figure": "Anthropic: above 99.5%. OpenAI/Penn: above ~74.6% on the human ratings, but above ~98% on the same paper's GPT-4 ratings",
+   "verdict": "imprecise",
+   "note": "Both figures reproduce, but the 75% depends on which of the OpenAI paper's two rating sets is used, and the text retrieved does not say which. On the other set the gap between the studies almost disappears, so this is a weak example of disagreement between them."
+  },
+  {
+   "claim": "מיקרוסופט ניתחה 200 אלף שיחות עם Copilot; המתרגמים מובילים עם ציון 0.49",
+   "source_figure": "200k anonymized Copilot conversations; Interpreters and Translators 0.492, the highest score",
+   "verdict": "accurate",
+   "note": "The conversations are US-only, January-September 2024. The authors caution against inferring employment or wage effects from the score."
+  },
+  {
+   "claim": "שלכ-80% מהעובדים בארה\"ב לפחות עשירית מהמשימות יושפעו, ושלכ-19% לפחות מחצית",
+   "source_figure": "Around 80% of the US workforce could have at least 10% of tasks affected; approximately 19% may see at least 50% affected",
+   "verdict": "accurate",
+   "note": "Figures match and the article presents them as a 2023 estimate. The paper's language is conditional (could / may), and the estimate includes anticipated software built on top of language models."
+  },
+  {
+   "claim": "אנת'רופיק לא מצאה עד מרץ השנה עלייה עקבית באבטלה במקצועות החשופים, אך זיהתה סימנים ראשונים להאטה בגיוס של צעירים בני 22 עד 25",
+   "source_figure": "No systematic increase in unemployment for highly exposed workers since late 2022; suggestive evidence of slower hiring of workers aged 22-25 (~14%, barely statistically significant)",
+   "verdict": "accurate",
+   "note": "Matches the March 2026 report. The claim text joins the article's quoted phrases with a paraphrase of the connecting words."
+  },
+  {
+   "claim": "144,643 משרות פנויות בחודש, ירידה של 1.7% לעומת אותם חודשים לפני שנה",
+   "source_figure": "CBS original series: Sep-Nov 2026 average 144,643; Sep-Nov 2025 average 147,154; change -1.7%",
+   "verdict": "accurate",
+   "note": "Computed from CBS release 405/2026 (146,833; 142,517; 144,579). Not seasonally adjusted. In the adjusted series, vacancies rose slightly in November to 145,609."
+  },
+  {
+   "claim": "[פקידי שירות הלקוחות:] המשרות הפנויות דווקא עלו ב-18.8%, ל-4,753",
+   "source_figure": "Customer service clerks, all industries: 4,000.7 -> 4,753, +18.8%",
+   "verdict": "accurate",
+   "note": "Exact match in the CBS series. This is a counter-example to the headline: vacancies rose in the occupation group with the highest exposure score."
+  },
+  {
+   "claim": "אצל פקידי הרישום המספרי, שכוללים חשבי שכר ופקידי הנהלת חשבונות, נרשמה ירידה של 26.8%",
+   "source_figure": "Numerical and material recording clerks: 4,032 -> 2,950, -26.8%",
+   "verdict": "accurate",
+   "note": "Exact match. The CBS category also covers stock and transport clerks. CBS does not attribute the fall to AI."
+  },
+  {
+   "claim": "במשרות הפנויות לאקדמאים בטכנולוגיות מידע נרשמה ירידה של 2.6% בשנה, ל-9,837 בחודש",
+   "source_figure": "IT professionals: 10,095 -> 9,836.7, -2.6%",
+   "verdict": "accurate",
+   "note": "Exact match in the CBS series."
+  },
+  {
+   "claim": "הירידות החדות ביותר היו בקבוצות קטנות: מנהלי אדמיניסטרציה, מכירות ושיווק (45.6%) והוראה (43.7%)",
+   "source_figure": "Administrative/sales/marketing managers 1,464 -> 797 (-45.6%); teaching 1,416 -> 798 (-43.7%); but other clerical support workers 430 -> 96 (-77.6%)",
+   "verdict": "imprecise",
+   "note": "Both percentages are exact, but they are not the sharpest falls in the table: other clerical workers fell 77.6%, from a very small base, and the text retrieved does not mention excluding it. Vacancies also fell for cleaners and helpers (-21.7%), a group the article ranks as least exposed."
+  },
+  {
+   "claim": "העליות החדות היו במקצועות המדע וההנדסה (21.2%), אצל המטפלים האישיים (20.3%) ואצל הנהגים (19.2%)",
+   "source_figure": "Science and engineering professionals +21.2%; personal care workers +20.3%; drivers and mobile plant operators +19.2%",
+   "verdict": "accurate",
+   "note": "Exact, and these are the three largest increases among the CBS two-digit occupation groups with available data."
+  },
+  {
+   "claim": "השכר הממוצע ב-11 המקצועות שקיבלו 93 ומעלה עמד ב-2024 על כ-19,800 שקל ברוטו בחודש, כמעט פי שניים מהממוצע בעשרת המקצועות הכי רחוקים מהשפעת ה-AI, כ-10,500 שקל",
+   "source_figure": "Not verified: the Ministry of Labor occupational data (Avodata) returned HTTP 403",
+   "verdict": "source_unreadable",
+   "note": "The ratio is internally consistent (1.89). The averages depend on Bizportal's selection of 50 occupations and its cut-off of 93, and the text retrieved does not say whether they are weighted by number of workers. High earners such as software developers (36,544) and investment advisors (37,341) can pull such an average up."
+  },
+  {
+   "claim": "מספר מפתחי התוכנה קפץ בין 2020 ל-2024 ב-38.6%, ל-92,804, והשכר הממוצע שלהם עלה ב-14.7%",
+   "source_figure": "Not verified: Avodata returned HTTP 403. Context: CBS consumer prices rose ~14.1% between the 2020 and 2024 annual averages",
+   "verdict": "source_unreadable",
+   "note": "The article does not say whether the wage rise is nominal or real. If nominal, as is usual for such data, it is almost entirely inflation and real pay barely changed."
+  },
+  {
+   "claim": "מספר העוסקים בתרגום ובבלשנות ירד בין 2020 ל-2024 בכ-20%, מ-4,384 ל-3,490; שכר ממוצע 8,001 שקל",
+   "source_figure": "Not verified: Avodata returned HTTP 403. The arithmetic is consistent (-20.4%)",
+   "verdict": "source_unreadable",
+   "note": "The article itself cautions that this is a small group and that the data are sample-based, so sampling error may be large. Most of the period also precedes wide use of generative AI."
+  }
+ ],
+ "summary_he": "רוב הנתונים בכתבה מדויקים: הנתונים שנבדקו מתוך ארבעת המחקרים (ILO, אנת'רופיק, מיקרוסופט ו-OpenAI/פנסילבניה) ונתוני המשרות הפנויות של הלמ\"ס תואמים את קובצי המקור. הפער המהותי ביותר הוא בין הכותרת \"ה-AI עלול להחליף אתכם\" לבין מה שנמדד: המחקרים בוחנים חשיפה של משימות ל-AI ולא סיכוי להחלפת עובדים, והכתבה עצמה מציינת זאת. הציון המשוקלל הוא חישוב של ביזפורטל ולא ממצא של אף אחד מהמחקרים; הצלחנו לשחזר את רוב הציונים שבדקנו, אך הוא ממצע מדדים שונים במהותם, ומדד אנת'רופיק כבר כולל בתוכו את דירוגי OpenAI. הציון גם רגיש לבחירות שלא מצאנו להן הסבר בטקסט: שימוש בדירוג GPT-4 במקום בדירוג האנושי מאותו מחקר היה מוריד את יועץ ההשקעות מכ-96 לכ-90. הטענה שב-391 מתוך 756 מקצועות \"השימוש בפועל עומד על אפס\" אינה מדויקת: ציון אפס פירושו שהמשימות הופיעו בנתוני Claude בתדירות נמוכה מסף המינימום. גם הקביעה מהן \"הירידות החדות ביותר\" במשרות הפנויות אינה מדויקת, משום שבקבוצת \"פקידים כלליים ועובדי משרד אחרים\" נרשמה ירידה חדה יותר, 77.6%, אם כי מבסיס קטן מאוד. את נתוני השכר והתעסוקה של משרד העבודה לא ניתן היה לאמת, כי אתר עבודאטה חסם את הגישה. עם זאת, מדד המחירים לצרכן עלה בין 2020 ל-2024 בכ-14%, ולכן אם העלייה של 14.7% בשכר מפתחי התוכנה היא נומינלית, השכר הריאלי כמעט לא השתנה. נתוני הלמ\"ס גם מסייגים את המסר של הכותרת: אצל פקידי שירות הלקוחות, מהחשופים ביותר לפי הדירוג, מספר המשרות הפנויות דווקא עלה ב-18.8%, כפי שהכתבה מציינת."
+}
