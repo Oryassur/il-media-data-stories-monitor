@@ -1,0 +1,66 @@
+{
+  "slug": "cynicism-intelligence-studies",
+  "date": "2026-12-26",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 1,
+      "headline": "ציניות נתפסת כסימן לאינטליגנציה ותחכום. מחקרים מראים בדיוק את ההפך",
+      "url": "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a274-d041-a3a3-bb7f83dd0000",
+      "body_ok": 1,
+      "body_note": "Only the lede paragraph is accessible (JSON-LD articleBody); rest is paywalled. Lede: a 'row of cross-national studies' links cynicism to lower academic achievement, poorer judgment, and harm to health; byline Gideon Lev, 2026-12-23."
+    }
+  ],
+  "primary_source_type": "academic study (not named in the accessible text; identified by the auditor as the most likely source)",
+  "claims": [
+    {
+      "claim_he": "ציניות נתפסת כסימן לאינטליגנציה ותחכום. מחקרים מראים בדיוק את ההפך (כותרת)",
+      "claim_en": "Cynicism is seen as a sign of intelligence and sophistication; studies show exactly the opposite (headline)",
+      "source_figure": "Stavrova & Ehlebracht 2019 (PSPB 45:254-269). Lay belief: tested in the US, UK and Germany. Actual link: cynicism vs cognitive competence index r=-.25 (Germany, n=9,197); cognitive ability at 16-18 vs cynicism 1-7 years later r=-.17 (Germany, n=879); 30-country averages: education r=-.19, literacy and numeracy r=-.16 each, ICT literacy r=-.14 (26 countries); n=192,115.",
+      "verdict": "overstated",
+      "note": "The direction is supported, including the first half (people do believe cynics are smarter). \"Exactly the opposite\" is too strong: these are weak average correlations (r=-.16 is about 2.6% of variance), they do not establish causal direction, and the authors say the link weakens in more corrupt countries, where competent people are 'not necessarily less cynical'.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "שורה של מחקרים חוצי מדינות מראה כי ציניקנים סובלים מהישגים אקדמיים נמוכים",
+      "claim_en": "A series of cross-national studies shows that cynics suffer from lower academic achievement",
+      "source_figure": "30 countries (OECD Survey of Adult Skills, 2011-2015, n=192,115): cynicism vs education level r=-.19 on average, literacy and numeracy r=-.16 each. Israel (n=5,298): education -.214, literacy -.199, numeracy -.199, computer literacy -.175. The abstract says cynical individuals 'generally do worse on cognitive ability and academic competency tasks'.",
+      "verdict": "accurate",
+      "note": "The study measured attained education and tested adult skills, not school or university grades, so 'academic achievement' is a loose but fair label. The link is modest and correlational; the authors' own longitudinal work suggests education lowers cynicism, so 'suffer from' should not be read as cynicism causing low achievement. One cross-national study was identified for this point, not a series. Singapore shows no such pattern for education or literacy.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "ציניקנים סובלים מ... כושר שיפוט פגום",
+      "claim_en": "Cynics suffer from impaired judgment",
+      "source_figure": "Carter & Weber 2010: 29 participants judged 8 interview videos; generalized trust vs overall accuracy r=.529 (p=.003), vs spotting liars r=.536, vs spotting truth-tellers r=.12 (not significant). Levine et al. 2024 registered conceptual replication, much larger sample: 'Neither generalized trust nor lie prevalence predicted deception detection accuracy or truth bias.'",
+      "verdict": "overstated",
+      "note": "The best-known direct evidence found is one small, non-cross-national study of trust (not cynicism as such), and its result was not replicated in 2024. Indirect support: in the 30-country study, less competent people were cynical regardless of whether conditions warranted it. That concerns competence, not a test of cynics' judgment. The article's own source is behind the paywall and may be a different study.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "ציניקנים סובלים מ... ואף פגיעה בבריאות",
+      "claim_en": "Cynics even suffer harm to their health",
+      "source_figure": "Women's Health Initiative (US, 97,253 women, ~8 years): most vs least cynical quartile, total mortality AHR 1.16 (95% CI 1.07-1.27), cancer mortality AHR 1.23 (1.09-1.40). Kuopio (Finland, 2,125 men, 9 years): all-cause mortality RH 2.30 (1.47-3.59), but simultaneous adjustment for risk factors eliminated the association. Meta-analysis of anger/hostility (broader than cynicism): CHD HR 1.19 (1.05-1.35), with signs of publication bias.",
+      "verdict": "imprecise",
+      "note": "A link between cynicism and worse health is well documented, but it is observational. In the Finnish study it ran mainly through smoking, alcohol, inactivity and weight. Ehlebracht & Stavrova (German and US panels) report that poor health also raises cynicism. The cynicism cohorts found are single-country; the multi-country evidence found concerns trust and self-rated health (e.g. European Social Survey, 35 countries, 203,452 people), where individual trust was linked to health but country-level trust was not.",
+      "outlet": "haaretz"
+    }
+  ],
+  "summary_he": "הטענה שציניקנים חכמים יותר אכן אינה נתמכת במחקר, אבל \"בדיוק את ההפך\" היא הגזמה: הקשר ההפוך קיים, אך הוא חלש ומתאמי. המקור הסביר ביותר הוא מחקר של אולגה סטברובה ודניאל אהלברכט (2019), שכלל נתונים של כ-192 אלף מבוגרים ב-30 מדינות. בממוצע, ככל שאנשים היו ציניים יותר, השכלתם הייתה נמוכה יותר (מתאם שלילי של 0.19) וציוניהם באוריינות ובחשבון היו נמוכים יותר (מתאם שלילי של 0.16). גם בישראל נמצא קשר שלילי כזה: 0.21 עם השכלה ו-0.20 עם אוריינות וחשבון. לכן הטענה על הישגים אקדמיים נמוכים מדויקת ביסודה, אף שהמחקר בדק רמת השכלה ומבחני מיומנויות ולא ציונים בלימודים. הטענה על כושר שיפוט פגום נשענת על בסיס חלש יותר: המחקר הישיר המוכר שמצאנו, מ-2010, כלל 29 משתתפים בלבד, ומחקר שחזור גדול בהרבה מ-2024 לא הצליח לשחזר את ממצאיו. הקשר בין ציניות לבריאות מתועד היטב: במחקר אמריקאי על כ-97 אלף נשים, התמותה בקרב הציניות ביותר הייתה גבוהה ב-16% מאשר בקרב הציניות פחות. עם זאת, במחקר פיני הקשר נעלם לאחר תקנון לגורמי סיכון כמו עישון ואלכוהול, ומחקר אחר מצא שגם בריאות ירודה מגבירה ציניות. החוקרים עצמם מציינים שהקשר בין ציניות ליכולת נחלש במדינות מושחתות יותר. גוף הכתבה חסום בתשלום, ולכן נבדקו רק הכותרת וכותרת המשנה, וזיהוי המחקרים הוא הערכה שלנו.",
+  "audit_model": "claude-opus",
+  "notes": "Verdicts cover only the Haaretz headline and subheading; the article body is paywalled and no study is named in the accessible text, so matching claims to studies is the auditor's inference. claim_he wording is from the page metadata (the subheading is split across three claims). Read in full: Stavrova & Ehlebracht 2019 (open copy, Mannheim repository) and the results of Carter & Weber 2010. Abstract only: Levine 2024, Women's Health Initiative, Kuopio, the 2009 meta-analysis, the European Social Survey trust study, and the education-cynicism study. Ehlebracht & Stavrova on health was read only through a University of Cologne summary. The subheading's conclusion that life is better with more trust is treated as opinion and not scored.",
+  "primary_source_url": "https://doi.org/10.1177/0146167218783195",
+  "primary_source_title": "The Cynical Genius Illusion: Exploring and Debunking Lay Beliefs About Cynicism and Competence (Stavrova & Ehlebracht, 2019)",
+  "supporting_urls": [
+    "https://madoc.bib.uni-mannheim.de/71749/",
+    "https://doi.org/10.1177/1948550609360261",
+    "https://doi.org/10.1177/19485506241298340",
+    "https://doi.org/10.1161/CIRCULATIONAHA.108.827642",
+    "https://doi.org/10.1093/oxfordjournals.aje.a009245",
+    "https://doi.org/10.1016/j.jacc.2008.11.044",
+    "https://doi.org/10.1002/per.2183",
+    "https://doi.org/10.1093/eurpub/ckv089",
+    "https://doi.org/10.1177/1948550617699255"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "apollo8-nuclear-test-ai-detection",
+  "date": "2026-12-26",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 2,
+      "headline": "בזכות בינה מלאכותית: זוהה ניסוי גרעיני שתועד מהחלל",
+      "subhead": "חוקר בינה מלאכותית איתר בתצלומים מאפולו 8 הבזק של פצצת מימן מעל סין. ייתכן שזה התיעוד היחיד של ניסוי גרעיני מהחלל",
+      "url": "https://www.ynet.co.il/environment-science/article/byxmjf3wqg",
+      "body_ok": 1,
+      "body_note": "Full body fetched. Ynet piece reports on a New York Times story. Who: Nitarshan Rajkumar (Anthropic researcher), used an Anthropic model (article calls it 'Opus 5.6') to scan Apollo 8 return photos (Dec 1968). Claim: 3 photos show a flash over western China, attributed to a ~3-megaton hydrogen bomb test over Lop Nur on 1968-12-27. Cited: NYT (original report), NASA (photos + 1969 trajectory data, described as likely erroneous by 17 min), Ankit Panda (Carnegie Endowment, found corrected trajectory table), William Alberque (Pacific Forum, flash size consistent with similar-yield tests), Jeffrey Lewis (Stanford, verified test time/location match)."
+    }
+  ],
+  "primary_source_type": "published report (New York Times, relaying a researcher's finding) + historical nuclear-test record",
+  "claims": [
+    {
+      "claim_he": "ב-27 בדצמבר 1968 פוצצה סין באוויר, מעל אתר לופ נור, פצצת מימן בעוצמה של שלושה מגה-טון",
+      "claim_en": "On 27 Dec 1968 China detonated a 3-megaton hydrogen bomb in the atmosphere over Lop Nur",
+      "source_figure": "CHIC-8: 27 Dec 1968, airdrop, 3,000 kt, two-stage, first use of plutonium (1972 US intelligence table); about 07:30 UTC, 3 Mt (public test list); \"about three mega tons\" (CIA daily brief of 28 Dec 1968, as quoted by Alberque)",
+      "verdict": "accurate",
+      "note": "Date, site, type and yield agree across the records checked. The yield is an estimate. This was China's eighth nuclear test, not its fourth and not its first hydrogen bomb: the first full-yield thermonuclear test was on 17 June 1967 (3.3 Mt). Ynet does not claim otherwise.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "ניטארשאן ראג'קומאר, חוקר באנתרופיק, השתמש לדבריו במודל Opus 5.6 של החברה כדי לסרוק מאגרי תמונות, והמערכת איתרה רצף של שלושה צילומים מאפולו 8",
+      "claim_en": "Nitarshan Rajkumar, an Anthropic researcher, says he used the company's Opus 5.6 model to scan image archives, and it located a sequence of three Apollo 8 photos",
+      "source_figure": "Rajkumar on X, as quoted: the photo \"went publicly unnoticed for 58 years, but Opus 5.6 could find it when asked for space photos of nuclear tests\"; frames AS08-16-2650, 2651, 2652",
+      "verdict": "accurate",
+      "note": "Name, affiliation, model and frames match all coverage found. The verdict covers attribution only. The search account is self-reported, and Ynet marks it as such (\"לדבריו\"). The headline says the test \"was identified\", while Rajkumar wrote \"likely\". Panda is persuaded \"almost certainly\", though his repository says \"the identification remains open\". Two other analysts place the flash at Lop Nur but say their work had no outside review.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "ייתכן שזה התיעוד היחיד של ניסוי גרעיני מהחלל",
+      "claim_en": "This may be the only record of a nuclear test from space",
+      "source_figure": "NYT, as relayed by Gizmodo and Newscubby: if confirmed, the first and perhaps only such image; Rajkumar: \"may be the only public photo of a nuclear fireball from space\"; Panda: \"what appears to be the first and only known image\"",
+      "verdict": "accurate",
+      "note": "The hedged wording is faithful to the sources, and our searches found no earlier public image of a detonation from space. That is absence of evidence, not proof. Two limits: Rajkumar says \"public\" photo, a qualifier Ynet drops, and \"record\" should be read as photograph, since Vela satellites carried non-imaging sensors to detect nuclear flashes. Known declassified satellite images of Lop Nur show the site before or after tests. Experts say the photos show light from the fireball, not the fireball itself; the Ynet body says this too. The live subhead now reads \"מהמסלול\" (from orbit), but Apollo 8 was returning from the Moon, about 100,000 km away.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "טעות בנתוני המסלול שפרסמה נאס\"א ב-1969, שלפיהם התמונות צולמו 17 דקות אחרי הפיצוץ; אנקיט פנדה מצא טבלה מדויקת יותר שהתאימה את הצילומים למסלול הנכון",
+      "claim_en": "An error in orbital data NASA published in 1969 implied the photos were taken 17 minutes after the blast; Ankit Panda found a more accurate table that fit",
+      "source_figure": "Panda: a first reconstruction gave 07:47 UTC for frame 2650, against a test at about 07:30. Tables 5-V and 6.9-IV of the same February 1969 NASA mission report give different reentry longitudes; the latter is the best-estimate trajectory. Revised time: 07:30:17 UTC, +/-90 seconds",
+      "verdict": "imprecise",
+      "note": "The core is right: Panda does place the problem \"on NASA's end\". But NASA did not publish a photo time 17 minutes late. The gap came from a modern reconstruction, run with OpenAI's Codex, that used one inconsistent reentry longitude. The better table was in the same 1969 report, not a later correction. Ynet offers the error only as a possible reason nobody noticed earlier. Two other reconstructions gave about 07:37 and 07:40 UTC, each with roughly 10 minutes' uncertainty.",
+      "outlet": "ynet"
+    }
+  ],
+  "summary_he": "הממצא המרכזי בכתבת ynet נתמך היטב, אך הזיהוי עצמו הוא \"סביר מאוד\" ולא הוכחה סופית, בעוד הכותרת מציגה אותו כעובדה. החוקר ניטארשאן ראג'קומאר מאנתרופיק כתב שאפולו 8 \"ככל הנראה\" צילמה ניסוי תרמו-גרעיני סיני, והייחוס אליו ולמודל Opus 5.6 מדויק. אנקיט פנדה מקרן קרנגי כתב שהוא משוכנע ש\"כמעט בוודאות\" זה מה שצולם, אך במאגר הנתונים שלו נכתב שהזיהוי נותר פתוח. הניסוי עצמו מתועד היטב: 27 בדצמבר 1968, לופ נור, כ-3 מגה-טון, לפי טבלת מודיעין אמריקנית מ-1972 ורשימות ניסויים פומביות. זה היה הניסוי הגרעיני השמיני של סין, ולא פצצת המימן הראשונה שלה, שנוסתה ביוני 1967. הטענה ש\"ייתכן\" שזה התיעוד היחיד מהחלל נאמנה למקורות, ולא מצאנו תצלום פומבי קודם כזה, אך החוקר עצמו דיבר על תצלום פומבי בלבד. ההסבר על טעות של 17 דקות בנתוני נאס\"א אינו מדויק: הפער נוצר בשחזור מודרני שהסתמך על נתון אחד מדוח נאס\"א מ-1969, והטבלה המתאימה יותר הופיעה באותו דוח עצמו. לפי השחזור המתוקן של פנדה, התמונה הראשונה צולמה בסביבות 07:30:17 לפי שעון UTC, בטווח של 90 שניות לכל כיוון. כתבת הניו יורק טיימס אותרה אך לא הייתה נגישה לקריאה, ותוכנה נבדק דרך כלי תקשורת שציטטו אותה ודרך ניתוחי המומחים.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Skeleton written before subagent audit. Key claims to verify: (1) the Dec 27 1968 Lop Nur test's real yield/date per public nuclear-test databases, (2) whether this is genuinely the only/first space-photographed record of a nuclear test, (3) accurate attribution of who did the analysis and with what tool. | Audit completed 2026-12-26. Ynet body checked verbatim from the live page; its subhead has been edited since the skeleton was written (\"מהחלל\" is now \"מהמסלול\").",
+  "primary_source_url": [
+    "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "https://x.com/nitarshan/status/2135440252584055211",
+    "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas",
+    "https://irp.fas.org/dia/product/prc_72/app_d.htm"
+  ],
+  "primary_source_access": "NYT article located but NOT readable (fetch blocked); its content is known only through outlets quoting it (Gizmodo, The Next Web, Newscubby, Fstoppers). The X post is likewise known through quotations. Read directly: Panda Substack post and, via fetch summaries, the FAS-hosted 1972 US intelligence table, Alberque Substack, and the Bulybenko and Deese analyses.",
+  "supporting_urls": [
+    "https://en.wikipedia.org/wiki/List_of_nuclear_weapons_tests_of_China",
+    "https://walberque.substack.com/p/chinas-27-december-1968-nuclear-test",
+    "https://github.com/ankitpanda/Apollo8CHIC8",
+    "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+    "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+    "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+    "https://www.newscubby.com/briefings/ai-finds-1968-nuclear-test-flash-apollo-8-photos-december-2026",
+    "https://github.com/vbklgd/apollo8-chinese-nuclear-test",
+    "https://rh.deese.org/posts/apollo-8-flash/"
+  ],
+  "conflict_of_interest_note": "The audit model (Claude Opus 5.6, made by Anthropic) is the same model credited with the discovery, and the researcher works at Anthropic. Human review of claim 2 is advisable."
+}

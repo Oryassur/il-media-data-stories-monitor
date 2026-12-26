@@ -1,0 +1,50 @@
+{
+  "slug": "europe-heatwave-deaths",
+  "date": "2026-12-26",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 19,
+      "headline": "הגיע הזמן לדבר על המוות ההמוני שאירע באירופה בקיץ האחרון",
+      "url": "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a200-d17c-a1b2-b7384c250000",
+      "body_ok": 1,
+      "body_note": "Only the lede paragraph is accessible (JSON-LD articleBody); rest paywalled. Lede: an 'atomic bomb'-scale disaster hit Europe last summer; a partial death count completed about six weeks before publication (~mid-Nov 2026) stood at 50,391; final toll expected much higher. No agency/report named in the accessible text."
+    }
+  ],
+  "primary_source_type": "modelled-estimate academic study (Imperial College London / LSHTM, Nature Health)",
+  "claims": [
+    {
+      "claim_he": "\"מניין חלקי של הנספים: 50,391 איש\"",
+      "claim_en": "A partial toll of 50,391 (the figure itself)",
+      "source_figure": "50,391 heat-related excess deaths (95% eCI 46,026–53,878), June–August 2026, 854 cities in 30 countries (~173 million residents, almost 40% of those countries' population)",
+      "verdict": "accurate",
+      "note": "המספר זהה לאומדן במחקר, והתיאור \"חלקי\" נכון: הוא מכסה ערים בלבד וחודשים יוני–אוגוסט בלבד. החלקיות היא בכיסוי, לא בספירה שטרם הסתיימה. האומדן סוקר בתקשורת כבר ב-22–23.10.2026, כחודשיים לפני הכתבה ולא \"חודש וחצי\"; מועד הפרסום הרשמי בכתב העת לא אומת.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "\"המספר הסופי צפוי להיות גבוה בהרבה\"",
+      "claim_en": "The final toll is expected to be much higher",
+      "source_figure": "\"the total heat-related mortality burden across Europe will be larger, although the magnitude cannot be inferred directly from our results\"; a further 1,508 deaths estimated for 21–31 May, outside the total",
+      "verdict": "accurate",
+      "note": "הכיוון נתמך במפורש: המחקר אינו כולל כ-60% מאוכלוסיית 30 המדינות. גם אומדן מכון רוברט קוך לגרמניה לבדה (כ-16,000, אפריל–ספטמבר) גבוה בהרבה מ-6,340 שדווחו מהמחקר לערי גרמניה, אם כי השיטות והתקופות שונות. הסתייגות: החוקרים אינם נוקבים בגודל הפער, ולא אותר \"מספר סופי\" כלל-אירופי שעתיד להתפרסם.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "\"הושלם מניין ... של הנספים\" — הצגת הנתון כספירה של הרוגים",
+      "claim_en": "The figure is characterised as a completed count of the dead",
+      "source_figure": "Modelled estimate: 2026 temperatures combined with published temperature–mortality relationships (derived from 2000–2019 data); not a count of registered or certified heat deaths",
+      "verdict": "imprecise",
+      "note": "זהו אומדן סטטיסטי של תמותה עודפת הקשורה לחום, עם טווח אי-ודאות, ולא מניין של נפטרים שזוהו. בחלק הנגיש של הכתבה אין אזכור למודל, לטווח או למקור. ייתכן שההבהרה מופיעה מאחורי חומת התשלום. החוקרים מציינים שהנתונים הרשמיים תואמים בקירוב את האומדן.",
+      "outlet": "haaretz"
+    }
+  ],
+  "summary_he": "הנתון המרכזי אמיתי, אך הוא אומדן של מודל ולא \"מניין\" של נספים. המקור הוא מחקר של אימפריאל קולג' לונדון ובית הספר להיגיינה ולרפואה טרופית של לונדון, המשויך לכתב העת Nature Health. המחקר אומד 50,391 מקרי מוות עודפים הקשורים לחום ביוני–אוגוסט 2026, בטווח אי-ודאות של 46,026 עד 53,878. החוקרים שילבו נתוני טמפרטורה עם קשרים סטטיסטיים ידועים בין חום לתמותה, ולא ספרו תעודות פטירה; לכן הניסוח \"הושלם מניין\" אינו מדויק. התיאור \"חלקי\" נכון: המחקר מכסה 854 ערים, שבהן כ-40% מאוכלוסיית 30 המדינות שנבדקו. גם הטענה שהמספר הכולל גבוה יותר נתמכת: החוקרים כותבים שהנטל הכולל באירופה גדול יותר, אך מדגישים שאי אפשר לגזור מהמחקר בכמה. כ-65% ממקרי המוות (32,619) מיוחסים במחקר לשינוי האקלים שגרם האדם. הביטוי \"פצצת אטום\" מופיע בכתבה במירכאות כדימוי, ולכן לא נבדק כטענה עובדתית. הבדיקה מבוססת על פסקת הפתיחה בלבד, משום ששאר הכתבה חסום לקריאה.",
+  "audit_model": "claude-opus",
+  "notes": "Verbatim lede retrieved from JSON-LD. Abstract, results, discussion and part of the methods read from the Imperial repository copy of the paper; the nature.com page returned 503, so the journal publication date is unverified. Out of scope, not verdicted: \"פצצת אטום\" (in quotation marks, no casualty equivalence stated). Also not verdicted: the lede says the toll was ignored \"in Israel and around the world\"; the study was covered on 22-23 Oct 2026 by CNN, NPR, CBC, Forbes and Euronews, among others. Israeli coverage was not checked. Secondary sources: 6,340 for Germany is from es.euronews.com (2026-10-23); the RKI 16,000 (weeks 15-36) is as cited in the paper.",
+  "primary_source_title": "Barnes et al., \"Heat-related urban mortality attributable to human-induced climate change in Europe in summer 2026\"",
+  "primary_source_url": [
+    "https://www.nature.com/articles/s44360-026-00220-z",
+    "https://spiral.imperial.ac.uk/server/api/core/bitstreams/e8879b8a-f89b-4690-b6d5-5bfbf81f94b8/content"
+  ]
+}

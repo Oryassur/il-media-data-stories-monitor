@@ -1,0 +1,82 @@
+{
+  "slug": "jewish-american-politicians-poll",
+  "date": "2026-12-26",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 13,
+      "headline": "אחרי שנבחר ל\"אנטישמי השנה\", הסקר המפתיע על ממדאני",
+      "url": "https://www.ynet.co.il/judaism/article/hj11ud112b7x",
+      "body_ok": 1,
+      "body_note": "Full body fetched via JSON-LD. Survey: University of Maryland + Ipsos, of US Jews, favorability ratings of Democratic politicians. Reported figures: Zohran Mamdani 48% favorable vs. Chuck Schumer 38% favorable; Abdul El-Sayed 45% favorable; among US Jews aged 18-34, Mamdani is more favorable (55%) than Sen. Jon Ossoff or Gov. Josh Shapiro (both below, 'by more than 10 points'); among US Jews identifying as Zionist, nearly 2 of 3 view Mamdani negatively, but only 28% of all respondents self-identified as Zionist; Schumer was the only one of 10 politicians tested whose unfavorable share (45%) exceeded his favorable share."
+    }
+  ],
+  "primary_source_type": "institutional survey (University of Maryland / Ipsos poll of US Jews)",
+  "claims": [
+    {
+      "claim_he": "כמעט מחצית מיהודי ארה\"ב (48%) מחזיקים בדעה חיובית על ממדאני, לעומת 38% בלבד על שומר",
+      "claim_en": "Nearly half of US Jews (48%) view Mamdani favorably, versus only 38% for Schumer",
+      "source_figure": "UMD report p.16: Mamdani 48% favorable / 39% unfavorable / 13% don't know; Schumer 38% / 45% / 17%. n=704, MOE ±4.32.",
+      "verdict": "accurate",
+      "note": "Both figures match and are shares of all respondents, not only of those with an opinion. 48% is a plurality, and ynet says 'nearly half', not a majority. Ynet does not report Mamdani's 39% unfavorable, the sample size or the margin of error.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "45% מהנשאלים מחזיקים בדעה חיובית על עבדול אל-סייד, והוא אהוד יותר משומר בקרב היהודים",
+      "claim_en": "45% of respondents view Abdul El-Sayed favorably, more than Schumer",
+      "source_figure": "UMD report p.16: El-Sayed 45% favorable / 35% unfavorable / 20% don't know; Schumer 38% favorable.",
+      "verdict": "accurate",
+      "note": "Matches. Unfavorable (35%) and don't-know (20%) shares are not reported by ynet.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "אלכסנדריה אוקסיו-קורטז אהודה יותר משומר בקרב יהודי ארה\"ב",
+      "claim_en": "Alexandria Ocasio-Cortez is viewed more favorably than Schumer among US Jews",
+      "source_figure": "UMD report p.16: AOC 47% favorable / 38% unfavorable / 15% don't know; Schumer 38% / 45% / 17%.",
+      "verdict": "accurate",
+      "note": "Direction is correct (47% vs 38%); ynet gives no figure for AOC.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "שומר היה היחיד מבין עשרת הפוליטיקאים ששיעור המחזיקים בדעה שלילית עליו (45%) עלה על שיעור האוהדים",
+      "claim_en": "Schumer was the only one of 10 politicians whose unfavorable share (45%) exceeded his favorable share",
+      "source_figure": "UMD report p.16: Schumer 38% / 45%, net -7, the only negative net rating among 10 politicians. Next lowest net: Mamdani and AOC, +9 each.",
+      "verdict": "accurate",
+      "note": "Matches. Schumer did not have the lowest favorable share: Van Hollen had 31%, with 50% having no opinion of him.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בקרב בני 18–34 ממדאני אהוד (55%) יותר מאוסוף ומשפירו, בפער של יותר מעשר נקודות אחוז מול כל אחד מהם",
+      "claim_en": "Among ages 18-34, Mamdani (55%) is viewed more favorably than Ossoff and Shapiro, by more than 10 points over each",
+      "source_figure": "Ages 18-34 (Forward): Mamdani 55%, Ossoff 44% (39% no opinion), Shapiro 42% (41% no opinion). All respondents (UMD report pp.15-16): Shapiro 55% favorable / 15% unfavorable, Ossoff 51% / 15%, Mamdani 48% / 39%.",
+      "verdict": "cherry_picked",
+      "note": "The subgroup figures are correct (gaps of 11 and 13 points), but ynet omits that in the full sample both Shapiro and Ossoff are ahead of Mamdani, with much lower unfavorables. It also omits that about 4 in 10 young respondents had no opinion of either, so the gap partly reflects familiarity. Source: https://forward.com/news/869823/poll-american-jews-shapiro-ossoff-israel/. The UMD PDFs do not publish these age crosstabs, and Newsweek reported that the subgroup's size and margin of error were not available.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "כמעט שניים מכל שלושה יהודים המגדירים עצמם ציונים מחזיקים בדעה שלילית על ממדאני",
+      "claim_en": "Nearly two of three self-identified Zionist Jews view Mamdani unfavorably",
+      "source_figure": "65% unfavorable among self-described Zionists (Forward, also JNS and Newsweek).",
+      "verdict": "accurate",
+      "note": "Matches press reports of the crosstab (https://forward.com/news/869823/poll-american-jews-shapiro-ossoff-israel/). The figure is not in the two UMD PDFs, so it was verified through secondary sources only.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "רק 28% מכלל הנשאלים הזדהו כציונים; כרבע אינם רואים עצמם ציונים, עשירית אנטי-ציונים ויותר משליש אינם בטוחים",
+      "claim_en": "Only 28% of all respondents identified as Zionist; about a quarter non-Zionist, a tenth anti-Zionist, more than a third not sure",
+      "source_figure": "UMD questionnaire Q4: Zionist 28.4%, non-Zionist 25.3%, anti-Zionist 10.4%, not sure 35.5%.",
+      "verdict": "accurate",
+      "note": "Matches, and ynet gives the full breakdown including the large 'not sure' group.",
+      "outlet": "ynet"
+    }
+  ],
+  "summary_he": "הנתונים שמביא ynet תואמים את הסקר, אבל הכתבה משמיטה הקשר מרכזי: בקרב כלל הנשאלים שני הפוליטיקאים היהודים ג'וש שפירו (55%) וג'ון אוסוף (51%) אהודים יותר מזוהרן ממדאני (48%). הכתבה מציינת רק את היתרון של ממדאני עליהם בקרב בני 18–34. היתרון הזה נכון מספרית: 55% לממדאני, 44% לאוסוף ו-42% לשפירו, אך לכ-40% מהצעירים אין דעה על אוסוף או על שפירו. גם שיעור הדעות השליליות על ממדאני בכלל המדגם, 39%, אינו מופיע בכתבה; על שפירו ועל אוסוף הוא 15% בלבד. המקור הוא סקר של אוניברסיטת מרילנד בראשות שיבלי תלחמי, שביצעה חברת Ipsos ב-1–8 בדצמבר 2026 בקרב 704 יהודים אמריקנים, עם טעות דגימה של ±4.32 נקודות האחוז. גודל המדגם וטעות הדגימה אינם מוזכרים בכתבה. יתר הנתונים אומתו: צ'אק שומר עם 38% דעות חיוביות ו-45% שליליות, היחיד מבין עשרה פוליטיקאים שמאזנו שלילי, ועבדול אל-סייד עם 45% דעות חיוביות. גם הנתון שלפיו 28% מהנשאלים הזדהו כציונים מופיע בסקר. הנתונים על הצעירים ועל הציונים (65% מהם מחזיקים בדעה שלילית על ממדאני) אינם במסמכים שפרסמה האוניברסיטה, והם אומתו דרך הפורוורד.",
+  "audit_model": "claude-opus",
+  "notes": "Primary source found and read: UMD Critical Issues Poll report (Dec 16, 2026) and questionnaire with toplines. Favorability survey, not an election poll, so in scope. Crosstabs for ages 18-34 and for Zionists verified only via press (Forward, JNS, Newsweek). Headline word 'surprising' is editorial and was not given a verdict; an earlier AP-NORC survey (June 2026, per Forward) found similar views of Mamdani among US Jews: 44% favorable, 39% unfavorable. Not audited: the StopAntisemitism online vote, El-Sayed's positions, and the NYC polls mentioned at the end of the article.",
+  "primary_source_url": "https://sadat.umd.edu/sites/sadat.umd.edu/files/Final%20Critical%20Issues%20Poll%20Jewish%20Americans'%20Views.pdf",
+  "primary_source_urls": [
+    "https://sadat.umd.edu/sites/sadat.umd.edu/files/Final%20Critical%20Issues%20Poll%20Jewish%20Americans'%20Views.pdf",
+    "https://sadat.umd.edu/sites/sadat.umd.edu/files/Questionnaire_Poll%20on%20Jewish%20Americans.pdf"
+  ]
+}

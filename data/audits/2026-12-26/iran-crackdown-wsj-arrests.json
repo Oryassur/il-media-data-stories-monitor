@@ -1,0 +1,74 @@
+{
+  "slug": "iran-crackdown-wsj-arrests",
+  "date": "2026-12-26",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "walla",
+      "rank": 1,
+      "headline": "חצי מיליון מרגלים ועינויים: כך איראן נלחמת באזרחיה",
+      "subhead": "תחקיר של הוול סטריט ג'ורנל חושף את מנגנון הדיכוי שמפעילה איראן מאז מחאות ינואר: יותר מ-60 אלף בני אדם נעצרו, עשרות מפגינים הוצאו להורג ומאות אלפי מודיעים מסייעים באיתור מתנגדי המשטר",
+      "url": "https://news.walla.co.il/news/world/383967758",
+      "body_ok": 0,
+      "body_note": "Article URL 301-redirects to walla homepage (dead/broken link from ingestion); full body unreachable. Claims below taken from the headline's own subhead field, which was captured at ingestion time."
+    }
+  ],
+  "primary_source_type": "published investigative report (Wall Street Journal)",
+  "claims": [
+    {
+      "claim_he": "חצי מיליון מרגלים (כותרת)",
+      "claim_en": "Half a million spies (headline)",
+      "source_figure": "WSJ: \"The government relies on a network of over half a million spies, many of them volunteers, embedded everywhere from mosques to universities, said Mohammad Hossein Torkaman, a former member of the elite Revolutionary Guard unit responsible for protecting late Supreme Leader Ali Khamenei.\"",
+      "verdict": "imprecise",
+      "note": "The number matches the WSJ, but it is one named exile's estimate, not a WSJ finding; the headline states it as fact. Ynet (citing Bloomberg) says Torkaman left Iran in 2010. No independent corroboration of the number was found. The walla body was unreachable, so it may carry the attribution.",
+      "outlet": "walla"
+    },
+    {
+      "claim_he": "מאות אלפי מודיעים מסייעים באיתור מתנגדי המשטר (כותרת משנה)",
+      "claim_en": "Hundreds of thousands of informants help locate regime opponents (subhead)",
+      "source_figure": "WSJ: over half a million spies, many of them volunteers, according to Torkaman (same single source)",
+      "verdict": "imprecise",
+      "note": "Numerically compatible with the source and with the headline ('over 500,000' is 'hundreds of thousands'), but looser than both. Headline and subhead differ in precision, not in substance. The subhead presents the number as something the WSJ investigation reveals, without the single-source attribution.",
+      "outlet": "walla"
+    },
+    {
+      "claim_he": "יותר מ-60 אלף בני אדם נעצרו מאז מחאות ינואר",
+      "claim_en": "More than 60,000 people arrested since the January protests",
+      "source_figure": "WSJ: \"In all, the security forces rounded up over 60,000 people in the dragnet, many of them in the first several weeks after the January uprising, according to Human Rights Activists in Iran, a U.S.-based rights group that monitors the country.\"",
+      "verdict": "accurate",
+      "note": "Matches the WSJ. The count is the rights group's, not the WSJ's own; the subhead omits this. Iran International separately cites the same group for the same figure, so that is not independent confirmation.",
+      "outlet": "walla"
+    },
+    {
+      "claim_he": "עשרות מפגינים הוצאו להורג",
+      "claim_en": "Dozens of protesters executed",
+      "source_figure": "WSJ: \"It has executed more than 40 protesters this year, according to Human Rights Activists in Iran, and has more than 135 others on death row, Norway-based Iran Human Rights says.\"",
+      "verdict": "accurate",
+      "note": "Second organisation agrees on scale: Iran Human Rights, via Iran International, counts at least 39 people arrested over the January protests executed since March.",
+      "outlet": "walla"
+    }
+  ],
+  "summary_he": "הנתון שבכותרת, \"חצי מיליון מרגלים\", מופיע בכתבת הוול סטריט ג'ורנל, אבל שם הוא מיוחס לאדם אחד: מוחמד חוסיין תורכמאן, יוצא יחידת משמרות המהפכה שאבטחה את עלי חמינאי, שחי היום בגלות באירופה. הכותרת בוואלה מציגה את ההערכה הזאת כעובדה, ולכן הנתון סווג כלא מדויק. לפי ynet, תורכמאן עזב את איראן ב-2010, ולא מצאנו אישוש עצמאי למספר. כותרת המשנה מדברת על \"מאות אלפי מודיעים\": הניסוח מתיישב עם \"יותר מחצי מיליון\" אך כללי יותר, וגם בו חסר הייחוס למקור היחיד. הנתון על יותר מ-60 אלף עצורים תואם את הכתבה, שמייחסת אותו לארגון Human Rights Activists in Iran, הפועל מארצות הברית. גם \"עשרות מפגינים הוצאו להורג\" תואם: הכתבה מצטטת את אותו ארגון, שספר יותר מ-40 מוצאים להורג השנה. ארגון נוסף, Iran Human Rights מנורווגיה, מונה לפחות 39 מוצאים להורג מקרב עצורי מחאות ינואר. הבדיקה נשענת על הכותרת וכותרת המשנה בלבד, כי הכתבה בוואלה אינה נגישה, וייתכן שהייחוס מופיע בגוף הכתבה. גם אתר הוול סטריט ג'ורנל לא היה נגיש, והציטוטים נלקחו משני אתרים שפרסמו מחדש את נוסח הכתבה.",
+  "audit_model": "claude-opus",
+  "notes": "Audited from headline and subhead only (walla body unreachable). WSJ text read via reposts, not on wsj.com.",
+  "primary_source_url": null,
+  "primary_source": {
+    "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+    "publisher": "The Wall Street Journal",
+    "date": "2026-12-24",
+    "authors": [
+      "Jared Malsin",
+      "Margherita Stancati",
+      "Henna Moussavi"
+    ],
+    "access_note": "wsj.com is not accessible to the audit tools and its URL was not found. Quotes come from two reposts of the article text, whose key passages are identical. The Hindustan Times URL is linked from the second repost and could not be opened."
+  },
+  "secondary_source_urls": [
+    "https://www.spritzlerreport.com/post/while-fighting-the-u-s-abroad-iran-wages-a-relentless-war-on-dissent-at-home",
+    "https://khanlist.com/story/while-fighting-the-us-abroad-iran-wages-a-relentless-war-on-40251a97",
+    "https://www.hindustantimes.com/world-news/while-fighting-the-u-s-abroad-iran-wages-a-relentless-war-on-dissent-at-home-101798171437351.html",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008910233",
+    "https://www.iranintl.com/en/202612258424",
+    "https://ynetnews.com/article/h1iw0mjwgl"
+  ]
+}
