@@ -1,0 +1,92 @@
+{
+  "slug": "congo-ebola-death-toll",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 8,
+      "headline": "הממשלה בקונגו: יותר מ־7,000 מתו עד כה בהתפרצות האבולה",
+      "url": "https://www.haaretz.co.il/news/dailynews/2026-12-26/ty-article-live/000001a2-af48-dcd0-adbf-bf5dc9370000?liveBlogItemId=368713937",
+      "body_ok": 1,
+      "body_note": "Full text extracted (Reuters-credited live-blog item, 26 Dec 2026 11:52). Claims: 7,021 deaths, ~14,000 confirmed cases across 8 provinces, government data; Bundibugyo strain, no approved vaccine/treatment; case fatality rate passed 50% this month, >60% in North Kivu; >60% of deaths occur outside treatment centers per Africa CDC data presented in December."
+    }
+  ],
+  "primary_source_type": "government/Africa CDC data, via Reuters",
+  "claims": [
+    {
+      "claim_he": "7,021 בני אדם מתו עד כה בהתפרצות האבולה, לפי ממשלת קונגו",
+      "claim_en": "The Ebola outbreak has killed 7,021 people so far, according to Congo's government",
+      "source_figure": "DRC Ministry of Health SitRep 224: 7,021 confirmed deaths, data as of 24 Dec 2026, published 25 Dec",
+      "verdict": "accurate",
+      "note": "Exact match with the ministry's own report. The figure is two days older than the 26 Dec item and counts confirmed deaths only. Lower totals elsewhere reflect earlier cut-offs, not a conflict: WHO 6,710 (15 Dec), ECDC 6,917 (21 Dec), Africa CDC 6,955 for the DRC (22 Dec). ECDC says the outbreak is likely larger than reported.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "כמעט 14 אלף מקרים מאומתים בשמונה מחוזות",
+      "claim_en": "Nearly 14,000 confirmed cases across eight provinces",
+      "source_figure": "SitRep 224: 13,946 confirmed cases, 8 affected provinces, 69 of 178 health zones (24 Dec 2026)",
+      "verdict": "accurate",
+      "note": "Fair rounding. Eight is the cumulative number of provinces affected. WHO data to 23 Dec show no new case for at least 42 days in four of them (Nord-Ubangi, Bas-Uele, Sud-Ubangi, Sud-Kivu), and Ituri and North Kivu hold 94.5% of cumulative cases.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "לזן בונדיבוגיו, הגורם להתפרצות, אין חיסון או טיפול מאושרים",
+      "claim_en": "The outbreak strain, Bundibugyo, has no approved vaccine or treatment",
+      "source_figure": "WHO DON636 (18 Dec 2026): \"no approved vaccines or specific treatments currently exist for BVD\"",
+      "verdict": "accurate",
+      "note": "Two candidate vaccines and several treatments are in clinical trials in the DRC. That does not affect the claim about approval.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "שיעור התמותה טיפס בהתמדה מאז תחילת ההתפרצות וחצה מוקדם יותר החודש את רף ה-50%",
+      "claim_en": "The fatality rate has climbed steadily since the outbreak began and passed 50% earlier this month",
+      "source_figure": "DRC SitReps: 49.8% (7 Dec), 49.9% (10 Dec), 50.0% (11 Dec), 50.3% (24 Dec); WHO: 50.1% (15 Dec)",
+      "verdict": "accurate",
+      "note": "Level and timing confirmed. The monthly path before December was not checked report by report; spot figures (48.3% on 1 Oct, 49.3% on 4 Dec) fit a rise. This is a crude ratio of confirmed deaths to all confirmed cases, including patients still ill. Among cases with a known outcome WHO gives 64% (13 Dec).",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "בצפון קיוו, שממנו מגיעות כעת רוב ההדבקות החדשות, שיעור התמותה עולה על 60% בחלק מהאזורים",
+      "claim_en": "In North Kivu, now the source of most new infections, the fatality rate exceeds 60% in some areas",
+      "source_figure": "SitRep 224 (24 Dec): North Kivu 57.2% overall; Beni 65.1% (1,012/1,554), Katwa 66.3% (535/807), Butembo 62.9% (249/396). New cases: 50 of 71 on 24 Dec in North Kivu; WHO: 62.2% of cases in the week of 7-13 Dec",
+      "verdict": "accurate",
+      "note": "Accurate because the item says \"some areas\". The province as a whole is at 57.2%, so a paraphrase saying North Kivu exceeds 60% would be wrong.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "יותר מ-60% ממקרי המוות בקונגו מתרחשים מחוץ למרכזי הטיפול באבולה",
+      "claim_en": "More than 60% of deaths in Congo occur outside Ebola treatment centres",
+      "source_figure": "WHO AFRO weekly reports: 62.8% (week 48), 64.2% (week 49), 60.0% (week 50, 7-13 Dec); combined 501/802 = 62.5% (our calculation). WHO Director-General, 9 Dec: \"Six in ten deaths\"",
+      "verdict": "accurate",
+      "note": "Confirmed through WHO, not through the source the item names (see next claim). The latest weekly report found is exactly 60.0%, not above it. Single days vary widely: 15 of 30 on 11 Dec, 28 of 43 on 24 Dec. The item does not say which period the share covers.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "הנתון על מקרי המוות מחוץ למרכזי הטיפול מיוחס לנתוני Africa CDC שהוצגו מוקדם יותר בדצמבר",
+      "claim_en": "The outside-treatment-centre share is attributed to Africa CDC data presented earlier in December",
+      "source_figure": "No December Africa CDC document or briefing record with this share was found. Earlier Africa CDC statements: 63% over two weeks (14 Aug), over 65% (Kaseya to Reuters, mid-Nov)",
+      "verdict": "source_not_found",
+      "note": "This verdict covers the attribution only; the figure is supported by WHO. The Africa CDC daily reports opened (7 and 17 Dec) give 24-hour splits only: 15 of 32 and 14 of 26. Coverage found of the 4 and 17 Dec briefings mentions no share. Other outlets carrying the same Reuters story repeat the attribution, which is not independent confirmation.",
+      "outlet": "haaretz"
+    }
+  ],
+  "summary_he": "מניין המתים שפרסם \"הארץ\", 7,021, זהה לנתון בדוח המצב של משרד הבריאות הקונגולי, המעודכן ל-24 בדצמבר 2026. באותו דוח מופיעים 13,946 מקרים מאומתים בשמונה מחוזות, כך ש\"כמעט 14 אלף\" הוא עיגול הוגן. שיעור התמותה הגיע ל-50% ב-11 בדצמבר ועמד על 50.3% ב-24 בו, כפי שנכתב. זהו יחס גולמי בין מתים לכלל המקרים המאומתים, כולל חולים שמחלתם טרם הוכרעה. גם הטענה על תמותה של יותר מ-60% בחלק מאזורי צפון קיוו נכונה: בבני השיעור הוא 65.1% ובקטווה 66.3%, אך במחוז כולו הוא 57.2%. ארגון הבריאות העולמי מאשר שאין חיסון או טיפול מאושרים לזן בונדיבוגיו. הטענה שיותר מ-60% ממקרי המוות מתרחשים מחוץ למרכזי הטיפול נתמכת בדוחות השבועיים של הארגון: 62.8%, 64.2% ו-60.0% בשלושת השבועות שהסתיימו ב-13 בדצמבר. לעומת זאת, לא מצאנו את נתוני Africa CDC מדצמבר שלהם מיוחס השיעור הזה, ולכן הייחוס עצמו סומן \"מקור לא נמצא\". המניין כולל מקרי מוות מאומתים בלבד, והמרכז האירופי לבקרת מחלות מעריך שההתפרצות כנראה גדולה מהמדווח.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Article read through a fetch tool that returned a summary and short Hebrew quotes, not the full text; claim_he entries are close paraphrases. Not given a verdict: \"the disease is spreading faster than containment efforts\", a general assessment with no figure or metric. Context: weekly confirmed cases were 480, 474 and 437 in weeks 48-50 (WHO), with 71 new cases on 24 Dec (ministry). Not checked: the attribution to public health experts of gaps in surveillance, detection and access to care.",
+  "primary_source_url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_224_24_12_2026.pdf",
+  "primary_source_access": "full",
+  "supporting_urls": [
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "https://iris.who.int/bitstreams/6ce445c7-f259-4196-b0d8-503bd9677e04/download",
+    "https://iris.who.int/bitstreams/6825994d-efc1-49d8-b878-077160b2ab87/download",
+    "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026",
+    "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_211_11-12-2026.pdf",
+    "https://khub.africacdc.org/storage/uploads/publications/79957bea-495b-4829-995e-7e3e0488d62d.pdf",
+    "https://khub.africacdc.org/storage/uploads/publications/60cfae72-d87a-40ff-a0eb-1511bfa0db95.pdf",
+    "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+    "https://www.radiookapi.net/2026/12/26/actualite/sante/ebola-en-rdc-4-provinces-sans-nouveau-cas-du-virus-bundibugyo-depuis-au",
+    "https://www.arabnews.com/world/congo-says-ebola-outbreak-death-toll-tops-7000-3017829",
+    "https://www.aljazeera.com/news/2026/12/6/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control"
+  ]
+}

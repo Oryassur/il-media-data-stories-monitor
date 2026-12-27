@@ -1,0 +1,73 @@
+{
+  "slug": "bank-hapoalim-headcount-cuts",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; העובדים מאיימים בשביתה",
+      "url": "https://www.themarker.com/markets/2026-12-25/ty-article/.premium/000001a2-ac47-da91-afeb-ecdf52cf0000",
+      "body_ok": 0,
+      "body_note": "Paywalled; lede+subhead visible via fetch. Claims: headcount down 1,450 by 2028 (headline); ~850 net departures by end-2026 vs a plan of 770 by end-2028; ~NIS 400m cumulative pre-tax savings; bank says it accelerated its 2025-2028 efficiency plan to finish by end-2026; workers' union chair threatens a full shutdown of bank operations rather than accept layoffs."
+    }
+  ],
+  "primary_source_type": "bank's own TASE filing / corporate disclosure",
+  "claims": [
+    {
+      "claim_he": "מספר העובדים בבנק הפועלים יקטן ב-1,450 עד 2028",
+      "claim_en": "Hapoalim headcount to fall by 1,450 by 2028",
+      "source_figure": "Filing as relayed by press: ~850 net departures under the 2025-2028 plan (done by end-2026) + ~600 net positions under a new 2027-2028 voluntary-retirement plan = ~1,450 over 2025-2028.",
+      "verdict": "accurate",
+      "note": "The figure is the sum of two consecutive programmes, not an inflated version of 850/770. Calcalist and Globes give the same total. No report read quotes the bank itself stating 1,450; i24NEWS shows it only as 850+600. It assumes full take-up of the new plan (\"up to\" 600 per Calcalist).",
+      "outlet": "themarker"
+    },
+    {
+      "claim_he": "ניסוח הכותרת, \"עד 2028 מספר העובדים יקטן ב-1,450\", מציג את כל הקיצוץ כעתידי",
+      "claim_en": "Headline wording presents the whole 1,450 reduction as still to come",
+      "source_figure": "Of ~1,450, ~850 net have left or are due to leave by end-2026 under the plan announced December 2024; the newly announced further reduction is ~600 net in 2027-2028.",
+      "verdict": "imprecise",
+      "note": "The headline gives no start point (2025). About 59% of the total belongs to the earlier plan, so the new addition is ~600. The visible lede does give the 850 figure; whether the paywalled body mentions the 600 or the sum could not be checked.",
+      "outlet": "themarker"
+    },
+    {
+      "claim_he": "עד סוף 2026 פרשו או צפויים לפרוש כ-850 עובדים נטו, לעומת תכנון של 770 עד סוף 2028",
+      "claim_en": "About 850 net departures by end-2026, versus a plan of 770 by end-2028",
+      "source_figure": "Passportnews quoting the filing: \"פרשו וצפויים לפרוש כ-850 עובדים נטו\"; original December 2024 plan: net cumulative reduction of ~770 positions in 2025-2028 (Globes English, 2024).",
+      "verdict": "accurate",
+      "note": "Both numbers refer only to the first programme: 770 was its target, 850 its expected result. They are not alternatives to 1,450. The 850 includes departures still expected. Calcalist notes that reported positions fell by only 71 during 2025 (to 8,409), so most of the drop should appear only in the 2026 annual report.",
+      "outlet": "themarker"
+    },
+    {
+      "claim_he": "החיסכון המצטבר צפוי לעמוד על כ-400 מיליון שקל לפני מס, במונחי שנה מלאה",
+      "claim_en": "Cumulative savings of about NIS 400m pre-tax, in full-year terms",
+      "source_figure": "~NIS 400m pre-tax, full-year terms, relative to the 2024 starting point, for the first plan only (originally ~NIS 300m a year); about two-thirds to show from 2027 onward. New plan: a further ~NIS 300m a year; ~NIS 700m a year combined.",
+      "verdict": "accurate",
+      "note": "\"Cumulative\" here means the annual run-rate once all departures are in effect, not a multi-year total; the article's \"full-year terms\" qualifier conveys this. The 400m matches the 850 departures, not the headline's 1,450, for which the figure is ~700m.",
+      "outlet": "themarker"
+    },
+    {
+      "claim_he": "השלמת תוכנית ההתייעלות לשנים 2025–2028 הוקדמה לסוף 2026",
+      "claim_en": "Completion of the 2025-2028 efficiency plan was brought forward to end-2026",
+      "source_figure": "Passportnews on the filing: \"הושלמה שנתיים לפני המועד המתוכנן\"; Calcalist and Kikar HaShabbat also give end-2026.",
+      "verdict": "accurate",
+      "note": "Applies to the first plan only; the second plan runs through 2027-2028.",
+      "outlet": "themarker"
+    }
+  ],
+  "summary_he": "המספר 1,450 שבכותרת TheMarker נכון, אבל הוא סכום של שתי תוכניות, ורובו כבר מאחורי הבנק או צפוי להסתיים עד סוף 2026. התוכנית הראשונה, שהוכרזה בדצמבר 2024, כוונה לצמצום של 770 משרות נטו עד סוף 2028; לפי הבנק, היא תסתיים כבר בסוף 2026 עם כ-850 פורשים נטו. התוכנית השנייה, שעליה הודיע הבנק עכשיו, אמורה לצמצם עוד כ-600 משרות נטו בפרישה מרצון בשנים 2027–2028. לכן אין סתירה בין 1,450 לבין 850 ו-770: שני המספרים הקטנים מתארים רק את התוכנית הראשונה, היעד שלה והתוצאה הצפויה. הכותרת אינה מציינת שהספירה מתחילה ב-2025, וקורא עלול להבין שכל 1,450 העובדים עוד עתידים לעזוב; לכן הניסוח שלה נפסק כלא מדויק. גם החיסכון של כ-400 מיליון שקל לפני מס נכון, אך הוא שייך לתוכנית הראשונה בלבד ומבטא קצב שנתי ביחס ל-2024, לא סכום רב-שנתי. לשתי התוכניות יחד מדובר בכ-700 מיליון שקל בשנה. בדיווחים שנבדקו ועד העובדים לא הציג מספר אחר של פורשים, ולכן אין פער נתונים בינו לבין הבנק. הדיווח המיידי של הבנק לבורסה לא היה נגיש, והנתונים אומתו מול דיווחים בכלכליסט, בגלובס, בפספורטניוז ובאתרים נוספים. גוף הכתבה חסום למנויים, ולכן נבדקו רק הכותרת והתקציר.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "1,450 = 850 (first plan, by end-2026) + 600 (new plan, 2027-2028). Filing itself not read; press reports agree on the core figures. The 1,450 total was not seen quoted from the filing. Article body paywalled: only headline and lede audited. Union strike threat treated as logistics; Mako and Ice report no headcount figure in the union letter. Israel Hayom and Funder returned 403. Related TheMarker item of 24 Dec (\"כ-700 עובדים\", described as dismissals) preceded the announcement and was not audited here.",
+  "primary_source_url": null,
+  "primary_source_access": "unreadable: the bank's TASE immediate report (published around 24-25 Dec 2026) was not read. The MAYA page returned only a loading shell, the MAYA API returned 403, and the bank's regulatory-filings page listed no entries. Figures come from press reports relaying the filing.",
+  "supporting_urls": [
+    "https://www.calcalist.co.il/market/article/sy3ijlsz7e",
+    "https://www.globes.co.il/news/article.aspx?did=1001569037",
+    "https://passportnews.co.il/article/214097",
+    "https://www.i24news.tv/he/news/economic/bank-hapoalim-efficiency-plan-1450-employees",
+    "https://www.kikar.co.il/israel-news/bank-hapoalim-600-jobs-cuts-union-threat",
+    "https://www.mako.co.il/news-money/2026_q4/Article-e2e665bdb5ca2a1033.htm",
+    "https://www.ice.co.il/finance/news/article/1142780",
+    "https://en.globes.co.il/en/article-hapoalim-to-shed-770-employees-in-streamlining-plan-1001498082"
+  ]
+}

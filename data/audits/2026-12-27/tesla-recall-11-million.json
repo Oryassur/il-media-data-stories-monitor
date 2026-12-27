@@ -1,0 +1,47 @@
+{
+  "slug": "tesla-recall-11-million",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "ch14",
+      "rank": 15,
+      "headline": "כמעט 11 מיליון רכבים בריקול: טסלה בראש הרשימה",
+      "url": "https://www.c14.co.il/article/2003195",
+      "body_ok": 0,
+      "body_note": "Fetch blocked (HTTP 403, both WebFetch and curl with browser UA). Only the homepage headline is available: claims nearly 11 million vehicles recalled, with Tesla topping the list."
+    }
+  ],
+  "primary_source_type": "Recall filings of China's market regulator (SAMR Defective Product Recall Technical Center), tallied by the magazine Consumer Reports China (消费者报道)",
+  "claims": [
+    {
+      "claim_he": "כמעט 11 מיליון רכבים בריקול",
+      "claim_en": "Almost 11 million vehicles recalled",
+      "source_figure": "China, 1 Jan-17 Dec 2026: about 10.819 million, summed over 99 notices from 56 manufacturers (6.846 million in all of 2025). The source says overlapping recalls are counted cumulatively, so the number of distinct vehicles may be lower.",
+      "verdict": "imprecise",
+      "note": "The number matches, but it counts recall entries, not distinct vehicles. Tesla's two recalls of 21 Aug 2026 cover 2,975,910 and 2,740,642 vehicles; both include China-built Model 3/Y with overlapping production dates, so up to about 2.74 million vehicles may be counted twice (our inference from the notices; no source gives a de-duplicated total). The headline also does not say the figure is for China only; whether the body does is unknown (HTTP 403).",
+      "outlet": "ch14"
+    },
+    {
+      "claim_he": "טסלה בראש הרשימה",
+      "claim_en": "Tesla tops the list",
+      "source_figure": "Tesla about 5.717 million entries (52.8%); Volkswagen Group over 0.819 million; Toyota over 0.8097 million.",
+      "verdict": "accurate",
+      "note": "True by number of vehicles covered. The lead survives removing any double count: Tesla's larger recall alone (2.98 million) is over three times Volkswagen's total. It is not a ranking by number of recalls: Tesla's total comes from two recall actions filed on one day (three notice numbers), and the source gives no ranking by campaigns. The headline does not state the metric. Remedies are mainly OTA updates, plus warning labels for the door-release recall.",
+      "outlet": "ch14"
+    }
+  ],
+  "summary_he": "ערוץ 14 דיווח בכותרת על \"כמעט 11 מיליון רכבים בריקול\" ועל טסלה \"בראש הרשימה\". גוף הכתבה חסום לקריאה (שגיאה 403), ולכן נבדקה הכותרת בלבד. הנתון תואם ספירה של המגזין הסיני \"Consumer Reports China\", המבוססת על הודעות הריקול של הרגולטור הסיני: כ-10.82 מיליון בין 1 בינואר ל-17 בדצמבר 2026 (זיהוי המקור הוא היסק מהתאמת המספר, הדירוג והמועד). מדובר בסין בלבד, והכותרת אינה מציינת זאת; לא ידוע אם הדבר מובהר בגוף הכתבה. המספר סופר רישומי ריקול ולא רכבים שונים: רכב שנכלל בשני ריקולים נספר פעמיים, והמקור עצמו מציין שמספר הרכבים בפועל עשוי להיות נמוך יותר, ולכן הטענה הזאת אינה מדויקת דיה. טסלה אכן מובילה לפי מספר הרכבים שנכללו בריקולים, עם כ-5.72 מיליון רישומים (52.8%), לעומת כ-819 אלף בקבוצת פולקסווגן, שבמקום השני. כמעט כל הרישומים של טסלה מקורם בדגמי מודל 3 ומודל Y שיוצרו בסין, בשני ריקולים שפורסמו ב-21 באוגוסט: סימון ידיות החירום בדלתות (כ-2.98 מיליון) וניטור קשב הנהג (כ-2.74 מיליון). תאריכי הייצור חופפים, ולכן סביר שרבים מהרכבים נספרו פעמיים. גם בלי הכפילות טסלה נשארת ראשונה, ולכן הטענה על הדירוג מדויקת. עם זאת, זה אינו דירוג לפי מספר הריקולים, והתיקון נעשה בעיקר בעדכון תוכנה מרחוק, ובריקול הידיות גם בהדבקת תווית אזהרה.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Channel 14 body unreachable (HTTP 403, retried once). The skeleton's NHTSA/US assumption was wrong: the figures match a China tally. That match is an inference from the total, the ranking and the timing (ch14 item dated 25 Dec 2026). Scope: in scope, since the ranking depends on the counting method.",
+  "primary_source_url": "https://feng.ifeng.com/c/8z1zpHCji3F",
+  "primary_source_access": "Read via a fetch tool that extracts page content: republication on ifeng of the Consumer Reports China tally (21 Dec 2026). The two Tesla recalls were checked in SAMR's own notice. The 99 underlying notices were not re-summed, and no official SAMR total for 2026 was found.",
+  "supporting_urls": [
+    "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_fdef2c80f38c408c8b9471543faef0e1.html",
+    "https://www.chilichili.net/541279/china-vehicle-recalls-hit-10-8m-in-2026/",
+    "https://kantan.news/news/108-million-vehicles-recalled-in-china-in-2026-tesla-accounts-for-52",
+    "https://www.azernews.az/region/269938.html",
+    "https://smartcar.cnmo.com/news/825457.html",
+    "https://finance.eastmoney.com/a/202608233850265066.html"
+  ]
+}

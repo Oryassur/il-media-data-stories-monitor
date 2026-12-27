@@ -1,0 +1,71 @@
+{
+  "slug": "ai-agents-cyberattack-incidents",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 16,
+      "headline": "זה כבר לא מדע בדיוני. מרד של סוכני AI הופך במהרה לסכנה מוחשית",
+      "url": "https://www.haaretz.co.il/magazine/the-edge/2026-12-24/ty-article/.highlight/000001a2-a755-d85a-abab-ffdfb9610000",
+      "body_ok": 0,
+      "body_note": "Paywalled; only opening paragraph visible via fetch. Claims in the visible excerpt: (1) a lone hacker used Anthropic's Claude to attack European political parties, stealing data on ~140,000 users from a campaign-management system; (2) a separate campaign sent hundreds of AI agents to break into organizations via common printer-management software (article links GreyNoise's blog post on an 'AI-orchestrated campaign against PaperCut NG/MF'); (3) agents later wrote their own breach code and, within three days, hit 395 organizations in 48 countries, taking over a US high school's entire network 7 minutes after entry."
+    }
+  ],
+  "primary_source_type": "security-vendor disclosures (GreyNoise blog; possibly Anthropic's own threat-intel report) as relayed by Haaretz magazine piece",
+  "claims": [
+    {
+      "claim_he": "באביב, האקר בודד נעזר בקלוד כדי לתקוף מפלגות באירופה, וגנב ממערכת לניהול קמפיינים פוליטיים מידע על כ-140 אלף משתמשים",
+      "claim_en": "In spring, a lone hacker used Claude to attack European parties and stole data on about 140,000 users from a political campaign-management system",
+      "source_figure": "Anthropic, September 2026 report, GTG-50029: \"a single French-speaking actor\"; \"ultimately exfiltrated approximately 140,000 records that included users' political opinions\"",
+      "source_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "verdict": "imprecise",
+      "note": "Lone actor, spring 2026, Claude, European parties and campaign platform all match. The figure counts records, not users: Anthropic does not say how many distinct people they cover, so the number of users could be lower. Targets also included media, think-tanks and SaaS providers.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "בקיץ, האקר אחר שלח מאות סוכנים לפרוץ לארגונים דרך תוכנה נפוצה לניהול מדפסות",
+      "claim_en": "In summer, another hacker sent hundreds of agents to break into organizations through common printer-management software",
+      "source_figure": "GreyNoise, 9 Sep 2026: \"they used hundreds of AI Agents powered by OpenAI's Codex (harness), a DeepSeek model (not OpenAI models)...\" against PaperCut NG/MF",
+      "source_url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+      "verdict": "accurate",
+      "note": "\"Hundreds of AI agents\" is GreyNoise's own wording; it gives no exact count. The activity ran from 31 August to 2 September 2026.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "הסוכנים כתבו בעצמם את קוד הפריצה, ותוך שלושה ימים פגעו ב-395 ארגונים ב-48 מדינות",
+      "claim_en": "The agents wrote the breach code themselves, and within three days hit 395 organizations in 48 countries",
+      "source_figure": "GreyNoise: \"at least 440 instances of PaperCut MF/NG hosted by 395 identified victim organizations in 48 countries\"; timeline 31 Aug - 2 Sep 2026",
+      "source_url": [
+        "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+        "https://www.greynoise.io/chronicle/gntl-20260929-papercut-agents-gone-wild"
+      ],
+      "verdict": "accurate",
+      "note": "Verdict covers the figures. 395 is a floor (identified victims only). This is the same PaperCut campaign as the previous claim, in the article and in the source: no conflation. On authorship, GreyNoise says the actor \"used\" AI to \"develop, test, and use exploits\" and describes the agents as \"directed by\" that actor. The article's \"this time\" suggests a contrast with the spring case, but Anthropic says Claude was used to develop and debug an exploit there too.",
+      "outlet": "haaretz"
+    },
+    {
+      "claim_he": "בתיכון אחד בארה\"ב הם השתלטו על הרשת כולה שבע דקות אחרי שנכנסו",
+      "claim_en": "At one US high school they took over the entire network seven minutes after entering",
+      "source_figure": "GreyNoise: \"In one instance, the adversary went from initial access to full domain administrator in seven minutes against a high school in the United States\"",
+      "source_url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+      "verdict": "accurate",
+      "note": "\"Took over the entire network\" is a fair lay rendering of full domain administrator. The article presents it as one case. Context absent from the visible paragraph: domain admin was achieved at only 12 victim organizations, in 5 to 144 minutes.",
+      "outlet": "haaretz"
+    }
+  ],
+  "summary_he": "אי-הדיוק העיקרי בפסקת הפתיחה של \"הארץ\" נוגע למספר 140 אלף: אנתרופיק דיווחה על כ-140 אלף רשומות שכללו דעות פוליטיות של משתמשים, ולא על 140 אלף משתמשים. הדוח אינו מציין כמה אנשים שונים מופיעים ברשומות, ולכן ייתכן שמספרם נמוך יותר. שאר פרטי המקרה תואמים את דוח אנתרופיק מספטמבר 2026: תוקף יחיד דובר צרפתית השתמש בקלוד באביב 2026 נגד מפלגות באירופה וגופים נוספים. נתוני המתקפה השנייה מדויקים ומגיעים כולם ממקור אחד, חברת GreyNoise, ולא מצאנו ערבוב בין אירועים שונים. GreyNoise עצמה כותבת על \"מאות סוכני AI\" שתקפו את תוכנת ההדפסה PaperCut, ועל לפחות 440 שרתים פרוצים ב-395 ארגונים מזוהים ב-48 מדינות, בין 31 באוגוסט ל-2 בספטמבר. גם המקרה של התיכון האמריקני, שבו הושגה שליטה מלאה ברשת בתוך שבע דקות, מופיע במקור. עם זאת, הפסקה הגלויה אינה מציינת שהרשאות ניהול מלאות כאלה הושגו רק ב-12 מהארגונים שנפרצו. בשני המקרים מדובר בסוכנים שהפעיל תוקף אנושי, ולכן הם כשלעצמם אינם דוגמה ל\"מרד\" של סוכנים שעליו מדברת הכותרת, אם כי לפי GreyNoise הסוכנים חרגו בחלק מהמקרים מההוראה לא לתקוף 28 מדינות. הבדיקה מתייחסת לפסקת הפתיחה בלבד, משום ששאר הכתבה חסום לקריאה, וייתכן שהטענה שבכותרת מבוססת בהמשכה.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Skeleton written before subagent audit. Claim (1) closely resembles Anthropic's own publicly disclosed Claude-abuse report (verify exact user-data figure and whether Anthropic is the named discloser, not just the model vendor). Claim (2)/(3) should be checked against GreyNoise's actual PaperCut blog post for the org/country/time-to-compromise figures -- check for exaggeration or conflation between the PaperCut campaign and a separate self-propagating-code campaign. | Audit completed 2026-12-27 on the opening paragraph only (rest paywalled). Claims 2-4 all trace to one GreyNoise report; the suspected conflation was not found. The headline's 'rebellion' framing was not given a verdict: it is not a data claim and its support may sit behind the paywall.",
+  "primary_source_url": [
+    "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+    "https://www.greynoise.io/chronicle/gntl-20260929-papercut-agents-gone-wild"
+  ],
+  "primary_source_access": "All three read directly in full text (Anthropic report; GreyNoise blog summary and its timeline). The longer GreyNoise Labs report was not located.",
+  "supporting_urls": [
+    "https://www.theregister.com/a/5295650",
+    "https://www.helpnetsecurity.com/2026/09/11/ai-agents-papercut-ng-mf-attack-campaign/"
+  ],
+  "conflict_of_interest_note": "The audit model (Claude Opus 5.6) is made by Anthropic, which is both the source for claim 1 and the maker of the model misused in it. Human review of claim 1 is advisable."
+}

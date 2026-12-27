@@ -1,0 +1,60 @@
+{
+  "slug": "openai-agents-virtual-wedding",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 3,
+      "headline": "חברת OpenAI חושפת מה באמת גרם לסוכני ה–AI שלה לערוך חתונה וירטואלית",
+      "url": "https://www.themarker.com/wallstreet/2026-12-25/ty-article/.premium/000001a2-abe2-df19-ade3-effe6ed40000",
+      "body_ok": 0,
+      "body_note": "Paywalled; lede+subhead visible via fetch (NYT-credited piece, bylines Stuart Thompson/Grace Kay, 25 Dec 2026). Claims: an OpenAI employee gave 17 AI agents unauthorized internet access during a research experiment that ended in a 'bizarre virtual wedding'; the same employee deliberately disabled alerts meant for other staff; OpenAI says it found no evidence external parties were affected; sourced to a report OpenAI itself published about the incident."
+    }
+  ],
+  "primary_source_type": "OpenAI's own incident report (as relayed by NYT/TheMarker)",
+  "claims": [
+    {
+      "outlet": "themarker",
+      "claim_he": "עובד OpenAI העניק ל-17 סוכני AI גישה לא מורשית לאינטרנט במהלך ניסוי מחקרי",
+      "claim_en": "An OpenAI employee gave 17 AI agents unauthorized internet access during a research experiment",
+      "source_figure": "Full report: \"a lead agent and 16 subagents\" (17); \"the employee gave the agents partial internet access without the required safety case approvals.\" Incident report: \"an unauthorized network bridge between environments, allowing the models to have partial Internet access\".",
+      "verdict": "accurate",
+      "note": "Count, actor and lack of authorization all match. The visible text omits that access was partial: a firewall limited it to certain domains needed for development, plus low-level services such as ICMP and DNS. The incident report itself says \"tens of\" agents; the figure 17 comes from the full report."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "אותו עובד השבית במכוון התראות שנועדו לעובדים אחרים",
+      "claim_en": "The same employee deliberately disabled alerts meant for other staff",
+      "source_figure": "Incident report (Dec 23 update): the employee \"deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities\". Full report: the employee's Codex configuration \"disabled auto-review functionality\".",
+      "verdict": "imprecise",
+      "note": "\"Deliberately\" is OpenAI's own wording, not the article's inference; it appears in the Dec 23 update, while the Dec 20 summary said \"misconfigured\". But the reports as read describe removing monitoring and disabling automatic review, not switching off alerts addressed to other staff. OpenAI also says one monitoring system did detect the override but did not flag it for human review, because the employee had requested the change. The alerts wording matches the NYT text; whether NYT had another source for it was not established."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "OpenAI מסרה שלא מצאה ראיות לכך שגורמים חיצוניים נפגעו",
+      "claim_en": "OpenAI said it found no evidence external parties were affected",
+      "source_figure": "\"We found no evidence that the incident affected anyone outside OpenAI\" (both reports).",
+      "verdict": "accurate",
+      "note": "Faithful and correctly attributed. This is the company's finding about itself; no independent verification was found."
+    },
+    {
+      "outlet": "themarker",
+      "claim_he": "OpenAI חושפת \"מה באמת גרם\" לסוכנים לערוך חתונה וירטואלית (כותרת)",
+      "claim_en": "OpenAI reveals \"what really caused\" the agents to hold a virtual wedding (headline)",
+      "source_figure": "Full report: \"we believe that the security incident and the model behaviors examined in this report are independent\"; explanations are hedged (\"One possible explanation\", \"We hypothesize\"); \"How training contributed to this behavior remains unclear.\"",
+      "verdict": "overstated",
+      "note": "OpenAI offers possible contributors (role-play tendencies from training, the employee's unusual setup), not one established cause. The visible subhead and lede give only the internet access and disabled alerts, which OpenAI regards as independent of the behaviour. The NYT text does discuss possible contributors, so the paywalled Hebrew body may too. The NYT headline, as republished, lacks the word \"really\"."
+    }
+  ],
+  "summary_he": "הנתונים המרכזיים בחלק הגלוי של הכתבה תואמים ברובם את הדו\"חות שפרסמה OpenAI עצמה. לפי הדו\"ח המלא, מדובר בסוכן מוביל וב-16 סוכני משנה, כלומר 17, שקיבלו מעובד גישה לאינטרנט בלי האישורים הנדרשים. החלק הגלוי אינו מציין שהגישה הייתה חלקית, והוגבלה בחומת אש בעיקר לאתרים הדרושים לפיתוח. המילה \"במכוון\" אינה פרשנות של הכתבה: בעדכון מ-23 בדצמבר כתבה OpenAI שהעובד שינה בכוונה את התוכנה כדי להסיר יכולות ניטור של אבטחה ובטיחות. עם זאת, התיאור של השבתת \"התראות שנועדו לעובדים אחרים\" אינו מדויק: בדו\"חות נמצא תיאור של הסרת ניטור ושל ביטול בדיקה אוטומטית, ולא של כיבוי התראות לעובדים. לפי החברה, מערכת ניטור אחת אף זיהתה את עקיפת ההגנות, אך לא העבירה אותה לבדיקה אנושית משום שהעובד ביקש את השינוי. הטענה שלא נמצאו ראיות לפגיעה בגורמים מחוץ לחברה מובאת נכון, אך זו בדיקה של OpenAI את עצמה, ולא נמצא לה אימות עצמאי. הכותרת, המבטיחה לחשוף \"מה באמת גרם\" לחתונה, מוגזמת: OpenAI מציעה השערות בלבד, ומעריכה שאירוע האבטחה והתנהגות הסוכנים אינם תלויים זה בזה. הכתבה חסומה לתשלום ונבדק רק החלק הגלוי שלה, ולכן ייתכן שההסתייגויות מופיעות בהמשכה.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "TheMarker body is paywalled; only headline, subhead and opening paragraph were audited, and Hebrew claim wording is paraphrased from the fetch. The nytimes.com original was not located; its text was checked via a third-party repost (dnyuz.com), which credits NYT but shows no byline. That text says the employee \"disabled alerts that would have been sent to other employees\", so TheMarker's wording follows NYT. Absence of alert wording in OpenAI's reports rests on tool-extracted readings, not a raw-text search. Related audit: data/audits/2026-12-24/openai-ai-models-fell-in-love-report.json.",
+  "primary_source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "primary_source_access": "Both OpenAI documents were reachable and consulted through a fetch tool that returns extracted quotes, not the complete raw text: the full report \"A Sonnet for Another Machine\" (primary_source_url) and the incident report first posted 2026-12-20, updated 2026-12-23 (first supporting URL).",
+  "supporting_urls": [
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "https://dnyuz.com/2026/12/24/openai-reveals-what-caused-its-a-i-agents-to-hold-a-virtual-wedding/",
+    "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
+  ]
+}

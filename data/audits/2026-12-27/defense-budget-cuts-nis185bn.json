@@ -1,0 +1,88 @@
+{
+  "slug": "defense-budget-cuts-nis185bn",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "2 מיליארד פה, מיליארד שם: המקומות שבהם ניתן לקצץ בתקציב הביטחון",
+      "url": "https://www.themarker.com/news/security/2026-12-26/ty-article-magazine/.premium/000001a2-b1a7-dcd0-adbf-bdb773880000",
+      "body_ok": 0,
+      "body_note": "Paywalled; audit used headline, subhead and visible intro only (re-fetched 2026-12-27). Paywalled; only subhead+lede visible via fetch. Visible claims: cancel 1M-drone procurement saves ~2bn NIS (no source named); 185bn NIS/yr floor for defense budget is written into Yisrael Beytenu-Yashar coalition agreement; two unnamed government officials quoted saying they know of no Defense Ministry study behind the 185bn figure, calling it 'pulled out of thin air' / 'quite baseless'."
+    },
+    {
+      "outlet": "haaretz",
+      "rank": 11,
+      "headline": "מיליארד מפה מיליארד משם: שמונה מקומות שבהם ניתן לקצץ בתקציב הביטחון",
+      "url": "https://www.haaretz.co.il/tmr/news/security/2026-12-26/ty-article-magazine/.premium/000001a2-b1a7-dcd0-adbf-bdb773880000",
+      "body_ok": 0,
+      "body_note": "Paywalled; audit used headline, subhead and visible intro only (re-fetched 2026-12-27). Same article ID as themarker (TheMarker content syndicated in Haaretz's tmr section); identical content expected."
+    }
+  ],
+  "primary_source_type": "investigative/analysis piece citing unnamed officials; coalition-agreement figure",
+  "claims": [
+    {
+      "claim_he": "בהסכמים הקואליציוניים בין ישראל ביתנו לישר! נקבעו 185 מיליארד שקל בשנה כרצפה לתקציב הביטחון השנתי",
+      "claim_en": "The Yisrael Beytenu–Yashar coalition agreements set NIS 185bn a year as the floor of the annual defense budget",
+      "source_figure": "סעיף 2(ח)(1)1.1 להסכם הנלווה מ-9.12.2026: \"בסיס תקציב משרד הביטחון לשנת הכספים 2027 יעמוד על סך שלא יפחת מ־185 מיליארד ש״ח\"; הסכום \"ישמש בסיס עקרוני\" לגיבוש התוכנית הרב-שנתית 2028–2032, במחירי 2027.",
+      "verdict": "imprecise",
+      "note": "הסכום והרצפה נכונים לשנת 2027. לשנים 2028–2032 ההסכם אינו קובע רצפה אלא \"בסיס עקרוני\", ועדה מקצועית אמורה להמליץ על המסגרת. לכן \"בשנה\" מרחיב את לשון הסעיף. זהו אי-דיוק קל, שמופיע גם בגלובס ובכלכליסט. ההסכם הוא נלווה ומחייב רק את שתי הסיעות. נבדק מול ה-PDF שפרסם mako; עותק רשמי באתר הכנסת לא אותר. ייתכן שגוף הכתבה החסום מדייק.",
+      "outlet": [
+        "themarker",
+        "haaretz"
+      ]
+    },
+    {
+      "claim_he": "גורם ממשלתי: המספר 185 מיליארד \"נשלף\", ואינו מוכר חישוב או עבודה של משרד הביטחון שעומדים מאחוריו",
+      "claim_en": "A government source: the 185bn figure was plucked out, with no known Defense Ministry work or calculation behind it",
+      "source_figure": "ההסכם אינו מפנה לשום עבודת מטה, חישוב או פירוט. לא אותר מסמך פומבי של משרד הביטחון, האוצר או מבקר המדינה שמנמק את הסכום. להשוואה, לפי כלכליסט: כ-113 מיליארד למשרד הביטחון ב-2027 בהערכת האוצר מיוני 2026; כ-183 מיליארד הוצאות והתחייבויות שהציגה מערכת הביטחון ל-2026.",
+      "verdict": "source_not_found",
+      "note": "הממצאים מתיישבים עם דברי הגורם אך אינם מוכיחים אותם: היעדר מסמך פומבי אינו הוכחה שאין עבודה פנימית. ההסכם מטיל את בחינת הצרכים ותמהיל השימושים על ועדה שתוקם אחרי קביעת הסכום, ורק לגבי 2028–2032. גם טור במעריב קובע שלא ברור כיצד הגיעו למספר. הקרבה ל-183 מיליארד עשויה לרמוז על עוגן, אך זו השערה של הבדיקה ולא ממצא. הגורם אינו מזוהה.",
+      "outlet": [
+        "themarker",
+        "haaretz"
+      ]
+    },
+    {
+      "claim_he": "גורם ממשלתי: מסמכים עם המספר 185 מיליארד הסתובבו בממשלה, אבל הם \"די מופרכים\"",
+      "claim_en": "A government source: documents carrying the 185bn figure circulated in government, but they are 'quite baseless'",
+      "source_figure": "המסמכים לא אותרו בחיפוש פומבי, והחלק הגלוי אינו מזהה מי כתב אותם או מה תוכנם.",
+      "verdict": "source_not_found",
+      "note": "הציטוט מסייג את הטענה הקודמת: לפי הכתבה עצמה היו מסמכים שנקבו במספר, והמחלוקת היא על איכותם. לכן אין לסכם את הכתבה כאילו שום מסמך לא קיים. בלי המסמכים אי אפשר לבדוק אם הם מופרכים.",
+      "outlet": [
+        "themarker",
+        "haaretz"
+      ]
+    },
+    {
+      "claim_he": "ויתור על רכש של מיליון רחפנים, בהיקף של 2 מיליארד שקל, הוא אחד המקומות שבהם ניתן לקצץ",
+      "claim_en": "Dropping a NIS 2bn purchase of one million drones is one of the places the budget could be cut",
+      "source_figure": "לא אותר מקור רשמי לעלות. המקור הפומבי היחיד שאותר ל-2 מיליארד הוא TheMarker עצמו (13.12.2026). כלכליסט מאותו יום מאשר תוכנית לכמיליון רחפני תקיפה בתוך כשלוש שנים, בלי לנקוב בעלות.",
+      "verdict": "source_not_found",
+      "note": "קיום התוכנית נתמך בשני כלי תקשורת, העלות לא. לפי TheMarker עצמו (13.12) זו תוכנית לשלוש שנים, עדיין ללא מכרזים או מקור תקציבי. לכן, גם אם העלות נכונה, אין לקרוא אותה כחיסכון שנתי או כקיצוץ בכסף שכבר תוקצב. 2 מיליארד הם כ-1.1% מ-185 מיליארד, וכ-2,000 שקל לרחפן (חישובי הבדיקה). ייתכן שהגוף החסום מפרט מקור.",
+      "outlet": [
+        "themarker",
+        "haaretz"
+      ]
+    }
+  ],
+  "summary_he": "הרצפה של 185 מיליארד שקל אכן כתובה בהסכם בין ישר! לישראל ביתנו, אך רק לגבי שנת 2027. לפי נוסח ההסכם, שנקרא במלואו, בסיס תקציב משרד הביטחון ל-2027 לא יפחת מ-185 מיליארד שקל. לשנים 2028–2032 הסכום הוא רק \"בסיס עקרוני\" לתוכנית רב-שנתית, ולכן התיאור \"185 מיליארד בשנה\" אינו מדויק. ההסכם אינו מביא חישוב או עבודת מטה שמסבירים את הסכום, וגם לא אותר מסמך פומבי כזה של משרד הביטחון, האוצר או מבקר המדינה. הדבר מתיישב עם דברי הגורם הממשלתי שלפיו המספר \"נשלף\", אך אינו מוכיח שלא נעשתה עבודה פנימית. הכתבה עצמה מצטטת גורם שלפיו מסמכים עם המספר כן הסתובבו בממשלה, אלא שהם \"די מופרכים\"; המסמכים לא אותרו, ולכן אי אפשר לבדוק את הקביעה. גם לעלות של 2 מיליארד שקל לרכש מיליון רחפנים לא נמצא מקור מלבד TheMarker. לפי דיווח קודם של העיתון, זו תוכנית לשלוש שנים, ללא מכרזים או מקור תקציבי, ולכן אין לקרוא את הסכום כחיסכון שנתי או כקיצוץ בכסף שכבר תוקצב. גוף הכתבה חסום בתשלום, ורוב שמונת סעיפי הקיצוץ לא נבדקו. זו כתבה אחת של TheMarker שהופיעה גם בהארץ, ולא שני דיווחים עצמאיים.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "One TheMarker article (Hagai Amit, 26 Dec 2026) on two homepages, not independent reports. Scope: only the visible text was audited. The subhead also lists buying trucks from Europe instead of the US, tankers from Israel Aerospace Industries, and redefining the reserve system; no figures for these are visible, so they got no verdict. Correction to the skeleton: the visible intro does not have both officials denying any basis. One says they know of no Defense Ministry work; the other says documents with the figure circulated but were 'quite baseless'. The intro does not explicitly map quotes to sources; they were matched by order. Article quotes come via a fetch tool that summarizes pages, not from raw HTML (a direct download was blocked by session permissions). Bizportal pages returned 403.",
+  "primary_source_url": "https://img.mako.co.il/2026/12/09/beitenu.pdf",
+  "primary_source_access": "full text read: 7-page supplementary agreement (9 Dec 2026), PDF hosted by mako; defense clause 2(ח)(1) on pp. 4-5. Not an official Knesset copy (none located). No public source located for the drone cost or for the documents behind the 185bn figure.",
+  "supporting_urls": [
+    "https://www.mako.co.il/news-politics/2026_q4/Article-dfd1e14a9d952a1026.htm",
+    "https://www.mako.co.il/news-money/2026_q4/Article-8a9850c8a8b52a1026.htm",
+    "https://www.calcalist.co.il/local_news/article/s1630mwlql",
+    "https://www.calcalist.co.il/local_news/article/b1odsfij7g",
+    "https://www.calcalist.co.il/local_news/article/hyodv1sgml",
+    "https://www.globes.co.il/news/article.aspx?did=1001567412",
+    "https://en.globes.co.il/en/article-Treasury-stunned-by-coalition-military-spending-pact-1001567176",
+    "https://www.maariv.co.il/economy/israel/article-1399896",
+    "https://www.ice.co.il/local-news/news/article/1141156",
+    "https://www.themarker.com/news/security/2026-12-13/ty-article/.premium/000001a2-6ef1-d313-adbb-6ff91de10000",
+    "https://www.calcalist.co.il/local_news/article/hjph4xixqg"
+  ]
+}

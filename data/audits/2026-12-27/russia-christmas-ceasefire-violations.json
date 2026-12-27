@@ -1,0 +1,48 @@
+{
+  "slug": "russia-christmas-ceasefire-violations",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "kan",
+      "rank": 3,
+      "headline": "צבא אוקראינה: רוסיה הפרה את הפסקת האש של חג המולד 7,383 פעמים, אזרח אחד נהרג ו-12 נפצעו",
+      "url": "https://www.kan.org.il/content/kan-news/global/1133949/",
+      "body_ok": 1,
+      "body_note": "Full text extracted. Attributed to Ukraine's army/General Staff: Russia allegedly violated the Christmas ceasefire 7,383 times; 1 civilian killed, 12 wounded."
+    }
+  ],
+  "primary_source_type": "Ukrainian General Staff/army statement",
+  "claims": [
+    {
+      "claim_he": "צבא אוקראינה: רוסיה הפרה את הפסקת האש של חג המולד 7,383 פעמים",
+      "claim_en": "Ukraine's army: Russia violated the Christmas ceasefire 7,383 times",
+      "source_figure": "General Staff, Telegram, 26 Dec 2026: 7,383 violations in the 48-hour ceasefire (6,213 UAV strikes + 1,041 shellings + 129 assault actions). The post says it ended 25 Dec 23:01 Kyiv time; media give the start as 23 Dec 23:01.",
+      "verdict": "accurate",
+      "note": "Accurate as an attributed quotation: the number matches the General Staff post and its components sum to 7,383. This is one belligerent's claim, not an established tally: the post gives no counting method, no independent corroboration was found, and Kyiv Post says it could not verify the figures. Most of the count (84%) is individual drone strikes. Russia makes a mirror claim: its Defence Ministry reported 3,210 Ukrainian violations in 24 hours on 25 Dec, and 5,924 for the whole truce (the latter found only via Yeni Safak), while saying the ceasefire was largely observed. No Russian rebuttal of the specific 7,383 figure was found. The headline does not state the 48-hour window.",
+      "outlet": "kan"
+    },
+    {
+      "claim_he": "אזרח אחד נהרג ו-12 נפצעו",
+      "claim_en": "One civilian was killed and 12 were wounded",
+      "source_figure": "General Staff: 1 civilian killed, 12 injured, plus an unspecified number of Ukrainian soldiers killed. Ukrainian regional authorities: 3 killed in Donetsk region alone (2 on 24 Dec, 1 on 25 Dec); at least 14 injured in Donetsk (6), Kherson (4) and Zaporizhzhia (4), as compiled by ZMINA on 25 Dec.",
+      "verdict": "imprecise",
+      "note": "Matches the General Staff post, so Kan's quotation is faithful, but the figure appears too low against Ukraine's own regional authorities. Donetsk officials and police reported two residents killed on 24 Dec (Sloviansk, Malotaranivka), and prosecutors a 58-year-old man killed by an FPV drone at 12:10 on 25 Dec; all fall inside the truce window. Freeradio noted the discrepancy and says neither body explained it. The headline also omits the General Staff's statement that soldiers were killed; whether Kan's body text mentions it could not be checked.",
+      "outlet": "kan"
+    }
+  ],
+  "summary_he": "כאן דיווח, בשם צבא אוקראינה, שרוסיה הפרה את הפסקת האש של חג המולד 7,383 פעמים, ושאזרח אחד נהרג ו-12 נפצעו. המקור הראשוני אותר: הודעת המטה הכללי האוקראיני בטלגרם מ-26 בדצמבר, והמספרים בכותרת זהים למופיע בה. הספירה מתייחסת ל-48 שעות, מ-23 בדצמבר ב-23:01 עד 25 בדצמבר ב-23:01 שעון קייב, וכוללת 6,213 תקיפות כטב\"מים, 1,041 הפגזות ו-129 פעולות הסתערות. זוהי טענה של צד לוחם אחד: ההודעה אינה מפרטת את שיטת הספירה, ולא נמצא לה אימות עצמאי. גם רוסיה מאשימה את אוקראינה באלפי הפרות: 3,210 ביממה אחת לפי משרד ההגנה הרוסי, ו-5,924 בכל התקופה לפי דיווח בעיתון הטורקי יני שפק. לא נמצאה תגובה רוסית ישירה למספר 7,383. נתון הנפגעים מצוטט נכון, אך נראה נמוך מדי לעומת דיווחי הרשויות המקומיות באוקראינה עצמה. אלה דיווחו על שלושה הרוגים במחוז דונצק לבדו בזמן הפסקת האש, ועל 14 פצועים לפחות בשלושה מחוזות כבר ב-25 בדצמבר; הפער לא הוסבר. המטה הכללי ציין גם שנהרגו חיילים אוקראינים, בלי לנקוב במספר, ופרט זה אינו מופיע בכותרת. גוף הכתבה בכאן נחסם לגישה בזמן הבדיקה, ולכן נבדקה הכותרת בלבד.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Skeleton written before subagent audit. This is a one-sided wartime claim (Ukraine about Russia) -- verify against Ukrainian General Staff's own published statement (exact figure, time window covered) and check for independent corroboration or Russian denial; note the figure's a claim, not an undisputed tally. AUDIT: Kan article returned HTTP 403 to both WebFetch and the repo's fetch_html on 2026-12-27, so the verdicts cover the headline and skeleton body_note only; omissions in the body were not judged. Yeni Safak is the only source found for Russia's 5,924 total; the ministry's own statement was not located.",
+  "primary_source_url": "https://t.me/GeneralStaffZSU/43281",
+  "primary_source_access": "full text read (official Telegram post, Ukrainian, 2026-12-26T04:32:47Z)",
+  "supporting_urls": [
+    "https://www.kyivpost.com/post/94001",
+    "https://en.yenisafak.com/world/russia-ukraine-christmas-ceasefire-expires-amid-claims-3727190",
+    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+    "https://freeradio.com.ua/rosiiany-ponad-7-tysiach-raziv-porushyly-peremyruia-na-donechchyni-troie-zahyblykh-za-dva-dni/",
+    "https://interfax.com.ua/news/general/1257860.html",
+    "https://zmina.info/news/popry-peremyrya-u-nich-na-25-grudnya-cherez-rosijski-obstrily-zagynulo-dvoye-shhe-14-poraneni/",
+    "https://tsn.ua/ukrayina/rosiiany-ne-dotrymalysia-peremyria-posered-dnia-vbyly-cholovika-prosto-na-dorozi-3252907.html"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "israel-crime-index-2026",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 5,
+      "headline": "זו בירת הסמים של ישראל, ואיפה הכי הרבה פריצות? האלימות, הגניבות והפריצות בנתונים המעודכנים של שנת 2026",
+      "url": "https://www.ynet.co.il/news/article/sk2yshww7g",
+      "body_ok": 1,
+      "body_note": "Full body extracted via fetch. Madlan (real-estate co.) analyzed Israel Police crime data Jan-Sep 2026 vs 2025, by neighborhood: drug offenses, burglary, car theft, violence, property crime. Key claims: Hadar HaCarmel (Haifa) 'drug capital', 149 drug offenses (108 last yr); Kiryat Nordau Netanya burglary 12->57; Katamon Jerusalem car theft 9->29 ('largest jump nationally'); Beersheba Neighborhood D highest violent offenses 272 (down from 321); Lev Tel Aviv leads property crime 738->854."
+    }
+  ],
+  "primary_source_type": "police crime statistics, analyzed by a real-estate data company (Madlan)",
+  "claims": [
+    {
+      "claim_he": "הזינוק הכי גדול בגניבות רכב מבין כל השכונות בישראל היה בקטמון בירושלים, מ-9 ל-29",
+      "claim_en": "The biggest jump in car thefts of any neighborhood in Israel was in Katamon, Jerusalem, from 9 to 29",
+      "source_figure": "Katamon as reported: +20, about 3.2x (+222%). Ynet's own table: Kiryat HaSharon, Netanya 40->88 (+48); Segula industrial zone, Petah Tikva 36->72 (+36). Madlan/ynet index, car-theft increase ranking: Ramat Beit HaKerem, Jerusalem +1,400% (15 thefts in 2026), and all ten entries at +300% or more; Katamon is not listed",
+      "verdict": "contradicted",
+      "note": "Katamon is not first by absolute increase or by percentage, according to the article's own table and the index it links to. The article states no other criterion, such as a minimum base, that would make it first. The 9->29 figure itself is close to the police records if 'Katamon' means the Katamonim/Gonenim areas (our sum: 9->28); the areas named Old Katamon give 4->10. That mapping is our inference.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בירת הסמים של ישראל היא חיפה, וליתר דיוק הדר הכרמל (גם בכותרת: \"זו בירת הסמים של ישראל\")",
+      "claim_en": "Israel's drug capital is Haifa, more precisely Hadar HaCarmel (also the headline: 'This is Israel's drug capital')",
+      "source_figure": "Police records, drug offences Jan-Sep 2026: Tel Aviv-Yafo 1,485 (1,055 cases), Jerusalem 831 (601), Haifa 564 (435). By neighborhood in Madlan's index: Hadar HaCarmel 149, Hadar Elyon 91, HaTikva 86",
+      "verdict": "overstated",
+      "note": "The neighborhood ranking holds, but only by raw count. As a city, Haifa is not first: Tel Aviv has about 2.6 times as many recorded drug offences, and more per resident using approximate populations of 467,000 and 290,000. The ranking is not adjusted for population. Drug records also depend on police enforcement, so they do not directly measure drug activity. About 40% of 2026 drug records (5,389 of 13,425) carry no statistical area and cannot enter any neighborhood ranking.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בהדר הכרמל נמנו 149 עבירות סמים השנה לעומת 108 בשנה שעברה",
+      "claim_en": "Hadar HaCarmel recorded 149 drug offences this year versus 108 last year",
+      "source_figure": "Police records, six Hadar statistical areas, Jan-Sep: 108 -> 149 offences; 90 -> 108 distinct case files",
+      "verdict": "accurate",
+      "note": "Reproduced exactly from the raw police dataset. The figure counts offences, and one case file can hold several. Counted by case files the rise is 20%, not 38%.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בהדר עליון 91 עבירות סמים לעומת 9 בשנה שעברה, זינוק של יותר מפי 10",
+      "claim_en": "Hadar Elyon had 91 drug offences versus 9 last year, a more than tenfold jump",
+      "source_figure": "Police records, two Hadar Elyon statistical areas, Jan-Sep: 9 -> 91. Of the 91, 84 are trafficking-category offences (trade, import, export) in one statistical area (Hadar Elyon West) in one quarter (Q2 2026)",
+      "verdict": "accurate",
+      "note": "Reproduced exactly. The concentration in one offence type, area and quarter is not mentioned in the article. It may fit a focused enforcement operation rather than a steady rise, but the data do not show the reason. The article does qualify the figure: 'at least according to police data'.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בגזרת גניבות הרכב המגמה מעורבת",
+      "claim_en": "In car theft the trend is mixed",
+      "source_figure": "Police records, vehicle theft nationwide, Jan-Sep: 13,408 -> 11,231 (-16.2%). Tel Aviv-Yafo 1,820 -> 1,655; Netanya 437 -> 380; Jerusalem 780 -> 841",
+      "verdict": "cherry_picked",
+      "note": "The description fits the ten hotspots in the table, but the article never says that car theft fell about 16% nationally in the same dataset. It also omits that Netanya, cited for a jump in one neighborhood, fell overall. The rise in Jerusalem is real (+7.8%).",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "גניבות רכב: פסגת זאב 145 ל-151, קריית השרון בנתניה יותר מפי 2 ל-88, סגולה 36 ל-72, בגילה ובהר חומה יותר מפי 3",
+      "claim_en": "Car thefts: Pisgat Ze'ev 145 to 151, Kiryat HaSharon in Netanya more than doubled to 88, Segula 36 to 72, Gilo and Har Homa more than tripled",
+      "source_figure": "Police records summed by area name, Jan-Sep: Pisgat Ze'ev 146 -> 152; Segula 37 -> 74; Gilo 14 -> 45; Har Homa 5 -> 15; Kiryat HaSharon 29 -> 81 (three areas). Madlan index: Pisgat Ze'ev 151, Kiryat HaSharon 88",
+      "verdict": "accurate",
+      "note": "Small differences are expected because Madlan draws its own neighborhood boundaries. Har Homa comes out at exactly three times in our sum, not more, and from a base of only 5 thefts.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בקריית נורדאו בנתניה זינקו הפריצות לבתים מ-12 ל-57, כמעט פי 5, המקום הראשון בארץ",
+      "claim_en": "Home burglaries in Kiryat Nordau, Netanya jumped from 12 to 57, almost fivefold, the highest in the country",
+      "source_figure": "Police records, burglary of a dwelling, four Kiryat Nordau areas, Jan-Sep: 12 -> 57 (4.75x). Madlan index: 57, rank 1. Netanya overall 187 -> 262",
+      "verdict": "accurate",
+      "note": "Reproduced exactly, and the rise appears in all four areas. First place is by number of burglaries, not per household. Nationwide, home burglaries were almost flat: 4,452 -> 4,501 (+1.1%), which the article does not say.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "פרט לשתי שכונות, בכל יתר שמונה השכונות המובילות בפריצות נרשמה עלייה; במרכז העיר צפון נתניה 50 לעומת 40",
+      "claim_en": "All but two of the ten neighborhoods with the most burglaries saw a rise; Netanya's city-center north had 50 versus 40",
+      "source_figure": "Ynet/Madlan table: eight of ten rose; Lev Tel Aviv 47 -> 39 and Yad Eliyahu 38 -> 35 fell. City-center north, Netanya: 41 -> 50",
+      "verdict": "imprecise",
+      "note": "The eight-of-ten statement is right. The text gives 40 for Netanya city-center north in 2025 while the table in the same article gives 41, a minor inconsistency.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "ברמת שלמה עלו הפריצות מ-3 ל-18, ברובע ג' באשדוד מ-3 ל-16 ובנאות שקד בנתניה מ-4 ל-20",
+      "claim_en": "Burglaries rose from 3 to 18 in Ramat Shlomo, 3 to 16 in Ashdod's Quarter 3 and 4 to 20 in Neot Shaked, Netanya",
+      "source_figure": "Police records: Ramat Shlomo 3 -> 18; Neot Shaked 4 -> 20. Madlan index: Ashdod Quarter 3, 16 burglaries, +433%",
+      "verdict": "accurate",
+      "note": "Two were reproduced from the raw records, the Ashdod figure from the index only. The multiples rest on bases of 3-4 incidents, so they are volatile.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "כל השכונות \"המובילות\" בעבירות רכוש הן תל-אביביות",
+      "claim_en": "All the 'leading' neighborhoods in property crime are in Tel Aviv",
+      "source_figure": "Ynet/Madlan table: places 1-6 are in Tel Aviv, but Petah Tikva city center ties for sixth (513), followed by Netanya city-center north (489), Bat Yam north-west (489) and Beersheba Neighborhood C (451)",
+      "verdict": "imprecise",
+      "note": "True of the top five. Four of the ten neighborhoods in the article's own table are in other cities, one of them level with sixth place. The article does note that most of these are business areas, which inflates counts relative to residents.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "בלב תל אביב עלו עבירות הרכוש מ-738 ל-854, למרות ירידה בפריצות ובגניבות הרכב; עלייה גם בכרם התימנים, בשרונה ובדרום רוטשילד",
+      "claim_en": "Property offences in Lev Tel Aviv rose from 738 to 854 despite fewer burglaries and car thefts; Kerem HaTeimanim, Sarona and South Rothschild also rose",
+      "source_figure": "Ynet/Madlan table: Lev Tel Aviv 738 -> 854, burglaries 47 -> 39, car thefts 69 -> 60; Kerem HaTeimanim 570 -> 622; Sarona 603 -> 615; South Rothschild 558 -> 564. Index confirms the 2026 values",
+      "verdict": "accurate",
+      "note": "Matches Madlan's data. We could not rebuild these totals from the raw records, because Madlan's boundaries for these neighborhoods do not follow the police area names. The rises in Sarona and South Rothschild are only 2% and 1%.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "שכונה ד' בבאר שבע ראשונה בעבירות אלימות, 272 לעומת 321 בשנה שעברה, ואחריה הדר הכרמל עם 247",
+      "claim_en": "Beersheba's Neighborhood D ranks first in violent offences, 272 versus 321 last year, followed by Hadar HaCarmel with 247",
+      "source_figure": "Madlan index: 272 (rank 1) and 247 (rank 2). Police records, assault plus grievous bodily harm: Neighborhood D 318 -> 271; Hadar HaCarmel 231 -> 235",
+      "verdict": "accurate",
+      "note": "Ranking and direction hold; the small gaps likely come from which offence types Madlan counts as violence. The ranking is by count, not per resident.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "הנתונים מגלים אילו שכונות הן הכי מסוכנות בישראל",
+      "claim_en": "The data reveal which neighborhoods are the most dangerous in Israel",
+      "source_figure": "The article's tables rank by number of offences. The index's own per-1,000-resident ranking is led by South Rothschild (338) and Kerem HaTeimanim (177), and by a neighborhood in Eilat (151); the index warns of a bias against neighborhoods with many businesses relative to residents",
+      "verdict": "overstated",
+      "note": "Counts favour large neighborhoods, and per-resident rates favour business and nightlife areas, so neither directly measures danger to residents. The article mentions the business effect for property crime, but does not say that its rankings are unadjusted for population or repeat the index's warning.",
+      "outlet": "ynet"
+    },
+    {
+      "claim_he": "מנכ\"ל מדלן: בפתח תקווה ירידה של כ-2% אך במרכז העיר עלייה של כ-13%; תל אביב יציבה ובלב העיר עלייה של כ-10%",
+      "claim_en": "Madlan's CEO: Petah Tikva down about 2% but its center up about 13%; Tel Aviv stable while its heart is up about 10%",
+      "source_figure": "Madlan index: Petah Tikva center +12.8%, Lev Tel Aviv +10.2%. Police records: Petah Tikva offences mapped to an area 6,281 -> 6,131 (-2.4%), all offences 6,637 -> 6,673 (+0.5%); Tel Aviv-Yafo 27,849 -> 27,700 (-0.5%)",
+      "verdict": "accurate",
+      "note": "The Petah Tikva decline holds for offences that can be assigned to an area. With unmapped offences included the city is essentially flat (+0.5% in offences, -1.3% in case files).",
+      "outlet": "ynet"
+    }
+  ],
+  "summary_he": "הטעות הבולטת בכתבת ynet היא הקביעה שהזינוק הגדול בארץ בגניבות רכב היה בקטמון בירושלים, מ-9 ל-29. לפי הטבלה בכתבה עצמה, בקריית השרון בנתניה העלייה הייתה גדולה יותר, מ-40 ל-88, ולפי מדד הפשיעה של מדלן ו-ynet יש שכונות עם עלייה גבוהה יותר גם באחוזים. גם התואר \"בירת הסמים\" מוגזם: הדר הכרמל אכן ראשונה במספר עבירות הסמים בין השכונות, אך כעיר חיפה רחוקה מהמקום הראשון. בתל אביב נרשמו בינואר-ספטמבר 2026 כ-1,485 עבירות סמים, לעומת 564 בחיפה. הכתבה מתארת מגמה \"מעורבת\" בגניבות הרכב, אך לא מציינת שבכל הארץ הן ירדו בכ-16%, מ-13,408 ל-11,231. רוב המספרים עצמם מדויקים: בנתוני המשטרה הגולמיים שוחזרו במדויק 12 ל-57 פריצות בקריית נורדאו, 108 ל-149 עבירות סמים בהדר הכרמל ו-9 ל-91 בהדר עליון. עם זאת, 84 מתוך 91 העבירות בהדר עליון הן עבירות סחר שנרשמו ברבעון אחד ובאזור סטטיסטי אחד, פרט שלא הוזכר בכתבה. ההשוואה בין השנים הוגנת, משום שבשתיהן נבדקו שלושת הרבעונים הראשונים. הדירוגים בכתבה מבוססים על מספר עבירות ולא על שיעור ביחס לאוכלוסייה, ולכן אינם מלמדים ישירות היכן מסוכן יותר לגור.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Skeleton written before subagent audit. Verify: police-data attribution accurate, 'drug capital' ranking methodology, whether YoY comparisons are like-for-like (partial-year data), any cherry-picked neighborhoods. | Audit completed 2026-12-27. Police attribution is correct and the year-over-year comparison is like-for-like (Q1-Q3 in both years, from files generated together). Madlan's exact neighborhood boundaries and offence groupings are not published in what we read, so sums by police area name are approximate except where noted as exact. Per-neighborhood index pages were not queried because they sit behind a captcha check; index figures come from its national rankings feed. The claims about when the government site stopped and resumed publishing were not judged (process, not data analysis). The article opens by linking the figures to a change of minister; that is commentary and was not judged.",
+  "primary_source_url": [
+    "https://data.gov.il/dataset/crime_records_data",
+    "https://israelcrimedata.ynet.co.il/"
+  ],
+  "primary_source_access": "Police dataset read in full through the data.gov.il datastore API: 2026 file (296,960 records, Q1-Q3) and 2025 file (398,606 records, of which 300,939 in Q1-Q3), both updated 2026-12-13. The Madlan/ynet index was read for its national and category rankings. No separate Madlan press release was found.",
+  "supporting_urls": [
+    "https://www.ynet.co.il/news/article/sk2yshww7g",
+    "https://e.infogram.com/c60e1fa6-494d-4b8c-af93-e80009679795",
+    "https://e.infogram.com/02800f74-dfb5-4405-b10f-4657f94b5611",
+    "https://e.infogram.com/e6b12f2c-d221-4842-b0d1-ffb904509450",
+    "https://e.infogram.com/16064ec4-589d-4356-ad8f-9b8ee52ce03a",
+    "https://e.infogram.com/479f937c-f57e-4104-8f09-331115345880"
+  ]
+}

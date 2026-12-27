@@ -1,0 +1,41 @@
+{
+  "slug": "arab-society-homicides-225",
+  "date": "2026-12-27",
+  "status": "complete",
+  "headline_cluster": [
+    {
+      "outlet": "kan",
+      "rank": 2,
+      "headline": "בן 20 נדקר למוות סמוך לנצרת; 225 נרצחים בחברה הערבית מתחילת השנה",
+      "url": "https://www.kan.org.il/content/kan-news/local/1133999/",
+      "body_ok": 0,
+      "body_note": "Fetch blocked (HTTP 403, both WebFetch and curl with browser UA). Only the homepage headline text is available: claims 225 people killed/murdered in Arab society since the start of the year, alongside report of a fresh stabbing death near Nazareth."
+    }
+  ],
+  "primary_source_type": "likely an NGO/institutional running tally (e.g. the Abraham Initiatives) of violence deaths in Arab society",
+  "claims": [
+    {
+      "claim_he": "225 נרצחים בחברה הערבית מתחילת השנה",
+      "claim_en": "225 murdered in Arab society since the start of the year",
+      "source_figure": "יוזמות אברהם, 26.12.2026: 224 ערבים 'קיפחו את חייהם בנסיבות הקשורות לפשיעה ולאלימות' מתחילת 2026 (213 אזרחים ו-11 תושבים), ובהם 10 ש'נורו בידי שוטרים'. לאחר הדקירה באותו יום פורסם בסרוגים 225 בניסוח זהה (בכתבה זו ללא ייחוס מפורש לארגון), לעומת 251 בתקופה המקבילה אשתקד.",
+      "verdict": "imprecise",
+      "note": "המספר 225 תואם את המעקב, אך הקטגוריה 'נרצחים' צרה מהגדרת הארגון: הספירה היא של מי שקיפחו את חייהם בנסיבות פשיעה ואלימות, והפירוט שלה מונה גם 10 שנורו בידי שוטרים, שאינם מסווגים בהכרח כנרצחים. ייתכן שגוף הכתבה מסביר זאת; הוא לא היה נגיש. הייחוס של הנתון בכאן ליוזמות אברהם הוא הסקה מהתאמת המספר והמועד. ספירה נפרדת של 'הארץ', המוגדרת כנרצחים, עמדה על 221 ב-22.12.2026, כך שסדר הגודל אינו שנוי במחלוקת בין שני המעקבים.",
+      "outlet": "kan"
+    }
+  ],
+  "summary_he": "הכותרת של כאן קובעת כי 225 בני אדם נרצחו בחברה הערבית מתחילת השנה. גוף הכתבה היה חסום, ולכן נבדקה הכותרת בלבד. המספר תואם את המעקב השוטף של ארגון יוזמות אברהם: ב-26 בדצמבר 2026 דווח בשמו על 224 קורבנות, ולאחר הדקירה באותו יום פורסם באתר סרוגים המספר 225. אולם הארגון אינו מגדיר את כולם כ\"נרצחים\", אלא כמי ש\"קיפחו את חייהם בנסיבות הקשורות לפשיעה ולאלימות\". בפירוט של 224 הקורבנות מופיעים גם 10 בני אדם שנורו בידי שוטרים, וכן 11 תושבים שאינם אזרחים. המשטרה מתחה בפברואר ביקורת על הכללת הרוגים מירי שוטרים בספירה, והארגון השיב שדבריה אינם מדויקים ומציגים תמונה חלקית. מעקב נפרד של \"הארץ\" מנה 221 נרצחים בחברה הערבית נכון ל-22 בדצמבר, כך שסדר הגודל דומה גם שם. לכן הטענה סווגה כלא מדויקת: המספר נכון לפי המעקב, אך המילה \"נרצחים\" צרה מהקטגוריה שנספרה. אתר הארגון עצמו לא נפתח לקריאה, והנתונים העדכניים נלקחו מדיווחים בתקשורת על עדכוניו. לא נמצא נתון משטרתי רשמי לסוף דצמבר, וגם לא הגדרה מפורשת של הארגון בשאלה אם הרוגי פיגועים נכללים בספירה.",
+  "audit_model": "claude-opus-5-6",
+  "notes": "Skeleton written before subagent audit. Body unreachable -- audit only the headline's '225' claim via web search for the primary tracker (Abraham Initiatives weekly/annual count is the most likely source) as of late Dec 2026, and check whether 'נרצחים' (murdered) vs 'victims of violent death' is used consistently, and whether the methodology (e.g. excludes terror attacks, includes gang violence) matches what the headline implies. | AUDIT: Kan URL retried once, 403. Unresolved: whether the tracker excludes terror victims (no explicit definition found); no late-December police figure found (a search excerpt from Israel Hayom article 21508859 mentioned 166 for 2026, but the page returned 403 and its as-of date is unverified, so it was not used). Reports differ on the stabbing's location (Srugim: Ilut; Times of Israel: Eilabun); out of scope.",
+  "primary_source_url": "https://abrahaminitiatives.org.il/",
+  "primary_source_access": "Tracker's own site returned no readable content; no 2026 count page was read on it. The tracker's figures and breakdown were read second-hand in press reports of its updates (Srugim, Times of Israel, Zman Israel, Davar). Its own Knesset position paper (PDF dated 2026-11-29) was read directly: 213 since the start of 2026, 'קיפחו את חייהם... בנסיבות של אלימות ופשיעה'.",
+  "supporting_urls": [
+    "https://www.srugim.co.il/101020016-%D7%94%D7%90%D7%9C%D7%99%D7%9E%D7%95%D7%AA-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%99-%D7%91%D7%9F-20-%D7%A0%D7%A8%D7%A6%D7%97-%D7%91%D7%93%D7%A7%D7%99%D7%A8%D7%95%D7%AA",
+    "https://www.srugim.co.il/101019999-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%A8%D7%A6%D7%97-%D7%91%D7%A0%D7%92%D7%91-%D7%96%D7%94-%D7%9E%D7%A1%D7%A4%D7%A8-%D7%94%D7%A7%D7%95%D7%A8%D7%91%D7%A0%D7%95%D7%AA-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%AA",
+    "https://timesofisrael.com/man-killed-toddler-wounded-in-separate-shootings-in-small-negev-bedouin-town",
+    "https://www.zman.co.il/live/752639/",
+    "https://www.davar1.co.il/707778/",
+    "https://www.zman.co.il/live/662675/",
+    "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/000001a2-9f66-dcd0-adbf-9f77dc7d0000",
+    "https://fs.knesset.gov.il/26/Committees/26_cs_bg_16552411.pdf"
+  ]
+}
