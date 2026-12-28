@@ -1,0 +1,104 @@
+{
+  "slug": "pentagon-rand-report-iran-war",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/news/article/s1ze22rzml",
+      "rank": 1,
+      "body_ok": 1
+    },
+    {
+      "outlet": "n12",
+      "url": "https://www.mako.co.il/news-world/2026_q4/Article-ec1b16d0668b2a1033.htm",
+      "rank": 3,
+      "body_ok": 1
+    },
+    {
+      "outlet": "walla",
+      "url": "https://news.walla.co.il/news/world/383968064",
+      "rank": 8,
+      "body_ok": 0
+    },
+    {
+      "outlet": "haaretz",
+      "url": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000",
+      "rank": 4,
+      "body_ok": 0
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+    "name": "The New York Times (Swan, Entous, Jaffe, Haberman), 27.12.2026: Secret report found Air Force was unprepared for Iran war",
+    "notes": "nytimes.com itself was not fetchable (403). Text was read from the bylined NYT syndication in the Philadelphia Inquirer ('This article originally appeared in the New York Times'): https://inquirer.com/news/nation-world/iran-war-air-force-secret-report-unprepared-response-munitions-us-israel-trump-netanyahu-china-20261227.html . The syndicated copy may differ slightly from the live NYT version. The Defense Post, summarizing the NYT, gives the same figures. The RAND report itself is unpublished; RAND told the NYT it did not provide the material and cannot comment on its authenticity. The audit therefore tests fidelity to the NYT, not the truth of the report. Walla body not reachable (URL redirects to homepage); Haaretz body paywalled (subtitle and photo caption only)."
+  },
+  "claims": [
+    {
+      "claim_he": "טראמפ ונתניהו הכתיבו לוחות זמנים שפגעו בהיערכות – כממצא של דו\"ח RAND",
+      "claim_outlet": "haaretz",
+      "claim_source_quote_or_paraphrase": "NYT: 'not enough time because of Trump and Netanyahu's accelerated timeline' - attributed to 'current and former officials', 'fleshing out the context'. On the RAND report: 'It did not name or criticize specific civilian leaders or military officers.'",
+      "verified_figure": "הקשר הסיבתי מופיע ב-NYT, אך מפי גורמים רשמיים בהווה ובעבר ולא כממצא של RAND",
+      "verdict": "misinterpreted",
+      "note_he": "כותרת המשנה מייחסת לדו\"ח RAND טענה שה-NYT מביא מפי גורמים רשמיים. לפי ה-NYT הדו\"ח לא נקב בשמות ולא מתח ביקורת על מנהיגים אזרחיים מסוימים, ורק הזכיר בדרך אגב 'מיקרו-ניהול' מצד הדרג העליון. הטענה עצמה אינה המצאה של הארץ. גוף הכתבה חסום בתשלום, וייתכן שהייחוס מדויק בו."
+    },
+    {
+      "claim_he": "בפחות משישה שבועות השתמש חיל האוויר בכמות חימושים כפולה מזו שנחזתה",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "NYT: 'In less than six weeks, the Air Force burned through twice as many munitions as forecast by Central Command'",
+      "verified_figure": "פי שניים מתחזית CENTCOM, בפחות משישה שבועות",
+      "verdict": "accurate",
+      "note_he": "תואם למקור, כולל ציון פיקוד המרכז כבעל התחזית. לפי ה-NYT הדו\"ח לא פירט באילו חימושים מדובר; ynet מציין זאת."
+    },
+    {
+      "claim_he": "החימוש אזל מהר מהצפוי (כותרת)",
+      "claim_outlet": "walla",
+      "claim_source_quote_or_paraphrase": "NYT: 'the rate at which the United States depleted its stores'; 'burned through twice as many munitions as forecast'",
+      "verified_figure": "צריכה כפולה מהתחזית; ה-NYT אינו מדווח שהמלאי נגמר",
+      "verdict": "imprecise",
+      "note_he": "הקצב המהיר מהצפוי נכון, אך 'אזל' עלול להתפרש כמלאי שנגמר. נבדקה הכותרת בלבד; גוף הכתבה לא היה נגיש."
+    },
+    {
+      "claim_he": "יידרשו 5 עד 10 שנים לחדש את מלאי הנשק ההתקפי לרמה הנדרשת למלחמה מול סין",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "NYT: 'five to 10 years to replenish the offensive weapons expended in the first weeks ... to the level where the military would have the armaments necessary to successfully fight any war against China'",
+      "verified_figure": "5–10 שנים; חימושים התקפיים, בדגש על JASSM וחלק מטילי האוויר-אוויר",
+      "verdict": "accurate",
+      "note_he": "הטווח, סוג החימוש ורף הייחוס (מלחמה מול סין) תואמים למקור בגוף שתי הכתבות."
+    },
+    {
+      "claim_he": "יידרש 'עד עשור' / 'עד עשר שנים' לחידוש המלאים (כותרות וכיתוב תמונה)",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "NYT: 'could take between five and 10 years'",
+      "verified_figure": "5–10 שנים",
+      "verdict": "imprecise",
+      "note_he": "הקצה העליון נכון, אך הרף התחתון (חמש שנים) הושמט. בכותרת N12 הושמט גם שמדובר ברמה הנדרשת למלחמה מול סין, ולא רק בהשלמת מה שנוצל. גוף הכתבות מדויק."
+    },
+    {
+      "claim_he": "הערכת הנזק בבסיס טילים איראני נמשכה יומיים עד שלושה, ובינתיים הבסיס שוקם",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "NYT: 'It took the Air Force two to three days to complete the battle damage assessment. By then, the Iranians had already dug out the missile base and had started using it again.'",
+      "verified_figure": "יומיים עד שלושה, מקרה אחד",
+      "verdict": "accurate",
+      "note_he": "תואם למקור. מדובר באירוע בודד שהדו\"ח מביא כדוגמה, לא במשך ממוצע; ynet מציין 'באחד המקרים'."
+    },
+    {
+      "claim_he": "שיבושים בתקשורת נמשכו עד יממה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "NYT: 'communications blackouts that lasted up to 24 hours'",
+      "verified_figure": "עד 24 שעות",
+      "verdict": "accurate",
+      "note_he": "תואם למקור. זהו משך מרבי, לא טיפוסי."
+    },
+    {
+      "claim_he": "בתקופה שנבחנה בדוח ביצע הצבא האמריקני יותר מ-12 אלף תקיפות נגד איראן",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "NYT: 'The RAND study was conducted during a period when the military ... conducted more than 12,000 strikes against Iran'",
+      "verified_figure": "יותר מ-12,000 תקיפות של הצבא האמריקני",
+      "verdict": "accurate",
+      "note_he": "המספר מופיע במפורש ב-NYT ואינו הגזמה. הוא מובא כרקע של העיתון ולא יוחס במפורש ל-RAND, ומתייחס לצבא האמריקני כולו ולא לחיל האוויר לבדו. ynet שומר על ההבחנה."
+    }
+  ],
+  "verdict_summary_he": "הטעות המשמעותית ביותר היא בכותרת המשנה של הארץ: היא מציגה כממצא של דו\"ח RAND את הטענה שטראמפ ונתניהו הכתיבו לוחות זמנים שפגעו בהיערכות. ב-NYT הטענה מופיעה, אך מפי גורמים רשמיים בהווה ובעבר, והעיתון מציין שהדו\"ח עצמו לא נקב בשמות ולא ביקר מנהיגים אזרחיים מסוימים. גוף הכתבה בהארץ חסום בתשלום, ולכן הממצא נוגע לכותרת המשנה בלבד. הנתונים המספריים בגוף הכתבות של ynet ו-N12 תואמים למקור: צריכת חימושים כפולה מתחזית CENTCOM בפחות משישה שבועות, 5–10 שנים לבניית המלאי לרמה הנדרשת מול סין, והערכת נזק של יומיים עד שלושה. גם שני הנתונים שהופיעו רק ב-ynet, שיבושי תקשורת של עד יממה ויותר מ-12 אלף תקיפות, מופיעים במפורש ב-NYT. הכותרות פחות מדויקות: 'עד עשור' ב-ynet ו'עד עשר שנים' ב-N12 משמיטות את הרף התחתון של חמש שנים. כותרת וואלה, 'החימוש אזל', עלולה להתפרש כאילו המלאי נגמר, בעוד שהמקור מדבר על צריכה כפולה מהתחזית; גוף הכתבה לא היה נגיש. אתר ה-NYT היה חסום, והבדיקה נעשתה מול הנוסח שפורסם בפילדלפיה אינקוויירר בקרדיט ל-NYT. דו\"ח RAND עצמו לא פורסם ו-RAND לא אישר את אמיתותו, ולכן נבדקה הנאמנות ל-NYT ולא נכונות הדו\"ח.",
+  "note": null
+}

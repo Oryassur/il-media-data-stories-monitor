@@ -1,0 +1,118 @@
+{
+  "slug": "gesher-tensions-index-2026",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-58-see-tensions-between-the-right-and-left-as-the-main-source-of-tension-in-israeli-society-survey",
+      "rank": 3,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "url": null,
+    "name": "מדד המתחים השנתי של ארגון גשר לסיכום 2026 (לזר מחקרים, Panel4All)",
+    "notes": "No public report or press release located: Hebrew and English searches, plus gesher.co.il reports and press pages and its WordPress listing of recent posts, pages and media. Secondary coverage used for cross-checks only: https://www.maariv.co.il/news/politics/article-1402963 ; https://www.i24news.tv/he/news/news/politics/gesher-tension-index-2026 ; https://www.news08.net/israel-social-divide-2026-gesher-survey/ ; https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539 ; 2025 edition: https://news.walla.co.il/item/3814185 . Israel Hayom and bhol.co.il returned 403."
+  },
+  "claims": [
+    {
+      "claim_he": "58% ציינו את המתח בין ימין לשמאל כמתח החזק ביותר, לעומת 45% בסוף 2025; שנה שלישית ברציפות בראש המדד",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "58% of respondents identify them as the strongest source of tension... compared with 45% at the end of 2025... third consecutive year",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 58% במעריב, news08 ו-i24 בעברית; 45% ו'שנה שנייה ברציפות' ב-2025 בוואלה (4.2.2026)",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הנתונים עקביים בין הדיווחים, אך אלה כנראה נשענים על אותה הודעה. הכותרת 'main source' תואמת את הניסוח המדווח ('המתח החזק ביותר'); שלוש הקטגוריות מסתכמות ב-94%, כמצופה בבחירה יחידה. נוסח השאלה עצמו לא נבדק."
+    },
+    {
+      "claim_he": "שיעור הבוחרים במתח הפוליטי זינק ב-13 נקודות אחוז, ל-65% בקרב יהודים שאינם חרדים",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "The share of respondents who chose it jumped 13 percentage points, to 65% among non-Haredi Jews",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): העלייה של 13 נקודות היא בכלל המדגם (45% ל-58%); 65% הוא נתון 2026 של יהודים שאינם חרדים, ללא נתון השוואה לתת-הקבוצה (i24 בעברית, news08)",
+      "verdict": "imprecise",
+      "note_he": "הניסוח באנגלית מחבר שני נתונים שונים ומשתמע ממנו שהעלייה של 13 נקודות היא בקרב יהודים שאינם חרדים. בגרסה העברית של i24 ההפרדה ברורה. הקביעה נשענת על השוואת הנוסחים ועל החשבון, לא על הדוח."
+    },
+    {
+      "claim_he": "בקרב ערבים 44% ציינו את המתח היהודי-ערבי כמרכזי, לעומת 41% שבחרו במתח הפוליטי",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Among Arab respondents, 44%... compared with 41% who chose political tension",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 44% ו-41% (מעריב, i24 בעברית)",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הפער של 3 נקודות קטן בהרבה מטעות הדגימה בתת-מדגם של 150 (כ-8 נקודות, חישוב שלנו), ולכן אינו מבסס סדר ברור. הכתבה אינה מציינת זאת."
+    },
+    {
+      "claim_he": "המתח חרדים-חילונים ירד למקום השלישי עם 12% (מ-31%); המתח יהודים-ערבים עלה למקום השני עם 24% (מ-18%); 18% בקרב יהודים שאינם חרדים ו-17% בקרב חרדים",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "they fall to third place at 12%, while tensions between Jews and Arabs return to second place at 24%, compared with 18% last year",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): נתוני 2026 במעריב; נתוני הבסיס 31% ו-18% גם בוואלה מפברואר 2026",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. בדיקת עקביות: שקלול 18%/17%/44% לפי 351/100/150 נותן 24.3%, תואם ל-24%."
+    },
+    {
+      "claim_he": "מנהיג מאחד יותר: איזנקוט 46%, נתניהו 30%, לא הכריעו 24%, עם פילוחים לפי מגזר וגיל",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "46% chose Eisenkot, 30% chose Netanyahu, and 24% were undecided; 44-33 non-Haredi, 69-11 Arabs, 15-51 Haredim; ages 18-30 33-46, 51+ 53-28",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): נתונים זהים במעריב; הנתונים הכלליים ונתוני הערבים והחרדים גם בג'רוזלם פוסט",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. בדיקת עקביות: שקלול לפי גודל תתי-המדגם נותן איזנקוט 45.4% ונתניהו 30.5%, תואם בקירוב עיגול ל-46%/30%. השאלה השוותה בין שני אישים בלבד, 'מאחד יותר', ואינה מודדת אם מישהו מהם נתפס כמאחד. גודל קבוצות הגיל לא פורסם."
+    },
+    {
+      "claim_he": "54% אינם מרוצים מתוצאות הבחירות ו-40% מרוצים; 70% מהערבים מרוצים ו-87% מהחרדים אינם מרוצים",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "54% of respondents are dissatisfied with the election results, while 40% are satisfied",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): נתונים זהים במעריב; 70% ו-87% גם בג'רוזלם פוסט",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הנתונים אפשריים חשבונית: מתחייב מהם כ-35%-39% מרוצים בקרב יהודים שאינם חרדים, נתון שלא פורסם."
+    },
+    {
+      "claim_he": "הגורם המרכזי לקרע: הקמת הממשלה בתמיכת רע\"ם 31%; דמותו של נתניהו 22% (לעומת 17%); חוק הגיוס והשוויון בנטל 18% (לעומת 28%)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "The formation of the new government with the support of Ra'am was identified as the main cause of division (31%)...",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): נתונים זהים במעריב; 28% ו-17% ל-2025 גם בוואלה",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. 31% הם הגורם המוביל, לא רוב. האפשרות 'ממשלה בתמיכת רע\"ם' משקפת אירוע חדש, ולכן חלק מהירידה של חוק הגיוס עשוי לנבוע משינוי ברשימת התשובות."
+    },
+    {
+      "claim_he": "95% מייחסים לפוליטיקאים אחריות למשבר, 66% רואים בהם אחראים מרכזיים; תקשורת 92%; רשתות חברתיות 89%",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "95% of respondents hold politicians responsible..., and 66% consider them primarily responsible. 92% media, 89% social networks",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): נתונים זהים במעריב, שמוסיף: אחראית מרכזית - תקשורת 48%, רשתות 28%",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הכתבה מביאה את דרגת 'אחראי מרכזי' רק לפוליטיקאים. בלי 48% ו-28% הפער הגדול בין הגורמים נעלם, ו-95/92/89 נראים כמעט שווים. בעברית נכתב '66% מהם', כך שהמכנה (כלל המשיבים או 95%) אינו ודאי."
+    },
+    {
+      "claim_he": "63% סבורים שמערכת הבחירות העמיקה את הקרע החברתי",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "63% believe the election campaign deepened the social divide",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 63% 'במידה רבה או רבה מאוד' (מעריב)",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הכתבה משמיטה את הסף 'במידה רבה או רבה מאוד'; ההשמטה אינה מנפחת את הנתון."
+    },
+    {
+      "claim_he": "61% סבורים שהמצב החברתי הידרדר ב-2026 (לעומת 55% בסיכום 2025), רק 9% סבורים שהשתפר",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "61% believe Israel's social situation deteriorated in 2026, compared with 55%..., only 9% believe it improved",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 61% ו-9% במעריב, וכן 24% ללא שינוי; 55% ל-2025 גם בוואלה",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. העלייה של 6 נקודות קרובה לגבול טעות הדגימה בהשוואה בין שני סקרים (כ-5.7 נקודות, בהנחת מדגם דומה ב-2025)."
+    },
+    {
+      "claim_he": "64% צופים החרפה במתח ימין-שמאל, ושיעור זהה במתח יהודים-ערבים",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "64% expect tensions between the right and the left to intensify, and the same is true of tensions between Jews and Arabs",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 64% בשני המתחים, לעומת 56% ו-59% אשתקד (מעריב)",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. אלה שני נתונים נפרדים שבמקרה זהים, וכך הם מוצגים בכתבה."
+    },
+    {
+      "claim_he": "61% סבורים שהמתח בין הגדרת ישראל כמדינה יהודית להגדרתה כמדינה ישראלית מייצר קרע במידה רבה או רבה מאוד",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "61% believe that the tension... creates a divide to a great or very great extent",
+      "verified_figure": "דיווח משני בלבד (לא מקור ראשוני): 61%; 20% במידה בינונית; 10% במידה מועטה (מעריב)",
+      "verdict": "source_not_found",
+      "note_he": "דוח גשר/לזר עצמו לא אותר. הכתבה שומרת על סולם התשובה המדווח."
+    }
+  ],
+  "verdict_summary_he": "הטעות הבולטת שאותרה היא ניסוחית: i24 באנגלית כותב שהמתח הפוליטי 'זינק ב-13 נקודות אחוז, ל-65% בקרב יהודים שאינם חרדים', אף שהעלייה של 13 נקודות היא בכלל המדגם (45% ל-58%). הטענה הזו סומנה imprecise. הדוח המלא או הודעת גשר המקורית לא אותרו בחיפוש בעברית ובאנגלית ובאתר גשר, ולכן 11 הטענות האחרות סומנו source_not_found ולא accurate. אין בכך סימן שהנתונים שגויים: הם תואמים לדיווחים במעריב, news08, ג'רוזלם פוסט ו-i24 בעברית, אך אלה כנראה נשענים על אותה הודעה ואינם אימות עצמאי. נתוני הבסיס ל-2025 (45%, 31%, 18%, 28%, 17%, 55%) מופיעים גם בדיווח של וואלה מפברואר 2026. הכותרת 'main source of tension' תואמת את הניסוח המדווח, 'המתח החזק ביותר', והתשובות מסתכמות ב-94%, כמצופה בבחירה יחידה. גם החשבון עקבי: שקלול תתי-המדגמים נותן לאיזנקוט 45.4%, לנתניהו 30.5% ולמתח היהודי-ערבי 24.3%, לעומת 46%, 30% ו-24% שפורסמו. בקרב ערבים, הפער 44%-41% קטן מטעות הדגימה בתת-מדגם של 150 (כ-8 נקודות). הכתבה באנגלית משמיטה שהסקר נערך בפאנל אינטרנטי ב-15–17 בדצמבר, ושרק 48% ו-28% רואים בתקשורת וברשתות אחראיות מרכזיות, לעומת 66% לפוליטיקאים.",
+  "note": null
+}

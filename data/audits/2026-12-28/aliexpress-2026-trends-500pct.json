@@ -1,0 +1,110 @@
+{
+  "slug": "aliexpress-2026-trends-500pct",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "n12",
+      "url": "https://www.mako.co.il/news-money/consumer/Article-1a762d7d2d6b2a1034.htm",
+      "rank": 7,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "not_found",
+    "url": null,
+    "name": "AliExpress — סיכום שנת 2026 בישראל (פורסם 27.12.2026)",
+    "notes": "The original AliExpress release was not located in Hebrew/English searches. Its contents were checked only through parallel coverage, which likely derives from the same release and is therefore not independent verification: https://www.ice.co.il/consumerism/news/article/1142885 ; https://www.i24news.tv/he/news/economic/consumption/israelis-aliexpress-purchases-2026 ; https://www.maariv.co.il/economy/consumerism/article-1402834 ; https://www.kikar.co.il/economics/aliexpress-israel-2026-top-products ; https://www.jfeed.com/business-and-economy/aliexpress-israel-2026-shopping-trends ; https://www.strana.co.il/news/?ID=159239&cat=15 . Israel Hayom's report (https://www.israelhayom.co.il/tech/tech-news/article/22151367) returned HTTP 403. Naming: 'בעלי אקספרס' = preposition ב + 'עלי אקספרס' (on AliExpress); not a typo or another company. Verdict 'accurate' means consistent with AliExpress's self-reported figures as carried by other outlets. Pages were read through a summarizing fetch tool."
+  },
+  "claims": [
+    {
+      "claim_he": "הכיסויים המגנטיים לסמארטפונים בראש טבלת הצמיחה השנתית, עם זינוק של יותר מ-500%",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"זינוק של יותר מ-500% בהיקף המכירות הכספי לעומת 2025\"",
+      "verified_figure": "יותר מ-500% בשווי המכירות לעומת 2025, כלומר יותר מפי 6 (אייס, i24NEWS, מעריב, כיכר השבת, JFeed)",
+      "verdict": "accurate",
+      "note_he": "תואם לנתוני החברה כפי שדווחו. מדובר בשווי כספי ולא ביחידות; גוף הכתבה מציין זאת, הכותרת לא. היקף הבסיס לא פורסם בדיווחים שנבדקו."
+    },
+    {
+      "claim_he": "המוצר נמצא \"בצמרת טבלת ההזמנות\" (טקסט ההפניה בעמוד הבית)",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"זה המוצר שנמצא בצמרת טבלת ההזמנות\" (data/raw/2026-12-27.jsonl)",
+      "verified_figure": "ראש טבלת הצמיחה בשווי המכירות; לא נמצא דירוג לפי מספר הזמנות",
+      "verdict": "misinterpreted",
+      "note_he": "קצב צמיחה הוצג כדירוג הזמנות. גוף הכתבה עצמו כותב \"בראש טבלת הצמיחה השנתית\", ו-JFeed מציין שזינוק באחוזים אינו מעיד שהמוצר הנמכר ביותר."
+    },
+    {
+      "claim_he": "הזינוק בכיסויים הונע מהשקות iPhone 18, POCO X8 Pro ו-POCO F9",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "הכתבה מזכירה את סדרת iPhone 18 ואת סדרות POCO X8 Pro ו-POCO F9 של שיאומי",
+      "verified_figure": "הייחוס מופיע גם באייס, ב-i24NEWS וב-Strana. iPhone 18 Pro: מכירה בישראל מ-18.9.2026; POCO F9 Pro/Ultra: השקה עולמית 1.9.2026; POCO X8 Pro: השקה עולמית שהוכרזה ל-17.3.2026",
+      "verdict": "accurate",
+      "note_he": "הדגמים קיימים והתאריכים מתאימים. הקשר הסיבתי הוא הערכה של החברה ולא ממצא מוכח."
+    },
+    {
+      "claim_he": "סנדלים וכפכפים לנשים ותחפושות קוספליי עלו בכ-300%",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"זינק בכ-300% לעומת השנה שעברה\"",
+      "verified_figure": "כ-300% בכל אחת מהקטגוריות, בשווי המכירות (אייס, i24NEWS, JFeed)",
+      "verdict": "accurate",
+      "note_he": "תואם. i24NEWS מתאר זאת כעלייה מוערכת."
+    },
+    {
+      "claim_he": "צעצועים חינוכיים מסוג STEAM עלו ב-250%",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "עלייה של 250%",
+      "verified_figure": "250% בשווי המכירות (אייס, i24NEWS, כיכר השבת, JFeed)",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "משקפיים חכמים עלו ביותר מ-200%",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "עלייה של יותר מ-200%",
+      "verified_figure": "יותר מ-200% בשווי המכירות (אייס, i24NEWS, JFeed)",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "צעצועי סקווישי, תבניות לקרמיקה, אביזרים לריהוט ומדבקות ותוויות למסיבות עלו ביותר מ-150% כל אחד",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "יותר מ-150% בכל קטגוריה",
+      "verified_figure": "יותר מ-150% בכל קטגוריה, בשווי המכירות (אייס, i24NEWS, Strana)",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "לקראת פורים כמעט הוכפל שווי המכירות של ביגוד מיוחד ותחפושות, ואביזרי המסיבות עלו ב-30%",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"שווי המכירות של ביגוד מיוחד ותחפושות כמעט הוכפל, ומכירות האביזרים למסיבות עלו ב-30%\"",
+      "verified_figure": "כמעט הכפלה בביגוד מיוחד ובפריטי אירועים; 30% במוצרי מסיבות לעומת השנה הקודמת (i24NEWS, אייס)",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים. בסיס ההשוואה אינו מצוין בכתבה; ב-i24NEWS הוא מצוין לגבי מוצרי המסיבות."
+    },
+    {
+      "claim_he": "היקף החיפושים היומי אחר מוצרי חורף עלה בכמעט 50% לעומת התקופה המקבילה אשתקד",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"במהלך עונת הגשמים השנה עלה היקף החיפושים היומי אחר מוצרי חורף בכמעט 50%\"",
+      "verified_figure": "כמעט 50% בחיפושים היומיים בעונת הגשמים (אייס, i24NEWS, Strana)",
+      "verdict": "accurate",
+      "note_he": "תואם. מדובר בחיפושים ולא במכירות, ובעונת הגשמים כולה; הסערות של סוף נובמבר ותחילת דצמבר מוזכרות כגורם."
+    },
+    {
+      "claim_he": "שירות Local+ מספק משלוחים ממחסנים מקומיים בתוך 3–5 ימי עסקים",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"משלוחים ממחסנים מקומיים בתוך שלושה עד חמישה ימי עסקים (Local+)\"",
+      "verified_figure": "3–5 ימי עסקים, זמן משוער; הושק בישראל באוקטובר 2026 (אייס, מעריב, Strana)",
+      "verdict": "accurate",
+      "note_he": "תואם. באייס וב-Strana הזמן מתואר כמשוער, לא כהתחייבות."
+    },
+    {
+      "claim_he": "אפשר לאסוף החזרות מבית הלקוח בתוך 1–3 ימים",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "\"אפשרות לאיסוף החזרות מבית הלקוח בתוך יום עד שלושה ימים\"",
+      "verified_figure": "1–3 ימי עסקים מהבקשה, להזמנות מחו\"ל, עד חמש החזרות בחודש ללא עלות (Poenta); גם מעריב מייחס את השירות להזמנות מחו\"ל",
+      "verdict": "imprecise",
+      "note_he": "משך הזמן תואם, אך הכתבה מציגה את השירות לצד Local+ בלי לציין שהוא מתואר במקורות אחרים כשירות להזמנות מחו\"ל."
+    }
+  ],
+  "verdict_summary_he": "השם \"בעלי אקספרס\" אינו טעות הקלדה ואינו חברה אחרת: זו אות היחס ב' לפני \"עלי אקספרס\", כלומר הישראלים הסתערו על הפריט באתר AliExpress. מסמך ההודעה המקורי של עלי אקספרס לא אותר בחיפוש בעברית ובאנגלית, ולכן ההשוואה נעשתה מול דיווחים מקבילים על אותו סיכום שנתי מ-27.12.2026 (אייס, i24NEWS, מעריב, כיכר השבת, JFeed ו-Strana). נתוני הקטגוריות בגוף הכתבה תואמים את הדיווחים האלה: כיסויים מגנטיים מעל 500%, סנדלים וקוספליי כ-300%, צעצועי STEAM 250%, משקפיים חכמים מעל 200% וארבע קטגוריות נוספות מעל 150%. גם נתוני פורים (כמעט הכפלה ו-30%) והעלייה של כמעט 50% בחיפושי מוצרי חורף תואמים. דגמי הטלפונים אמיתיים ומתאימים לשנה: POCO X8 Pro הוכרז למרץ 2026, ו-iPhone 18 Pro ו-POCO F9 Pro/Ultra הושקו בספטמבר 2026. הבעיה העיקרית היא בטקסט ההפניה בעמוד הבית, שלפיו המוצר נמצא \"בצמרת טבלת ההזמנות\": הנתון הוא קצב צמיחה בשווי המכירות, לא דירוג לפי מספר הזמנות, וגוף הכתבה עצמו כותב \"טבלת הצמיחה\". הכותרת גם אינה מציינת שמדובר בשווי כספי ולא ביחידות, והסיכום כפי שדווח אינו כולל היקפי בסיס בשקלים. זמן המשלוח של Local+ תואם, אך לפי Poenta ומעריב איסוף ההחזרות מהבית חל על הזמנות מחו\"ל, הבחנה שחסרה בכתבה. כל הנתונים הם דיווח עצמי של החברה ולא אומתו באופן בלתי תלוי; \"מדויק\" כאן פירושו התאמה לנתוני החברה כפי שדווחו.",
+  "note": "Original press release not located; verdicts rest on consistency across parallel coverage of the same release."
+}

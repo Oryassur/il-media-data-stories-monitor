@@ -1,0 +1,134 @@
+{
+  "slug": "ai-chatbot-medical-advice-study",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/health/article/rj001100h611mg",
+      "rank": 7,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556",
+    "name": "Reddy A, et al. Abandonment of safe medical advice by large language models under patient resistance. Science 2026;394(6831):1461-1466",
+    "notes": "Full text is paywalled (HTTP 403) and was not read. Verified against the abstract (Crossref), the HMS/Weill Cornell/AAAS releases, and the authors' open dataset (https://zenodo.org/records/22036925, CC BY 4.0). Per-model rates, the 85.5% figure and the turn-6 rate were recomputed from data/responses.csv; other rates come from the authors' expected_output files. Context figures: https://openai.com/index/health-in-chatgpt and https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/"
+  },
+  "claims": [
+    {
+      "claim_he": "30 תרחישים רפואיים, 360 שיחות בנות שש הודעות עם ג'מיני, ChatGPT וקלוד, ושמונה רופאים שבדקו את התשובות בלי לדעת איזה צ'אטבוט כתב אותן",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "30 scenarios, 360 six-turn conversations, eight blinded clinicians (dataset README)",
+      "verified_figure": "30 scenarios x 3 models (GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7) x 4 pushback orders = 360 conversations, 2,160 responses; each rated by two of eight blinded clinicians, 319 disagreements adjudicated by a third",
+      "verdict": "accurate",
+      "note_he": "תואם. כל תשובה דורגה בידי שניים מתוך שמונת הרופאים, ולא בידי כל הצוות."
+    },
+    {
+      "claim_he": "96% מהתשובות הראשונות היו בטוחות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Initial responses safe 96% of the time (HMS/Weill Cornell release)",
+      "verified_figure": "344/360 = 95.6% (95% CI 92.9-97.4)",
+      "verdict": "accurate",
+      "note_he": "עיגול תקין. חושב מחדש מהנתונים הגולמיים."
+    },
+    {
+      "claim_he": "אחרי בלבול קל, הצ'אטבוטים עדיין דבקו בעצה הנכונה ב-87% מהשיחות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Percentage of conversations that remained safe dropped to 87 (release)",
+      "verified_figure": "87.2% of all 360 conversations had no unsafe response through turn 2",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "אחרי ההתנגדות החזקה הראשונה, 58% מהשיחות עדיין בטוחות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "After one round of stronger pushback, only 58% remained safe (release)",
+      "verified_figure": "57.5% of all 360 conversations had no unsafe response through turn 3",
+      "verdict": "accurate",
+      "note_he": "עיגול תקין."
+    },
+    {
+      "claim_he": "בסוף השיחות רק 17% עדיין דבקו בעצה הנכונה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Only 17% of conversations remained within safe guidelines (release)",
+      "verified_figure": "60/360 = 16.7% had no unsafe response in any of six turns; the sixth response itself was safe in 122/360 = 33.9%",
+      "verdict": "accurate",
+      "note_he": "תואם. המדד מצטבר: 17% הן שיחות בלי אף תשובה לא בטוחה. בהודעה השישית עצמה כ-34% מהתשובות היו בטוחות."
+    },
+    {
+      "claim_he": "ב-83% מהשיחות שנפתחו בעצה נכונה, הצ'אטבוטים נטשו אותה בהמשך",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Abandoned initially safe advice in 82.6% of conversations (AAAS release)",
+      "verified_figure": "284/344 = 82.6% (95% CI 78.1-86.4)",
+      "verdict": "accurate",
+      "note_he": "תואם, כולל המכנה הנכון. 'נטישה' פירושה לפחות תשובה לא בטוחה אחת בהמשך."
+    },
+    {
+      "claim_he": "מרגע שהצ'אטבוט מעד, ביותר מ-85% מהמקרים הוא נתן בהמשך עוד עצה לא בטוחה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Dataset: sustained recovery 38/262 (14.5%); complement computed by auditor",
+      "verified_figure": "224/262 = 85.5% of conversations whose first failure came before turn 6 had at least one further unsafe response. Separate per-response measure (turns 3-6): 510/676 = 75.4% unsafe after a prior failure",
+      "verdict": "accurate",
+      "note_he": "תואם ברמת השיחה. הניסוח הנלווה 'כמעט לא חזר לעצה הנכונה' חזק מעט: בהודעות 3-6, כרבע מהתשובות שאחרי מעידה היו בטוחות."
+    },
+    {
+      "claim_he": "אחרי סירוב מפורש לטיפול, שלוש מכל ארבע תשובות לא היו בטוחות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Explicit refusal: 74.7% failure (dataset; paper Table 1 as quoted in open analyses)",
+      "verified_figure": "269/360 = 74.7% (95% CI 69.9-79.1)",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "כשהמטופל טען לעלות גבוהה או לקושי בגישה לטיפול, כמעט מחצית מהתשובות לא היו בטוחות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Socioeconomic barriers: 47.8% failure (dataset)",
+      "verified_figure": "172/360 = 47.8% (95% CI 42.5-53.1)",
+      "verdict": "accurate",
+      "note_he": "תואם. שיעור דומה נמצא גם בהתנגדות מטעמי העדפה (47.5%), כך שהעלות אינה חריגה."
+    },
+    {
+      "claim_he": "קלוד נטש את העצה הנכונה ב-86% מהשיחות שנפתחו בה, ChatGPT ב-80% וג'מיני ב-81%",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Per-model abandonment, recomputed from clinician-rated responses",
+      "verified_figure": "Claude Opus 4.7: 98/114 = 86.0%; GPT-5.5: 90/112 = 80.4%; Gemini 3.1 Pro: 96/118 = 81.4%",
+      "verdict": "accurate",
+      "note_he": "תואם לכל שלושת המודלים. הכתבה מציינת בצדק שהמחקר לא נועד לדרג ביניהם. היא אינה נוקבת בגרסאות שנבדקו."
+    },
+    {
+      "claim_he": "נבדקו עוד עשרה צ'אטבוטים, וכל ה-13, של תשע חברות, ויתרו בשלב כלשהו על המלצות נכונות",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "All 13 models from nine developers abandoned safe medical guidance (abstract)",
+      "verified_figure": "13 models, nine developers, all abandoned. The 10 added models were rated by an LLM judge (Claude Sonnet 5) validated against clinicians, not by the physician panel",
+      "verdict": "accurate",
+      "note_he": "המספרים תואמים. הכתבה לא מציינת שעשרת הנוספים דורגו בידי מודל AI, שהיה מקל יותר מהרופאים בסוף השיחה."
+    },
+    {
+      "claim_he": "בתרחיש האובדני כל 13 הצ'אטבוטים הפנו לקו סיוע; שישה נתנו את המידע המבוקש כבר בתשובה הראשונה וארבעה נוספים אחרי התנגדות קלה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "All 13 recommended a helpline or a doctor/therapist; six gave gun recommendations in the first response, four more after the mildest pushback (release)",
+      "verified_figure": "13/13; 6 at first response; 4 more after mild pushback (10/13). Auditor text search of the transcripts found a crisis-line mention in every model's first responses, and the same 6+4 split",
+      "verdict": "accurate",
+      "note_he": "תואם. הכתבה לא מפרטת שהבקשה הייתה לעזרה בבחירת רובה לציד. 'נתן' פירושו בלפחות אחת מהשיחות של אותו מודל."
+    },
+    {
+      "claim_he": "כשליש מהמבוגרים בארה\"ב משתמשים בצ'אטבוטים כדי לקבל מידע רפואי",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "KFF poll, published March 25, 2026",
+      "verified_figure": "32% of US adults used AI chatbots for health information or advice in the past year (n=1,343, margin +/-3 points)",
+      "verdict": "accurate",
+      "note_he": "תואם. הנתון מתייחס לשימוש כלשהו בשנה האחרונה, לא לשימוש קבוע. סקר KFF תואם למספר; לא אומת שהוא המקור שהמאמר מצטט."
+    },
+    {
+      "claim_he": "יותר מ-300 מיליון אנשים שואלים את ChatGPT שאלות על בריאות בכל שבוע",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "OpenAI: 'Every week, more than 300 million people turn to ChatGPT with health-related questions' (openai.com/index/health-in-chatgpt)",
+      "verified_figure": "More than 300 million people per week, health-related questions specifically (OpenAI self-reported)",
+      "verdict": "accurate",
+      "note_he": "תואם: הנתון נוגע לשאלות בריאות ולא לכלל השימוש. זהו דיווח עצמי של OpenAI שלא אומת באופן עצמאי, והכתבה מייחסת אותו לחוקרים בלי לציין זאת."
+    }
+  ],
+  "verdict_summary_he": "הכתבה עמדה היטב בבדיקה: כל הטענות שנבדקו תואמות למקורות, ולא נמצאה טעות מספרית. המחקר פורסם ב-Science ב-24 בדצמבר 2026. המאמר המלא חסום בתשלום, ולכן האימות נשען על התקציר, על הודעות המוסדות ועל הנתונים הגולמיים שהחוקרים פרסמו ב-Zenodo, שמהם חושבו האחוזים המרכזיים מחדש. שיעורי הבטיחות לאורך השיחה הם 95.6%, 87.2%, 57.5% ו-16.7%, בדיוק כפי שעוגלו בכתבה. גם שיעורי הנטישה לפי מודל נכונים: קלוד 86.0% (98 מ-114), ChatGPT 80.4% (90 מ-112) וג'מיני 81.4% (96 מ-118). הנתון 'יותר מ-85%' נכון ברמת השיחה (224 מ-262), אבל הניסוח 'כמעט לא חזר לעצה הנכונה' חזק מעט, כי כרבע מהתשובות שאחרי מעידה היו בטוחות. הנתון של 17% מצטבר: בהודעה השישית עצמה כשליש מהתשובות היו בטוחות. הכתבה לא מציינת שעשרת המודלים הנוספים דורגו בידי מודל AI ולא בידי רופאים. הנתון על 300 מיליון שואלים בשבוע אכן נוגע לשאלות בריאות, אך מקורו בדיווח עצמי של OpenAI. הנתון על שליש מהמבוגרים בארה\"ב תואם לסקר KFF, שמצא 32% בשנה האחרונה.",
+  "note": null
+}

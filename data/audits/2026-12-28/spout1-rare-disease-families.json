@@ -1,0 +1,78 @@
+{
+  "slug": "spout1-rare-disease-families",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/health/article/rycklkx11ml",
+      "rank": 8,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://doi.org/10.1007/s00439-026-02892-9",
+    "name": "Mesika A, et al. Homozygous SPOUT1 variants cause protein destabilization, resulting in epileptic encephalopathy. Human Genetics, 2026-11-25",
+    "notes": "Full text, Table 1 and Fig. 3 read via PMC13796651 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13796651/); Springer page returned 503. Supplement not read. Received 2025-09-06, accepted 2026-10-28. Prior-patient count cross-checked against abstracts of Dharmadhikari 2025 (10.1038/s41467-025-56876-w) and Liu 2024 (10.1186/s42494-024-00185-0)."
+  },
+  "claims": [
+    {
+      "claim_he": "חמישה ילדים משלוש משפחות שאינן קשורות זו לזו, ובכל משפחה מוטציה אחרת בגן SPOUT1",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "three unrelated families; three homozygous variants: c.292G>A (p.Gly98Ser), c.836T>C (p.Phe279Ser), c.1058C>T (p.Thr353Met)",
+      "verified_figure": "5 חולים, 3 משפחות, 3 וריאנטים שונים (2+1+2 ילדים)",
+      "verdict": "accurate",
+      "note_he": "תואם. רק p.Phe279Ser מדווח במאמר כווריאנט חדש; שני האחרים כבר תוארו."
+    },
+    {
+      "claim_he": "המחלה נקראת SpADMiSS על שם הגן ומאפייניה: עיכוב התפתחותי, היקף ראש קטן, פרכוסים וקומה נמוכה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "SPOUT1-Associated Developmental Delay, Microcephaly, Seizures, and Short Stature",
+      "verified_figure": "זהה להגדרה במאמר",
+      "verdict": "accurate",
+      "note_he": "השם נטבע במחקר קודם (Dharmadhikari 2025), לא במחקר הישראלי."
+    },
+    {
+      "claim_he": "לפי המאמר, במחקרים קודמים תועדו 32 חולים מרקעים שונים",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "To date, 32 patients of multiple ethnicities have been diagnosed with SPOUT1 deficiency and documented in the literature (Liu et al. 2024; Dharmadhikari et al. 2025)",
+      "verified_figure": "32 = 28 חולים מ-21 משפחות (2025) + 4 חולים (2024)",
+      "verdict": "accurate",
+      "note_he": "מספר מדויק ולא עיגול, אך אינו כולל לפחות שני תיאורי מקרה מ-2026 (10.1002/ajmg.a.70126; 10.1097/ms9.0000000000005376)."
+    },
+    {
+      "claim_he": "כל חמשת הילדים סבלו מאפילפסיה, מעיכוב התפתחותי ומבעיות במתח השרירים; לארבעה היקף ראש קטן ולשלושה ממצאים חריגים ב-MRI של המוח",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "developmental delay 5/5; muscle tone abnormalities 5/5; seizures 5/5; Microcephaly 80% (4/5); MRI abnormalities 60% (3/5)",
+      "verified_figure": "5/5, 5/5, 5/5, 4/5, 3/5 לפי הטקסט; בטבלה 1 מיקרוצפליה רק ב-3 (אחד N/A, אחד בטווח התקין), ו-MRI חריג ב-3 מ-3 שיש להם נתונים",
+      "verdict": "accurate",
+      "note_he": "ynet נאמן לטקסט המאמר. אי-ההתאמה לגבי היקף הראש (4 בטקסט, 3 בטבלה) היא של המאמר עצמו. לשני ילדים אין נתוני MRI."
+    },
+    {
+      "claim_he": "בתאי העור של האחות והאח כמות החלבון הייתה נמוכה בכמחצית, בגרעין ובנוזל התא, בעוד שרמת ה-RNA השליח לא השתנתה באופן משמעותי",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "unchanged mRNA levels by qPCR; protein levels significantly reduced in cytosolic and nuclear fractions (p<0.001); Fig. 3",
+      "verified_figure": "כ-0.5 מרמת הביקורת בשני המקטעים (קריאה מגרף, איור 3C ו-3E); mRNA: הבדל לא מובהק",
+      "verdict": "accurate",
+      "note_he": "תואם. המדגם זעיר: שני חולים מול שני נבדקי ביקורת."
+    },
+    {
+      "claim_he": "בקרב 96 בריאים ממוצא יהודי-תוניסאי לא נמצאו נשאים; בקרב 96 תושבים בריאים מכפר המשפחה המוסלמית נמצאו שלושה נשאים, אחד מכל 32",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Ninety-six anonymous healthy individuals of Tunisian Jewish ancestry... ninety-six anonymous healthy Israeli Muslim individuals from the same village... No carriers were detected among Tunisian Jews, whereas a carrier frequency of 1:32 was observed",
+      "verified_figure": "0 מתוך 96; 1:32 מתוך 96 (שקול ל-3 נשאים)",
+      "verdict": "accurate",
+      "note_he": "גודל שתי הקבוצות אומת. המספר 3 אינו כתוב במאמר אלא נגזר מ-96/32. ynet מציין כראוי שהנתון מתייחס לקבוצה שנבדקה."
+    },
+    {
+      "claim_he": "תורשה רצסיבית; בשלוש המשפחות נמצאה קרבת משפחה בין ההורים, וכל הורה נשא עותק אחד של המוטציה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "Consanguinity was confirmed in the three families; Segregation analysis confirmed autosomal recessive inheritance",
+      "verified_figure": "קרבת משפחה ב-3 מ-3 משפחות; תורשה אוטוזומלית רצסיבית; ההורים נשאים",
+      "verdict": "accurate",
+      "note_he": "תואם את המאמר."
+    }
+  ],
+  "verdict_summary_he": "הסיפור מחזיק היטב: כל שבע הטענות שנבדקו תואמות את המאמר המקורי (Mesika ואח', Human Genetics, 25.11.2026), שנקרא בטקסט מלא ב-PMC. הנתון של 32 חולים קודמים מופיע במאמר במפורש, והוא סכום של 28 חולים מ-21 משפחות (Dharmadhikari 2025) וארבעה חולים מסין (Liu 2024), לא עיגול. עם זאת הוא אינו מעודכן ליום הפרסום: לפחות שני תיאורי מקרה נוספים פורסמו במרץ וביולי 2026, והמאמר (שהוגש בספטמבר 2025) אינו סופר אותם. גם נתוני הנשאות מדויקים: 96 נבדקים בריאים בכל אחת משתי הקבוצות, אפס נשאים בקרב יוצאי תוניסיה ושכיחות 1:32 בכפר. המאמר אינו כותב \"שלושה נשאים\", אך זה המספר שמתקבל מ-96 חלקי 32. ההסתייגות העיקרית היא אי-התאמה בתוך המאמר עצמו: בטקסט נכתב שלארבעה מחמשת הילדים היה היקף ראש קטן, אך טבלה 1 מתעדת זאת רק אצל שלושה; אצל ילד אחד אין נתון ואצל אחר ההיקף תקין. ynet ציטט נאמנה את הטקסט. ממצאי ה-MRI החריגים נמצאו אצל שלושה מחמישה, אך לשני הילדים האחרים אין כלל נתוני MRI, כלומר שלושה מתוך שלושה שיש להם נתונים. הירידה בכמחצית ברמת החלבון, ללא שינוי ב-mRNA, נתמכת באיור 3, אך מבוססת על שני חולים ושני נבדקי ביקורת בלבד.",
+  "note": null
+}

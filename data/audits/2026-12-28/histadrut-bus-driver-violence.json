@@ -1,0 +1,108 @@
+{
+  "slug": "histadrut-bus-driver-violence",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-israeli-bus-drivers-report-rising-violence-as-union-warns-of-service-disruption",
+      "rank": 6,
+      "body_ok": 1
+    },
+    {
+      "outlet": "themarker",
+      "url": "https://www.themarker.com/news/transport/2026-12-27/ty-article/.premium/000001a2-b761-da91-afeb-ffff5e090000",
+      "rank": 7,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.histadrut.org.il/news/%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D-%D7%A2%D7%9D-%D7%A4%D7%97%D7%93-65-%D7%9E%D7%A0%D7%94%D7%92%D7%99-%D7%94%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
+    "name": "ההסתדרות הכללית – \"עובדים עם פחד\": 65% מנהגי התחבורה הציבורית חוו אלימות בעבודה (הודעה לעיתונות, 27.12.2026)",
+    "notes": "נקראה ההודעה הרשמית; השאלון המלא וטבלאות הנתונים לא אותרו. ההודעה אינה מציינת שיטת דגימה, שיעור היענות, מועדי איסוף, טעות דגימה, שקלול או פילוח לפי מוצא/לאום הנהגים. מדובר בנתונים בדיווח עצמי שפרסם ארגון העובדים המייצג."
+  },
+  "claims": [
+    {
+      "claim_he": "סקר אנונימי בקרב 534 נהגים בחברות התחבורה הציבורית הגדולות",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "The anonymous survey covered 534 drivers employed by major public transport companies.",
+      "verified_figure": "534 נהגים ונהגות מהחברות הגדולות, שאלון אנונימי",
+      "verdict": "accurate",
+      "note_he": "תואם. ההודעה אינה מפרטת שיטת דגימה, ולכן לא ידוע אם המדגם מייצג."
+    },
+    {
+      "claim_he": "כמעט שני שלישים מהנהגים שנסקרו חוו אלימות בעבודה",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Nearly two-thirds of Israeli bus drivers surveyed ... had experienced violence at work",
+      "verified_figure": "כ-65%; פירוט: 51.3% מילולית או איומים, 7.3% פיזית ומילולית, 5.6% פיזית (סכום 64.2%)",
+      "verdict": "accurate",
+      "note_he": "תואם. הכתבה אינה מציינת שרוב המקרים הם אלימות מילולית או איומים; לפי הפירוט כ-12.9% דיווחו על אלימות פיזית."
+    },
+    {
+      "claim_he": "86% אמרו שהאירועים האחרונים גורמים להם לחשוש לצאת לעבודה (גם בכותרת המשנה)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "86% said recent incidents had made them afraid to go to work",
+      "verified_figure": "86% מהמשיבים",
+      "verdict": "accurate",
+      "note_he": "תואם."
+    },
+    {
+      "claim_he": "83% אמרו שהאלימות גברה במידה ניכרת לעומת החודש הקודם",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Eighty-three percent said violence had increased markedly compared with the previous month",
+      "verified_figure": "כ-83% דיווחו כי \"לתחושתם\" חלה עלייה משמעותית לעומת החודש הקודם",
+      "verdict": "accurate",
+      "note_he": "תואם; i24 מייחסת זאת לדברי הנהגים. זו תחושה ולא מדידה של מספר האירועים."
+    },
+    {
+      "claim_he": "כ-65% נתקלו לאחרונה באמירות גזעניות או פוגעניות על רקע מוצאם (גם בכותרת המשנה)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "about 65% said they had recently faced racist or offensive remarks about their background",
+      "verified_figure": "כ-65%, \"לפחות פעם אחת או יותר\", \"בתקופה האחרונה\"",
+      "verdict": "accurate",
+      "note_he": "תואם. זהו נתון נפרד מנתון האלימות; שניהם כ-65% במקור, ואין כאן ערבוב."
+    },
+    {
+      "claim_he": "41.4% מכלל הנסקרים פנו לרשויות ולא קיבלו מענה מספק",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Of all drivers surveyed, 41.4% said they had contacted authorities without receiving a satisfactory response",
+      "verified_figure": "כ-41.4% מהמשיבים",
+      "verdict": "accurate",
+      "note_he": "המכנה נכון: כלל המשיבים, ולא רק מי שפנו."
+    },
+    {
+      "claim_he": "51% לא פנו כלל לרשויות (וכמחצית פנו)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Fifty-one percent said they did not contact authorities; about half ... had contacted law enforcement",
+      "verified_figure": "כ-51.1% לא פנו; מכאן שכ-48.9% פנו, אם כל המשיבים ענו על השאלה",
+      "verdict": "accurate",
+      "note_he": "עיגול תקין."
+    },
+    {
+      "claim_he": "7.5% קיבלו מענה לאחר הגשת דיווח",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "7.5% said they received a response after filing a report",
+      "verified_figure": "הנתון אינו מופיע בהודעת ההסתדרות. היתרה החשבונית: 100-41.4-51.1=7.5",
+      "verdict": "unsupported",
+      "note_he": "לא נמצא מקור נגיש לנתון. הוא שווה בדיוק ליתרה עד 100%, ולכן ייתכן שהוא מהנתונים המלאים או שחושב כהשלמה; לא ניתן להכריע. אין ראיה שהוא שגוי."
+    },
+    {
+      "claim_he": "65% מהנהגים בתחבורה הציבורית דיווחו כי נתקלו בתקופה האחרונה בגילויי גזענות (כותרת משנה)",
+      "claim_outlet": "themarker",
+      "claim_source_quote_or_paraphrase": "65% מהנהגים בתחבורה הציבורית דיווחו כי נתקלו בתקופה האחרונה בגילויי גזענות, כך עולה מסקר שערכה ההסתדרות",
+      "verified_figure": "כ-65% נתקלו לפחות פעם אחת \"בגילויי גזענות או באמירות פוגעניות על רקע מוצאם\"",
+      "verdict": "accurate",
+      "note_he": "תואם, ואינו מבלבל עם נתון האלימות. הניסוח מקוצר, ובחלק הגלוי לא צוין גודל המדגם."
+    },
+    {
+      "claim_he": "מאז תחילת ההפגנות נגד ממשלת איזנקוט התגברו מקרי התקיפה נגד נהגים ערבים (כותרת משנה)",
+      "claim_outlet": "themarker",
+      "claim_source_quote_or_paraphrase": "מאז שהחלו ההפגנות נגד ממשלת איזנקוט התגברו מקרי התקיפה נגד נהגים ערבים",
+      "verified_figure": "אין ספירה בסקר ואין בו פילוח לפי מוצא. ג'רוזלם פוסט מדווח, בלי מספרים, על עלייה משמעותית מאז הבחירות באוקטובר ועל כך שרוב האירועים מכוונים נגד נהגים ערבים",
+      "verdict": "imprecise",
+      "note_he": "הכיוון נתמך בדיווח אחר, אך בחלק הגלוי אין נתון, בסיס השוואה או מקור. TheMarker אינו מייחס את הטענה לסקר, אך הסמיכות לנתון הסקר עלולה ליצור רושם שהסקר מדד אותה. גוף הכתבה ברובו מאחורי חומת תשלום."
+    }
+  ],
+  "verdict_summary_he": "לא נמצאה טעות מהותית בסיקור; הממצא הבולט הוא נתון אחד ב-i24 ללא מקור נגיש: 7.5% שקיבלו מענה לאחר דיווח. הנתון אינו מופיע בהודעת ההסתדרות, אך הוא שווה בדיוק ליתרה (100 פחות 41.4 ופחות 51.1), ולכן אין ראיה שהוא שגוי. המקור הראשוני, הודעת ההסתדרות מ-27.12.2026, אותר ונקרא. שאר נתוני i24 תואמים לו: 534 נהגים, כ-65% שחוו אלימות, 86% שחוששים, 83% שחשים עלייה ו-41.4% שפנו ולא קיבלו מענה הולם, מכלל המשיבים. שני נתוני ה-65%, אלימות וגזענות, הם ממצאים נפרדים במקור, ואף אחד משני כלי התקשורת לא ערבב ביניהם. הטענה ב-TheMarker על התגברות התקיפות נגד נהגים ערבים מאז ההפגנות אינה ממצא של הסקר, שהודעתו אינה כוללת פילוח לפי מוצא; היא נתמכת איכותית בדיווח אחר, אך מובאת בלי נתון או בסיס השוואה, ולכן סווגה כלא מדויקת. הקשר שחסר ב-i24: רוב האלימות שדווחה היא מילולית או איומים (51.3%), וכ-12.9% דיווחו על אלימות פיזית. ההסתייגות המרכזית נוגעת לסקר עצמו: ארגון העובדים ערך אותו, וההודעה אינה מפרטת שיטת דגימה, שיעור היענות או מועדים, כך שאין לדעת אם הוא מייצג את כלל הנהגים. גוף הכתבה של TheMarker נבדק רק בחלקו הגלוי.",
+  "note": null
+}

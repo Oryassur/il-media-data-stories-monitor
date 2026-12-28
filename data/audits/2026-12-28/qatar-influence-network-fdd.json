@@ -1,0 +1,118 @@
+{
+  "slug": "qatar-influence-network-fdd",
+  "date": "2026-12-28",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/news/article/hjzj6oc11mg",
+      "rank": 1,
+      "body_ok": 1
+    }
+  ],
+  "primary_source": {
+    "status": "found",
+    "url": "https://media.fdd.org/wp-content/uploads/2026/06/fdd_memo_mapping_qatars_footprint_in_the_united_states.pdf",
+    "name": "FDD, Mapping Qatar's $400 Billion Footprint in the United States (Natalie Ecanow, June 2026)",
+    "notes": "Read directly: FDD memo PDF; Section 117 file (https://www.foreignfundinghighered.gov/prior_data/Section117PublicRecordscompletethrough11-30-2026.xlsx); FARA reg. 6537 filings (https://efile.fara.gov/docs/6537-Exhibit-AB-20231101-6.pdf, https://efile.fara.gov/docs/6537-Supplemental-Statement-20250430-14.pdf, https://efile.fara.gov/docs/6537-Exhibit-AB-20260512-7.pdf); ICIJ version of the Newsmax report. Read through a page-summary tool: ynetnews r1sy11e1fxg, Open the Books, Free Beacon (Georgetown contract), Doha Film Institute release. Not opened: FDD/Washington Times K-12 op-ed (403; search excerpts only), Washington Post original. Section 117 data are self-reported by institutions; country labels are kept as filed (e.g. England and United Kingdom are separate), so ranks are approximate."
+  },
+  "claims": [
+    {
+      "claim_he": "הסכום הכולל: יותר מ-363 מיליארד דולר בכשני עשורים, לפי מחקר FDD",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "בסכום כולל של יותר מ-363 מיליארד דולר",
+      "verified_figure": "FDD memo (June 2026): $400 billion since 2000, in the title and throughout; the string '363' does not appear as a total anywhere in the memo text. ynet's own English edition (ynetnews r1sy11e1fxg) gives approximately $400 billion.",
+      "verdict": "unsupported",
+      "note_he": "המספר 363 לא נמצא במזכר FDD ולא בפרסומי FDD שעלו בחיפוש; ה-FDD נוקב ב-400 מיליארד דולר. סדר הגודל דומה ואף נמוך מהמקור, ולכן אין כאן ניפוח; מקור הסטייה לא אותר."
+    },
+    {
+      "claim_he": "הסכום הכולל מתאר קשרים כלכליים עם המוסדות המשפיעים ביותר על עיצוב דעת הקהל בארה\"ב",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "מערכת ענפה של קשרים כלכליים עם כמה מהמוסדות המשפיעים ביותר על עיצוב דעת הקהל בארה\"ב, בסכום כולל של יותר מ-363 מיליארד דולר",
+      "verified_figure": "The FDD total covers all Qatari spending, investment, donations, purchases and pledges. Sectors: aviation/infrastructure $246B (incl. $148.5B Boeing orders and up to $97B of Parsons projects), defense $84.6B, financial $26.8B, energy $24.6B, real estate $8.9B. By contrast: higher education $8.9B, media $1B, lobbying/PR $295.9M, think tanks $22.6M (together about $10.2B, auditor's sum).",
+      "verdict": "misinterpreted",
+      "note_he": "הסכום הוא טביעת הרגל הכלכלית הכוללת, ורובו מטוסים, תשתיות וביטחון. הסעיפים הקרובים לעיצוב דעת קהל (אקדמיה, תקשורת, לובי, מכוני מחקר) מסתכמים בכ-10.2 מיליארד דולר. ה-FDD עצמו טוען שגם השקעה עסקית עשויה להקנות השפעה, אך אינו מציג את כל הסכום כהוצאה על דעת קהל."
+    },
+    {
+      "claim_he": "כ-8.8 מיליארד דולר הושקעו באוניברסיטאות מובילות ושימשו לתוכניות לימוד ולמשכורות מורים בבתי הספר",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "כ-8.8 מיליארד דולר הושקעו באוניברסיטאות מובילות ושימשו למימון תוכניות לימוד ומשכורות מורים בבתי הספר",
+      "verified_figure": "FDD, citing the US Department of Education dashboard: $8.8B to US higher education since 2001. K-12 is a separate FDD line of $8.5 million. Department file through 30 Nov 2026: Qatar $8.978B.",
+      "verdict": "misinterpreted",
+      "note_he": "הסכום נכון, אך הוא סך המתנות והחוזים להשכלה הגבוהה. משכורות מורים בבתי ספר שייכות לסעיף נפרד של כ-8.5 מיליון דולר בלבד, קטן בערך פי אלף."
+    },
+    {
+      "claim_he": "מאז 2000 קטאר מממנת את משכורותיהם של 70% מהמורים לערבית בתיכונים ב-19 מדינות, כולל ניו יורק",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "מאז שנת 2000 קטאר מממנת את משכורותיהם של 70% מהמורים לערבית בתיכונים ב-19 מדינות בארה\"ב, כולל בניו יורק",
+      "verified_figure": "FDD op-ed (Washington Times, 11 June 2026; read via search excerpts, page returned 403): QFI spent at least $8.8M since 2009 in 20 K-12 districts and pays all or part of Arabic teachers' salaries in 70% of these districts. Open the Books: $10.6M across 24 school districts in 19 states, salaries funded in a majority of districts.",
+      "verdict": "misinterpreted",
+      "note_he": "ה-70% הוא שיעור המחוזות שנבדקו ובהם מומן שכר, במלואו או בחלקו, ולא שיעור המורים. '19 מדינות' הוא הפיזור של 24 מחוזות, לא כלל התיכונים בהן. התקופה המתועדת מתחילה ב-2009 ולא ב-2000."
+    },
+    {
+      "claim_he": "הסכם של 630 אלף דולר בין משרד החוץ הקטארי לג'ורג'טאון כלל חובת התייעצות בנושאי איסלאמופוביה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "הסכם על סך 630 אלף דולר בין משרד החוץ של דוחא לאוניברסיטת ג'ורג'טאון כלל חובת התייעצות בנוגע לנושאים העוסקים באיסלאמופוביה",
+      "verified_figure": "June 2024 contract released by the House Education and Workforce Committee, as quoted by the Washington Free Beacon: $630,000 in three $210,000 installments (2024-2026) to the Bridge Initiative, which 'will consult with the Islam and Muslims Initiative, which is supported by the Ministry, and consider recommendations regarding sessions, themes, and speakers'.",
+      "verdict": "accurate",
+      "note_he": "הסכום והסעיף תואמים לציטוט החוזה. ההתייעצות היא עם יוזמה הנתמכת בידי המשרד, והחובה היא לשקול המלצות. ההסכם אינו מוזכר במזכר FDD; החוזה עצמו לא נקרא ישירות אלא דרך הדיווח."
+    },
+    {
+      "claim_he": "ב-2019-2020 השקיע בן משפחת המלוכה 'באמירות' כ-50 מיליון דולר ב-Newsmax",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "בשנים 2020-2019 השקיע אחד מבני משפחת המלוכה באמירות כ-50 מיליון דולר בערוץ הטלוויזיה השמרני Newsmax",
+      "verified_figure": "Sheikh Sultan bin Jassim Al Thani, a QATARI royal, invested about $50M in 2019-2020 via Heritage Advisors (ICIJ/Washington Post, March 2024; FDD memo p. 17).",
+      "verdict": "accurate",
+      "note_he": "'האמירות' בכתבה היא כינוי לקטאר, כמו ביתר הטקסט, ולא לאיחוד האמירויות; המהדורה האנגלית של ynet כותבת במפורש 'Qatar's royal family'. הניסוח העברי עלול להטעות, אך אין כאן ייחוס לאיחוד האמירויות."
+    },
+    {
+      "claim_he": "עובדי Newsmax התבקשו 'לרכך' את הסיקור על קטאר, לפי תחקיר הוושינגטון פוסט",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "עובדים בערוץ התבקשו \"לרכך\" את הסיקור הביקורתי על קטאר",
+      "verified_figure": "Joint report as published by ICIJ: 'senior newsroom leaders urged Newsmax staff to soften coverage of Qatar, current and former employees said'. Newsmax strongly disputed slanting coverage.",
+      "verdict": "accurate",
+      "note_he": "תואם לתחקיר, הנשען על עדויות עובדים בהווה ובעבר. ynet מציין את הכחשת הערוץ."
+    },
+    {
+      "claim_he": "חברת ייעוץ שתיאמה את ריאיון ראש ממשלת קטאר אצל טאקר קרלסון זכאית ל-180 אלף דולר בחודש",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "לפי חוזה ההתקשרות, החברה זכאית לתשלום חודשי של 180 אלף דולר",
+      "verified_figure": "FARA reg. 6537, Lumen8 Advisors. Exhibit AB of 1 Nov 2023: 'fixed monthly retainer of $180,000 USD' from 1 May 2023 for three years. Supplemental Statement of 30 Apr 2025 lists a 26 Feb 2025 contact with Tucker Carlson for an interview with the prime minister. Exhibit AB of 12 May 2026: that agreement ended by its terms on 1 May 2026; a new one was under negotiation.",
+      "verdict": "imprecise",
+      "note_he": "הסכום והקשר לריאיון מאומתים במסמכי משרד המשפטים, אך החוזה פקע ב-1 במאי 2026 והכתבה מציגה אותו בלשון הווה. התשלום הוא ריטיינר כללי לייעוץ תקשורתי, לא תשלום עבור הריאיון."
+    },
+    {
+      "claim_he": "השקעה של 150 מיליון דולר ב-North Road והחזקות ב-Miramax",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "באמצעות החזקות באולפני Miramax והשקעה נפרדת של 150 מיליון דולר בחברת ההפקות האמריקנית Northroad",
+      "verified_figure": "FDD memo p. 17: QIA invested $150M in North Road in 2023; Mediawan acquired North Road in January 2026 with QIA reportedly keeping a minority share. State-owned beIN bought Miramax in 2016 and sold 49% to ViacomCBS in 2020, remaining majority owner.",
+      "verdict": "accurate",
+      "note_he": "שני הנתונים תואמים. לא צוין ש-North Road נמכרה ל-Mediawan בינואר 2026."
+    },
+    {
+      "claim_he": "מכון הקולנוע של דוחא תמך ביותר מאלף פרויקטים קולנועיים ברחבי העולם",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "מכון הקולנוע של דוחא העניק במקביל תמיכה ליותר מאלף פרויקטים קולנועיים ברחבי העולם",
+      "verified_figure": "Doha Film Institute press release (January 2026): 'surpassing 1,000 supported projects worldwide since the programme's inception'.",
+      "verdict": "accurate",
+      "note_he": "תואם להודעת המכון עצמו. זהו נתון עולמי ומצטבר מאז השקת תוכנית המענקים, לא נתון על הוליווד, והוא אינו מופיע במזכר FDD."
+    },
+    {
+      "claim_he": "קטאר היא מקור המימון הזר הגבוה ביותר במוסדות להשכלה גבוהה בארה\"ב",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "האמירות משמשת כמקור המימון הזר הגבוה ביותר במוסדות הללו",
+      "verified_figure": "US Department of Education Section 117 file through 30 Nov 2026 (auditor's tabulation): Qatar $8.978B, China $5.334B, Germany $4.972B. Same finding in the FDD memo and CRS.",
+      "verdict": "accurate",
+      "note_he": "נכון ברמה הארצית ובמצטבר, לפי דיווחי האוניברסיטאות למשרד החינוך, שהוא המקור לנתון שמצטט ה-FDD."
+    },
+    {
+      "claim_he": "קטאר מעבירה כספים לקורנל, ג'ורג'טאון, קרנגי מלון, נורת'ווסטרן, הרווארד וייל",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "קטאר מעבירה כספים בדרכים שונות לקורנל, ג'ורג'טאון, קרנגי מלון, נורת'ווסטרן, הרווארד וייל",
+      "verified_figure": "Section 117 file through 30 Nov 2026 (auditor's tabulation), Qatar total and rank among attributed countries: Cornell $3.382B (1st), Carnegie Mellon $1.983B (1st), Georgetown $1.111B (1st), Northwestern $818.8M (1st), Harvard $48.1M (25th; Switzerland leads with $645M), Yale $284,668 (59th; Guernsey leads with $446M).",
+      "verdict": "imprecise",
+      "note_he": "כל השש דיווחו על מימון קטארי, אך קטאר היא המממנת הזרה הגדולה רק בארבע הראשונות. הרווארד וייל מוצגות לצידן ללא הבחנה, אף שהסכומים שם קטנים בהרבה. ISGAP מעריך שבייל התקבלו כ-15.9 מיליון דולר; זו הערכה, לא דיווח רשמי. הרווארד וייל אינן מוזכרות במזכר FDD."
+    }
+  ],
+  "verdict_summary_he": "הסכום המרכזי בכתבה, \"יותר מ-363 מיליארד דולר\", לא נמצא במחקר ה-FDD: המזכר מיוני 2026 נוקב ב-400 מיליארד דולר מאז 2000, וכך גם המהדורה האנגלית של ynet. סדר הגודל אינו שגיאת יחידות, אך משמעות הסכום הוצגה באופן שגוי: זו טביעת הרגל הכלכלית הכוללת של קטאר בארה\"ב, הכוללת רכישות והתחייבויות, ורובה תעופה ותשתיות (246 מיליארד) וביטחון (84.6 מיליארד). הסעיפים הקרובים לעיצוב דעת קהל, כלומר אקדמיה, תקשורת, לובי ומכוני מחקר, מסתכמים בכ-10.2 מיליארד דולר. הנתון של 8.8 מיליארד דולר לאוניברסיטאות נכון, אך הכתבה מייחסת לו גם משכורות מורים בבתי ספר, שהם סעיף נפרד של כ-8.5 מיליון דולר. הטענה על 70% מהמורים לערבית ב-19 מדינות משבשת את הממצא: מדובר ב-70% מהמחוזות שנבדקו, שבהם מומן שכר במלואו או בחלקו. קטאר היא אכן המממנת הזרה הגדולה של ההשכלה הגבוהה בארה\"ב, וגם של קורנל, קרנגי מלון, ג'ורג'טאון ונורת'ווסטרן, אך בהרווארד היא במקום ה-25 ובייל במקום ה-59. הריטיינר של 180 אלף דולר בחודש מאומת במסמכי FARA, אך החוזה פקע במאי 2026. ההשקעה ב-Newsmax תוארה נכון: \"האמירות\" בכתבה היא קטאר, לא איחוד האמירויות. גם הנתונים על ג'ורג'טאון, North Road, Miramax ומכון הקולנוע של דוחא תואמים למקורות שנבדקו.",
+  "note": null
+}
