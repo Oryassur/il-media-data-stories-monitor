@@ -1,0 +1,47 @@
+{
+  "slug": "waste-crisis-29-inspectors",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "walla",
+      "url": "https://news.walla.co.il/news/israel/383968244",
+      "rank": 20,
+      "body_ok": 0
+    }
+  ],
+  "headline_he": "אלפי שריפות, נזק צפוי של מיליארדים ורק 29 פקחי שטח: משבר הפסולת בישראל",
+  "triage_notes": "CORRECTED DURING AUDIT: the news.walla.co.il URL in the cluster 301-redirects to the homepage, but the same article is live (HTTP 200, full body) at https://www.walla.co.il/news/israel/383968244 and was read in full. The story is not based on a new State Comptroller report; it covers an emergency discussion of the Knesset Interior and Environment Committee (published 28.12.2026, by Yoav Itiel).",
+  "primary_source": {
+    "status": "found_partial",
+    "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/Sviva/EN/2024-Air-Pollution-Taktzir-EN.pdf",
+    "name": "State Comptroller, Transboundary Air Pollution from Waste Burning in Judea and Samaria, March 2024 (abstract) - source of the damage figure",
+    "notes": "The headline combines three sources, all named in the article body. (1) Damage: State Comptroller special report, March 2024 - abstract read directly. (2) Fires: a Knesset Research and Information Center (MMM) background paper for the December 2026 discussion, citing Fire and Rescue data - that paper was NOT located; the 10,977 figure is known via Walla and News1 (https://www.news1.co.il/Archive/001-D-528400-00.html). The previous MMM paper (19.11.2025) was read directly: https://fs.knesset.gov.il/globaldocs/MMM/8610be38-79c4-f011-a865-005056aa9911/2_8610be38-79c4-f011-a865-005056aa9911_11_21113.pdf. (3) Inspectors: a document by the NGO Citizens for Clean Air for the same discussion - NOT located; compared against the NGO's May 2024 paper (https://fs.knesset.gov.il/25/Committees/25_cs_bg_4454236.pdf) and official staffing in the MMM enforcement paper of 2.2.2025 (https://fs.knesset.gov.il/globaldocs/MMM/e563a4b8-2ab6-ef11-a855-005056aa9911/2_e563a4b8-2ab6-ef11-a855-005056aa9911_11_20828.pdf)."
+  },
+  "claims": [
+    {
+      "claim_he": "אלפי שריפות",
+      "claim_outlet": "walla",
+      "claim_source_quote_or_paraphrase": "\"לפי נתוני כבאות והצלה שהובאו במסמך מרכז המחקר והמידע של הכנסת (ממ\"מ), בשנת 2025 לבדה טופלו 10,977 אירועי שריפות פסולת, אך מספרם בפועל גבוה יותר\"",
+      "verified_figure": "10,977 in 2025 (secondary: Walla and News1, both citing the December 2026 MMM paper, not located). Read directly in the November 2025 MMM paper: 10,991 (2022), 10,490 (2023), 10,469 (2024) waste fires handled by fire crews.",
+      "verdict": "accurate",
+      "note_he": "\"אלפי שריפות\" נכון, ואף מתון: כ-10–11 אלף בשנה. מסמך הממ\"מ מנובמבר 2025 כותב במפורש שמדי שנה מתרחשות \"אלפי שריפות פסולת\". המסמך מדצמבר 2026, מקור הנתון 10,977, לא אותר ולכן נתון זה אומת רק דרך שני כלי תקשורת. סייגים: 52%–57% מהאירועים ב-2022–2024 היו שריפות מכולה, ולא בהכרח שריפות פיראטיות בשטח פתוח; הנתון כולל רק אירועים שטופלו בידי כב\"ה; והממ\"מ מצביע על פערים בין מקורות (למשל 12,666 שריפות ב-2024 לפי המשרד להגנת הסביבה)."
+    },
+    {
+      "claim_he": "נזק צפוי של מיליארדים",
+      "claim_outlet": "walla",
+      "claim_source_quote_or_paraphrase": "\"לפי דוח מבקר המדינה, הנזק המצטבר לבריאות, לכלכלה ולחקלאות מהזיהום חוצה הגבולות צפוי לזנק עד שנת 2030 לכ-9.1 מיליארד שקלים\"",
+      "verified_figure": "State Comptroller, March 2024: up to about NIS 9.1 billion cumulative external cost over 2023-2030 (up to about NIS 1.3 billion in 2023), 'business as usual' scenario, for transboundary air pollution from burning mixed Palestinian waste and e-waste in Judea and Samaria.",
+      "verdict": "imprecise",
+      "note_he": "סדר הגודל נכון ויש לו מקור רשמי, אך הכותרת משמיטה הקשר מהותי. האומדן הוא \"עד כ-9.1 מיליארד ש\"ח\", מצטבר על פני שמונה שנים (2023–2030) ובתרחיש \"עסקים כרגיל\", והוא מדוח ממרץ 2024 ולא נתון חדש. הוא נוגע רק לזיהום חוצה גבולות משריפת פסולת ביהודה ושומרון, בעוד הכותרת מציגה אותו כנזק של \"משבר הפסולת בישראל\" לצד ספירת שריפות מסוג אחר. גוף הכתבה מציין \"חוצה הגבולות\" ו\"מצטבר\", אך לא את \"עד\", את התרחיש ואת שנת הדוח. לשריפות בתוך ישראל יש אומדן נפרד של עמותת אזרחים למען אוויר נקי, כפי שדווח ב-News1: 1.07 מיליארד ש\"ח מפסולת עירונית ו-516 מיליון ש\"ח מפסולת צמחית."
+    },
+    {
+      "claim_he": "רק 29 פקחי שטח",
+      "claim_outlet": "walla",
+      "claim_source_quote_or_paraphrase": "\"המדינה מציבה 29 פקחי שטח בלבד במשטרה הירוקה, שכמעט אינם פועלים בלילות ובסופי שבוע, ו-15 תקנים ביחידת ינשו\"ף [...] כך עולה ממסמך עמותת 'אזרחים למען אוויר נקי'\"",
+      "verified_figure": "29 is an NGO figure whose December 2026 document was not located (also reported by News1). Closest sources read directly: 28 field inspectors (same NGO, May 2024); official Green Police staffing, MMM paper of February 2025: 44 positions, of which 26 inspectors in 6 regional teams, 7 national investigators and 3 intelligence coordinators. Yanshuf unit: 16 positions, of which 14 inspectors and field coordinators.",
+      "verdict": "imprecise",
+      "note_he": "המספר 29 סביר ועקבי עם מקורות קודמים (28 לפי אותה עמותה ב-2024; 26 תקני מפקחים ועוד 7 חוקרים לפי הממ\"מ ב-2025), אך מקורו בעמותה ולא בנתון ממשלתי, והמסמך עצמו לא אותר. הכותרת אינה מייחסת אותו ומציגה אותו ככלל כוח האכיפה בשטח. בפועל אלה פקחי המשטרה הירוקה במשרד להגנת הסביבה בלבד, בפריסה ארצית; גוף הכתבה עצמו מוסיף 15 תקנים ביחידת ינשו\"ף ברשות הטבע והגנים, שעיקר תפקידה פסולת. מנגד, פקחי המשטרה הירוקה אוכפים את כלל עבירות הסביבה ולא רק פסולת, כך שהכוח המוקדש לפסולת בקרבם קטן יותר."
+    }
+  ],
+  "audit_status": "complete"
+}

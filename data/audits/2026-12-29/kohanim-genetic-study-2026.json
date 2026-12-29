@@ -1,0 +1,119 @@
+{
+  "slug": "kohanim-genetic-study-2026",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/judaism/discourse/article/rj8q7ycw7x",
+      "rank": 3,
+      "body_ok": 1
+    }
+  ],
+  "headline_he": "הסוד הגנטי של הכהנים נחשף: מחקר בינלאומי חושף איך השתמרה מסורת הכהונה לאורך אלפי שנים. לכמעט מחצית מהכהנים שנבדקו יש אב קדמון משותף",
+  "triage_notes": "Single-outlet. Based on a named academic study (Rambam Maimonides Medical Journal), building on Skorecki's 1997 Nature CMH study. Key claims: 104 Kohanim Y-chromosome sequenced from ~20 geographic regions + reanalysis of 215 previously-tested Kohanim; ~half of Kohanim share a common ancestor from First Temple period; ~45% belong to one paternal lineage with MRCA ~834 BCE; 9 distinct genetic lineages identified; 3 oldest lineages (~55% of sample) linked to Near East with MRCA 834/691/534 BCE; comparison to ancient DNA from Megiddo and Sidon sites suggests shared lineage links 2600-2250 BCE (but no proof those individuals were priests); two periods of accelerated branching (700-300 BCE and from 800 CE); ~60 branches of the central lineage by the start of the Common Era. Researchers explicitly caveat: does not prove direct descent from Aaron, no causal proof linking historical events to genetic development.",
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.rmmj.org.il/userimages/4873/3/PublishFiles/4949OnlineFirst.pdf",
+    "name": "Lipson JB, Bohrer SG, Cohen-Weinstein S, Cooper LR, Revivo D, Staetsky DL, Maier PA, Runfeldt G, Skorecki KL. Revisiting the Lineages of the Cohanim Using Data from Next-Generation Sequencing. Rambam Maimonides Med J, 18 Dec 2026 (ePub ahead of print). doi:10.5041/RMMJ.10589",
+    "notes": "Full open-access PDF and the full ynet article body were read directly. The supplements and the earlier bioRxiv preprint (10.64898/2025.12.08.692646) were not read. ynet links to the paper. The abstract rounds the TMRCAs to ~850/700/550 BCE; the body and Table 3 give 834/691/534 BCE. Declared interests: Skorecki is an Associate Editor of the journal (not involved in editorial review); two authors are employees of Gene by Gene, which did the sequencing."
+  },
+  "claims": [
+    {
+      "claim_he": "104 כהנים מכ-20 אזורים רצפו מחדש, לצד ניתוח מחודש של 215 כהנים שנבדקו בעבר",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "ריצוף גנטי מתקדם של כרומוזום Y בקרב 104 כהנים שמוצא משפחותיהם בכ-20 אזורים גאוגרפיים בתפוצות ישראל, לצד ניתוח מחודש של נתונים מ-215 כהנים שנבדקו בעבר",
+      "verified_figure": "104 new Big Y-700 sequences from 20 geographic origins, all collected in Israel; 215 legacy samples (Hammer et al.) reassigned without new genotyping",
+      "verdict": "accurate",
+      "note_he": "המספרים נכונים. 215 הדגימות הישנות לא רוצפו מחדש אלא שויכו לענפים לפי סמנים שפורסמו, והחוקרים מציינים שהשיוך אינו סופי בכל הדגימות."
+    },
+    {
+      "claim_he": "לכמעט מחצית מהכהנים אב קדמון משותף מתקופת בית ראשון",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "החוקרים גילו כי לכמעט מחצית מהכהנים אב קדמון משותף מתקופת בית ראשון, לפני התפצלות הקהילות היהודיות בתפוצות",
+      "verified_figure": "47/104 (45.2%); TMRCA point estimate 834 BCE, 95% CI 1291-440 BCE; 63% of Ashkenazi vs 33% of non-Ashkenazi participants",
+      "verdict": "imprecise",
+      "note_he": "אומדן הנקודה אכן נופל בתקופת בית ראשון, והמאמר עצמו קושר אותו לתקופה זו. אבל רווח הסמך (1291–440 לפנה\"ס) חורג ממנה לשני הכיוונים, כולל אחרי חורבן 586 לפנה\"ס, והכתבה אינה מזכירה זאת. בנוסף, המשפט בגוף הכתבה מכליל מ\"הכהנים שנבדקו\" ל\"הכהנים\", ולא נמסר הפער בין 63% באשכנזים ל-33% בלא-אשכנזים. המדגם לא נועד לייצג את כלל הכהנים."
+    },
+    {
+      "claim_he": "כ-45% מהמדגם החדש שייכים לשושלת אחת שאביה המשותף האחרון חי בסביבות 834 לפנה\"ס",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "כ-45% מהכהנים במדגם החדש משתייכים לשושלת אבהית אחת, שאביה הקדמון המשותף האחרון חי, לפי ההערכה, בסביבות שנת 834 לפני הספירה",
+      "verified_figure": "CB-01: 47/104 = 45.2%; TMRCA 834 BCE (95% CI 1291-440 BCE); abstract rounds to ~850 BCE",
+      "verdict": "accurate",
+      "note_he": "הנתונים מדויקים ומסויגים (\"לפי ההערכה\", \"בסביבות\"). חסר רווח הסמך הרחב, כ-850 שנה."
+    },
+    {
+      "claim_he": "השושלת המרכזית היא היחידה שנמצאה בכל הקהילות הגדולות, וייתכן שהיא עתיקה יותר",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "זוהי השושלת המרכזית היחידה שנמצאה בכל הקהילות היהודיות הגדולות בתפוצות... ייתכן שהשושלת עצמה עתיקה אף יותר",
+      "verified_figure": "CB-01 is 'the only lineage represented in every major Jewish community'; TMRCA is 'a lower bound on the age of the lineage'. Prevalence ranges from 2/13 (Iran) to 4/4 (Morocco)",
+      "verdict": "accurate",
+      "note_he": "תואם למאמר. השכיחות משתנה מאוד בין קהילות, והמדגמים הקהילתיים קטנים."
+    },
+    {
+      "claim_he": "זוהו תשע שושלות גנטיות נפרדות הקשורות למסורת הכהונה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "החוקרים זיהו תשע שושלות גנטיות נפרדות הקשורות באופן מובהק למסורת הכהונה",
+      "verified_figure": "9 branches (CB-01 to CB-09), each with >=5 Cohanim and >=50% self-identified Cohanim; 21/104 (20.2%) of Cohanim fall outside all nine",
+      "verdict": "accurate",
+      "note_he": "המספר נכון; המאמר כותב \"robustly associated\". הכתבה משמיטה שכ-20% מהנבדקים אינם שייכים לאף אחת מהתשע, ושהסף להגדרת שושלת נקבע בידי החוקרים. השוואה ישירה לגברים יהודים שאינם כהנים לא נערכה במחקר."
+    },
+    {
+      "claim_he": "שלוש השושלות העתיקות הן כ-55% מהמדגם, בעלות זיקה למזרח הקרוב ומתוארכות ל-834, 691 ו-534 לפנה\"ס",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "שלוש השושלות העתיקות ביותר, הכוללות יחד כ-55% מהמדגם, הן בעלות זיקה גנטית למזרח הקרוב",
+      "verified_figure": "CB-01 47 + CB-02 4 + CB-03 6 = 57/104 (54.8%); TMRCAs 834 BCE (CI 1291-440), 691 BCE (CI 1548-17), 534 BCE (CI 981-152)",
+      "verdict": "accurate",
+      "note_he": "הסכום והתאריכים נכונים. עם זאת, 45 מתוך 55 הנקודות הן השושלת הראשונה; שתי האחרות נשענות על 4 ו-6 נבדקים בלבד ורווחי הסמך שלהן רחבים מאוד. המאמר מדגיש שלשלוש אין אב משותף בטווח הזמן של מסורת הכהונה."
+    },
+    {
+      "claim_he": "לחלק מהשושלות האחרות זיקה לדרום אירופה ולאגן הים התיכון",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "לחלק מהשושלות האחרות זיקה גנטית לאוכלוסיות מדרום אירופה ומאגן הים התיכון",
+      "verified_figure": "CB-05, CB-08 and CB-09 'may have arisen in Southern European/Mediterranean populations'",
+      "verdict": "accurate",
+      "note_he": "הזיקה מתוארת נכון. הכתבה אינה מפרטת את ההשערה המשתמעת במאמר: ייתכן שמעמד כהונה נרכש בידי שושלות ממוצא לא יהודי בתקופה הקלאסית או אחריה. החוקרים מציגים זאת כהשערה בלבד."
+    },
+    {
+      "claim_he": "DNA עתיק ממגידו ומצידון מצביע על שושלות משותפות מ-2600–2250 לפנה\"ס, בלי הוכחה שמדובר בכהנים",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "השוואה... במגידו ובצידון העלתה קשר לשושלות אבהיות משותפות, המתוארכות לטווח השנים שבין 2600 ל-2250 לפני הספירה... אין בכך הוכחה שהאנשים ששרידיהם נמצאו היו כהנים בעצמם",
+      "verified_figure": "Megiddo: shared node J-ZS241, c. 2600 BCE (CI 3402-2058); Sidon: shared node J-FGC13863, c. 2250 BCE (CI 3022-1767). The Sidon individual dates to c. 1700 BCE; Megiddo individuals are Bronze and Iron Age",
+      "verdict": "accurate",
+      "note_he": "מדויק ומסויג כראוי. התאריכים הם של האבות המשותפים המשוערים, לא של השלדים, והכתבה אכן מייחסת אותם לשושלות. המאמר מוסיף שסמני השושלת הכהנית עצמה טרם נמצאו ב-DNA עתיק."
+    },
+    {
+      "claim_he": "שתי תקופות של התפצלות מואצת: 700–300 לפנה\"ס ומשנת 800 לספירה",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "החוקרים זיהו שתי תקופות עיקריות של התפצלות מואצת של השושלת המרכזית",
+      "verified_figure": "Abstract: 'extensive sub-branching during 700-300 BCE and after 800 CE'. Body: 'suggestive evidence'; branching resumes in late antiquity and accelerates in the early medieval period",
+      "verdict": "accurate",
+      "note_he": "התקופות תואמות למאמר. המאמר זהיר יותר: הוא מכנה זאת \"עדות מרמזת\" ומזכיר גם סחיפה דמוגרפית והטיית הישרדות, משום שנספרים רק ענפים שיש להם צאצאים שנבדקו."
+    },
+    {
+      "claim_he": "בראשית הספירה התקיימו כ-60 ענפים של השושלת המרכזית שיש להם צאצאים כיום",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "בראשית הספירה הנוצרית כבר התקיימו כ-60 ענפים שונים של השושלת המרכזית, שלהם צאצאים החיים כיום",
+      "verified_figure": "'a minimum of 60 distinct branches of CB-01' by the eve of the common era, versus three each for CB-02, CB-03 and CB-04",
+      "verdict": "accurate",
+      "note_he": "תואם. במאמר 60 הוא מספר מינימלי, ולכן \"כ-60\" הוא ניסוח שמרני."
+    },
+    {
+      "claim_he": "כותרת: הסוד הגנטי של הכהנים נחשף, והמחקר חושף איך השתמרה מסורת הכהונה לאורך אלפי שנים",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "3,000 שנות היסטוריה חבויות בכרומוזום אחד: הסוד הגנטי של הכהנים נחשף... מחקר בינלאומי חושף איך השתמרה מסורת הכהונה לאורך אלפי שנים",
+      "verified_figure": "Study is 'strictly descriptive'. Only 3 of 9 branches (54.8% of sample) have point-estimate TMRCAs in the first millennium BCE; the other six range from 1 CE to 1560 CE; 20.2% fall outside all branches",
+      "verdict": "overstated",
+      "note_he": "הכותרת משדרת פתרון סופי ורציפות של אלפי שנים לכהנים בכלל. המחקר תיאורי, מראה דפוס גנטי ולא \"איך\" נשמרה המסורת, והרציפות העמוקה נתמכת רק בכ-55% מהמדגם. כותרת המשנה מסייגת חלקית (\"לכמעט מחצית מהכהנים שנבדקו\"), וגוף הכתבה מבהיר שלא כל הכהנים ממשפחה ביולוגית אחת."
+    },
+    {
+      "claim_he": "המחקר אינו מוכיח מוצא מאהרן, ואין הוכחה לקשר סיבתי בין אירועים היסטוריים להתפתחות גנטית",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "המחקר אינו מתיימר להוכיח מוצא ישיר מאהרן הכהן המקראי; אין אפשרות להוכיח קשר סיבתי ישיר בין אירוע היסטורי מסוים ובין התפתחות גנטית מסוימת",
+      "verified_figure": "'We draw no inference... as to the historicity of any individual named in the Biblical account, and we do not assign any branch or sub-branch to a named figure'; 834 BCE is 'more recent than the period conventionally assigned to Aaron'",
+      "verdict": "accurate",
+      "note_he": "הסייג לגבי אהרן נאמן למאמר, ומופיע בכיתוב תמונה ובפסקת הסיום אך לא בכותרת. הכתבה אינה מציינת שהאומדן מאוחר מהתקופה המיוחסת לאהרן. הסייג הסיבתי הוא ציטוט של סקורצקי; המאמר עצמו קורא לזהירות בהסקה היסטורית בניסוח אחר."
+    }
+  ],
+  "audit_status": "complete"
+}

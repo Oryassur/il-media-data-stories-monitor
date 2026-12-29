@@ -1,0 +1,135 @@
+{
+  "slug": "tnuva-milk-bags-80pct-decline",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "url": "https://www.ynet.co.il/economy/article/bkj0cjygqx",
+      "rank": 2,
+      "body_ok": 1
+    },
+    {
+      "outlet": "haaretz",
+      "url": "https://www.haaretz.co.il/tmr/consumer/2026-12-28/ty-article/000001a2-bc0e-da8c-a9e3-fefed87b0000",
+      "rank": 7,
+      "body_ok": 1
+    },
+    {
+      "outlet": "themarker",
+      "url": "https://www.themarker.com/consumer/2026-12-28/ty-article/000001a2-bc0e-da8c-a9e3-fefed87b0000",
+      "rank": 11,
+      "body_ok": 1
+    },
+    {
+      "outlet": "n12",
+      "url": "https://www.mako.co.il/news-money/consumer/Article-3ea7cf7afebb2a1033.htm",
+      "rank": 7,
+      "body_ok": 0
+    },
+    {
+      "outlet": "ch14",
+      "url": "https://www.c14.co.il/article/2003637",
+      "rank": 7,
+      "body_ok": 0
+    }
+  ],
+  "headline_he": "אחרי 60 שנה: תנובה מפסיקה לייצר שקיות חלב; מכירות השקיות צנחו בכ-80% בעשור",
+  "triage_notes": "Cross-outlet (ynet/haaretz/themarker have full body text; n12/ch14 fetch blocked - ch14 is known-blocked from this infra per CLAUDE.md). Key claims: bag sales down ~80% in the last decade (Storenext data cited by Tnuva); bags ~3% of regulated milk in 2026; carton ~15-16% more expensive (6.41-6.4 NIS bag vs 7.35 NIS carton); Tnuva ~80% market share in drinking milk (declared a monopoly by Competition Authority); new production line costs ~30M NIS, operational Q3 2027, raises regulated output ~15%; ~200M NIS invested since 2020; carton sales overtook bag sales first in 2014.",
+  "primary_source": {
+    "status": "found",
+    "url": "https://www.jdn.co.il/consumer/2795791/",
+    "name": "הודעת תנובה לעיתונות, 28.12.2026 (נוסח מלא כפי שפורסם ב-JDN), המצטטת נתוני סטורנקסט",
+    "notes": "The release was read as reproduced by JDN (matching text also in Kikar HaShabbat and quoted in ynet); no copy was found on Tnuva's own site. The underlying Storenext dataset was not found publicly, so Storenext figures are verified only as relayed by Tnuva. Independent official sources: (1) Price supervisor notice effective 1.5.2026, https://www.gov.il/BlobFolder/guide/years_milk_prices/he/%D7%94%D7%95%D7%93%D7%A2%D7%AA%20%D7%94%D7%9E%D7%A4%D7%A7%D7%97%D7%AA%20%D7%A2%D7%93%D7%9B%D7%95%D7%9F%201.5.26%20%D7%97%D7%AA%D7%95%D7%9D.pdf ; (2) State Comptroller 2021 report, Table 3, based on Competition Authority data, https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2021/71C/2021-71c-101-Mazon.pdf . Bodies: ynet, haaretz, themarker and n12 were read in this audit (n12 was readable via web fetch although the skeleton has body_ok:0); ch14 returned 403 and was not audited."
+  },
+  "claims": [
+    {
+      "claim_he": "מכירות החלב בשקיות ירדו בכ-80% בעשור האחרון",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה: \"מכירות החלב בשקיות ירדו בכ-80% בעשור האחרון\" (בהמשך למשפט הפותח ב\"על פי נתוני סטורנקסט\")",
+      "verified_figure": "כ-80% לפי תנובה/סטורנקסט; סדרת הנתונים, שנת הבסיס והיחידה (ליטרים או שקלים) לא פורסמו",
+      "verdict": "accurate",
+      "note_he": "הנתון נמסר נאמנה, אך לא אומת מעבר להודעת החברה. הסדר גודל סביר ואולי אף שמרני: ב-2015 מסרה תנובה ל-ynet על כ-68 מיליון יחידות בשנה של שקית 3% בלבד (https://www.ynet.co.il/articles/0,7340,L-4650271,00.html), ואילו 3% מהשוק המפוקח כיום הם לפי אומדן גס שלנו כ-7 מיליון ליטר. הבסיסים אינם זהים (כלל המכירות לעומת רשתות), ולכן אין בכך הפרכה."
+    },
+    {
+      "claim_he": "החלב בשקית יהווה ב-2026 כ-3% בלבד מסך החלב המפוקח",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה: \"ב-2026 החלב בשקית יהווה כ-3% בלבד מסך החלב המפוקח\"",
+      "verified_figure": "כ-3% (תחזית לשנת 2026 לפי תנובה). להשוואה, חישוב שלנו מנתוני סטורנקסט ב-ynet 2023: כ-8% במחצית הראשונה של 2022 וכ-7% במחצית הראשונה של 2023",
+      "verdict": "accurate",
+      "note_he": "נמסר נאמנה ומתיישב עם מגמת הירידה בנתוני סטורנקסט מ-2023 (https://www.ynet.co.il/economy/article/rkr1ggbsh). הירידה מושפעת גם מצד ההיצע: טרה כמעט הפסיקה לייצר שקיות (ירידה של 93.6%), ולכן הנתון אינו מדד נקי לביקוש."
+    },
+    {
+      "claim_he": "חלב בקרטון יקר מחלב בשקית בכ-15% (עד כ-16%): 6.41 לעומת 7.35 שקלים",
+      "claim_outlet": "ynet, haaretz, themarker, n12",
+      "claim_source_quote_or_paraphrase": "ynet: \"יקר מחלב בשקית בעד כ-16%\"; TheMarker/הארץ: \"6.4 שקלים, לעומת 7.35... פער של כ-15%\"; n12: \"פער של 94 אגורות, כ-15%\"",
+      "verified_figure": "3%: 6.41 לעומת 7.35 ש\"ח (+14.7%); 1%: 5.95 לעומת 6.92 ש\"ח (+16.3%), מחירים מרביים כולל מע\"מ מ-1.5.2026",
+      "verdict": "accurate",
+      "note_he": "אומת מול הודעת המפקחת על המחירים. ההבדל בין 15% ל-16% נובע מאחוז השומן."
+    },
+    {
+      "claim_he": "משפחה שקונה שלוש שקיות בשבוע ותעבור לקרטונים תשלם כ-147 שקל יותר בשנה",
+      "claim_outlet": "n12",
+      "claim_source_quote_or_paraphrase": "חישוב של n12 על בסיס המחירים המרביים",
+      "verified_figure": "0.94 × 3 × 52 = 146.6 ש\"ח",
+      "verdict": "accurate",
+      "note_he": "החישוב נכון לחלב 3% במחיר המרבי."
+    },
+    {
+      "claim_he": "תנובה מחזיקה בנתח שוק של כ-80% משוק החלב לשתייה",
+      "claim_outlet": "haaretz, themarker",
+      "claim_source_quote_or_paraphrase": "\"מחזיקה בנתח שוק של כ-80% ממנו\", ללא ציון מקור או תקופה בכתבה",
+      "verified_figure": "\"קרוב ל-80%\" לפי סטורנקסט, כפי שצוטט ב-TheMarker ב-23.7.2026",
+      "verdict": "accurate",
+      "note_he": "הנתון נתמך בציטוט קודם של סטורנקסט, אך הכתבה אינה מציינת מקור ולא נמצא פרסום ישיר של סטורנקסט. הנתח תלוי בהגדרה: מנכ\"ל תנובה דיבר ב-2026 על כ-75% ממוצרי החלב המפוקחים, קטגוריה רחבה יותר."
+    },
+    {
+      "claim_he": "תנובה הוכרזה כמונופול על ידי רשות התחרות בשוק החלב לשתייה",
+      "claim_outlet": "haaretz, themarker",
+      "claim_source_quote_or_paraphrase": "\"שהוכרזה כמונופול על ידי רשות התחרות בשוק החלב לשתייה\"",
+      "verified_figure": "הוכרזה ב-1988 בענפים \"חלב שתייה\" ו\"מוצרי חלב\"",
+      "verdict": "accurate",
+      "note_he": "אומת בלוח 3 בדוח מבקר המדינה 2021, על פי נתוני רשות התחרות. ההכרזה ותיקה, מ-1988, והכתבה אינה מציינת זאת."
+    },
+    {
+      "claim_he": "הקו החדש ברחובות יוקם בהשקעה של כ-30 מיליון שקל ויפעל ברבעון השלישי של 2027",
+      "claim_outlet": "ynet, haaretz, themarker, n12",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה: \"הקו החדש יוקם במחלבת רחובות בהשקעה של כ-30 מיליון שקל\"",
+      "verified_figure": "כ-30 מיליון ש\"ח; רבעון שלישי 2027 (תכנון החברה)",
+      "verdict": "accurate",
+      "note_he": "נמסר נאמנה. זו הצהרת חברה על תוכנית עתידית, ללא אימות חיצוני."
+    },
+    {
+      "claim_he": "הקו החדש יגדיל את תפוקת החלב המפוקח בכ-15%",
+      "claim_outlet": "ynet, haaretz, themarker, n12",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה: \"צפוי הקו להגדיל את תפוקת ייצור החלב המפוקח בכ-15%\"",
+      "verified_figure": "כ-15% (תחזית החברה)",
+      "verdict": "accurate",
+      "note_he": "נמסר נאמנה כתחזית. לא הובהר אם הנתון ברוטו או נטו, אף שהקו מחליף את קו השקיות, ולא אם מדובר בכושר ייצור או באספקה בפועל. תנובה מסרה אותו שיעור, כ-15%, גם על הקו השמיני ב-2026."
+    },
+    {
+      "claim_he": "מאז 2020 השקיעה תנובה כ-200 מיליון שקל בהרחבת קווי הייצור של החלב המפוקח (ynet: מארבעה לשמונה קווים)",
+      "claim_outlet": "ynet, n12",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה: \"מאז 2020 השקיעה תנובה כ-200 מיליון שקל... תוך הכפלת מספר קווי הייצור מארבעה לשמונה\"",
+      "verified_figure": "הסכום כ-200 מיליון עקבי; התקופה אינה עקבית. פברואר 2026: \"בשבע השנים האחרונות\" (מ-2019 בערך); יוני 2024: 4 ל-7 קווים ב\"חמש השנים האחרונות\", כ-135 מיליון; אוקטובר 2024: 4 ל-7 קווים \"מאז 2015\", כ-150 מיליון",
+      "verdict": "imprecise",
+      "note_he": "הכלים ציטטו נכון את תנובה, אך החברה עצמה תיארה את אותה הרחבה עם שנות התחלה שונות (2015, 2019 בערך, 2020). אם חלק מההשקעה קדם ל-2020, הניסוח דוחס אותה לתקופה קצרה מדי. מקורות: https://www.jdn.co.il/?p=2591311 ; https://finance.walla.co.il/item/3668164 ; https://www.kikar.co.il/483/skzjck"
+    },
+    {
+      "claim_he": "ב-2014 עקפו לראשונה מכירות החלב בקרטונים את מכירות החלב בשקיות",
+      "claim_outlet": "ynet, haaretz, themarker",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה, על פי נתוני סטורנקסט",
+      "verified_figure": "2014 לפי תנובה/סטורנקסט. נילסן, תחילת 2014: שקיות 43% מהחלב שנרכש (42% ב-2013), קרטון 1 ליטר 36%",
+      "verdict": "accurate",
+      "note_he": "נמסר נאמנה, אך נתוני נילסן ממרץ 2014 מציגים תמונה פחות חד-משמעית: השקיות הובילו על קרטון הליטר (https://www.themarker.com/advertising/2014-03-20/ty-article/0000017f-db9c-d856-a37f-ffdce9370000). אין סתירה מוכחת, כי ייתכן שסטורנקסט כוללת קרטונים בגדלים נוספים או את כל השנה."
+    },
+    {
+      "claim_he": "מתחילת 2026 סיפקה תנובה כ-8% יותר חלב מפוקח, תוספת של כ-9 מיליון ליטר, לעומת גידול של כ-2% בכלל השוק",
+      "claim_outlet": "ynet",
+      "claim_source_quote_or_paraphrase": "הודעת תנובה, ציטוט ישיר",
+      "verified_figure": "כ-8% וכ-9 מיליון ליטר לפי תנובה; משתמע בסיס של כ-112 מיליון ליטר לתקופה",
+      "verdict": "accurate",
+      "note_he": "נמסר נאמנה ומיוחס לתנובה. הנתונים סבירים לתקופה חלקית של השנה, אך התקופה המדויקת ומקור נתון השוק לא צוינו."
+    }
+  ],
+  "audit_status": "complete"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "protest-injuries-125-vs-74",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-data-revealed-127-police-officers-injured-in-opposition-protests-20-of-whom-were-beaten",
+      "rank": 2,
+      "body_ok": 1
+    }
+  ],
+  "headline_he": "125 officers hurt in 3 weeks of anti-Eisenkot protests compared to 74 in 7 months of 2023 judicial overhaul protests",
+  "headline_en": "125 officers hurt in 3 weeks of anti-Eisenkot protests compared to 74 in 7 months of 2023 judicial overhaul protests",
+  "triage_notes": "Body fetched OK. Page TITLE says 127 injured but BODY says 149 total nationally (125 in Tel Aviv district specifically, 2 in Jerusalem/Ofakim, 22 unaccounted-for in the article's own breakdown). The headline's comparison is TEL AVIV DISTRICT figures only: 125 (3 weeks, anti-Eisenkot protests since Dec 10) vs 74 (~7 months, 2023 judicial overhaul protests) - a ~1.7x count over a ~10x-shorter window, implied as showing starkly higher violence intensity. Source for the figures: data 'obtained by Ynet' (NOT Israel Police's own published statement) per the article - i24 is relaying ynet's reporting of police data, not a primary police publication. This is an outlet-constructed TIME-NORMALIZED comparison (3 weeks vs 7 months) - audit whether this framing is accurate/imprecise/overstated/cherry_picked given the mismatched time windows, and whether 'compared to' implies a rate claim the raw counts alone don't support. Also check the internal headline-vs-body discrepancy (127 vs 149 vs 125) as a potential claim to flag (likely imprecise/misleading editing, not necessarily the core data-story claim but worth noting in the claims table). Breakdown given: TLV district causes - 58 hit by thrown objects, 20 direct assault, 15 gas/smoke inhalation (adds to 93 of the 125, 32 unexplained in this breakdown too).",
+  "primary_source": {
+    "status": "secondary_only",
+    "name": "נתונים שהגיעו לידי ynet (לירן תמרי ואיתמר אייכנר); לא אותר פרסום משטרתי ישיר של פילוח 125/74",
+    "url": "https://www.ynet.co.il/news/article/b1bme00bme",
+    "other_urls": [
+      "https://www.ynet.co.il/news/article/hyh6s11kzqx",
+      "https://www.ynetnews.com/article/sjrs2xjg7e",
+      "https://www.ynet.co.il/news/article/h1rhwc1fxl",
+      "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000",
+      "https://www.zman.co.il/live/754016/",
+      "https://www.emess.co.il/radio/1991566"
+    ],
+    "key_facts": [
+      "ynet: 125 injured in Tel Aviv district in three weeks, 127 in total including two in Jerusalem and Ofakim",
+      "ynet: 74 injured in Tel Aviv district, January to August 2023",
+      "ynet causes: 58 thrown objects + 20 direct violence + 18 grenades + 15 gas/smoke + 4 police horse + 2 anxiety + 10 other = 127",
+      "Police representatives at a Knesset committee, 28 Dec 2026: 149 officers injured since the protests began (separate, later figure)",
+      "The three-weeks vs seven-months comparison originates with ynet, not i24"
+    ],
+    "limitations": "מקור הנתונים והגדרת \"פצוע\" אינם מפורטים ב-ynet. נתון ה-74 לשנת 2023 לא אומת במקור עצמאי."
+  },
+  "claims": [
+    {
+      "claim_en": "125 officers hurt in 3 weeks vs 74 in 7 months of 2023 (headline, no geographic qualifier)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "125 officers hurt in 3 weeks of anti-Eisenkot protests compared to 74 in 7 months of 2023 judicial overhaul protests | Body: \"Of those, 125 were injured in the Tel Aviv district... The Tel Aviv district recorded 74 officer injuries during roughly seven months\"",
+      "verified_figure": "125 and 74 match ynet; both are Tel Aviv district only. Totals for the current wave: 127 (ynet), 149 (police, Knesset)",
+      "verdict": "imprecise",
+      "note_he": "המספרים תואמים את ynet, וההשוואה היא בין אותו מחוז לאותו מחוז. אבל הכותרת משמיטה ששני הנתונים מתייחסים למחוז תל אביב בלבד, ולכן קורא עלול להבין אותם כסך ארצי. גוף הכתבה מציין זאת במפורש."
+    },
+    {
+      "claim_en": "The comparison of a 3-week count with a 7-month count",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Raw counts, no weekly rate; both windows are stated in the headline",
+      "verified_figure": "Audit calculation: about 41.7 per week (125/3) vs about 2.5 per week (74/30), roughly 17x; raw counts 1.69x",
+      "verdict": "accurate",
+      "note_he": "ההשוואה אינה מנורמלת, אך שני פרקי הזמן גלויים בכותרת, והיעדר הנרמול דווקא ממעיט בפער: פי 1.7 במספרים גולמיים לעומת פי 17 בקירוב בקצב שבועי. לכן אין כאן ניפוח. המסגור מקורו ב-ynet ולא ב-i24. ההסתייגות: אין נתונים על מספר ההפגנות, היקף המשתתפים, היערכות המשטרה או אחידות הגדרת \"פצוע\", ולכן אין להסיק מהפער לבדו שהמפגינים אלימים פי כמה."
+    },
+    {
+      "claim_en": "149 officers were injured in three weeks, according to data obtained by Ynet",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "\"A total of 149 police officers were injured in three weeks of protests... according to data obtained by Ynet. Of those, 125 were injured in the Tel Aviv district and two were injured at protests in Jerusalem and Ofakim.\"",
+      "verified_figure": "ynet data set: 127 (125+2). 149: police representatives at the Knesset, 28 Dec 2026",
+      "verdict": "imprecise",
+      "note_he": "הנתון 149 אמיתי, אך מקורו במשטרה בדיון בכנסת ב-28.12 ולא במערך הנתונים ש-ynet חשף, שסיכומו 127. הכתבה מציגה את פילוח ה-127 כאילו הוא פילוח של ה-149, וכך נוצר פער של 22 שאינו מוסבר לקורא. גם באתר אמס צוין שהפער בין שני הנתונים לא הוסבר בדיון."
+    },
+    {
+      "claim_en": "127 officers injured (page title and URL) vs 149 (on-page headline and body)",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "Page title/og:title: \"Data revealed: 127 police officers injured\"; on-page headline: \"Data revealed: 149 police officers injured\"",
+      "verified_figure": "127 (ynet) and 149 (police) are two separate counts",
+      "verdict": "imprecise",
+      "note_he": "ככל הנראה הכתבה עודכנה מ-127 ל-149 בלי לעדכן את כותרת הדף: בארכיון המוניטור מ-28.12 הופיעה הכותרת עם 127. לא נמצאה בכתבה הבהרה על השינוי, ובמקביל כותרת דף הבית ממשיכה להציג 125. שלושה מספרים שונים מוצגים לקורא ללא הסבר."
+    },
+    {
+      "claim_en": "Causes: 58 thrown objects, 20 direct assaults, 15 gas or smoke",
+      "claim_outlet": "i24",
+      "claim_source_quote_or_paraphrase": "\"58 officers were injured by stones or other thrown objects, 20 were injured in direct assaults, and 15 suffered from gas or smoke inhalation\"",
+      "verified_figure": "Same figures in ynet, plus 18 grenades, 4 police horse, 2 anxiety, 10 other; total 127",
+      "verdict": "cherry_picked",
+      "note_he": "שלושת המספרים נכונים, אך הושמטו 34 פציעות, בהן 18 מרימונים (הקטגוריה השלישית בגודלה) וארבע מסוס משטרתי, בלי לציין שהפירוט חלקי. ההשמטה מהותית כי חלק מהפציעות אינן בהכרח תוצאה של תקיפה בידי מפגינים. ynet לא פירט את סוג הרימונים או מי הפעיל אותם. אין בכך קביעה על כוונת העורכים. הפירוט מסתכם ב-127, ולכן אינו מתייחס למחוז תל אביב בלבד."
+    }
+  ],
+  "audit_status": "complete"
+}

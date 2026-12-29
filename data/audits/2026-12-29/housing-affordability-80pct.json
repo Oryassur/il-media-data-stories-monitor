@@ -1,0 +1,52 @@
+{
+  "slug": "housing-affordability-80pct",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "url": "https://www.themarker.com/realestate/2026-12-28/ty-article/.highlight/000001a2-b81f-df37-aff6-bbbf82020000",
+      "rank": 16,
+      "body_ok": 1
+    }
+  ],
+  "headline_he": "הרוכשים לא יושבים על הגדר: ל-80% מהציבור אין כסף לקנות דירה",
+  "primary_source": {
+    "status": "found_partial",
+    "name": "לנתון ה-80% לא אותר מקור. לטענת המדד: הלמ\"ס, לוח א1, המדד החברתי-כלכלי 2023 (פורסם 21/12/2026). להשוואה: מכון אלרוב, מדד היכולת לרכוש דיור, רבעון ראשון 2026 (21/5/2026)",
+    "url": "https://files.i24news.co.il/2026/12/21/fad003b0-fd30-11f1-9c69-855230299571_.xlsx",
+    "additional_urls": [
+      "https://alrov.sites.tau.ac.il/_files/ugd/e797d9_0f9ceddae2fc41f1b796ed0b04bbd8d8.pdf",
+      "https://www.calcalist.co.il/real-estate/article/rybr4tnih",
+      "https://www.themarker.com/podcasts/2026-12-28/ty-article-podcast/000001a2-bd03-dcd0-adbf-bd17e4260000",
+      "https://www.themarker.com/realestate/2026-06-15/ty-article/.premium/0000019e-ca58-d7bd-addf-ee5e8c1f0000"
+    ],
+    "access_note": "The TheMarker body is paywalled after the opening paragraphs, so a source given further down cannot be ruled out. The 80% line is the homepage/teaser headline of this same article; the on-page H1 is different ('משבר המכירות יעמיק: הקבלנים ממשיכים לבנות דירות שאין להן קונים'). The CBS table was read from a copy hosted by i24NEWS, not from cbs.gov.il; counts were computed directly from it. The Elrov Q1 2026 PDF was read directly; it was the only 2026 edition listed in the institute's archive. The 2023 Elrov figure is from Calcalist, not the original paper. The podcast audio was not listened to, only its page text."
+  },
+  "claims": [
+    {
+      "claim_he": "ל-80% מהציבור אין כסף לקנות דירה",
+      "claim_outlet": "themarker",
+      "claim_source_quote_or_paraphrase": "כותרת ההפניה בעמוד הבית: \"הרוכשים לא יושבים על הגדר: ל-80% מהציבור אין כסף לקנות דירה\". בחלק הגלוי של הכתבה הנתון אינו מופיע. בתיאור פרק הפודקאסט \"האינטרסנטים\" מאותו יום, בהשתתפות ד\"ר רינה דגני: \"ואיך ייתכן ש-80% מהציבור לא יכולים לקנות דירה שמתאימה להם?\"",
+      "verified_figure": "No source found for the 80% figure. Closest measure, Elrov Institute Q1 2026: 70% of first-time-buyer households cannot buy a typical 4-room apartment with repayment at or below 30% of net income (70% LTV, 25 years) in 10 of 12 large cities; average repayment for the 8th income decile is about 35% of net income. An 80% figure was reported from the same index for Q1 2023, for most of the 12 cities (Calcalist, 1/6/2023).",
+      "verdict": "unsupported",
+      "note_he": "בחלק הגלוי אין לנתון מקור, הגדרה או גודל מדגם, ולא אותר סקר או פרסום של הלמ\"ס או של בנק ישראל שקובע אותו. המדד החברתי-כלכלי שהכתבה מזכירה מדרג רשויות מקומיות ואינו מודד יכולת לקנות דירה. הנתון הקרוב ביותר הוא של מכון אלרוב, 70% ברבעון הראשון של 2026, והוא מסויג: רוכשי דירה ראשונה, דירת 4 חדרים טיפוסית, ב-10 מתוך 12 ערים גדולות והחזר של עד 30% מההכנסה נטו. באותו מדד ההחזר הממוצע בעשירון השמיני הוא כ-35%, ולכן 80% עשוי להיגזר ממנו כממוצע בתנאים אלה, אך זו השערה של הבדיקה ואין עדות שזה המקור. גם אז אין פירוש הדבר של-80% מכלל הציבור \"אין כסף לקנות דירה\" כלשהי. הפודקאסט מאותו יום מנוסח בזהירות רבה יותר: \"דירה שמתאימה להם\". ייתכן שהמקור מופיע בחלק החסום."
+    },
+    {
+      "claim_he": "מול כל יישוב שעלה במדד החברתי-כלכלי ירדו שניים אחרים",
+      "claim_outlet": "themarker",
+      "claim_source_quote_or_paraphrase": "כיתוב התמונה בכתבה: \"יריד דירות בתל אביב. מול כל יישוב שעלה במדד החברתי־כלכלי ירדו שניים אחרים\"",
+      "verified_figure": "CBS table A1, 255 comparable local authorities, 2021 to 2023: by cluster 29 up, 67 down (2.3 to 1), 159 unchanged. By numerical rank, recomputed on the constant 255-authority base: 120 up, 123 down, 12 unchanged.",
+      "verdict": "imprecise",
+      "note_he": "היחס נכון לפי אשכולות: 67 רשויות ירדו ו-29 עלו, כלומר 2.3 יורדות לכל עולה. הכיתוב אינו מציין שמדובר באשכולות, ואינו מזכיר ש-159 מתוך 255 הרשויות (62%) כלל לא זזו. בדירוג המספרי התמונה כמעט מאוזנת: 120 עלו ו-123 ירדו, בחישוב על בסיס אחיד של 255 רשויות."
+    },
+    {
+      "claim_he": "המדד הסוציו-אקונומי החדש של הלמ\"ס ממחיש ירידה בכוח הקנייה של הציבור",
+      "claim_outlet": "themarker",
+      "claim_source_quote_or_paraphrase": "כותרת המשנה: ד\"ר רינה דגני \"סבורה כי החולשה בשוק הדיור נובעת מירידה בכוח הקנייה של הציבור, והמדד הסוציו־אקונומי החדש של הלמ\"ס ממחיש זאת\"",
+      "verified_figure": "The index is relative: CBS note 2 to table A1 says it is standardized so the mean across local authorities is zero. It describes 2023, compared with 2021. Press reports say the variable set changed (10 instead of 14) and that CBS cautions about comparison with earlier indices.",
+      "verdict": "misinterpreted",
+      "note_he": "המדד יחסי: לפי הערת הלמ\"ס בלוח, ממוצע כל הרשויות מתוקנן לאפס, ולכן ירידה של רשות מלמדת על מצבה ביחס לאחרות ולא על ירידה מוחלטת בכוח הקנייה. הנתונים מתייחסים ל-2023 ולא לשוק הדיור של סוף 2026, ולפי דיווחים בעיתונות שיטת החישוב הוחלפה וההשוואה ל-2021 מוגבלת. הקביעה נוגעת לשימוש במדד כהמחשה, ולא לשאלה אם כוח הקנייה אכן ירד: נתוני הלמ\"ס האחרים שהכתבה מזכירה אינם מפורטים בחלק הגלוי ולא נבדקו."
+    }
+  ],
+  "audit_status": "complete"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "cancer-cluster-herzliya-radiation",
+  "date": "2026-12-29",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "url": "https://www.haaretz.co.il/news/education/2026-12-28/ty-article/.premium/000001a2-bb5c-dba8-a5f6-bfde0c970000",
+      "rank": 11,
+      "body_ok": 0
+    },
+    {
+      "outlet": "walla",
+      "url": "https://news.walla.co.il/news/israel/383968091",
+      "rank": 7,
+      "body_ok": 0
+    }
+  ],
+  "headline_he": "שלושה תלמידי שכבה אחת בבית ספר יסודי בהרצליה אובחנו עם סרטן; עיריית הרצליה: בדיקת קרינה לא הראתה חריגה מהתקן",
+  "triage_notes": "haaretz article is PAYWALLED past the opening paragraphs (.premium URL) - only lede accessible. walla cluster item from the prior day's audit (2026-12-28) also had body_ok:0 (dead/unreadable), carried over since same underlying story, not re-counted as a new claim set. Visible facts: 3 students, same grade, Yitzhak Shamir elementary school, Galil Yam neighborhood, Herzliya; Health Ministry said Monday morning it is examining whether this is excess morbidity; Herzliya Municipality conducted a radiation test at the school whose findings did NOT show 'a deviation from permitted standard values'. Claim to verify: the radiation-test claim (no exceedance of standard) - try to locate the municipality's or Health Ministry's own statement/report. Note per spec: a small case-cluster headcount itself (3 students) is near the 'event measurement' exclusion boundary, but the municipality's radiation-safety claim is a testable empirical claim with a citable source (municipal/Health Ministry environmental testing) - that is the in-scope claim to audit, not the raw case count.",
+  "primary_source": {
+    "status": "exists_not_readable",
+    "title_he": "בדיקת קרינה בבית הספר יצחק שמיר, הרצליה (הוזמנה על ידי העירייה)",
+    "url": null,
+    "access_note_he": "דוח המדידה לא נמצא ברשת. אתר עיריית הרצליה החזיר 403, ולכן לא ניתן לשלול שהדוח או הודעת העירייה פורסמו שם. קיום הבדיקה ותוצאתה ידועים רק מהודעות העירייה וראש העיר כפי שצוטטו בתקשורת. בדיווחים שנקראו לא צוינו ערכים מדודים, מועד, הגוף הבודק או התקן המדויק.",
+    "secondary_sources": [
+      {
+        "url": "https://www.walla.co.il/news/israel/383968091",
+        "note_he": "ציטוט העירייה: לא נמצאה חריגה מהערכים המותרים בתקן; ציטוט משרד הבריאות: שלושה מקרים בשכבה אחת"
+      },
+      {
+        "url": "https://www.walla.co.il/news/israel/383968284",
+        "note_he": "ראש העיר: תוצאות הבדיקות שבוצעו עד כה נמצאו בטווח התקן; הבדיקות נערכו בשיתוף הנהגת ההורים"
+      },
+      {
+        "url": "https://www.mako.co.il/home-family-kids/Article-9d55373aecab2a1034.htm",
+        "note_he": "תגובות העירייה ומשרד הבריאות"
+      },
+      {
+        "url": "https://www.davar1.co.il/715626/",
+        "note_he": "תגובת המשרד להגנת הסביבה טרם התקבלה בעת הפרסום"
+      },
+      {
+        "url": "https://www.kikar.co.il/health-news/herzliya-school-students-cancer-health-ministry-tests",
+        "note_he": "הבדיקה הוזמנה על ידי העירייה; מצטט את ישראל היום על כיתה שנסגרה עד לתיקון ארון חשמל"
+      },
+      {
+        "url": "https://www.israelhayom.co.il/health/article/22156196",
+        "note_he": "לא נקרא ישירות (403); תוכנו ידוע רק מתקצירי מנוע חיפוש ומציטוט בכיכר השבת"
+      },
+      {
+        "url": "https://sharonline.co.il/health/%D7%91%D7%93%D7%99%D7%A7%D7%AA-%D7%AA%D7%97%D7%9C%D7%95%D7%90%D7%94-%D7%92%D7%9C%D7%99%D7%9C-%D7%99%D7%9D",
+        "note_he": "גוף הכתבה מדווח על שתי שכבות גיל, בניגוד לציטוט משרד הבריאות באותה כתבה (שכבה אחת)"
+      }
+    ],
+    "standard_reference": {
+      "url": "https://www.gov.il/BlobFolder/guide/radiation_of_electrical_frequency/en/radiation_non_ionizing_magneticradiationexposure.pdf",
+      "note_he": "מסמך המשרד להגנת הסביבה (מהדורה 2, מרס 2020): לא נקבע בחקיקה סף מחייב לחשיפה כרונית לשדה מגנטי ממתקני חשמל. ההמלצה למוסדות חינוך לילדים מתחת לגיל 15: לתכנן שהקרינה בכיתות לא תעלה על 4 מיליגאוס בשום מקום ישיבה. לא אומת שזה הסף ששימש בבדיקה בהרצליה, ולא נבדק אם יש מהדורה מאוחרת יותר."
+    }
+  },
+  "claims": [
+    {
+      "claim_he": "בדיקת קרינה שנערכה בבית הספר לא הראתה חריגה מהערכים המותרים בתקן",
+      "claim_outlet": "haaretz",
+      "claim_source_quote_or_paraphrase": "פרפרזה מהחלק הגלוי בכתבה: עיריית הרצליה מסרה כי ממצאי בדיקת הקרינה בבית הספר לא הראו חריגה מהערכים המותרים בתקן",
+      "verified_figure": null,
+      "verdict": "source_unreadable",
+      "note_he": "הייחוס לעירייה נתמך בציטוטים זהים בכמה כלי תקשורת, אך הקביעה עצמה לא אומתה: דוח המדידה לא אותר, ולא נמצא אישור עצמאי של רגולטור. לפי ישראל היום (לא נקרא ישירות; דרך תקצירי חיפוש וכיכר השבת), בכיתה אחת נמדדה רמה גבוהה שהתקרבה לסף אך לא חרגה ממנו, והתלמידים הועברו עד לתיקון ארון חשמל. הדבר אינו סותר את דברי העירייה, אך הוא הקשר שאינו מופיע בחלק הגלוי של הכתבה בהארץ; לא ידוע אם הוא מופיע מאחורי חומת התשלום. עמידה בתקן אינה קובעת דבר לגבי סיבת המקרים, ולפי העירייה אין בשלב זה ממצא הקושר אותם לגורם סביבתי."
+    }
+  ],
+  "audit_status": "complete",
+  "note_he": "מספר המקרים (שלושה תלמידים בשכבה אחת) הוא ספירת אירועים ולכן לא נוקד. הוא נתמך בציטוט משרד הבריאות בכמה כלי תקשורת; שרון אונליין לבדו, מבין המקורות שנקראו, כתב בגוף הכתבה 'שתי שכבות'. בדיקת עודף התחלואה טרם הושלמה, ולכן אין עדיין ממצא לבדוק. שתי כתבות וואלה נגישות תחת www.walla.co.il אף שהקישורים ב-news.walla.co.il מפנים לדף הבית."
+}
