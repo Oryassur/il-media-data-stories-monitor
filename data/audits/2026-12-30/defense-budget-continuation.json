@@ -1,0 +1,79 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 12,
+      "h": "מ–185 מיליארד שקל בשנה ל–97: התקציב ההמשכי יאתגר את צה\"ל",
+      "u": "https://www.themarker.com/news/macroeconomics/2026-12-29/ty-article/.premium/000001a2-c21d-df37-aff6-dbbfc3790000",
+      "body_ok": 0
+    },
+    {
+      "outlet": "haaretz",
+      "rank": 19,
+      "h": "185 מיליארד שקל לביטחון? ליברמן חייב לרדת מהעץ כדי שהממשלה תשרוד",
+      "u": "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-bc46-da8c-a9e3-fefe7c0f0000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_status": "No official Finance Ministry or Knesset Finance Committee document with the defense continuation-budget figure was found; per Globes the plan is due before the Finance Committee only at the end of January 2027. Verdicts rest on secondary reporting: Globes (read), Calcalist (read), Mako (read), Davar (read), Israel Hayom (HTTP 403, search-result excerpts only). TheMarker and Haaretz bodies paywalled, not read.",
+  "note": "TheMarker article paywalled past the lede; visible text attributes figures only to anonymous 'sources familiar with the details', not explicitly to the state budget/Finance Ministry. The 97B figure in the headline is not explained in the visible text (roughly matches annualizing a stated 8B/month continuation-budget cap, but that arithmetic is not spelled out by the source). Haaretz piece is an opinion column citing the same 185B/97B figures.",
+  "date": "2026-12-30",
+  "slug": "defense-budget-continuation",
+  "claims": [
+    {
+      "claim": "מערכת הביטחון צפויה לסיים את 2026 עם הוצאות של 185–187 מיליארד שקל",
+      "outlet": "themarker",
+      "verified_figure": "תקציב של כ-165 מיליארד ועוד חריגה של 15–20 מיליארד, כלומר 180–185 (גלובס); תקציב מערכת הביטחון הוגדל ל-186.6 (כלכליסט, 9.11); 158 ועוד כ-25 שממתינים לאישור, כלומר כ-183 (mako)",
+      "verdict": "accurate",
+      "note": "אומדן ולא נתון ביצוע סופי. לא נמצא פרסום רשמי של החשב הכללי. ההגדרות (תקציב, הוצאה, משרד הביטחון או כלל המערכת) משתנות בין הדיווחים. https://www.globes.co.il/news/article.aspx?did=1001569287 https://www.calcalist.co.il/local_news/article/bygv00yk0fg https://www.mako.co.il/news-money/2026_q4/Article-8a9850c8a8b52a1026.htm"
+    },
+    {
+      "claim": "מינואר ועד להעברת התקציב מערכת הביטחון תוגבל ל-8 מיליארד שקל בחודש",
+      "outlet": "themarker",
+      "verified_figure": "8 מיליארד בחודש, לפי 97 מיליארד בשנה (גלובס); לעומת זאת כ-7 מיליארד בחודש, לפי כ-85 מיליארד (כלכליסט, 28.12, מפי גורמי ביטחון)",
+      "verdict": "accurate",
+      "note": "אושש בגלובס, אך הסכום אינו סופי: כלכליסט מדווח על דיונים סביב סכום נמוך יותר, ולפי גלובס ייתכן שמדובר בעמדת מיקוח. https://www.globes.co.il/news/article.aspx?did=1001569287 https://www.calcalist.co.il/local_news/article/b114zxlf7g"
+    },
+    {
+      "claim": "התקציב ההמשכי לביטחון עומד על 97 מיליארד שקל (הנתון עצמו בכותרת)",
+      "outlet": "themarker",
+      "verified_figure": "97 מיליארד, סכום שהעמיד משרד האוצר (גלובס, 28.12); 97.5 מיליארד (ישראל היום, מתוך תקציר חיפוש בלבד)",
+      "verdict": "accurate",
+      "note": "הנתון אינו מוסבר בחלק הגלוי, אך הוא מדווח באופן עצמאי ואינו חישוב של הכתב. חלוקתו ב-12 נותנת כ-8.1 מיליארד בחודש. כלכליסט נוקב בכ-85. https://www.globes.co.il/news/article.aspx?did=1001569287 https://www.israelhayom.co.il/news/defense/article/22167552 https://www.calcalist.co.il/local_news/article/b114zxlf7g"
+    },
+    {
+      "claim": "\"מ-185 מיליארד שקל בשנה ל-97\" (ההשוואה בכותרת עמוד הבית)",
+      "outlet": "themarker",
+      "verified_figure": "97 הוא קצב שנתי של תקרה זמנית. עד 9 במאי מדובר בכ-35 מיליארד במצטבר (חישוב הבודק: 8.1 כפול כ-4.3 חודשים). מול התקציב המעודכן, כ-165, הירידה היא כ-41%; מול 185 היא כ-48%",
+      "verdict": "imprecise",
+      "note": "כותרת עמוד הבית אינה אומרת שהתקרה זמנית, ומשווה הוצאה צפויה הכוללת חריגה לתקרת תקציב. הכותרת בעמוד הכתבה מדויקת יותר: \"יחתוך זמנית את הוצאות הביטחון בחצי\". https://www.globes.co.il/news/article.aspx?did=1001569287"
+    },
+    {
+      "claim": "המצב צפוי להימשך לפחות עד 9 במאי, המועד האחרון להעברת התקציב",
+      "outlet": "themarker",
+      "verified_figure": "9 במאי 2027 הוא המועד האחרון לאישור התקציב, לפי היועצת המשפטית לכנסת (דבר)",
+      "verdict": "imprecise",
+      "note": "התאריך נכון, אך הוא מועד אחרון ולא משך מינימלי: אישור מוקדם יותר יסיים את התקציב ההמשכי קודם. \"לפחות\" הוא תחזית שאינה מנומקת בחלק הגלוי. https://www.davar1.co.il/712994/"
+    },
+    {
+      "claim": "185 מיליארד שקל לביטחון (בכותרת מאמר הדעה)",
+      "outlet": "haaretz",
+      "verified_figure": "185 מיליארד לפחות ב-2027 לפי ההסכם הקואליציוני בין איזנקוט לליברמן (mako; כלכליסט)",
+      "verdict": "accurate",
+      "note": "נשפט רק קיומו של הנתון. החלק הגלוי אינו מציין שנה; ההקשר של ליברמן מצביע על דרישת 2027 ולא על הוצאות 2026. הנתון 97 אינו מופיע בחלק הגלוי. https://www.mako.co.il/news-money/2026_q4/Article-8a9850c8a8b52a1026.htm https://www.calcalist.co.il/local_news/article/b114zxlf7g"
+    }
+  ],
+  "sources": [
+    "https://www.globes.co.il/news/article.aspx?did=1001569287",
+    "https://www.calcalist.co.il/local_news/article/b114zxlf7g",
+    "https://www.calcalist.co.il/local_news/article/bygv00yk0fg",
+    "https://www.mako.co.il/news-money/2026_q4/Article-8a9850c8a8b52a1026.htm",
+    "https://www.davar1.co.il/712994/",
+    "https://www.israelhayom.co.il/news/defense/article/22167552"
+  ],
+  "auditor_correction": "Corrects 'note': (1) 97B is not merely the reporter's arithmetic; Globes (28.12) reports it as the figure the Finance Ministry set, and Israel Hayom reports 97.5B. (2) The visible Haaretz text contains only 185B, not 97B, and does not say which year it refers to; the 185B tied to Liberman elsewhere is the 2027 coalition-agreement floor, not 2026 spending.",
+  "excluded_by_scope": [
+    "\"התקציב ההמשכי יאתגר את צה\"ל\": מסגור ללא נתון בר-בדיקה, לא נשפט.",
+    "הטיעון הפוליטי של מאמר הדעה בהארץ: לא נשפט."
+  ]
+}

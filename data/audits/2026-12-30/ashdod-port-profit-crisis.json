@@ -1,0 +1,90 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "h": "נמל אשדוד מפנק את העובדים אחרי זינוק ברווח, אבל המספרים מלמדים על משבר",
+      "u": "https://www.themarker.com/news/energy/2026-12-29/ty-article/.highlight/000001a2-bbaf-da8c-a9e3-fbffe8810000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_status": "partial: company-level figures verified in the Government Companies Authority 2025 annual report (summary of the port's financial statements); the full financial statements with the segment note were not reachable (ashdodport.co.il returned 503/connection reset, no public copy found). TheMarker body is paywalled; only the lede was read.",
+  "note": "Based on Ashdod Port's 2025 financial statements: revenue +17.3% to NIS 1.23B, operating profit ~4x to NIS 155M, margin 12.6% (vs ~4% prior two years). Subheadline frames this as masking a 'crisis' (general cargo losing money, containers barely breaking even, ~70% of operating profit from a temporary car-unloading near-monopoly). Check whether 'crisis' framing is supported or overstated given the record profit figures themselves.",
+  "date": "2026-12-30",
+  "slug": "ashdod-port-profit-crisis",
+  "claims": [
+    {
+      "claim": "הכנסות הנמל ב-2025 צמחו ב-17.3% ל-1.23 מיליארד שקל",
+      "outlet": "themarker",
+      "verified_figure": "1,232 מיליון ש\"ח לעומת 1,050 מיליון ב-2024 = +17.3%",
+      "verdict": "accurate",
+      "note": "דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103). https://www.gov.il/BlobFolder/dynamiccollectorresultitem/gca-annual-report-2025/he/gca_reports_gca-annual-report-2025-accessible-version-new.pdf"
+    },
+    {
+      "claim": "הרווח התפעולי זינק כמעט פי ארבעה ל-155 מיליון שקל",
+      "outlet": "themarker",
+      "verified_figure": "155 מיליון ש\"ח לעומת 40 מיליון (41 בחלק מהדיווחים) = פי 3.8-3.9",
+      "verdict": "accurate",
+      "note": "דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103). זהו הרווח ללא הכנסות אחרות; הרווח התפעולי המדווח הוא 352 מיליון, כולל ביטול ירידת ערך של 205 מיליון. בחירת המדד המנוטרל היא השמרנית, וההגדרה אינה מצוינת בפתיח."
+    },
+    {
+      "claim": "שיעור הרווח התפעולי כ-12.6% לעומת כ-4% בשנתיים הקודמות",
+      "outlet": "themarker",
+      "verified_figure": "12.6% ב-2025; 3.8% ב-2024; 3.8% ב-2023 (38 מתוך 1,003 מיליון, חישוב)",
+      "verdict": "accurate",
+      "note": "דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103). ההשוואה היא לשנות שפל: ב-2022 הרווח היה 197 מיליון על הכנסות של 1,213 מיליון, כ-16.2% (אייס, https://www.ice.co.il/finance/news/article/1005105)."
+    },
+    {
+      "claim": "הדירקטוריון אישר בונוס של עשרות אלפי שקלים לעובד",
+      "outlet": "themarker",
+      "verified_figure": "39 מיליון ש\"ח בסך הכול; כ-31 אלף ש\"ח בממוצע ל-1,247 עובדים",
+      "verdict": "accurate",
+      "note": "הסכום הכולל: דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103). הממוצע: גלובס, https://www.globes.co.il/news/article.aspx?did=1001545454. לפי אייס (26.12.2026) הסכום הסופי כפוף לאישור רשות החברות; גלובס תיאר ביוני את הבונוס כמשולם. הסתירה לא יושבה."
+    },
+    {
+      "claim": "תחום המטען הכללי מפסיד כסף, והמכולות בקושי מאזנות את הפעילות",
+      "outlet": "themarker",
+      "verified_figure": "לא נמצא פילוח רווחיות מגזרי נגיש. נמצאו רק היקפים: מטען כללי +37% ל-1.327 מיליון טון, מכולות +7% ל-728 אלף",
+      "verdict": "source_unreadable",
+      "note": "הדוחות הכספיים המלאים של הנמל לא היו נגישים. גידול בהיקף אינו מפריך הפסד. אין לפרש פסיקה זו כטעות של הכתבה."
+    },
+    {
+      "claim": "70% מהרווח התפעולי מגיע מפריקת מכוניות",
+      "outlet": "themarker",
+      "verified_figure": "לא נמצא פילוח רווחיות מגזרי נגיש (70% מ-155 מיליון הם כ-109 מיליון, חישוב בלבד)",
+      "verdict": "source_unreadable",
+      "note": "כמו בטענה הקודמת. מספר הרכבים ירד ב-2025 ב-18%, מ-125 ל-103 אלף, ולכן הזינוק ברווח אינו נובע מגידול בכמות הרכבים; ייתכן שמקורו באחסנה או בתעריפים, לא אומת."
+    },
+    {
+      "claim": "לנמל יש 'מונופול זמני' על פריקת מכוניות",
+      "outlet": "themarker",
+      "verified_figure": "נתח השוק ברכב ב-2025: 41.7% (45% ב-2024), 57% ברבעון הרביעי; ברבעון הרביעי אשדוד פרק 34,953 רכבים וחיפה 25,869",
+      "verdict": "overstated",
+      "note": "נתח: כלכליסט, https://www.calcalist.co.il/market/article/s1iaezui11x; כמויות: https://www.calcalist.co.il/local_news/article/hk9yliitwe. מרכיב ה'זמני' נתמך: אילת פרקה 149,498 רכבים ב-2023 והושבתה כמעט לחלוטין עד 2026. אבל חיפה מתחרה פעילה, ולכן לא מדובר במונופול בשנת הדוח. ייתכן שגוף הכתבה מגדיר את המונח אחרת. הנוסח בכתבה הוא 'מונופול', לא 'כמעט מונופול'."
+    },
+    {
+      "claim": "כותרת: 'המספרים מלמדים על משבר'",
+      "outlet": "themarker",
+      "verified_figure": "2025: הכנסות שיא, רווח תפעולי פי 3.9, EBITDA 300 מיליון, נכסים פיננסיים נטו 1,254 מיליון, נתח מכולות 39.7%. ינואר-ספטמבר 2026: רווח תפעולי 68 מיליון לעומת 100, מטען כללי 643 אלף טון לעומת 1,091 אלף",
+      "verdict": "overstated",
+      "note": "דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103); נתוני 2026: https://www.ice.co.il/finance/news/article/1139492. הנתונים הנגישים תומכים בשבריריות ובהיחלשות ב-2026, לא במשבר. לא cherry_picked: הפתיח עצמו מציג את הזינוק ברווח. אם הפילוח המגזרי נכון, הביקורת על תמהיל הרווח לגיטימית, אך המילה 'משבר' עדיין חזקה מהנתונים שנבדקו."
+    },
+    {
+      "claim": "כותרת חלופית בדף הבית: 'נמל אשדוד כושל בפעילות העיקריות'",
+      "outlet": "themarker",
+      "verified_figure": "מכולות הן כ-63% מהיקף הפעילות: +7% ב-2025, נתח 39.7%. רווחיות המגזר לא נגישה",
+      "verdict": "overstated",
+      "note": "דוח רשות החברות הממשלתיות 2025, עמוד חברת נמל אשדוד (עמ' 102-103). גם לפי כותרת המשנה של TheMarker המכולות 'בקושי מאזנות', כלומר אינן מפסידות. ההפסד מיוחס רק למטען הכללי. הכותרת מופיעה בארכיון הגולמי (דירוג 21)."
+    },
+    {
+      "claim": "תגובת הנמל: 'מתמודדים בהצלחה מרשימה מול חמישה נמלים פרטיים'",
+      "outlet": "themarker",
+      "verified_figure": "חמישה: נמל חיפה, נמל המפרץ, מספנות ישראל, נמל הדרום ואילת",
+      "verdict": "accurate",
+      "note": "הפסיקה חלה על מספר המתחרים בלבד. 'הצלחה מרשימה' היא הערכה של הנמל ואינה נשפטת. אילת הייתה מושבתת כמעט לחלוטין ב-2025."
+    }
+  ],
+  "primary_source_urls": [
+    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/gca-annual-report-2025/he/gca_reports_gca-annual-report-2025-accessible-version-new.pdf"
+  ]
+}

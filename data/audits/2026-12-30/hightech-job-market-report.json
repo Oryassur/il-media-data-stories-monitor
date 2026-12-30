@@ -1,0 +1,87 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 4,
+      "h": "משרת החלומות בהייטק: השכר הגבוה והביקוש שזינק פי ארבעה - דוח חדש חושף את השינוי בשוק העבודה",
+      "u": "https://www.mako.co.il/news-money/2026_q4/Article-200c53e0a21c2a1033.htm",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_status": "source_unreadable (partial): iLeadX 2026 executive report located at https://ileadx.co.il/yearly-report-2026/ but the full PDF is behind a lead-capture form (not submitted); only its landing page, incl. methodology caveat, was read. No public page for the general iTalent 2026 report was found on italent.co.il. Hi-tech average wage verified directly in the CBS release of 2026-11-04: https://www.cbs.gov.il/he/mediarelease/DocLib/2026/347/26_26_347b.pdf",
+  "note": "Primary source is iTalent recruitment group's own 2026 year-end report (+ iLeadX exec-search division), based on its own placement activity and Innovation Authority LinkedIn Insights data; report itself discloses small-sample caveats. Headline's 'demand jumped 4x' needs checking against body's specific claim (AI Engineer job-opening count roughly quadrupled, not overall hi-tech demand).",
+  "date": "2026-12-30",
+  "slug": "hightech-job-market-report",
+  "claims": [
+    {
+      "claim": "כותרת דף הבית: \"משרת החלומות בהייטק... והביקוש שזינק פי ארבעה\"",
+      "outlet": "n12",
+      "verified_figure": "גוף הכתבה: מספר המשרות הפתוחות לתפקיד AI Engineer בלבד \"זינק פי ארבעה\"; אין מספרים מוחלטים. הכתבה מציינת שהנתונים הם מדגם המשקף מגמות בלבד.",
+      "verdict": "imprecise",
+      "note": "הכותרת מדברת על משרה אחת (\"משרת החלומות\"), ולכן אינה טוענת שהביקוש בהייטק כולו הוכפל פי ארבעה, ולא נקבע overstated. הבעיה: היא אינה נוקבת בשם התפקיד, מחליפה \"משרות פתוחות\" ב\"ביקוש\", ומשמיטה את הבסיס המספרי ואת היות הנתון מדגם. נתון המקור עצמו לא אומת (הדוח חסום)."
+    },
+    {
+      "claim": "כותרת עמוד הכתבה: \"42 אלף שקל בחודש: התפקיד שהפך להיות הכי חם השנה\" (ובדף הבית: \"השכר הגבוה\" של \"משרת החלומות\")",
+      "outlet": "n12",
+      "verified_figure": "42,000 ש\"ח הוא חציון השכר בכלל משרות ה-AI (מול 30,000 בשאר המשרות). הכתבה אינה מביאה שכר ל-AI Engineer.",
+      "verdict": "misinterpreted",
+      "note": "נתון שכר של קטגוריה שלמה מוצמד לתפקיד יחיד: ה\"פי ארבעה\" שייך ל-AI Engineer והשכר לכלל משרות ה-AI. נקבע מהשוואת הכותרת לגוף הכתבה. כותרת המשנה מנסחת נכון (\"למשרות AI\")."
+    },
+    {
+      "claim": "השכר הממוצע בהייטק עלה ב-3.3% בלבד, ל-33,478 ש\"ח באוגוסט 2026",
+      "outlet": "n12",
+      "verified_figure": "למ\"ס, 4.11.2026: 33,478 ש\"ח, עלייה של 3.3% לעומת אוגוסט 2025 (עובדים ישראלים). https://www.cbs.gov.il/he/mediarelease/DocLib/2026/347/26_26_347b.pdf",
+      "verdict": "accurate",
+      "note": "אומת ישירות בהודעת הלמ\"ס. זהו שיעור שינוי שנתי, ואינו בר-השוואה ישירה לפרמיית ה-AI (פער רמות בין משרות)."
+    },
+    {
+      "claim": "\"פרמיית AI\": פער של 5%- ב-2025 לעומת 18% ב-2026, ו-21% בקרב מפתחים ומומחים; חציון 42,000 מול 30,000 ש\"ח",
+      "outlet": "n12",
+      "verified_figure": "הדוח המלא לא נגיש. אותם מספרים מופיעים ב-Wire Israel: https://www.wireisrael.com/news/ai-tech-salary-premium-29",
+      "verdict": "source_unreadable",
+      "note": "Wire Israel מצטט אותו דוח ואינו אימות עצמאי. פער החציונים (40%) גדול בהרבה מפער הממוצעים (18%); בטקסט שנקרא לא נמצא הסבר לכך. הסייג שחלק מהפער נובע מסוג התפקיד נשמר בגוף הכתבה."
+    },
+    {
+      "claim": "דרישת AI במשרות הייטק: 33% ל-45%; במשרות ניהול 23% ל-42%",
+      "outlet": "n12",
+      "verified_figure": "הדוח המלא לא נגיש; אותם מספרים ב-Wire Israel.",
+      "verdict": "source_unreadable",
+      "note": "אין אימות עצמאי."
+    },
+    {
+      "claim": "Full Stack ירד ב-56%, Backend ב-42%; נתח הפיתוח 40% ל-28%; חומרה 1.8% ל-10.9% (פי שישה); פינטק פי 2.5",
+      "outlet": "n12",
+      "verified_figure": "הדוח המלא לא נגיש; אותם מספרים ב-Wire Israel. 10.9/1.8 = 6.06, כך ש\"פי שישה\" עקבי.",
+      "verdict": "source_unreadable",
+      "note": "אין אימות עצמאי. הנתונים מבוססים בין השאר על פעילות הגיוס של iTalent, ולכן עשויים לשקף גם שינוי בתמהיל לקוחותיה."
+    },
+    {
+      "claim": "תהליכי גיוס: נשירה בשל מודל העבודה 10% ל-15%; 16% הצעה אחרת, 5% שכר; 71% מול 48% לפי מהירות תגובה; 62 ימים; 56% מול 44%",
+      "outlet": "n12",
+      "verified_figure": "הדוח המלא לא נגיש. Wire Israel מביא את כולם פרט ל-71%/48%.",
+      "verdict": "source_unreadable",
+      "note": "ל-71%/48% לא נמצא שום מקור נוסף."
+    },
+    {
+      "claim": "65% ממשרות הבכירים כוללות דרישת AI, לעומת 37% ב-2025 (iLeadX)",
+      "outlet": "n12",
+      "verified_figure": "הדוח חסום בטופס. Wire Israel: 65%/37%. אייס, על דוח iLeadX: המונח AI הופיע ב-62% מהמשרות הבכירות, לעומת 28%. https://www.ice.co.il/digital-140/news/article/1143154",
+      "verdict": "source_unreadable",
+      "note": "אי-התאמה בין פרסומים על אותה חטיבה. ייתכן שאלה שני מדדים שונים (דרישה מול אזכור); לא ניתן להכריע בלי הדוח, ולכן לא נקבע contradicted."
+    },
+    {
+      "claim": "בכירים: Hands-on 22% ל-60%; חומרה/DeepTech 2.6% ל-19.7%; טווחי השכר ל-Head of AI, VP AI, VP R&D ומנכ\"לים",
+      "outlet": "n12",
+      "verified_figure": "הדוח חסום בטופס. אייס מביא מספרים זהים לכל אלה: https://www.ice.co.il/digital-140/news/article/1143154",
+      "verdict": "source_unreadable",
+      "note": "אייס מצטט אותו דוח ואינו אימות עצמאי. המדגם הוא עשרות תהליכי גיוס, ולכן האחוזים רגישים למספר קטן של משרות."
+    },
+    {
+      "claim": "סייג המדגם: נתוני הבכירים מבוססים על \"מדגם קטן של עשרות גיוסים\" ומשקפים מגמות",
+      "outlet": "n12",
+      "verified_figure": "עמוד הדוח של iLeadX: \"ניתוח עשרות תהליכי גיוס בכירים\"; הנתונים \"אינם מהווים מדגם מייצג של כלל השוק\". https://ileadx.co.il/yearly-report-2026/",
+      "verdict": "accurate",
+      "note": "אומת מול המקור. הסייג מופיע צמוד לנתוני הבכירים, והסייג הכללי מופיע בפתיחת הכתבה, ולכן אין בסיס ל-cherry_picked. הכותרות אינן משקפות אותו."
+    }
+  ]
+}

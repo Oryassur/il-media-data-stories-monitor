@@ -1,0 +1,66 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 9,
+      "h": "מבוכה לגוגל: פרצת האבטחה בג'מיני - והמסר לגולשים",
+      "u": "https://www.mako.co.il/news-money/tech12/Article-1f80faf1762c2a1034.htm",
+      "body_ok": 1
+    },
+    {
+      "outlet": "themarker",
+      "rank": 7,
+      "h": "גוגל טוענת שהאקר גנב את הקוד של שניים ממודלי הבינה המלאכותית שלה",
+      "u": "https://www.themarker.com/hrtz/news/dailynews/2026-12-29/ty-article-live/000001a2-beb2-df37-aff6-bfb29aaa0000?liveBlogItemId=593167659",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_status": "found: Google blog statement (https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) and Alphabet Form 8-K, Item 1.05, dated 2026-12-29 (https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm). Both name Gemini 4 Hydrogen and Gemini 4 Carbon; the suspicion in \"note\" that the names were invented or mistranslated is refuted.",
+  "note": "Claims hacker breached an internal Google test environment over Christmas and copied code for two models named 'Gemini 4 Hydrogen' and 'Gemini 4 Carbon'. These codenames are unusual/unverified - check whether Google's own statement names these models or whether this is a mistranslation/invented detail.",
+  "date": "2026-12-30",
+  "slug": "google-gemini-code-theft",
+  "claims": [
+    {
+      "claim": "האקר פרץ לסביבת בדיקות פנימית של גוגל במהלך חג המולד, תוך ניצול חולשה הקשורה לפרטי ההתחברות של עובד",
+      "outlet": "n12",
+      "verified_figure": "24–25.12.2026; \"standalone cloud testing environment hosting Gemini models\"; \"exploited a vulnerability involving an employee credential\"",
+      "verdict": "accurate",
+      "note": "תואם להודעת גוגל ולדיווח ל-SEC. המקור מתאר סביבת ענן \"עצמאית\" (standalone); \"פנימית\" הוא ניסוח של N12."
+    },
+    {
+      "claim": "הועתק קוד של שני מודלים: Gemini 4 Hydrogen ו-Gemini 4 Carbon",
+      "outlet": "n12",
+      "verified_figure": "\"copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon\"",
+      "verdict": "accurate",
+      "note": "השמות מופיעים מילה במילה בשני המקורות הראשוניים. אלה מודלים אמיתיים וזמינים לציבור, לא שמות מומצאים או שגיאת תרגום."
+    },
+    {
+      "claim": "היקף הגניבה המלא עדיין לא ברור",
+      "outlet": "n12",
+      "verified_figure": "גוגל לא פירטה כמה קוד הועתק ומה טיבו",
+      "verdict": "accurate",
+      "note": "ההודעה והדיווח ל-SEC אינם מציינים היקף, ואינם מתייחסים במפורש למשקולות המודל."
+    },
+    {
+      "claim": "לפי גוגל, אין עדות לגישה למידע של משתמשים או לקוחות, ואין פגיעה בתפקוד המודלים והשירותים",
+      "outlet": "n12",
+      "verified_figure": "\"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\"; \"products and operations continue to operate normally\"",
+      "verdict": "accurate",
+      "note": "הפסיקה היא על נאמנות הציטוט. זו הצהרה עצמית של גוגל, ולא נמצא לה אימות עצמאי."
+    },
+    {
+      "claim": "כותרת: \"פרצת האבטחה בג'מיני\"",
+      "outlet": "n12",
+      "verified_figure": "הפריצה הייתה לסביבת בדיקות נפרדת בענן; אין סימנים לשינוי במודלים או לגישה לנתוני משתמשים",
+      "verdict": "imprecise",
+      "note": "הכותרת ממקמת את הפרצה במוצר ג'מיני עצמו. גוף הכתבה מדייק שמדובר בסביבת בדיקות."
+    },
+    {
+      "claim": "כותרת: גוגל טוענת שהאקר גנב את הקוד של שניים ממודלי הבינה המלאכותית שלה",
+      "outlet": "themarker",
+      "verified_figure": "\"copies of code from versions of two widely available AI models\"",
+      "verdict": "accurate",
+      "note": "נפסק על הכותרת בלבד. מיוחס כראוי לגוגל; המקור אינו מציין אם הועתק הקוד במלואו."
+    }
+  ]
+}

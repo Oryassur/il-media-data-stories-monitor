@@ -1,0 +1,101 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 7,
+      "h": "רעידת אדמה באקדמיה: ה-AI סימן יותר מ-13 אלף מחקרים כחשודים או מזויפים - מאגר הרווארד ואתר Nature ירדו מהאוויר",
+      "u": "https://www.mako.co.il/news-science/2026_q4/Article-e8f78459a0db2a1033.htm",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_status": "found",
+  "note": "Headline juxtaposes the 13,555-paper flagging wave with the Harvard Dataverse / Springer Nature outages as if connected; body itself says investor Bill Ackman called the timing a 'strange coincidence' and that there is no evidence linking the outages to the revelations - potential headline/body divergence to check.",
+  "date": "2026-12-30",
+  "slug": "ai-flagged-fraud-studies",
+  "claims": [
+    {
+      "claim": "כותרת: הצמדת גל הסימונים להשבתות — \"ה-AI סימן יותר מ-13 אלף מחקרים... - מאגר הרווארד ואתר Nature ירדו מהאוויר\" (רומז לקשר)",
+      "outlet": "n12",
+      "verified_figure": "הרווארד: Dataverse הושבת ב-22.12 בשל סיכוני סייבר (דובר HUIT, לפי Crimson 29.12). Springer Nature: אירוע סייבר שזוהה ב-24.12. לא נמצאה ראיה לקשר לסימונים.",
+      "verdict": "misinterpreted",
+      "note": "שתי העובדות נכונות כל אחת לעצמה, והכותרת אינה טוענת לסיבתיות במפורש; הפסיקה היא על הקשר המשתמע. גוף הכתבה עצמו אומר: \"נכון לעכשיו אין ראיות לכך שההשבתות קשורות לחשיפות האחרונות\". https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/"
+    },
+    {
+      "claim": "כותרת: ה-AI סימן יותר מ-13 אלף מחקרים \"כחשודים או מזויפים\"",
+      "outlet": "n12",
+      "verified_figure": "13,555 סימונים לבדיקה, לא קביעות זיוף; הערת השוליים בתרשים המקורי: \"Flagged is not proven\" (לפי Sach Suno). Science Audit: הופעה ברשימה אינה מעידה על הונאה.",
+      "verdict": "overstated",
+      "note": "הסימונים כוללים אי-התאמות קלות ושגיאות תמימות, וחלק מהמקור הוא פוסטים ב-X ולא סריקת AI. גוף הכתבה מבחין במפורש בין חריגה לבדיקה לבין זיוף מוכח. https://scienceaudit.ai/ ; https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/"
+    },
+    {
+      "claim": "גוף: בין 27.10 ל-26.12 סומנו 13,555 מאמרים, לפי שמונה פרויקטים ציבוריים ופוסטים ב-X",
+      "outlet": "n12",
+      "verified_figure": "13,555 — המספר, התקופה והמקורות תואמים לתיאורי התרשים שהופץ ב-X",
+      "verdict": "imprecise",
+      "note": "המספר מצוטט נכון, אך מקורו בתרשים ויראלי שיוצרו לא זוהה ושאינו מפרט את שמונת הפרויקטים, ולכן שיטת הספירה אינה ניתנת לבדיקה. התרשים נבדק דרך מקורות משניים בלבד. https://bretkerr.substack.com/p/the-checkers-got-fast ; https://sachsuno.com/harvard-dataverse-springer-nature-outage-x-cover-up-claims-ai-fraud/"
+    },
+    {
+      "claim": "גוף: רפואה 5,465, ביולוגיה 4,600, מדעי המוח 962 (יותר מ-81%); פיזיקה ואסטרונומיה 94; מתמטיקה 53",
+      "outlet": "n12",
+      "verified_figure": "הפירוט לא אומת. החשבון תקין: 11,027 מתוך 13,555 = 81.4%.",
+      "verdict": "source_unreadable",
+      "note": "התרשים אותר ב-X אך הגישה נחסמה (HTTP 402). להשוואה בלבד, Science Audit (מניין אחר, 30 יום, 29.12): רפואה 5,426, ביולוגיה 3,512, מדעי המוח 919 (68% יחד), פיזיקה ואסטרונומיה 551 — ההתפלגות תלויה מאוד במאגר."
+    },
+    {
+      "claim": "גוף: Science Audit — 14,555 מאמרים שאמינותם הועמדה בספק ב-30 הימים האחרונים, רק 80 נמשכו או קיבלו אזהרה רשמית",
+      "outlet": "n12",
+      "verified_figure": "14,555 ו-80 (0.55%) בתמונת מצב מ-28.12; 14,546 ו-78 בעדכון הנתונים מ-29.12",
+      "verdict": "accurate",
+      "note": "המונה מתגלגל ומשתנה מדי יום. https://scienceaudit.ai/ ; https://leonardmurphy456178.substack.com/p/who-audits-the-record-now"
+    },
+    {
+      "claim": "גוף: Blacklight Science (מייסד בן 27, Claude וכלי AI נוספים) בדקה יותר ממיליון מאמרים ומצאה 500 שתאמו פלט של מחולל מספרים אקראיים, מהם 168 ב-Nature Communications",
+      "outlet": "n12",
+      "verified_figure": "יותר ממיליון; 500; 168; המייסד Derik Kauffman, בן 27",
+      "verdict": "accurate",
+      "note": "מספרי החברה עצמה, לא אומתו במלואם באופן עצמאי: שחזור חיצוני הצליח ב-28 מתוך 38 מאמרים שנדגמו. https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings ; https://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/"
+    },
+    {
+      "claim": "גוף: דייוויד בייקר התנצל על נתונים חשודים במאמר ב-Nature; 67 תמונות מיקרוסקופיות נבדקו מחדש ונמצאו 3 מחקרים נוספים בבדיקה של יותר מ-200 מאמרים",
+      "outlet": "n12",
+      "verified_figure": "67 תמונות (2,369 חלקיקים); יותר מ-200 מאמרים; 3 נוספים",
+      "verdict": "accurate",
+      "note": "אלה שתי בדיקות נפרדות: 67 התמונות שייכות למאמר המקורי, ושלושת המחקרים עלו בסקירה הרחבה. https://magica.com/news/david-baker-ai-paper-review-data-errors"
+    },
+    {
+      "claim": "גוף: Strange Models — 866 מתוך 99,013 מאמרים עם שימוש חוזר בתמונות; מאגר מעודכן של כ-943 אלף מאמרים וכ-4.7 מיליון תרשימים",
+      "outlet": "n12",
+      "verified_figure": "99,013 ו-866 (0.87%); 942,606 מאמרים ו-4,684,380 רשומות תרשימים",
+      "verdict": "accurate",
+      "note": "אומת באתר הפרויקט, שמדגיש כי התאמה לבדה אינה מוכיחה הונאה. https://strangemodels.com/cancer/ ; https://strangemodels.com/index/methods.html"
+    },
+    {
+      "claim": "גוף: Harvard Dataverse מושבת וצפוי לחזור בהדרגה מהשבוע של 4.1.2027; Springer Nature השביתה מערכות לאחר סימני אירוע סייבר ב-24.12, ואין ראיות לפגיעה במידע המחקרי",
+      "outlet": "n12",
+      "verified_figure": "תואם להודעות: Dataverse מושבת מ-22.12 עד השבוע של 4.1; אירוע סייבר ב-24.12; \"no evidence that research records have been impacted\"",
+      "verdict": "accurate",
+      "note": "הכתבה אינה מציינת סיבה להשבתת Dataverse, אף שדובר הרווארד מסר שהיא נובעת מסיכוני סייבר (Crimson, 29.12) — השמטה שמחזקת את הרמז בכותרת. ייתכן שההודעה פורסמה אחרי הכתבה. https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/"
+    },
+    {
+      "claim": "גוף: \"פרויקט אסטוריאס\" שמר רשימה של 9,930 ממאגרי הנתונים המצוטטים ביותר בהרווארד",
+      "outlet": "n12",
+      "verified_figure": "9,930, שמות ומזהים של מאגרי נתונים מהמצוטטים ביותר",
+      "verdict": "accurate",
+      "note": "אומת במקור משני; הרשימה עצמה לא אותרה. https://sachsuno.com/harvard-dataverse-springer-nature-outage-x-cover-up-claims-ai-fraud/"
+    },
+    {
+      "claim": "גוף: מכון דנה-פרבר הסכים לשלם 15 מיליון דולר בהסדר על טענות להונאה הקשורות למענקים, בעקבות 14 מאמרים בעייתיים",
+      "outlet": "n12",
+      "verified_figure": "15,000,000 דולר (16.12.2025); 14 פרסומים שמומנו משישה מענקי NIH",
+      "verdict": "accurate",
+      "note": "ההסדר אינו קביעת אחריות משפטית, אך המכון הודה בפרסומים עם תמונות ונתונים מוטעים או משוכפלים. https://www.justice.gov/opa/pr/dana-farber-cancer-institute-agrees-pay-15m-settle-fraud-allegations-related-scientific"
+    },
+    {
+      "claim": "גוף: מחקר ב-JAMA Network Open (2025) — 0.15% מהסקירות השיטתיות שילבו מאמרים של מפעלי מאמרים \"שנמשכו בהמשך\"",
+      "outlet": "n12",
+      "verified_figure": "299 מתוך 200,000 סקירות = 0.15%",
+      "verdict": "imprecise",
+      "note": "האחוז מדויק, אך \"בהמשך\" אינו נכון לכל המקרים: 124 מתוך 385 הציטוטים (32.2%) נעשו אחרי שהמאמר כבר נמשך. החוקרים מעריכים שזו הערכת חסר. https://pmc.ncbi.nlm.nih.gov/articles/PMC12163679/"
+    }
+  ]
+}

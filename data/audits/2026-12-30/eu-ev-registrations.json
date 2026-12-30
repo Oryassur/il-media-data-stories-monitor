@@ -1,0 +1,46 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 9,
+      "h": "חוללו מהפך באירופה: 20 מיליון מכוניות חשמליות חדשות עלו לכבישים השנה",
+      "u": "https://www.themarker.com/wallstreet/2026-12-29/ty-article/.highlight/000001a2-b75f-da8c-a9e3-fffff3010000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_status": "found",
+  "note": "Article is paywalled; visible portion (a Bloomberg piece about the Antalya climate summit) does not mention the 20-million EV figure at all in the accessible text. Check against ACEA / EU EV registration data for 2026 - this figure may not even refer to EU-only registrations (20M would be implausibly high for a single year in Europe alone; global 2026 EV sales are closer to this order of magnitude).",
+  "date": "2026-12-30",
+  "slug": "eu-ev-registrations",
+  "claims": [
+    {
+      "claim": "כותרת דף הבית: \"חוללו מהפך באירופה: 20 מיליון מכוניות חשמליות חדשות עלו לכבישים השנה\" (הקריאה הטבעית: 20 מיליון באירופה)",
+      "outlet": "themarker",
+      "verified_figure": "19.9M is GLOBAL EV sales (BEV+PHEV), Jan-Nov 2026 (Benchmark). Europe in the same dataset: about 5.0M. ACEA Jan-Nov 2026: EU 2,516,499 BEV + 1,065,641 PHEV = 3.58M; EU+EFTA+UK 3,289,575 BEV + 1,386,765 PHEV = 4.68M. All new cars of every type in EU+EFTA+UK: 12.84M.",
+      "verdict": "misinterpreted",
+      "note": "The figure is real but attached to the wrong geography: about 4x Europe's actual EV sales, and more than all new cars registered there in Jan-Nov. The Bloomberg text has two adjacent sentences: nearly 20M new cars globally (Benchmark), then a separate Ember finding that EVs outsold petrol-only cars in the EU over 12 months for the first time. The homepage headline appears to merge them (inference). A reading in which the colon separates two independent facts is possible, but the headline never says the 20M is global. The total also includes plug-in hybrids. The homepage headline differs from the article page's own headline (\"מהפכת הרכב החשמלי מאיצה...\"), which contains neither Europe nor 20M, so the verdict applies to the homepage headline only. The paywalled Hebrew body was not read and may state the scope correctly."
+    }
+  ],
+  "primary_sources": [
+    {
+      "name": "Bloomberg year-end climate piece (syndicated by News24, 27 Dec 2026; probable original of TheMarker's translation, matched on content, not on byline)",
+      "url": "https://www.news24.com/business/climate-future/news/why-2026-was-a-good-year-for-climate-change-despite-many-setbacks-20261227/"
+    },
+    {
+      "name": "Benchmark Mineral Intelligence, November 2026 global EV sales",
+      "url": "https://source.benchmarkminerals.com/article/global-ev-sales-reach-2-26-million-units-in-november-2026"
+    },
+    {
+      "name": "Electrek, regional table of the Benchmark data",
+      "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
+    },
+    {
+      "name": "ACEA, new car registrations Jan-Nov 2026",
+      "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
+    },
+    {
+      "name": "Ember, BEVs outsell petrol in EU over 12 months (read via search summary only)",
+      "url": "https://ember-energy.org/latest-updates/fully-electric-cars-outsell-petrol-in-the-eu-over-a-whole-year-for-the-first-time"
+    }
+  ]
+}

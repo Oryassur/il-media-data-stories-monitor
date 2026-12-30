@@ -1,0 +1,96 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 1,
+      "h": "1,000 במקום 3,000: צה\"ל מקצץ מענקים ללוחמי קבע",
+      "u": "https://www.ynet.co.il/economy/article/syamxmzm7x",
+      "body_ok": 1
+    },
+    {
+      "outlet": "n12",
+      "rank": 1,
+      "h": "קיצוץ דרמטי במענק המלחמה של אנשי הקבע",
+      "u": "https://www.mako.co.il/news-military/2026_q4/Article-612e653fc61c2a1033.htm",
+      "body_ok": 1
+    },
+    {
+      "outlet": "walla",
+      "rank": 4,
+      "h": "המשרתים משלמים את המחיר: צה\"ל מקצץ במענקי המלחמה",
+      "u": "https://news.walla.co.il/news/military/383968427",
+      "body_ok": 0
+    },
+    {
+      "outlet": "themarker",
+      "rank": 10,
+      "h": "קיצוץ של 2,000 שקל בחודש: בצה\"ל מעבירים את אנשי הקבע למצב \"שגרת לחימה\"",
+      "u": "https://www.themarker.com/news/security/2026-12-29/ty-article/.premium/000001a2-c249-da91-afeb-eadf6b810000",
+      "body_ok": 0
+    }
+  ],
+  "primary_source_status": "partially_corroborated",
+  "note": "Primary source is a leaked/internal IDF Manpower Directorate document, not publicly published; 4 outlets independently report matching figures (3000->1000 NIS for combat fighters, 1000->500 for support units).",
+  "date": "2026-12-30",
+  "slug": "idf-combat-grants-cut",
+  "claims": [
+    {
+      "claim": "מענק המלחמה החודשי ללוחמי קבע יורד מ-3,000 ל-1,000 ש\"ח החל ממשכורת דצמבר 2026",
+      "outlet": "ynet, N12, TheMarker",
+      "verified_figure": "3,000 → 1,000 ש\"ח בחודש (ירידה של כ-67%)",
+      "verdict": "accurate",
+      "note": "אותם סכומים בדבר, i24NEWS, Times of Israel, ערוץ 7 וכיכר השבת, על בסיס אותו מסמך פנימי. לא נמצאה הכחשה."
+    },
+    {
+      "claim": "המענק לתומכי לחימה יורד מ-1,000 ל-500 ש\"ח",
+      "outlet": "ynet, N12, TheMarker",
+      "verified_figure": "1,000 → 500 ש\"ח בחודש (ירידה של 50%)",
+      "verdict": "accurate",
+      "note": "תואם בכל הדיווחים שנבדקו; חלקם מדייקים שמדובר בתומכי לחימה בגדודים. בחלק הגלוי של TheMarker נכתב רק שהמענק יקוצץ בחצי."
+    },
+    {
+      "claim": "הקיצוץ מגיע ל-2,000 ש\"ח בחודש",
+      "outlet": "N12, TheMarker",
+      "verified_figure": "2,000 ש\"ח ללוחמים; 500 ש\"ח לתומכי לחימה",
+      "verdict": "accurate",
+      "note": "החישוב נכון כתקרה וחל על לוחמים בלבד. זו הפחתה במענק עצמו: נקבעו גם שני רכיבי שכר חדשים לחלק מהמשרתים, שעשויים לקזז חלק ממנה."
+    },
+    {
+      "claim": "כותרת: \"קיצוץ של 2,000 שקל בחודש\" לאנשי הקבע",
+      "outlet": "TheMarker",
+      "verified_figure": "2,000 ש\"ח רק ללוחמים",
+      "verdict": "imprecise",
+      "note": "הכותרת מייחסת את הסכום לאנשי הקבע בכלל, אף שהוא חל על לוחמים בלבד. כותרת המשנה מבחינה בין הקבוצות."
+    },
+    {
+      "claim": "השינוי הוא התאמה להסכם רמות הפעילות מספטמבר 2025, עם מעבר למצב \"שגרת לחימה\"",
+      "outlet": "ynet, N12",
+      "verified_figure": "הסכם מספטמבר 2025; \"שגרת לחימה\" כמצב ביניים בין חירום לשגרה, הצפוי להימשך ב-2027",
+      "verdict": "accurate",
+      "note": "מאושש בדבר, במעריב וב-Times of Israel. ההתאמות סוכמו עם אגף הממונה על השכר באוצר; נוסח ההסכם עצמו לא אותר."
+    },
+    {
+      "claim": "המענק כבר צומצם בדצמבר 2025 והוחזר בעקבות מבצע \"שאגת הארי\"",
+      "outlet": "ynet",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "מופיע ב-ynet וב-tovnews, שאינו בהכרח מקור עצמאי. לא נמצאו מסמך או דיווח מזמן אמת על הקיצוץ הקודם, ולא סכומיו. אין גם סתירה."
+    },
+    {
+      "claim": "הקיצוץ צפוי לחסוך מאות מיליוני שקלים בשנה",
+      "outlet": "TheMarker",
+      "verified_figure": null,
+      "verdict": "source_not_found",
+      "note": "לא נמצא מקור לאומדן. לפי כיכר השבת המסמך אינו מפרט חיסכון או מספר נפגעים, וגם Times of Israel כותב שאלה אינם ידועים. ייתכן שהבסיס מופיע מאחורי חומת התשלום."
+    }
+  ],
+  "audit_note": "המסמך הפנימי (אכ\"א, 22.12.2026) לא אותר כפרסום רשמי. הסכומים מופיעים באופן זהה ב-ynet וב-N12 ובכלי תקשורת נוספים; כולם נשענים על אותו מסמך, כך שזו הצלבה של תוכנו ולא מדידה עצמאית. לא נמצאו הכחשה, תיקון או הקפאה עד 30.12.2026. גוף הכתבה בוואלה לא נקרא (הפניה לדף הבית) ו-TheMarker נקרא רק עד חומת התשלום. הערת תיחום: הדיווחים שנקראו עוסקים באנשי קבע ולא במילואים, והגוף הנקוב באוצר הוא אגף הממונה על השכר, לא החשב הכללי.",
+  "corroborating_urls": [
+    "https://www.davar1.co.il/715888/",
+    "https://www.maariv.co.il/news/military/article-1403705",
+    "https://www.i24news.tv/he/news/news/defense-news/idf-cuts-career-soldier-grants",
+    "https://www.timesofisrael.com/liveblog_entry/idf-slashes-wartime-bonuses-for-career-soldiers-as-it-shifts-to-state-of-combat-routine/",
+    "https://www.israelnationalnews.com/news/439903",
+    "https://www.kikar.co.il/news/idf-cuts-career-soldiers-war-bonus-ben-gvir"
+  ]
+}

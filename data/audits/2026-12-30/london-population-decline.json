@@ -1,0 +1,124 @@
+{
+  "headline_cluster": [
+    {
+      "outlet": "n12",
+      "rank": 6,
+      "h": "1.8 מיליון איש כבר עזבו: המהפך המטלטל של לונדון רשמה את הנתון הקשה ביותר בעולם המתועש",
+      "u": "https://www.mako.co.il/news-world/2026_q4/Article-ba9a38b90b1c2a1034.htm",
+      "body_ok": 1
+    }
+  ],
+  "primary_source_status": "partial",
+  "note": "Based on an OECD report as cited by The Guardian. Check the 'worst figure in the industrialized world' superlative and the 1.8 million / 20-year internal-migration-outflow figure against OECD/ONS data.",
+  "date": "2026-12-30",
+  "slug": "london-population-decline",
+  "claims": [
+    {
+      "claim": "Headline: \"1.8 million people have already left\" London",
+      "outlet": "n12",
+      "verified_figure": "Net domestic balance mid-2006 to mid-2025: about -1.77m (ONS). Net international migration over the same years: about +1.95m. London population: 7,597,825 (2006) -> 9,122,909 (2025), +1,525,084 (+20.1%).",
+      "verdict": "imprecise",
+      "note": "The number is real but is a net balance with the rest of the UK, not a count of people who left. The headline omits both \"net\" and \"internal\", so it can be read as a 1.8m population loss, while the population grew by about 1.5m. The body defines the figure correctly in its opening summary; the total-population caveat comes only in the last paragraph, though a subheading says international migration moderates the effect."
+    },
+    {
+      "claim": "Headline: London \"recorded the worst figure in the industrialized world\"",
+      "outlet": "n12",
+      "verified_figure": "Guardian: largest exodus among capital cities in the industrialised world since 2006. OECD adviser Andrew Paterson (quoted via Daily Mail coverage): highest rate of net domestic outmigration \"among the 12 capital-city regions for which we have comparable data\", in \"the latest three years of available data\".",
+      "verdict": "overstated",
+      "note": "The headline drops \"capital cities\" and \"internal migration\". The superlative itself originates with the Guardian, not N12, but the headline widens it. The only directly quoted OECD basis found covers 12 capital regions, not all of the industrialized world."
+    },
+    {
+      "claim": "Body: largest negative internal-migration balance of any capital in the industrialized countries since 2006",
+      "outlet": "n12",
+      "verified_figure": "Same sources as above: 12 capital regions with comparable data; a rate over the latest three years",
+      "verdict": "imprecise",
+      "note": "Faithful to the Guardian wording, but the 12-region comparison set is not disclosed, and the quoted OECD statement concerns a three-year rate, not a 20-year total. Whether the OECD report also ranks capitals from 2006 could not be checked (403)."
+    },
+    {
+      "claim": "London lost about 1.8 million residents through internal migration, 2006-2025",
+      "outlet": "n12",
+      "verified_figure": "ONS: -1,774,605 (sum of years ending mid-2007 to mid-2025, 33 boroughs)",
+      "verdict": "accurate",
+      "note": "Own calculation from ONS tables, matches after rounding."
+    },
+    {
+      "claim": "Net internal outflow above 130,000 in the year to mid-2025",
+      "outlet": "n12",
+      "verified_figure": "ONS: -131,961",
+      "verdict": "accurate",
+      "note": "Own sum of ONS borough figures."
+    },
+    {
+      "claim": "Disposable income 28% above and housing costs 52% above the UK metropolitan average",
+      "outlet": "n12",
+      "verified_figure": "28% / 52% (2023)",
+      "verdict": "accurate",
+      "note": "Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403. N12 omits the 2023 reference year here."
+    },
+    {
+      "claim": "Housing costs began outpacing incomes in 2014, following the rise since the 2008 crisis",
+      "outlet": "n12",
+      "verified_figure": "2014 tipping point; housing cost increases since the 2008 crash",
+      "verdict": "accurate",
+      "note": "Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403."
+    },
+    {
+      "claim": "Labour productivity 2008-2021: London +1.5% vs UK +6.9%",
+      "outlet": "n12",
+      "verified_figure": "1.5% / 6.9%, output per hour after inflation",
+      "verdict": "accurate",
+      "note": "Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403."
+    },
+    {
+      "claim": "2023: London disposable income only about 13% above Glasgow, housing costs more than 3x",
+      "outlet": "n12",
+      "verified_figure": "Derived: 1.28/1.13 = 1.13; 1.52/0.48 = 3.17",
+      "verdict": "accurate",
+      "note": "The direct London-Glasgow comparison is not in the Guardian; it follows arithmetically from its figures (Glasgow +13% income, -52% housing vs the metropolitan average). Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403."
+    },
+    {
+      "claim": "South West England gained a net 572,000 through internal migration over two decades",
+      "outlet": "n12",
+      "verified_figure": "Guardian/OECD: 572,000. ONS own calculation: 563,734 (mid-2006 to mid-2025)",
+      "verdict": "accurate",
+      "note": "Within about 1.5% of the ONS sum; the exact window or data revision may explain the gap."
+    },
+    {
+      "claim": "Surplus of two-bedroom flats in parts of London and Manchester despite the national shortage",
+      "outlet": "n12",
+      "verified_figure": "Guardian, attributed to the OECD; no figure given",
+      "verdict": "accurate",
+      "note": "Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403."
+    },
+    {
+      "claim": "UK ranks 4th in net internal outflow from metropolitan areas after New Zealand, Greece and Portugal; Japan, Austria and Poland show the opposite",
+      "outlet": "n12",
+      "verified_figure": "4th of 34 countries examined; same named countries",
+      "verdict": "accurate",
+      "note": "Verified against the Guardian report of the OECD findings only; the OECD publication itself returned 403. N12 omits that 34 countries were compared."
+    },
+    {
+      "claim": "Oxford Economics: tech and AI growth may re-accelerate London growth",
+      "outlet": "n12",
+      "verified_figure": "Forecast: growth per worker up to 0.8% a year from 0.1%",
+      "verdict": "accurate",
+      "note": "A forecast, presented as such. Checked against the Guardian only."
+    },
+    {
+      "claim": "Caveat: the data do not necessarily indicate a shrinking total population; foreign migrants offset the departures \"at least in part\"",
+      "outlet": "n12",
+      "verified_figure": "2006-2025: population +1,525,084; net international +1,950,390 vs net internal -1,774,605. Year to mid-2025: population -0.29%, first fall since mid-2021 (ONS).",
+      "verdict": "imprecise",
+      "note": "The caveat is right in direction but weak: over the period international migration more than offset the internal outflow and the city grew by a fifth. In the latest year, however, it did not offset it and the population fell slightly. Neither fact is given."
+    }
+  ],
+  "sources": [
+    "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "https://www.oecd.org/en/publications/oecd-regions-and-cities-at-a-glance-2026_1fc64125-en.html",
+    "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/estimatesofthepopulationforenglandandwales",
+    "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2025",
+    "https://www.nomisweb.co.uk/ (NM_2002_1)",
+    "https://www.express-gazette.com/world/london-has-lost-1-8-million-residents-to-the-rest-of-britain-oecd-finds-340905"
+  ],
+  "primary_source_detail": "OECD report (the Guardian links to Regions and Cities at a Glance 2026) located but blocked (HTTP 403); Guardian article read in full; migration and population figures recomputed independently from ONS component-of-change tables and Nomis"
+}
