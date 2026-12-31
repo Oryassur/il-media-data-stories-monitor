@@ -1,0 +1,207 @@
+{
+  "slug": "maccabi-health-index-2026",
+  "date": "2026-12-31",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "rank": 2,
+      "headline": "PTSD diagnoses at Maccabi up about 90% since 2022, quarter of Israelis at risk of depression, health index finds",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-surge-in-ptsd-diagnoses-and-rise-in-depression-the-state-of-health-in-israel",
+      "body_ok": 1,
+      "body_note": "All figures attributed by i24NEWS to Maccabi Healthcare Services' 'Israel Health Index 2026'. Mental health: ~10,000 PTSD diagnoses recorded in 2026, up 6% from 2025 and ~90% from 2022. Depression risk (PHQ-2 screening): quarter of Israelis at risk, up from 20% in 2025. Self-rated mental health very good/excellent: 48% (down from 53% last yr); physical health same framing 58%. Need for professional support: 34% (up from 32%), 19% say need but haven't sought it. Optimism: avg 6.9/10, unchanged. Treatment volume: ~1.2M mental-health sessions Jan-Oct 2026; professionals estimate ~1.6M full-year vs ~1.27M in 2025, ~50% rise since 2022. Medications: new patients on psychiatric meds for depression/anxiety +4% over past year. Sleep: 44% difficulties >=2x/week; 43% say sleep affects daily functioning moderately/greatly; avg sleep 6.8h/night; 11% <6h. Lifestyle: 46% maintain healthy lifestyle largely; 41% balanced eating; 34% no aerobic activity; 40% meet WHO exercise recommendations; among those wanting to change: 72% want more activity, 69% better eating, 45% better sleep; barriers: sticking with it 58%, time 40%, stress/demands 28%, cost 19%; ~half feel younger than age, 20% feel older. Obesity treatment: ~900,000 packages of Wegovy/Mounjaro purchased for ~175,000 Maccabi members incl. ~75,000 who started this year; 839 bariatric surgeries in 2026, down 23% from 2025 (which itself fell 17%), down 36% over two years; obesity entered top-10 diagnoses by Maccabi family physicians, ranking 4th. Other: winter illnesses Sep2025-Mar2026 >412,000 Maccabi members, down 14% vs prior season; flu vaccinations 562,830 members, up 27%; screening rates stable: breast 76%, cervical 70.5%, colorectal 68.2%."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "מכבי שירותי בריאות מדד הבריאות של ישראל 2026 פוסט טראומה דיכאון רבע מהישראלים",
+      "מדד הבריאות מכבי 2026 PTSD עלייה 90% מ-2022 ווגובי מונג'רו 900 אלף אריזות ניתוחים בריאטריים 839",
+      "Maccabi Healthcare Services Israel Health Index 2026 PTSD diagnoses depression risk",
+      "\"מדד הבריאות\" מכבי דצמבר 2026 10,000 אבחנות פוסט טראומה רבע מהציבור בסיכון לדיכאון",
+      "מכבי שירותי בריאות \"מדד הבריאות של ישראל 2026\" הודעה לעיתונות maccabi4u"
+    ],
+    "sources": [
+      {
+        "name": "Maccabi - Israel Health Index landing page (links to all 2025 and 2026 report booklets)",
+        "url": "https://www.maccabi4u.co.il/31276/health_index/",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "Maccabi Index 2026 - Part B, medicine and morbidity (pp. 12-14)",
+        "url": "https://player.flipsnack.com/index.html?hash=N0Y5RkU4REVGQjUrdjdrODd0dnk2eg==",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "Maccabi Index 2026 - Part A, health survey (pp. 8-11)",
+        "url": "https://player.flipsnack.com/index.html?hash=N0Y5RkU4REVGQjUraDVxb2lsbXRrNQ==",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "Maccabi Index 2026 - summary deck incl. methodology",
+        "url": "https://player.flipsnack.com/index.html?hash=N0Y5RkU4REVGQjUrejlhN2xxOGs5cw==",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "Maccabi Index 2025 - Part B (p. 17, PTSD baseline)",
+        "url": "https://player.flipsnack.com/?hash=N0Y5RkU4REVGQjUreHU4b2FhMDk1ZQ==",
+        "type": "primary_prior_edition",
+        "readable": true
+      },
+      {
+        "name": "Maccabi Index 2025 - Part A (p. 11, mental-health time series)",
+        "url": "https://player.flipsnack.com/?hash=N0Y5RkU4REVGQjUremM4b2FhMDk1ZQ==",
+        "type": "primary_prior_edition",
+        "readable": true
+      },
+      {
+        "name": "Kikar HaShabbat - detailed Hebrew report of the 2026 index incl. methodology",
+        "url": "https://www.kikar.co.il/health-news/health-index-2026-revealed-worrying-data",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "Walla - 2026 index",
+        "url": "https://www.walla.co.il/news/israel/383968515",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "Maariv - 2026 index",
+        "url": "https://www.maariv.co.il/news/health/article-1403763",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "Israel Hayom - 2026 index",
+        "url": "https://www.israelhayom.co.il/health/article/22170628",
+        "type": "cross_check",
+        "readable": false
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": ["headline", "body"],
+      "outlet": "i24",
+      "claim_text": "~10,000 PTSD diagnoses recorded at Maccabi in 2026, up 6% from 2025 and ~90% from 2022",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 12: כ-10,000 אבחנות, עלייה של 6% לעומת 2025, כ-30% לעומת 2023 וכ-90% לעומת 2022. לפי המתודולוגיה, ההשוואה היא לתקופה 1 בינואר-20 בנובמבר בכל שנה.",
+      "verdict": "accurate",
+      "note": "תואם במדויק לדוח 2026, והכותרת מייחסת את הנתון למכבי. אבל בסיס 2022 של מכבי אינו עקבי בין המהדורות: במדד 2025 (חלק ב', עמ' 17) דווח על כ-9,000 אבחנות, עלייה של כ-40% לעומת 2022, כלומר כ-6,400 אבחנות ב-2022 (חישוב שלנו). מדד 2026 מרמז על כ-5,300. מול הבסיס המשתמע מהמהדורה הקודמת העלייה הייתה כ-55% ולא כ-90%. בשתי המהדורות נתוני השנה השוטפת מתייחסים ל-1.1-20.11, ולא מצאנו הסבר של מכבי לפער. i24 לא ציינה את הפער, את תקופת הנתונים או את ההשוואה ל-2023. מדובר באבחנות בקופה אחת, לא בשכיחות בכלל האוכלוסייה."
+    },
+    {
+      "claim_id": "c2",
+      "scope": ["headline", "body"],
+      "outlet": "i24",
+      "claim_text": "A quarter of Israelis are at risk of depression (PHQ-2), compared with 20% in 2025",
+      "verified_source_figure": "מדד 2026, חלק א', עמ' 9: 25% מהציבור עם חשש לדיכאון לפי PHQ-2, לעומת 20% ב-2025. סקר ארצי מייצג, גילאי 20-75, חברי כל הקופות.",
+      "verdict": "accurate",
+      "note": "תואם לדוח, וההכללה ל'ישראלים' מוצדקת כי הסקר כלל חברי כל הקופות ולא רק את מכבי. PHQ-2 הוא שאלון סינון ולא אבחנה; i24 ציינה בגוף הכתבה שמדובר בשאלון סינון, אך לא את גודל המדגם (כ-1,100 בסקר מצב הבריאות). הנתון של 20% ל-2025 לא נמצא בחלקים שקראנו ממהדורת 2025, ולכן הוא נשען על דוח 2026 בלבד."
+    },
+    {
+      "claim_id": "c3",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "~1.2M mental-health sessions Jan-Oct 2026; year expected to end with ~1.6M vs ~1.27M in 2025; ~50% rise since 2022",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 12: כ-1.2 מיליון עד סוף אוקטובר, הערכה לסיום השנה של כ-1.5 מיליון (במצגת התקציר: 'למעלה מ-1.5 מיליון'), כ-1,270,000 ב-2025, עלייה של כ-50% מאז 2022.",
+      "verdict": "imprecise",
+      "note": "התחזית של 1.6 מיליון גבוהה מזו שבדוח המלא של מכבי, כ-1.5 מיליון. הנתון 1.6 מופיע באופן זהה גם בכיכר השבת, בוואלה ובמעריב, ולכן מקורו כנראה בהודעה לעיתונות ולא בטעות של i24. ההבדל משמעותי: עלייה של כ-18% לעומת 2025 לפי הדוח, מול כ-26% לפי 1.6 מיליון (חישוב שלנו). יתר הנתונים תואמים."
+    },
+    {
+      "claim_id": "c4",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "48% rate their mental health as very good or excellent, down from 53% last year (58% for overall health)",
+      "verified_source_figure": "מדד 2026, חלק א': 48% בריאות נפשית, 58% בריאות כללית. מדד 2025, חלק א', עמ' 11: 53% באוקטובר 2025 (45% ביולי 2025).",
+      "verdict": "accurate",
+      "note": "ה-53% מאומת ישירות בגרף של מהדורת 2025. עם זאת, דוח 2026 עצמו כותב 'ירידה של 2%' לעומת סקר 2025, מה שאינו מתיישב עם ירידה מ-53% ל-48%; זו אי-עקביות של מכבי ולא של i24. המדד תנודתי: 45% ביולי 2025, כך שההשוואה תלויה בנקודת הזמן. i24 כתבה 'physical health', ואילו הסקר שאל על בריאות כללית."
+    },
+    {
+      "claim_id": "c5",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "34% say they need professional mental-health support, a new high, vs 32% last year; 19% need it but have not sought it",
+      "verified_source_figure": "מדד 2026, חלק א', עמ' 8-9: 34% לעומת 32%; 19% זקוקים לסיוע אך לא פנו. מדד 2025 מאשר 32% ו-17% שלא פנו.",
+      "verdict": "accurate",
+      "note": "תואם. הפרש של 2 נקודות האחוז קטן ביחס לטעות דגימה אופיינית במדגם של כ-1,100 (כ-3 נקודות, חישוב שלנו), אך הוא ממשיך עלייה רב-שנתית: 18% בנובמבר 2023, 25%, 30%, 32%."
+    },
+    {
+      "claim_id": "c6",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "Patients newly dispensed psychiatric medication for depression and anxiety rose 4% over the past year",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 12: עלייה של 4% בשנה החולפת במספר המטופלים עם ניפוקים חדשים, ובסך הכול 15% מאז 2022.",
+      "verdict": "accurate",
+      "note": "תואם. i24 לא הביאה את העלייה המצטברת של 15% מאז 2022."
+    },
+    {
+      "claim_id": "c7",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "44% had sleep difficulties at least twice in the past week; 43% say sleep impairs daily functioning; average 6.8 hours, 11% under six hours",
+      "verified_source_figure": "מדד 2026, חלק א', עמ' 10: 44%, 43% (30% במידה בינונית ו-13% במידה רבה/רבה מאוד), 6.8 שעות, 11%.",
+      "verdict": "accurate",
+      "note": "תואם. רוב ה-43% (30 נקודות) דיווחו על פגיעה במידה בינונית בלבד."
+    },
+    {
+      "claim_id": "c8",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "~900,000 packages of Wegovy and Mounjaro purchased by ~175,000 Maccabi members, ~75,000 of whom began treatment this year",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 13: כ-900,000 אריזות, כ-175,000 חברים, מתוכם כ-75,000 שהתחילו לראשונה ב-2026.",
+      "verdict": "accurate",
+      "note": "תואם במדויק."
+    },
+    {
+      "claim_id": "c9",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "839 bariatric surgeries in 2026, down 23% from 2025 (which saw a 17% decline), down 36% over two years",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 13: 839 ניתוחים, ירידה של 23%, 17% בשנה הקודמת, ו-36% בשנתיים.",
+      "verdict": "accurate",
+      "note": "תואם, והחישוב המצטבר תקין (0.83 כפול 0.77 = 0.64). לפי המתודולוגיה הנתונים מכסים 1.1-20.11 בכל שנה, כך ש-839 אינו סך שנתי מלא; i24 לא ציינה זאת, אך ההשוואה בין השנים היא לאותה תקופה."
+    },
+    {
+      "claim_id": "c10",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "\"Obesity\" entered the top ten most common diagnoses by Maccabi family physicians, ranking fourth",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 14: השמנה במקום הרביעי, 'כניסה חדשה'. ברשימת 2025 השמנה אינה מופיעה בעשירייה.",
+      "verdict": "accurate",
+      "note": "אומת מול רשימות שתי המהדורות. הנתון משקף רישום אבחנות אצל רופאים ולא בהכרח עלייה בשכיחות ההשמנה; i24 הציגה אותו נכון כאינדיקציה לטיפול."
+    },
+    {
+      "claim_id": "c11",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "Over 412,000 members had winter illnesses Sep 2025-Mar 2026, down 14%; 562,830 vaccinated against flu, up 27%",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 12: למעלה מ-412,000, ירידה של 14%; 562,830 מתחסנים, עלייה של 27%, מול ספטמבר 2024-מרץ 2025.",
+      "verdict": "accurate",
+      "note": "תואם במדויק."
+    },
+    {
+      "claim_id": "c12",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "Screening rates remained stable: breast 76%, cervical 70.5%, colorectal 68.2%",
+      "verified_source_figure": "מדד 2026, חלק ב', עמ' 13: 76%, 70.5% ו-68.2% מאוכלוסיות היעד; 'כלל הנתונים יציבים ודומים לאלו של השנים הקודמות'.",
+      "verdict": "accurate",
+      "note": "תואם במדויק."
+    },
+    {
+      "claim_id": "c13",
+      "scope": ["body"],
+      "outlet": "i24",
+      "claim_text": "46% keep a healthy lifestyle, 41% eat healthily, 34% do no aerobic activity, 40% meet WHO recommendations; obstacles: persistence 58%, time 40%, stress 28%, cost 19%",
+      "verified_source_figure": "מדד 2026, חלק א', עמ' 10-11: 46%, 41%, 34%, 40%; חסמים 58%, 40%, 28%, 19%.",
+      "verdict": "accurate",
+      "note": "תואם, כולל הטענה ליציבות לעומת השנה שעברה."
+    }
+  ],
+  "summary_he": "הדיווח של i24NEWS נאמן ברובו המכריע למקור: מתוך 13 טענות שנבדקו מול דוחות מכבי עצמם, 12 מדויקות ואחת לא מדויקת. שתי טענות הכותרת, עלייה של כ-90% באבחנות פוסט-טראומה מאז 2022 ורבע מהציבור עם חשש לדיכאון, מופיעות כלשונן במדד הבריאות 2026. עם זאת, בסיס ההשוואה של מכבי לפוסט-טראומה אינו עקבי בין המהדורות. במדד 2025 דווח על כ-9,000 אבחנות ועלייה של כ-40% בלבד מאז 2022, ומכאן שב-2022 היו כ-6,400 אבחנות, ואילו מדד 2026 מרמז על כ-5,300. מול הבסיס המשתמע מהמהדורה הקודמת העלייה הייתה כ-55%, ולא מצאנו הסבר של מכבי לפער. אי-הדיוק נוגע לתחזית הטיפולים הנפשיים: i24 דיווחה על כ-1.6 מיליון עד סוף השנה, אך בדוח המלא מופיעים כ-1.5 מיליון; הנתון 1.6 חוזר גם בכלי תקשורת אחרים, וכנראה מקורו בהודעה לעיתונות. גם הירידה בתפיסת הבריאות הנפשית מ-53% ל-48% אומתה מול מהדורת 2025, אף שדוח 2026 עצמו כותב 'ירידה של 2%'. i24 לא ציינה את גודל המדגם, ולא שהנתונים הרפואיים מכסים את התקופה 1 בינואר עד 20 בנובמבר. החשש לדיכאון נמדד בשאלון סינון (PHQ-2) ואינו אבחנה.",
+  "methodology_note": "Body already extracted via WebFetch during triage (page text, not JSON-LD). Primary source is Maccabi's own published 'Israel Health Index 2026' (מדד הבריאות של ישראל / מכבי) - search Hebrew press coverage and Maccabi's own site/press release for the original report and figures, since i24 is itself a secondary report of Maccabi's data."
+}

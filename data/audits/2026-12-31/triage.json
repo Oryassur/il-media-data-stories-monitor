@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-31",
+  "collect": {
+    "raw_files": ["data/raw/2026-12-30.jsonl", "data/raw/2026-12-31.jsonl"],
+    "outlets_with_ok_data": ["ynet", "walla", "n12", "kan", "haaretz", "i24", "globes", "themarker"],
+    "outlets_blocked_or_missing": ["israelhayom", "ch14", "makorrishon", "calcalist"],
+    "note": "8/12 ok, matching the known-blocked GitHub-runner-IP list in CLAUDE.md",
+    "unique_top20_items_per_outlet_total": 146,
+    "skipped_already_in_audited_urls": 9,
+    "triaged_candidates": 137
+  },
+  "triage_summary": {
+    "data_story_yes": 4,
+    "data_story_yes_note": "4 articles clustering into 3 stories (2 ynet articles form one cluster)",
+    "detect_excluded": 6,
+    "detect_excluded_items": [
+      {
+        "outlet": "themarker",
+        "headline": "וול סטריט נעלה יום שלישי ברציפות של ירידות: דאו ג'ונס ונאסד\"ק איבדו 1%",
+        "reason": "stock/market/rates data (single-day index move)"
+      },
+      {
+        "outlet": "themarker",
+        "headline": "וול סטריט ננעלה בירידות; מיקרון איבדה 4.5%; גוגל ירדה ב–1.6%",
+        "reason": "stock/market/rates data (single-day trading moves)"
+      },
+      {
+        "outlet": "themarker",
+        "headline": "בורסת ת\"א נפתחה בעליות קלות; מדד הבנקים מטפס ב-0.3%",
+        "reason": "stock/market/rates data (index move)"
+      },
+      {
+        "outlet": "themarker",
+        "headline": "הלהיט התורן והמניות המנצחות בבורסת תל אביב",
+        "reason": "stock/market/rates data (single-day trading winners)"
+      },
+      {
+        "outlet": "themarker",
+        "headline": "ב–2026 עברו בנתב\"ג 18.4 מיליון נוסעים. האם רש\"ת ערוכה ל–23 מיליון?",
+        "reason": "official registry/factual tally (mechanical passenger-count figure from the airport authority; the 23M figure is a forward target, not a disputed empirical claim)"
+      },
+      {
+        "outlet": "themarker",
+        "headline": "שיאנית הדירקטוריונים? מכהנת ב–8 תפקידים במקביל — ומרוויחה יותר ממנכ\"ל",
+        "reason": "official registry/factual tally (mechanically compiled board-membership/compensation count for one named person, not a study with an interpretive claim to misread)"
+      }
+    ],
+    "no_data_story": 127,
+    "no_data_story_note": "Remaining candidates were political/military news, opinion columns, human-interest, sport, or lifestyle pieces with no citable study/report/survey basis. Not individually itemized here (see spec: regular news is never force-counted as 'excluded', only true detect-exclusion matches are)."
+  },
+  "fetch": {
+    "flagged_for_body_fetch": 5,
+    "fetched_ok": 4,
+    "fetched_not_data_story_on_inspection": 1,
+    "dropped_after_fetch": [
+      {
+        "outlet": "walla",
+        "headline": "כל הפרטים הביקורת בצה\"ל - שצריכה להדאיג את כולנו",
+        "url": "https://www.walla.co.il/news/military/383968716",
+        "reason": "Body read: general reporting based on unnamed Home Front Command sources' criticism of preparation pace; no comptroller/audit report, no citable figures. Not a data story despite 'ביקורת' (criticism/audit-sounding) in the headline."
+      }
+    ]
+  },
+  "cluster": {
+    "stories_published": 3,
+    "capped_at_12": false,
+    "slugs": ["galil-yam-cancer-cluster", "maccabi-health-index-2026", "mutual-fund-fee-hikes"]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "galil-yam-cancer-cluster",
+  "date": "2026-12-31",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 1,
+      "headline": "נתוני משרד הבריאות - והכוכבית: אין סימן לעודף סרטן בילדים בשכונת גליל ים",
+      "url": "https://www.ynet.co.il/health/article/s1ceh4zzmg",
+      "body_ok": 1,
+      "body_note": "Ministry of Health review of Galil Yam neighborhood, Herzliya, covering 2018-2023 (registry data complete through end of 2023 only). 71 cancer diagnoses among neighborhood residents 2018-2023 (~12/yr), 2 in children (one under 4, one aged 5-9); count includes benign/early-stage tumors reportable to the national cancer registry. Citywide Herzliya 2014-2023 vs national-expected: boys <14 18 vs 17 expected; girls <14 16 vs 13 expected; girls <19 29 vs ~20 expected (not statistically significant); melanoma 433 cases/10yr, ~35% above expected; men prostate ~15% above expected; non-Hodgkin lymphoma ~23% above expected; below-expected for men (colorectal, lung, leukemia) and women (ovarian, invasive cervical); breast cancer no difference; overall Herzliya ~= national average. Neighborhood-level: rates too unstable for conclusions, no significant difference vs rest of city found; population grew 774 (2018) -> 6,106 (2023); 58% of neighborhood cases diagnosed under age 55 vs 21% citywide; 21/71 cases aged 30-39; under-14 = 38% of neighborhood residents, 55+ = 8%. Caveats in piece: neighborhood vs city data collected over different periods (comparison problematic); registry records only address at diagnosis, not prior residence/lifetime exposure; latency between exposure and cancer onset matters for a newly-built neighborhood; WHO-cited estimate that known environmental exposures explain only ~5-10% of childhood cancers; ministry recommends repeating the assessment once registry coding/QC is complete; pre-construction soil-gas tests found exceedances on some plots but Environment Ministry did not link them to the illnesses; ministry proposed soil/air/radiation measurements to reassure residents though no concerning data had emerged."
+    },
+    {
+      "outlet": "ynet",
+      "rank": 3,
+      "headline": "\"שלושה ילדים עם סרטן מאותו רחוב? זה לא נורמלי\"",
+      "url": "https://www.ynet.co.il/yedioth/article/yokra15006039",
+      "body_ok": 1,
+      "body_note": "No statistics/incidence rates/baselines in this piece itself. Human-interest companion story: 3 children aged 7-9 living near each other, same elementary school (Yitzhak Shamir, opened 2022) in Galil Yam, each diagnosed with a different cancer type, recently (within 2025). Rafael Makoz (7): bone sarcoma, diagnosed ~6 months ago, surgery + chemo (about to start round 12), father quoted 'אני רוצה תשובות' / claim 'that's not normal'. Ministry of Health: examining whether this is an abnormal cluster, no conclusion yet. Municipality: radiation test at the school found no exceedance of permitted values. Another family: child has inherited predisposition, no link to neighborhood/radiation/chemicals claimed. Neighborhood committee: sees no environmental-link indication at this stage. American Cancer Society cited: when disease types differ there is generally no connection between them. Father also points (unverified, his own suspicion) to nearby antennas, construction, sewage plant, former farmland; acknowledges he may be wrong."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "גליל ים הרצליה סרטן ילדים משרד הבריאות נתונים",
+      "משרד הבריאות תחלואת סרטן שכונת גליל ים הרצליה 71 מקרים 2018-2023 רישום הסרטן בדיקה",
+      "Galil Yam Herzliya childhood cancer cluster Ministry of Health December 2026",
+      "gov.il משרד הבריאות המרכז הלאומי לבקרת מחלות ממצאי בחינת תחלואה בסרטן גליל ים",
+      "המשרד להגנת הסביבה סקר גז קרקע גליל ים הרצליה חריגות מגרשים מיגון",
+      "American Cancer Society cancer clusters different types of cancer",
+      "עיריית הרצליה בדיקת קרינה בית ספר יצחק שמיר גליל ים תוצאות דוח"
+    ],
+    "sources": [
+      {
+        "name": "PRIMARY: משרד הבריאות, המרכז הלאומי לבקרת מחלות (מלב\"ם): 'מענה לפנייה בנוגע לחשד לצביר תחלואה בסרטן בשכונת גליל ים, הרצליה', 30.12.2026, 7 עמ'",
+        "url": "https://ynet-pic1.yit.co.il/picserver6/wcm_upload_files/2026/12/30/BkHOeBzzQe/cancer_malbam.pdf",
+        "read": "full (page images)",
+        "finding": "עותק של המכתב החתום, מתארח בשרת ynet ומקושר מהכתבה הראשונה. גליל ים 2018-2023: 71 גידולים, 2 בגילי 0-19. הרצליה 2014-2023, SIR: בנים 0-14 18/17.08 (1.05, 0.62-1.67); בנות 0-14 16/13.34 (1.20, 0.69-1.95); בנים 0-19 29/24.29 (1.19, 0.80-1.71); בנות 0-19 29/19.80 (1.46, 0.98-2.10). אוכלוסיית הייחוס: האוכלוסייה היהודית בישראל."
+      },
+      {
+        "name": "שרון אונליין: סיכום שני דוחות הקרינה שפרסמה עיריית הרצליה (בדיקות 1.12 ו-23.12.2026)",
+        "url": "https://sharonline.co.il/health/%D7%92%D7%9C%D7%99%D7%9C-%D7%99%D7%9D-%D7%93%D7%95%D7%97%D7%95%D7%AA-%D7%A7%D7%A8%D7%99%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A1%D7%A4%D7%A8-%D7%99%D7%A6%D7%97%D7%A7-%D7%A9%D7%9E%D7%99%D7%A8",
+        "read": "full (secondary; the reports themselves were not retrieved)",
+        "finding": "בכיתה אחת נמדדו 4.2 ו-3.5 מיליגאוס בשתי נקודות ליד הכניסה; הסף המומלץ הוא 4 מיליגאוס בממוצע יממתי. הבודק קבע שאין חריגה. לאחר טיפול בחשמל: 0.3-0.4."
+      },
+      {
+        "name": "Walla (cross-check, cites the same letter)",
+        "url": "https://www.walla.co.il/news/israel/383968608",
+        "read": "full",
+        "finding": "תואם את המכתב, למעט '34 מקרים בכלל הרצליה באותה תקופה' בגילי 0-19: במכתב 34 הוא מספר המקרים בגילי 0-14 בשנים 2014-2023 (טבלה 2)."
+      },
+      {
+        "name": "Ice, Arutz 7, JDN, Mivzak Live (cross-checks of the ministry's press statement)",
+        "url": "https://www.ice.co.il/health/news/article/1143306",
+        "read": "full",
+        "finding": "כולם: 71 גידולים, 2 בילדים ובני נוער, אוכלוסייה שגדלה כמעט פי שמונה, נתונים עד סוף 2023 בלבד."
+      },
+      {
+        "name": "ynet, תגובת המשרד להגנת הסביבה (29.12.2026)",
+        "url": "https://www.ynet.co.il/health/article/b1i0ydwg7g",
+        "read": "full",
+        "finding": "חריגות בסקרי גז קרקע בחלק מהמגרשים; המשרד לא פירט חומרים, ריכוזים או מגרשים. הסקרים עצמם לא אותרו."
+      },
+      {
+        "name": "WHO, Cancer in children fact sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/cancer-in-children",
+        "read": "via WebFetch",
+        "finding": "מעט מאוד מקרי סרטן בילדים נגרמים מגורמי סביבה או אורח חיים; לכ-10% נטייה גנטית; לרוב המקרים אין סיבה ידועה. אין בדף נתון של 5%-10% לסביבה."
+      },
+      {
+        "name": "American Cancer Society, Cancer Clusters",
+        "url": "https://www.cancer.org/cancer/risk-prevention/understanding-cancer-risk/cancer-clusters.html",
+        "read": "via WebFetch",
+        "finding": "צביר מוגדר בדרך כלל כמקרים מאותו סוג או מסוג דומה, או כאלה הקשורים לאותו גורם; סוגים שונים בקהילה אחת אינם חריגים."
+      },
+      {
+        "name": "Blocked (403): Davar, Israel Hayom, Channel 13, DoctorsOnly, Times of Israel, Israel National News; gov.il announcement page not retrievable",
+        "url": null,
+        "read": "no",
+        "finding": "לא נדרש לאימות, המסמך הראשוני נקרא במלואו."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "אין סימן לעודף סרטן בילדים בשכונת גליל ים (\"והכוכבית\")",
+      "verified_source_figure": "מכתב המלב\"ם: \"לא מצאנו אינדיקציות לכך שהתחלואה בסרטן בגיל הצעיר בגליל ים (ובעצם בעיר הרצליה) חורגת מהצפוי\"; הנתונים עד סוף 2023 \"אינם מאששים את קיומו של צביר\". 2 מקרים בגילי 0-19; \"עיבודים סטטיסטיים ברמת השכונה לא מתאפשרים\".",
+      "verdict": "accurate",
+      "note": "הכותרת נאמנה לניסוח המשרד, והסייג (נתונים עד 2023, שלושת הילדים לא נכללו) מופיע מיד אחריה. חשוב להבין: \"אין סימן\" כאן פירושו שלא ניתן היה לבדוק סטטיסטית את השכונה, לא שנבדק ונשלל עודף. הגוף מבהיר זאת."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "הבדיקה מבוססת על נתונים עד סוף 2023, ולכן שלושת הילדים שאובחנו השנה לא נכללו בה; בית הספר נפתח ב-2022",
+      "verified_source_figure": "המכתב: נתוני הרישום שלמים עד תום 2023; בית הספר \"להבנתנו\" נפתח ב-2022.",
+      "verdict": "accurate",
+      "note": "מועדי האבחון עצמם אינם במכתב ומבוססים על דיווחי המשפחות והתקשורת."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "71 מקרי סרטן בתושבי השכונה ב-2018-2023, כ-12 בשנה, שניים בילדים (אחד עד גיל 4, אחד בגילי 5-9); כולל גידולים שפירים ומוקדמים",
+      "verified_source_figure": "71 גידולים, 11.8 בשנה; 1 בגילי 0-4 ו-1 בגילי 5-9 (טבלאות 2-3). הבסיס: כלל הגידולים החייבים בדיווח.",
+      "verdict": "accurate",
+      "note": "הכותרת המשנית אומרת \"מקרי סרטן\" בלי ההבהרה שנכללים גם גידולים שפירים; הגוף מבהיר."
+    },
+    {
+      "claim_id": "c4",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "בהרצליה 2014-2023, עד גיל 14: 18 בנים לעומת 17 צפויים, 16 בנות לעומת 13; לא נמצא עודף מובהק",
+      "verified_source_figure": "בנים 18 / 17.08, SIR 1.05 (0.62-1.67); בנות 16 / 13.34, SIR 1.20 (0.69-1.95).",
+      "verdict": "accurate",
+      "note": "ההשוואה במכתב היא לאוכלוסייה היהודית בישראל; הכתבה כותבת \"הממוצע הארצי\"."
+    },
+    {
+      "claim_id": "c5",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "הפער הגדול ביותר בבנות עד גיל 19: 29 לעומת כ-20 צפויות, לא מובהק סטטיסטית",
+      "verified_source_figure": "29 / 19.80, SIR 1.46, רווח סמך 95% 0.98-2.10. בבנים 0-19: 29 / 24.29, SIR 1.19 (0.80-1.71).",
+      "verdict": "accurate",
+      "note": "התוצאה גבולית: עודף של 46% וגבול תחתון 0.98. הכתבה אינה מציינת זאת, ואינה מביאה את נתון הבנים עד 19."
+    },
+    {
+      "claim_id": "c6",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "הרצליה דומה לממוצע הארצי בכלל הגילים; מלנומה 433 מקרים בעשור, כ-35% מעל הצפוי",
+      "verified_source_figure": "כלל הגידולים: גברים SIR 1.03, נשים 1.04, לא מובהק. מלנומה כולל ממוקדת: 236+197=433 לעומת 321.3 צפויים (1.35 בחישוב משולב; 1.34 בגברים, 1.36 בנשים).",
+      "verdict": "accurate",
+      "note": "במלנומה חודרנית בלבד העודף קטן יותר: 21% בגברים ו-29% בנשים, שניהם מובהקים. הכתבה מציינת שנכללו שלבים מוקדמים מאוד אך לא את הנתון הנפרד."
+    },
+    {
+      "claim_id": "c7",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "בגברים בעיר עודף של 15% בסרטן הערמונית ו-23% בלימפומה שאינה הודג'קין",
+      "verified_source_figure": "ערמונית 548 / 475.8, SIR 1.15 (1.06-1.25); NHL 160 / 129.7, SIR 1.23 (1.05-1.44).",
+      "verdict": "accurate",
+      "note": "שניהם מובהקים."
+    },
+    {
+      "claim_id": "c8",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "תחלואה נמוכה מהצפוי: בגברים מעי גס, ריאה ולוקמיה; בנשים שחלות וצוואר רחם חודרני; בסרטן שד אין הבדל",
+      "verified_source_figure": "SIR: מעי גס וחלחולת 0.82, ריאה 0.86, לוקמיה 0.76, שחלה 0.68, צוואר רחם חודרני 0.65 (כולם מובהקים); שד חודרני 1.04 (0.97-1.11).",
+      "verdict": "accurate",
+      "note": "הכתבה מבהירה שהנתונים נוגעים לעיר כולה ולא לגליל ים."
+    },
+    {
+      "claim_id": "c9",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "שיעורי התחלואה בגליל ים לא יציבים, \"שאין ללמוד מהם כמעט דבר על הסיכון לסרטן בתושבים\", ואין הבדל מובהק לעומת העיר",
+      "verified_source_figure": "ציטוט תואם. לדוגמה, גברים 2020: 1,832.5 ל-100,000 על בסיס 5 חולים (רווח סמך 38.5-3,626.5).",
+      "verdict": "accurate",
+      "note": "לפי המכתב היעדר המובהקות נובע מרוחב רווחי הסמך, ולכן אינו ראיה לכך שהשיעורים דומים."
+    },
+    {
+      "claim_id": "c10",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "מספר המקרים מתיישב עם הגידול המהיר של השכונה, מ-774 תושבים ב-2018 ל-6,106 ב-2023",
+      "verified_source_figure": "שני נתוני האוכלוסייה והמסקנה מופיעים במכתב. לפי שנים, אוכלוסייה: 774, 1,047, 1,045, 1,042, 4,756, 6,106; מקרים: 7, 6, 13, 14, 16, 15.",
+      "verdict": "accurate",
+      "note": "הדיווח נאמן למכתב, אך טבלאות המכתב מורכבות יותר: ב-2019-2021 האוכלוסייה עמדה במקום (כ-1,045) והמקרים עלו מ-6 ל-14, וב-2021-2023 האוכלוסייה גדלה כמעט פי 6 והמקרים כמעט לא השתנו. המכתב אינו מסביר זאת והכתבה אינה מציינת. המספרים קטנים, ואין להסיק מכך על צביר."
+    },
+    {
+      "claim_id": "c11",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "58% ממקרי השכונה מתחת לגיל 55 לעומת 21% בהרצליה; 21 מתוך 71 בגילי 30-39; 38% מהתושבים עד גיל 14 ו-8% בני 55+",
+      "verified_source_figure": "41/71 = 57.7% לעומת 21.4%; 11+10=21; 37.8%; 8.0%.",
+      "verdict": "accurate",
+      "note": "הכתבה מביאה גם את הסתייגות המשרד: הגיל הצעיר מסביר חלק מהפער, והתקופות שונות ולכן ההשוואה בעייתית."
+    },
+    {
+      "claim_id": "c12",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "חשיפות סביבתיות מוכרות מסבירות לרוב רק 5%-10% ממקרי הסרטן בילדים, לפי הערכות ובהן של ארגון הבריאות העולמי; ב-80%-90% אין גורם ברור",
+      "verified_source_figure": "המכתב: \"לרוב בין 5% ל-10% מהמקרים בלבד\", בהפניה כללית לפרסומי WHO ו-IARC; \"כ-80% עד 90%\" ללא גורם ברור.",
+      "verdict": "accurate",
+      "note": "נאמן למכתב. דף המידע של WHO שנבדק תומך בכיוון (\"מעט מאוד\" מקרים מגורמי סביבה; כ-10% נטייה גנטית) אך אינו מציג את הטווח 5%-10% לסביבה, והמכתב אינו מפנה לפרסום מסוים."
+    },
+    {
+      "claim_id": "c13",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "לא עלו נתונים מחשידים; המשרד ממליץ לחזור על ההערכה ומציע דגימות קרקע, אוויר וקרינה מייננת לחיזוק תחושת הביטחון",
+      "verified_source_figure": "המכתב: \"כאמצעי לחיזוק תחושת הביטחון, על אף שלא עלו נתונים מחשידים בתום בדיקתנו\".",
+      "verdict": "accurate",
+      "note": "המכתב בחן נתוני רישום סרטן ולא מדידות סביבתיות."
+    },
+    {
+      "claim_id": "c14",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (s1ceh4zzmg)",
+      "claim_text": "בסקרי גז קרקע לפני הבנייה נמצאו חריגות בחלק מהמגרשים; המשרד להגנת הסביבה לא קשר אותן למחלות",
+      "verified_source_figure": "הסקרים לא אותרו בחיפוש. קיימת רק תגובת המשרד ל-ynet, בלי חומרים, ריכוזים או מגרשים.",
+      "verdict": "source_not_found",
+      "note": "הדיווח עקבי עם כתבת ynet קודמת (b1i0ydwg7g), שמציינת גם שנדרש מיגון כתנאי להיתר. לא נמצא אימות עצמאי."
+    },
+    {
+      "claim_id": "c15",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "ynet / ידיעות אחרונות (yokra15006039)",
+      "claim_text": "\"שלושה ילדים עם סרטן מאותו רחוב? זה לא נורמלי\" (כלומר, ריכוז חריג)",
+      "verified_source_figure": "אין קביעה רשמית של צביר: נתוני המשרד עד 2023 אינם מאששים צביר, אך אינם כוללים את שלושת המקרים. חישוב עזר שלנו לפי שיעורי המכתב: כ-0.3 מקרים צפויים בשנה ל-2,309 ילדים.",
+      "verdict": "unsupported",
+      "note": "הנתונים אינם מאששים את הטענה ואינם מפריכים אותה. שלושה מקרים בשנה הם יותר מהצפוי בממוצע לשכונה כזו (הסתברות של כ-0.5% לשכונה ולשנה נתונות), אך בין מאות שכונות דומות ריכוז כזה צפוי להופיע מדי פעם במקרה, ובדיקה שמתחילה מהמקרים עצמם מוטה. סוגי הסרטן שונים, ולפי האם לאחד הילדים נטייה מולדת. הכותרת גם חריפה מהציטוט בגוף (\"זה לא נשמע נורמלי\") ומשמיטה את דברי האב \"יכול להיות שאני טועה\". הכתבה פורסמה לפני מכתב המשרד מ-30.12."
+    },
+    {
+      "claim_id": "c16",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet / ידיעות אחרונות (yokra15006039)",
+      "claim_text": "בדיקת קרינה בבית הספר לא העלתה חריגה מהערכים המותרים",
+      "verified_source_figure": "לפי סיקור שני דוחות העירייה: ב-1.12 נמדדו בכיתה אחת 4.2 ו-3.5 מיליגאוס, מול סף מומלץ של 4 בממוצע יממתי; הבודק קבע שאין חריגה. לאחר טיפול, ב-23.12: 0.3-0.4.",
+      "verdict": "imprecise",
+      "note": "המסקנה הרשמית מצוטטת נכון, אך הושמט שבנקודה אחת נמדד ערך רגעי מעל 4, שהומלץ טיפול במערכת החשמל, שהתלמידים הועברו מהכיתה ושנערכה בדיקה חוזרת. מדידה רגעית אינה ממוצע יממתי, ולכן אין כאן בהכרח חריגה. הדוחות עצמם לא נקראו ישירות."
+    },
+    {
+      "claim_id": "c17",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet / ידיעות אחרונות (yokra15006039)",
+      "claim_text": "לפי האגודה האמריקנית לסרטן, כשמדובר בסוגי מחלה שונים בדרך כלל אין קשר ביניהם",
+      "verified_source_figure": "ACS: סוגי סרטן שונים בקהילה אחת אינם חריגים ובדרך כלל אינם צביר; צביר מוגדר לרוב כמקרים מאותו סוג או מסוג דומה.",
+      "verdict": "accurate",
+      "note": "ההגדרה של ACS כוללת גם סוגים שונים אם הם קשורים לאותו גורם סביבתי, סייג שלא הובא."
+    }
+  ],
+  "summary_he": "הבעיה המרכזית היא בכותרת הכתבה השנייה, \"שלושה ילדים עם סרטן מאותו רחוב? זה לא נורמלי\": אין נתון רשמי שתומך בקביעה שמדובר בריכוז חריג, ולכן היא סווגה כלא נתמכת. היא גם לא הופרכה: בדיקת משרד הבריאות מסתיימת בסוף 2023 ואינה כוללת את שלושת הילדים. הכותרת חריפה מדברי האב בגוף הכתבה, שאמר \"זה לא נשמע נורמלי\" והוסיף שייתכן שהוא טועה. הכתבה הראשונה מדויקת: מכתב המשרד המקורי מ-30.12.2026 נקרא במלואו, וכל הנתונים שצוטטו ממנו תואמים, ובהם 71 גידולים בשכונה ושני מקרים בילדים. עם זאת, \"אין סימן לעודף\" אינו שלילה של עודף, משום שלפי המכתב מספר המקרים בשכונה קטן מכדי לאפשר עיבוד סטטיסטי. בכלל העיר לא נמצא עודף מובהק בילדים, אך בבנות עד גיל 19 התוצאה גבולית: 29 מקרים לעומת כ-20 צפויים. הכתבה חוזרת על הסבר המשרד שמספר המקרים מתיישב עם גידול השכונה, בלי לציין שבשנים 2019-2021 האוכלוסייה לא גדלה והמקרים עלו מ-6 ל-14. הדיווח בכתבה השנייה שבדיקת הקרינה לא העלתה חריגה אינו מלא: לפי סיקור דוחות העירייה, בנקודה אחת נמדדו 4.2 מיליגאוס, מול סף מומלץ של 4 בממוצע יממתי, והערך ירד לאחר טיפול. סקרי גז הקרקע שבהם דווחו חריגות לא אותרו, ולכן לא ניתן לאמת את הפרט הזה.",
+  "methodology_note": "Both ynet articles' bodies were already extracted via WebFetch during triage (JSON-LD articleBody not present on page; summarized from rendered content) and are given above verbatim in body_note. Subagent should treat the Ministry of Health figures quoted in the first article as the article's OWN reporting of the primary source and verify them (where possible) against the actual Ministry of Health / national cancer registry publication or corroborating Hebrew-language coverage, not re-derive them from scratch."
+}

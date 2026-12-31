@@ -1,0 +1,121 @@
+{
+  "slug": "mutual-fund-fee-hikes",
+  "date": "2026-12-31",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "רגע לפני סוף השנה: מנהלי קרנות הנאמנות מקפיצים את דמי הניהול בעד 300%",
+      "url": "https://www.themarker.com/markets/2026-12-30/ty-article/.premium/000001a2-c7f0-de77-a7e7-f7f17c980000",
+      "body_ok": 0,
+      "body_note": "Paywalled (.premium) - only headline, subheadline and opening paragraph visible via WebFetch; full body not accessible. Byline Nati Tucker, 2026-12-30. Visible claims: fund managers raising management fees on mutual/money-market funds effective 2027; headline says 'up to 300%', intro says some increases reach 'almost triple' the previous fee; some funds raised money on a low-fee marketing promise now being reversed; IBI and Migdal raised fees on 'dozens' of funds; Phoenix (Kesem) raised fees on funds (count ambiguous in visible text, likely 17); Altshuler Shaham raised the fee on one money-market fund by 283%; photo caption says sharpest jumps are at relatively small firms. No data source/regulator named in the visible text."
+    }
+  ],
+  "primary_source_search": {
+    "status": "partial: הדיווחים המקוריים של מנהלי הקרנות במגנ\"א לא נקראו ישירות; האימות נשען על ריכוז של NORD מדיווחי מגנ\"א שפורסם בגלובס, ועל אייס",
+    "queries": [
+      "קרנות נאמנות העלאת דמי ניהול 2027 אלטשולר שחם קרן כספית 283%",
+      "קרנות נאמנות מעלות דמי ניהול ינואר 2027 קסם הפניקס מגדל אי.בי.אי דצמבר 2026",
+      "העלאת דמי ניהול קרנות נאמנות 1 בינואר 2027 רשימת קרנות קסם 17 קרנות אי.בי.אי מגדל 33 קרנות",
+      "funder ביזפורטל קרנות נאמנות מייקרות דמי ניהול 2027 דיווח מאיה",
+      "קסם קרנות נאמנות 17 קרנות העלאת דמי ניהול 2027 הפניקס כלכליסט ביזפורטל",
+      "מגדל קרן סל FTSE China A50 דמי ניהול 0.50% 2027 מגנא דיווח מיידי",
+      "אלטשולר שחם כספית ניהול נזילות דמי ניהול 0.06%",
+      "מגדל מחקה מניות תעשייה ארה\"ב דמי ניהול 0.15% 0.60% 2027"
+    ],
+    "sources": [
+      {
+        "name": "גלובס, 30.12.2026 - ריכוז NORD מדיווחי הקרנות במגנ\"א, נכון ל-30.12 בשעה 19:30 (נתוני ביניים; דמי ניהול קבועים בלבד)",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569733",
+        "read": true
+      },
+      {
+        "name": "אייס, 31.12.2026 (מצטט את גלובס ואת TheMarker בחלק מהנתונים; לנתונים לפי גוף לא מצוין מקור)",
+        "url": "https://www.ice.co.il/finance/news/article/1143376",
+        "read": true
+      },
+      {
+        "name": "TheMarker Finance - דף קרן הסל MTF FTSE China A50 (דמי ניהול 0.10%, עמוד מ-25.8.2026)",
+        "url": "https://finance.themarker.com/etf/1181023",
+        "read": "תקציר תוצאת חיפוש בלבד"
+      },
+      {
+        "name": "ביזפורטל - טבלת הקרנות הכספיות השקליות, ספטמבר 2026 (אלטשולר שחם ניהול נזילות: 0.06%)",
+        "url": "https://www.bizportal.co.il/additives/447/kaspit-sep2026.html",
+        "read": "תקציר תוצאת חיפוש בלבד"
+      },
+      {
+        "name": "Funder - כתבות על העלאות ברק ואיילון ל-2027",
+        "url": "https://www.funder.co.il/article/219372",
+        "read": "חסום (HTTP 403)"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "up-to-300pct",
+      "scope": ["headline"],
+      "outlet": "themarker",
+      "claim_text": "מנהלי קרנות הנאמנות מקפיצים את דמי הניהול בעד 300%",
+      "verified_source_figure": "עלייה של 300% בדיוק קיימת: קרן של מגדל על מדד מניות התעשייה האמריקאי, מ-0.15% ל-0.60% (אייס). אך העלייה הגבוהה ביותר שנמצאה היא 400%: קרן הסל של מגדל על FTSE China A50, מ-0.10% ל-0.50% (גלובס/NORD).",
+      "verdict": "imprecise",
+      "note": "הכותרת אינה מנופחת, ו-300% אינו עיגול כלפי מעלה של 283%. אי-הדיוק הוא בתקרה (\"עד\"), שנמוכה מהמקסימום שנמצא. ייתכן שהכתבה לא כללה קרנות סל או נכתבה לפני הדיווח על קרן זו; הגוף חסום ולא ניתן לבדוק. ב-16 קרנות שגבו 0% ויתחילו לגבות, אחוז העלייה אינו מוגדר. נתון ה-300% נשען על אייס בלבד."
+    },
+    {
+      "claim_id": "almost-triple",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "ההעלאה \"מגיעה לעתים לכמעט פי שלושה\"",
+      "verified_source_figure": "ילין לפידות כספית כשרה 0.06% ל-0.179% (פי 2.98); מגדל כספית שקלית ללא קונצרני 0.06% ל-0.169% (פי 2.82). אך אלטשולר שחם פי 3.83, קרן התעשייה האמריקאית של מגדל פי 4, וקרן A50 של מגדל פי 5.",
+      "verdict": "imprecise",
+      "note": "יש קרנות שמתאימות לתיאור, אך כתיאור של קצה הטווח הוא נמוך מדי ואינו מתיישב עם הכותרת ועם המשנה: עלייה של 283% היא כמעט פי ארבעה, ועלייה של 300% היא פי ארבעה. המכפילים חושבו מהתעריפים שפורסמו."
+    },
+    {
+      "claim_id": "altshuler-283pct",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "אלטשולר שחם הקפיצה קרן כספית ב-283%",
+      "verified_source_figure": "אלטשולר שחם כספית ניהול נזילות: מ-0.06% ל-0.23%, עלייה של 283.3% (גלובס/NORD ואייס)",
+      "verdict": "accurate",
+      "note": "במונחים כספיים: תוספת של 170 שקל בשנה לכל 100 אלף שקל. לפי אייס, הקרן מנהלת כ-12.73 מיליארד שקל. התעריף הישן, 0.06%, מופיע גם בטבלת ביזפורטל מספטמבר 2026."
+    },
+    {
+      "claim_id": "ibi-migdal-dozens",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "אי.בי.אי ומגדל העלו את דמי הניהול בעשרות קרנות",
+      "verified_source_figure": "מגדל 33 קרנות, אי.בי.אי 18 קרנות, יחד 51 (גלובס/NORD, נכון ל-30.12 בשעה 19:30)",
+      "verdict": "accurate",
+      "note": "נכון לשני הגופים יחד. לאי.בי.אי לבדה נספרו 18 קרנות, כך ש\"עשרות\" אינו מתאר אותה בנפרד. לפי אייס, מגדל גם מפחיתה דמי ניהול ב-24 קרנות; ההפחתה אינה מופיעה בחלק הגלוי של הכתבה."
+    },
+    {
+      "claim_id": "phoenix-kesem-17",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "הפניקס (קסם) העלתה דמי ניהול ב-17 קרנות",
+      "verified_source_figure": "קסם מייקרת 17 קרנות ומוזילה שלוש אחרות (אייס)",
+      "verdict": "accurate",
+      "note": "אייס אינו מציין מקור לנתון, ומצטט את TheMarker במקום אחר בכתבה, ולכן ייתכן שאין זה אימות עצמאי. גלובס אינו מפרט מספר קרנות לקסם."
+    },
+    {
+      "claim_id": "small-firms-sharpest",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "הזינוקים החדים ביותר בדמי הניהול נרשמים בגופים קטנים יחסית (כיתוב תמונה)",
+      "verified_source_figure": "באחוזים, העליות הגבוהות שנמצאו בקרנות שכבר גבו דמי ניהול: מגדל 400% ו-300%, אלטשולר שחם 283%. בנקודות אחוז, התוספת הגדולה שנמצאה: ברק, מ-1.80% ל-3.60% בארבע קרנות ממונפות.",
+      "verdict": "imprecise",
+      "note": "הטענה אינה מציינת מדד. באחוזים, המדד שבו משתמשת הכותרת, מובילה מגדל, שאינה גוף קטן. בנקודות אחוז הדוגמה של ברק תומכת בטענה, וכך גם דולפין, שעוברת מ-0% ל-0.174%. הרשימה המלאה של 137 הקרנות לא נבדקה."
+    },
+    {
+      "claim_id": "effective-2027",
+      "scope": ["body"],
+      "outlet": "themarker",
+      "claim_text": "דמי הניהול החדשים ייגבו החל מ-2027",
+      "verified_source_figure": "תחילה ב-1.1.2027; 14 מנהלים הודיעו על העלאה ב-137 קרנות (גלובס/NORD)",
+      "verdict": "accurate",
+      "note": "הספירה היא נתון ביניים ועשויה להשתנות עם דיווחים מאוחרים יותר."
+    }
+  ],
+  "summary_he": "גל ההתייקרויות שעליו דיווח TheMarker אמיתי, והכותרת \"עד 300%\" אינה מנופחת: העלייה הגבוהה ביותר שנמצאה גדולה ממנה. לפי ריכוז של NORD מדיווחי מגנ\"א שפורסם בגלובס, קרן הסל של מגדל על מדד FTSE China A50 תתייקר מ-0.10% ל-0.50%, עלייה של 400%. עלייה של 300% בדיוק דווחה באייס בקרן אחרת של מגדל, מ-0.15% ל-0.60%. הנתון על אלטשולר שחם מדויק: הקרן הכספית לניהול נזילות עולה מ-0.06% ל-0.23%, כלומר 283%. לעומת זאת, הניסוח \"כמעט פי שלושה\" אינו מתיישב עם הנתונים של הכתבה עצמה, משום שעלייה של 283% היא כמעט פי ארבעה. \"עשרות קרנות\" נכון למגדל (33) ולאי.בי.אי (18) יחד, ו-17 הקרנות של קסם מופיעות גם באייס, אם כי ייתכן שאין זה מקור עצמאי. הטענה שהזינוקים החדים ביותר נרשמים בגופים קטנים אינה מדויקת: באחוזים מובילה מגדל, ורק בנקודות אחוז בולט גוף קטן כמו ברק. בסך הכול הודיעו 14 מנהלים על העלאה ב-137 קרנות החל ב-1 בינואר 2027, ומנגד מגדל מוזילה 24 קרנות וקסם שלוש. גוף הכתבה חסום למנויים והדיווחים המקוריים במגנ\"א לא נקראו ישירות, ולכן הבדיקה מתייחסת רק לחלק הגלוי ונשענת על מקורות משניים.",
+  "methodology_note": "Article body is paywalled; body_ok=0 for the full text, but the headline/subhead/intro were readable and are recorded above - audit against those visible claims. Primary source is each fund's own prospectus-amendment filing with the Israel Securities Authority (רשות ניירות ערך) / fund-manager public notices - these are the citable 'official statistics/published report' basis for the story; this is NOT a stock/market/rates-data exclusion (not an index close or single-day trading move), it's a claim about a fee-policy change, which is audit-in-scope. Try to verify the 283% Altshuler Shaham figure and the Phoenix/Kesem fund count via Israeli financial press (Globes, Calcalist, TheMarker's own other coverage, ISA filings) since this particular article is paywalled."
+}
