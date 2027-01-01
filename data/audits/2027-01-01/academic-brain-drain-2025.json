@@ -1,0 +1,91 @@
+{
+  "slug": "academic-brain-drain-2025",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 15,
+      "headline": "יותר אקדמאים עוזבים את ישראל; הפער מול החוזרים עלה ב־46%",
+      "url": "https://www.haaretz.co.il/tmr/news/education/2026-12-30/ty-article/000001a2-c69c-df37-aff6-dfbe671d0000",
+      "body_ok": 1,
+      "body_note": "Paywalled; only the lede paragraph was retrievable: 'the brain drain of educated Israelis with an academic degree continued in 2025 and even intensified, according to CBS data published Wednesday.' Note this appears to reference 2025-year data (a degree-holder-specific CBS/Taub publication), distinct from the general population/migration report covered in the israel-net-migration-2026 cluster (which is 2026 full-year data). Headline claims the gap between those leaving and those returning grew by 46%."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "note": "The CBS release was identified and its page exists, but only its title could be retrieved (page body did not render via WebFetch; direct connections to cbs.gov.il failed). The 2024/2025 leaver and returnee counts were therefore read only in the audited article itself (Haaretz/TheMarker, same text), which attributes them to CBS. No independent outlet repeating those counts was found. The definition of the gap was confirmed in an earlier CBS edition read in full text. The article body, recorded in the skeleton as paywalled, was retrievable via WebFetch (as extracts, not a full verbatim copy).",
+    "queries": [
+      "הלמ\"ס בעלי תארים אקדמיים יוצאים לחו\"ל חוזרים 2025 בריחת מוחות 46% דצמבר 2026",
+      "CBS Israel academic degree holders leaving Israel 2025 data brain drain returned December 30 2026",
+      "הלמ\"ס הודעה לתקשורת \"מקבלי תארים\" ישראלים שוהים בחו\"ל שלוש שנים או יותר 2025 3,336 יוצאים 1,331 חוזרים מאזן",
+      "בעלי תארים אקדמיים מישראל השוהים בחו\"ל 2025 הודעה לתקשורת (cbs.gov.il)",
+      "מקבלי תארים אקדמיים מישראל ששהו בחו\"ל שלוש שנים ויותר נכון לשנת 2025 הלמ\"ס 58,548",
+      "אקדמאים \"2,005\" OR \"1,331\" OR \"3,336\" הלמ\"ס מאזן הגירה אקדמאים 2025 יוצאים שבים ראשי האוניברסיטאות",
+      "מקבלי תארים אקדמיים ששהו בחו\"ל שלוש שנים ויותר נכון לשנת 2025 לוחות pdf יוצאים חדשים שבים מאזן 1990-2019 (cbs.gov.il)",
+      "מאזן הגירה מקבלי תארים אקדמיים 2024 שלילי 1,372 יוצאים 3,063 שבים 1,691 הלמ\"ס",
+      "\"מאזן בין יוצאים\" \"לבין השבים לארץ\" מקבלי תארים בישראל 1990-2018 לוח נכון לשנת 2024 הפרש (cbs.gov.il)",
+      "Israel CBS academics abroad three years 58,548 returned 2025 new leavers negative balance degree recipients 1990-2019"
+    ],
+    "sources": [
+      {
+        "name": "CBS press release: מקבלי תארים אקדמיים מישראל ששהו בחו\"ל שלוש שנים ויותר, נכון לשנת 2025",
+        "url": "https://www.cbs.gov.il/he/mediarelease/Pages/2026/%D7%9E%D7%A7%D7%91%D7%9C%D7%99-%D7%AA%D7%90%D7%A8%D7%99%D7%9D-%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%99%D7%9D-%D7%9E%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%A9%D7%A9%D7%94%D7%95-%D7%91%D7%97%D7%95%D7%9C-%D7%A9%D7%9C%D7%95%D7%A9-%D7%A9%D7%A0%D7%99%D7%9D-%D7%95%D7%99%D7%95%D7%AA%D7%A8-%D7%A0%D7%9B%D7%95%D7%9F-%D7%9C%D7%A9%D7%A0%D7%AA-2025.aspx",
+        "read": "no",
+        "finding": "Title confirmed only; no figures, date or tables could be retrieved."
+      },
+      {
+        "name": "TheMarker/Haaretz, 2026-12-30 (the audited article, citing CBS)",
+        "url": "https://www.themarker.com/news/education/2026-12-30/ty-article/000001a2-c69c-df37-aff6-dfbe671d0000",
+        "read": "secondary",
+        "finding": "New leavers 3,063 (2024) -> 3,336 (2025), +9%; returnees 1,691 -> 1,331, -21%; balance -1,372 -> -2,005. Article defines the gap as leavers minus returnees and states it grew 46%. CBS counts as new leavers those already abroad three years, so 2025 mainly reflects departures around 2023."
+      },
+      {
+        "name": "ynet, coverage of the same CBS release",
+        "url": "https://www.ynet.co.il/news/article/h1gbiuzzmg",
+        "read": "secondary",
+        "finding": "58,548 of 924,061 degree recipients of 1990-2019 were abroad 3+ years as of 2025 (54,778 in the previous year's report). Balance remained negative; new leavers rising since 2023, returnees falling since 2022. No annual leaver/returnee counts given. Share abroad 6-9 years after degree fell to 3.6%; among PhDs it rose to 11.8%."
+      },
+      {
+        "name": "CBS release of 2023-12-24 (413/2023), same series, data to 2022",
+        "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2023/413/06_23_413b.pdf",
+        "read": "full",
+        "finding": "Text extracted; balance section and Table 7 read (degree recipients 1990-2016). The table defines 'הפרש בין יוצאים לשבים' as leavers (abroad three years after living in Israel) minus returnees (in Israel two years). Gap by year: 2017 2,633; 2018 2,805; 2019 2,882; 2020 2,444; 2021 2,575; 2022 1,439. Different cohort; comparability with the 2025 edition not established."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "הפער מול החוזרים עלה ב־46%",
+      "verified_source_figure": "Gap (new leavers minus returnees): 3,063-1,691=1,372 in 2024; 3,336-1,331=2,005 in 2025; +46.1%. Counts as attributed to CBS in the article; CBS 2025 table not read.",
+      "verdict": "accurate",
+      "note": "The 46% is the year-on-year change in the net gap, not in the number of leavers (+9%) or returnees (-21%). The homepage headline omits the baseline ('בתוך שנה' appears in TheMarker's version) and the absolute size: 633 people. Arithmetic recomputed and the gap definition matches CBS's own in its 2023 edition. Not verified: whether both years use the same graduate cohort (the annual report adds a graduating year each time). Context: the 2023 edition showed larger gaps in 2017-2021 (2,444-2,882), but on a different cohort, so this is not a like-for-like comparison."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "יותר אקדמאים עוזבים את ישראל",
+      "verified_source_figure": "New leavers 3,063 -> 3,336 (+8.9%), per CBS as cited in the article; ynet independently reports the rise in new leavers, without counts.",
+      "verdict": "accurate",
+      "note": "Covers only recipients of degrees from Israeli institutions (1990-2019). CBS counts a leaver after three years abroad, so the 2025 figure mainly reflects departures around 2023, not people leaving now; the article body says this, the headline does not."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "lede"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "בריחת המוחות של ישראלים משכילים בעלי תואר אקדמי נמשכה גם ב-2025 ואף התגברה",
+      "verified_source_figure": "Negative balance widened from -1,372 to -2,005; number abroad 3+ years 54,778 -> 58,548 (6.2% of 1990-2018 graduates -> 6.3% of 1990-2019 graduates).",
+      "verdict": "accurate",
+      "note": "Supported by the flow data. The stock comparison is partly affected by the added graduating year. A different measure moves the other way: the share abroad 6-9 years after the degree fell to 3.6% (from 4.6% for the 2012-2015 graduates), though among PhDs it rose from 11.2% to 11.8%. The article discloses this."
+    }
+  ]
+}

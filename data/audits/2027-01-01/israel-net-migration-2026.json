@@ -1,0 +1,164 @@
+{
+  "slug": "israel-net-migration-2026",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "n12",
+      "rank": 10,
+      "headline": "כל הנתונים שנה שלישית ברצף: יותר ישראלים עוזבים מאשר באים",
+      "url": "https://www.mako.co.il/news-money/2026_q4/Article-96b51b77067c2a1034.htm",
+      "body_ok": 1,
+      "body_note": "Full body fetched (fallback paragraph extraction). CBS 'Israel's population at the opening of 2027' report, published Thu 1/1/2027: population ~10.372M (+1.7% in 2026 vs +1.4% in 2025). ~187K births, ~51K deaths. ~57.6K Israelis counted as having left the country this year vs ~54.7K who arrived (returning Israelis, immigrants, family-reunification arrivals). Negative migration balance for 3rd consecutive year, but the gap narrowed sharply. Number of Israeli-born leaving expected to fall for the first time since 2021, per Taub Center. Population breakdown: 7.864M (75.8%) Jewish and other; 2.185M (21.1%) Arab."
+    },
+    {
+      "outlet": "themarker",
+      "rank": 15,
+      "headline": "המאזן שלילי, אבל המגמה חיובית: כמה אנשים היגרו מישראל ב-2026?",
+      "url": "https://www.themarker.com/news/2026-12-31/ty-article/.premium/000001a2-cc12-dc56-a5ef-df3327da0000",
+      "body_ok": 1,
+      "body_note": "Paywalled; only the lede paragraph was retrievable. States: 2026 migration balance negative (-3,000 people), but a significant improvement vs 2025 (when 20.4K more people left than arrived). In each of the last three months of the year (Oct-Dec), the monthly international migration balance was positive. Same CBS release as the n12 item."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "אוכלוסיית ישראל בפתחה של שנת 2027 הלשכה המרכזית לסטטיסטיקה מאזן הגירה",
+      "Israel population eve of 2027 Central Bureau of Statistics migration balance 10.372 million",
+      "מרכז טאוב 2026 הגירה ילידי ישראל עוזבים צפוי לרדת לראשונה מאז 2021",
+      "Taub Center demography 2026 report Israeli-born emigrants expected to decline 2026 first time since 2021",
+      "cbs.gov.il media-release document numbers 395-440/2026"
+    ],
+    "sources": [
+      {
+        "name": "הלמ\"ס, הודעה לתקשורת 434/2026: אוכלוסיית ישראל בפתחה של שנת 2027 (31.12.2026)",
+        "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/434/01_26_434b.pdf",
+        "read": "full",
+        "finding": "אוכלוסייה 10.372 מיליון; גידול 1.7% ב-2026 לעומת 1.4% ב-2025; כ-187 אלף לידות, כ-51 אלף פטירות; מאזן הגירה כ--3 אלף לעומת -20.4 אלף ב-2025; 57.6 אלף ישראלים יוצאים, 25.2 אלף חוזרים, 25.2 אלף עולים, 4.3 אלף איחוד משפחות ורישום אחר. תרשים 2 (חודשי, ללא ערכים מספריים): מאזן חיובי באוקטובר, נובמבר ודצמבר 2026 בלבד. האומדנים אינם סופיים."
+      },
+      {
+        "name": "הלמ\"ס, הודעה לתקשורת 404/2026: הגירה בין-לאומית לישראל וממנה בשנת 2025 (14.12.2026)",
+        "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/404/01_26_404b.pdf",
+        "read": "secondary",
+        "finding": "נקראו הקטעים הרלוונטיים. 2025: 69.5 אלף יוצאים (36.0 אלף ילידי ישראל, 33.5 אלף ילידי חו\"ל), 18.8 אלף חוזרים (13.8 אלף ילידי ישראל). מאזן -21.1 אלף ב-2025 ו--18.6 אלף ב-2024. יוצאים נרשמים לפי שנת הקביעה, כשנה לאחר היציאה בפועל."
+      },
+      {
+        "name": "מרכז טאוב, הדמוגרפיה של ישראל 2026 (אלכס וינרב)",
+        "url": "https://www.taubcenter.org.il/wp-content/uploads/2026/12/SNR-2026-HEB-Demo1-Demo30.pdf",
+        "read": "secondary",
+        "finding": "נקראו פרק ההגירה והסיכום. תחזית 2026: כ-57 אלף יוצאים, כ-48 אלף נכנסים, מאזן -9,296. תרשים 8 (קריאה חזותית): יוצאים ילידי ישראל כ-32 אלף ב-2026, כ-36 אלף ב-2025, כ-23 אלף ב-2022; הירידה הקודמת הייתה ב-2021."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "n12",
+      "claim_text": "שנה שלישית ברצף: יותר ישראלים עוזבים מאשר באים",
+      "verified_source_figure": "מאזן ההגירה: -18.6 אלף (2024), -20.4 אלף (2025), כ--3 אלף (2026). ב-2023 המאזן היה חיובי לפי סדרת מרכז טאוב (17,700).",
+      "verdict": "accurate",
+      "note": "הרצף נכון. הכותרת אינה מציינת שהפער הצטמצם בכ-85%, אך גוף הכתבה מציין זאת. ה\"באים\" כוללים גם עולים ואיחוד משפחות; בקרב ישראלים יוצאים וחוזרים בלבד הפער גדול יותר, כ--32.4 אלף."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "אוכלוסיית ישראל כ-10.372 מיליון; גידול של 1.7% ב-2026 לעומת 1.4% ב-2025",
+      "verified_source_figure": "10.372 מיליון; 1.7% לעומת 1.4%",
+      "verdict": "accurate",
+      "note": "השיעור כולל את אוכלוסיית הזרים, שגדלה ב-36 אלף. אוכלוסיית הישראלים ללא זרים גדלה ב-1.3%."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "כ-187 אלף לידות וכ-51 אלף פטירות",
+      "verified_source_figure": "כ-187 אלף תינוקות; כ-51 אלף נפטרים",
+      "verdict": "accurate",
+      "note": "התאמה מלאה."
+    },
+    {
+      "claim_id": "c4",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "כ-57.6 אלף ישראלים נספרו השנה כמי שעזבו, לעומת כ-54.7 אלף שהגיעו",
+      "verified_source_figure": "57.6 אלף יוצאים; 25.2 חוזרים + 25.2 עולים + 4.3 איחוד משפחות ורישום אחר = 54.7 אלף",
+      "verdict": "accurate",
+      "note": "סכום הנכנסים מחושב ואינו מופיע כמספר אחד בהודעת הלמ\"ס. רוב הנספרים ב-2026 יצאו בפועל ב-2025, והכתבה מסבירה זאת."
+    },
+    {
+      "claim_id": "c5",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "מאזן ההגירה שלילי שנה שלישית ברציפות, אך הפער הצטמצם מאוד",
+      "verified_source_figure": "כ--3 אלף ב-2026 לעומת -20.4 אלף ב-2025 (שיפור של כ-17.4 אלף מחישוב הנתונים המעוגלים; הלמ\"ס נוקבת ב-17.6 אלף)",
+      "verdict": "accurate",
+      "note": "הצמצום הוא בכ-85%."
+    },
+    {
+      "claim_id": "c6",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "לפי מרכז טאוב, מספר ילידי ישראל העוזבים צפוי לרדת לראשונה מאז 2021 (מכ-36 אלף לכ-32 אלף), ועדיין גבוה בכ-40% מ-2022",
+      "verified_source_figure": "הלמ\"ס: 36.0 אלף ב-2025. טאוב, תרשים 8 בקריאה חזותית: כ-32 אלף ב-2026 וכ-23 אלף ב-2022; עליות רצופות בין 2022 ל-2025",
+      "verdict": "accurate",
+      "note": "ערכי טאוב נקראו מתרשים ואינם כתובים במספרים בפרק. טאוב עצמו מדגיש שמספר ילידי ישראל היוצאים \"נותר קרוב לרמות הגבוהות מאוד של 2024 ו-2025\"; הכתבה מאזנת זאת בהשוואה ל-2022."
+    },
+    {
+      "claim_id": "c7",
+      "scope": [
+        "body"
+      ],
+      "outlet": "n12",
+      "claim_text": "7.864 מיליון (75.8%) יהודים ואחרים; 2.185 מיליון (21.1%) ערבים",
+      "verified_source_figure": "7.864 מיליון (75.8%); 2.185 מיליון (21.1%); זרים 0.323 מיליון (3.1%)",
+      "verdict": "accurate",
+      "note": "התאמה מלאה."
+    },
+    {
+      "claim_id": "c8",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "themarker",
+      "claim_text": "המאזן שלילי, אבל המגמה חיובית",
+      "verified_source_figure": "כ--3 אלף ב-2026 לעומת -20.4 אלף ב-2025; מאזן חודשי חיובי באוקטובר–דצמבר",
+      "verdict": "accurate",
+      "note": "הכותרת שואלת כמה אנשים היגרו, והפתיח הגלוי משיב במאזן נטו בלבד; היוצאים ברוטו הם 57.6 אלף. לא ניתן לבדוק אם הנתון מופיע בגוף שמאחורי חומת התשלום, ולכן אין הורדת ציון."
+    },
+    {
+      "claim_id": "c9",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "מאזן ההגירה ב-2026 היה -3,000 איש, שיפור משמעותי לעומת 2025, אז עזבו 20.4 אלף יותר משהגיעו",
+      "verified_source_figure": "כ--3 אלף ב-2026; -20.4 אלף ב-2025",
+      "verdict": "accurate",
+      "note": "הודעת למ\"ס מ-14.12.2026 נוקבת ב--21.1 אלף ל-2025; הכתבה משתמשת נכון בנתון שבהודעה מ-31.12."
+    },
+    {
+      "claim_id": "c10",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "בכל אחד משלושת החודשים האחרונים של השנה נרשם מאזן הגירה חודשי חיובי",
+      "verified_source_figure": "תרשים 2 בהודעת הלמ\"ס: אוקטובר, נובמבר ודצמבר 2026 מעל האפס (בקריאה חזותית כ-1,400, 750 ו-750); שאר חודשי 2026 מתחת לאפס",
+      "verdict": "accurate",
+      "note": "הערכים החודשיים נקראו מתרשים. אומדני סוף 2026 אינם סופיים."
+    }
+  ]
+}

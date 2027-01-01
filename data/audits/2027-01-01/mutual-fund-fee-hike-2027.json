@@ -1,0 +1,138 @@
+{
+  "slug": "mutual-fund-fee-hike-2027",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 2,
+      "headline": "העלאת דמי הניהול בקרנות תגבה מכם עוד 130 מיליון שקל. ומי הנהנה הגדול?",
+      "url": "https://www.themarker.com/markets/2026-12-31/ty-article/.highlight/000001a2-cc02-d607-a7ff-fe1fbc350000",
+      "body_ok": 1,
+      "body_note": "Body retrieved, appears complete. Claims: the 2027 mutual-fund management-fee increases will cost the public an additional ~NIS 130 million; the largest revenue-basis increase is at Altshuler Shaham, whose sharp fee hike on its money-market fund will raise its revenue by NIS 22 million/year; across all mutual funds, NIS 866 billion is currently under management, with annual management fees of NIS 4.3-4.5 billion. NOTE: a related/earlier story on mutual-fund fee hikes was audited on 2026-12-31 (data/audits/2026-12-31/mutual-fund-fee-hikes.json) -- this is a different article/URL with new/updated figures (total impact, per-house breakdown), not a duplicate."
+    }
+  ],
+  "primary_source_search": {
+    "status": "partial: דיווחי מנהלי הקרנות במגנ\"א לא נקראו ישירות, ולא נמצא פרסום של רשות ניירות ערך עם סך דמי הניהול. האימות נשען על חישובים של כלכליסט, ביזפורטל ואייס ועל נתוני נכסים שפורסמו במעריב וב-Funder",
+    "queries": [
+      "העלאת דמי ניהול קרנות נאמנות 2027 130 מיליון שקל אלטשולר שחם 22 מיליון שקל",
+      "היקף נכסים תעשיית קרנות הנאמנות סוף דצמבר 2026 מיליארד שקל 866",
+      "דמי ניהול ממוצעים קרנות נאמנות רשות ניירות ערך 2026 הכנסות מדמי ניהול מיליארד שקל",
+      "מנהלי קרנות הנאמנות הכנסות מדמי ניהול 4.3 מיליארד שקל 2026",
+      "מלכודת דמי הניהול חוזרת: 136 קרנות יתייקרו 123 מיליון שקל ביזפורטל",
+      "כלכליסט 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות",
+      "Israel Securities Authority mutual funds annual report average management fee total management fees collected NIS billion 2025"
+    ],
+    "sources": [
+      {
+        "name": "TheMarker, 31.12.2026 - הכתבה הנבדקת (נקראה מחדש; אינה מציינת מקור לנתונים)",
+        "url": "https://www.themarker.com/markets/2026-12-31/ty-article/.highlight/000001a2-cc02-d607-a7ff-fe1fbc350000",
+        "read": true
+      },
+      {
+        "name": "כלכליסט - 23 קרנות כספיות מייקרות; 73.3 מיליון שקל בשנה, בהנחת נכסי סוף נובמבר",
+        "url": "https://www.calcalist.co.il/market/article/r19azafmqx",
+        "read": true
+      },
+      {
+        "name": "ביזפורטל, 31.12.2026 - 136 קרנות, תוספת של 123 מיליון שקל בשנה",
+        "url": "https://www.bizportal.co.il/mutualfunds/news/article/20055963",
+        "read": "כותרת ותקצירי חיפוש בלבד (HTTP 403)"
+      },
+      {
+        "name": "אייס - בדיקת דיווח אלטשולר שחם במגנ\"א",
+        "url": "https://www.ice.co.il/research/news/article/1143367",
+        "read": true
+      },
+      {
+        "name": "אייס, 31.12.2026 - חמש קרנות כספיות",
+        "url": "https://www.ice.co.il/finance/news/article/1143376",
+        "read": true
+      },
+      {
+        "name": "מעריב, 31.12.2026 - נכסי הענף 866.1 מיליארד שקל",
+        "url": "https://www.maariv.co.il/economy/israel/article-1404376",
+        "read": true
+      },
+      {
+        "name": "Funder - נכסי הענף כ-866 מיליארד שקל",
+        "url": "https://www.funder.co.il/article/219350",
+        "read": "כותרת ותקציר חיפוש בלבד (HTTP 403)"
+      },
+      {
+        "name": "גלובס, 30.12.2026 - ריכוז NORD; 137 קרנות, ללא סכום מצטבר",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569733",
+        "read": true
+      },
+      {
+        "name": "כלכליסט, על סקירת רשות ניירות ערך - דמי ניהול ממוצעים 0.67%, כספיות 0.17% (נכסי סוף 2024)",
+        "url": "https://www.calcalist.co.il/market/article/h1wk3l7nkx",
+        "read": true
+      },
+      {
+        "name": "פואנטה - ממוצע ענפי כ-0.64% (סוף 2024)",
+        "url": "https://www.poenta.co.il/article/mutual-funds-comparison/",
+        "read": true
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "aggregate-130m",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "העלאת דמי הניהול בקרנות הנאמנות ב-2027 תגבה מהציבור עוד כ-130 מיליון שקל",
+      "verified_source_figure": "ביזפורטל: תוספת של 123 מיליון שקל בשנה מ-136 קרנות מכל הסוגים. כלכליסט: 73.3 מיליון שקל בשנה מ-23 הקרנות הכספיות לבדן.",
+      "verdict": "accurate",
+      "note": "הסכום מתייחס לכלל הקרנות ולא רק לכספיות, ופער של כ-6% מול ביזפורטל סביר לאומדן. הכספיות אחראיות לכ-56%-60% מהסכום (חישוב שלנו). זהו אומדן שתלוי בהיקף הנכסים; TheMarker אינו מפרט בחלק שנקרא שיטה, מועד נכסים או אם קוזזו ההפחתות, שלפי ביזפורטל חלות ב-33 קרנות. ביזפורטל נקרא בכותרת ובתקציר בלבד. ביחס לסך דמי הניהול שבכתבה עצמה, זו תוספת של כ-3%."
+    },
+    {
+      "claim_id": "altshuler-22m",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "ההעלאה בקרן הכספית של אלטשולר שחם תגדיל את הכנסותיו ב-22 מיליון שקל בשנה",
+      "verified_source_figure": "12.73 מיליארד שקל × 0.17 נקודת אחוז (מ-0.06% ל-0.23%) = 21.6 מיליון שקל. אייס: 21.6 מיליון; כלכליסט: כ-22 מיליון.",
+      "verdict": "accurate",
+      "note": "החישוב מניח שלא יהיו פדיונות בעקבות ההתייקרות."
+    },
+    {
+      "claim_id": "altshuler-largest",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "ההעלאה הגדולה ביותר במונחי הכנסות תתבצע באלטשולר שחם",
+      "verified_source_figure": "בקרנות הכספיות אלטשולר שחם אכן ראשון: כ-22 מיליון שקל, לעומת כ-14.5 מיליון בילין לפידות וכ-8.9 מיליון במגדל (כלכליסט). לא נמצא פירוט לפי גוף בכלל הקרנות.",
+      "verdict": "source_not_found",
+      "note": "הנתונים שנמצאו תומכים בטענה אך מכסים רק את הקרנות הכספיות. כ-50 מיליון שקל מהתוספת (123 פחות 73) מגיעים מקרנות אחרות, וחלוקתם בין הגופים לא נמצאה. אין ממצא שסותר את הדירוג."
+    },
+    {
+      "claim_id": "aum-866bn",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "בכלל קרנות הנאמנות מנוהלים 866 מיליארד שקל",
+      "verified_source_figure": "866.1 מיליארד שקל בדצמבר 2026, לעומת 757.0 מיליארד בדצמבר 2025 (מעריב; גם Funder)",
+      "verdict": "accurate",
+      "note": "ייתכן שמעריב ו-Funder נשענים על אותו מקור נתונים."
+    },
+    {
+      "claim_id": "total-fees-4.3-4.5bn",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "על הקרנות נגבים דמי ניהול של 4.3-4.5 מיליארד שקל בשנה",
+      "verified_source_figure": "לא נמצא מקור לסך דמי הניהול. השיעור המשתמע הוא 0.50%-0.52% מהנכסים; הממוצעים שפורסמו לסוף 2024 הם 0.64%-0.67%.",
+      "verdict": "source_not_found",
+      "note": "סדר הגודל סביר: בהנחת 0.17% על 226 מיליארד שקל בכספיות, השיעור המשתמע ביתר הקרנות הוא כ-0.61%-0.64%. מנגד, הכפלת הממוצעים שפורסמו ב-866 מיליארד נותנת כ-5.5-5.8 מיליארד שקל. אין בכך סתירה מוכחת: לא ידוע אם הממוצעים משוקללים לפי נכסים, והם מתייחסים לסוף 2024. הכתבה אינה מציינת מקור או שיטה."
+    }
+  ],
+  "summary_he": "המספר שבכותרת מחזיק: ביזפורטל מעריך את התוספת ב-123 מיליון שקל בשנה, קרוב ל-130 המיליון של TheMarker. הסכום מתייחס לכל סוגי הקרנות; הכספיות לבדן אחראיות לכ-73 מיליון שקל, לפי כלכליסט. גם 22 המיליון של אלטשולר שחם מאומתים בחישוב מנכסי הקרן ומשינוי התעריף, וגם היקף הנכסים, 866 מיליארד שקל. שתי טענות נותרו ללא מקור: סך דמי הניהול, 4.3-4.5 מיליארד שקל בשנה, והדירוג של אלטשולר שחם במקום הראשון בכלל הקרנות, שאומת רק בכספיות. הדיווחים המקוריים במגנ\"א לא נקראו ישירות, ומביזפורטל נקראו כותרת ותקציר בלבד."
+}

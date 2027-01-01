@@ -1,0 +1,146 @@
+{
+  "slug": "rental-price-surge-yad2",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 14,
+      "headline": "המספרים מאחורי הזינוק במחירי השכירות: השיאניות - ואיפה העיר שלכם?",
+      "url": "https://www.themarker.com/realestate/2026-12-31/ty-article/.highlight/000001a2-c754-dc56-a5ef-d775535b0000",
+      "body_ok": 1,
+      "body_note": "Body retrieved (short article, likely complete or near-complete). Cites a Yad2 internal check: demand for rental apartments rose sharply by 13.1%, while supply of rental apartments fell 2.8%. Check covered listings for 4-room apartments, January-November 2026 vs the equivalent period in 2025. Framing: more seekers + fewer apartments for rent -> prices rose. Headline promises a by-city ranking ('the record-holders -- and where's your city?') not present in the retrieved text (likely a table/graphic further down, paywalled)."
+    }
+  ],
+  "primary_source_search": {
+    "status": "partial",
+    "note": "פרסום עצמאי של יד2 עם נתוני ינואר-נובמבר 2026 לא נמצא; הנתונים ידועים לנו רק דרך TheMarker. לוח שכר הדירה של הלמ\"ס נמצא ונקרא ישירות, ומשמש להצלבה בלבד (מתודולוגיה שונה).",
+    "queries": [
+      "יד2 מחירי השכירות 2026 ביקוש 13.1% היצע 2.8% דירות 4 חדרים ינואר-נובמבר ערים",
+      "Israel rent prices 2026 Yad2 data demand up supply down",
+      "יד2 סיכום שנת 2026 שוק השכירות דירת 4 חדרים תל אביב 11 אלף שקל רעננה",
+      "יד2 שכירות 2026 נהריה 15.8% השפלה ומישור החוף הדרומי 12.5%",
+      "yad2 מדד השכירות דוח שנתי 2026 הודעה לעיתונות",
+      "יד2 מדד השכירות אוקטובר/נובמבר 2026",
+      "למ\"ס מדד המחירים לצרכן נובמבר 2026 שכר דירה",
+      "למ\"ס שכר דירה ממוצע רבעון שלישי 2026 לפי ערים"
+    ],
+    "sources": [
+      {
+        "name": "Yad2 - internal check, Jan-Nov 2026 (no standalone publication located)",
+        "url": null,
+        "type": "primary",
+        "readable": false
+      },
+      {
+        "name": "TheMarker article (body paywalled; headline, subtitle, opening paragraph and AI-generated summary present in page source)",
+        "url": "https://www.themarker.com/realestate/2026-12-31/ty-article/.highlight/000001a2-c754-dc56-a5ef-d775535b0000",
+        "type": "audited_article",
+        "readable": "partial"
+      },
+      {
+        "name": "CBS Price Statistics Monthly, Table 4.9 - average monthly rent by district, city and rooms, through Q3 2026",
+        "url": "https://www.cbs.gov.il/he/publications/Madad/DocLib/2026/price11a/a4_9_e.pdf",
+        "type": "official_cross_check",
+        "readable": true
+      },
+      {
+        "name": "Kikar HaShabbat - CBS November 2026 CPI, rent for new/renewing tenants",
+        "url": "https://www.kikar.co.il/economy/cbs-cpi-november-2026-housing-rent",
+        "type": "secondary_cross_check",
+        "readable": true
+      },
+      {
+        "name": "Ynet - same CBS rent figures (4.8% / 2.6%)",
+        "url": "https://www.ynet.co.il/economy/article/bjt11obqfxg",
+        "type": "secondary_cross_check",
+        "readable": true
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "themarker",
+      "claim_text": "\"הזינוק במחירי השכירות\" (עמוד הבית); \"נסיקת מחירי השכירות ב-2026\" (כותרת הכתבה)",
+      "verified_source_figure": "למ\"ס, לוח 4.9, רבעון שלישי 2026 מול רבעון שלישי 2025: דירות 3.5-4 חדרים 5,497.0 מול 5,400.7 ש\"ח (+1.8%, חישוב שלנו); כלל הדירות 5,131.8 מול 4,952.2 ש\"ח (+3.6%). מדד נובמבר 2026, לפי דיווחים על הלמ\"ס: +4.8% לשוכרים חדשים, +2.6% למחדשי חוזה.",
+      "verdict": "overstated",
+      "note": "הכיוון נכון, אבל ברמה הארצית הנתונים הרשמיים מצביעים על עלייה מתונה ולא על זינוק. בחלק הנגיש של הכתבה אין שיעור עלייה ארצי. סייגים: ייתכן שנתון כזה מופיע בחלק החסום; מודעות יד2 משקפות מחיר מבוקש ולא את כלל החוזים, ולכן יכולות לעלות מהר יותר; וביישובים מסוימים נרשמו עליות חדות (בית שמש +11.6% בלמ\"ס, כלל הדירות). נתוני הלמ\"ס כוללים גם שינויים בתמהיל ובאיכות הדירות."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "subtitle",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "המחירים עלו ב-2026",
+      "verified_source_figure": "למ\"ס, לוח 4.9, רבעון שלישי 2026 מול רבעון שלישי 2025: עלייה בכל קבוצות הגודל: 1-2 חדרים +0.8%, 2.5-3 +2.0%, 3.5-4 +1.8%, 4.5+ +2.7% (חישובים שלנו).",
+      "verdict": "accurate",
+      "note": "הכיוון מאושש. העלייה בכלל הדירות (+3.6%) גבוהה מזו של כל קבוצת גודל בנפרד, מה שמעיד על השפעת תמהיל או משקלות; הלמ\"ס גם שינה ב-2026 את הגדרת קבוצת 4.5+."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "לפי יד2 הביקוש לדירות שכורות עלה ב-13.1% וההיצע ירד ב-2.8%, ינואר-נובמבר 2026 מול התקופה המקבילה",
+      "verified_source_figure": null,
+      "verdict": "source_not_found",
+      "note": "לא נמצא פרסום של יד2 שמאפשר לאמת את המספרים. כותרת הכתבה (13% ו-3%) היא עיגול סביר של הנתונים שבגוף. בחלק הנגיש לא מוסבר כיצד נמדד \"ביקוש\" (חיפושים, פניות או צפיות) ואם \"היצע\" הוא מודעות חדשות או מלאי פעיל. אין בכך קביעה שהנתונים שגויים."
+    },
+    {
+      "claim_id": "c4",
+      "scope": [
+        "subtitle",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "\"כשמספר המחפשים גדל ומספר הדירות לשכירות הצטמצם - המחירים עלו\"",
+      "verified_source_figure": null,
+      "verdict": "unsupported",
+      "note": "ההסבר סביר כלכלית, והכתבה מסייגת אותו תחילה (\"עשויה להסביר\"), אך המשפט המסכם מציג אותו כעובדה. בחלק הנגיש יש רק התרחשות במקביל של שינויים במודעות באתר אחד, ללא בדיקה של גורמים אחרים או ראיה סיבתית. ייתכן שהחלק החסום מוסיף ביסוס."
+    },
+    {
+      "claim_id": "c5",
+      "scope": [
+        "headline",
+        "subtitle"
+      ],
+      "outlet": "themarker",
+      "claim_text": "הצגת הנתונים כתמונת שוק השכירות כולו",
+      "verified_source_figure": "הבדיקה כוללת רק מודעות לדירות 4 חדרים ביד2. למ\"ס, לוח 4.9, רבעון שלישי 2026 מול רבעון שלישי 2025: 3.5-4 חדרים +1.8%, לעומת +0.8% עד +2.7% בקבוצות האחרות.",
+      "verdict": "imprecise",
+      "note": "גוף הכתבה מגלה את המגבלה, אך הכותרת וכותרת המשנה אינן מציינות אותה. אין עדות לבחירה סלקטיבית: בלמ\"ס העלייה בגודל הזה אינה חריגה, ולכן לא ניתן כאן פסק cherry_picked."
+    },
+    {
+      "claim_id": "c6",
+      "scope": [
+        "subtitle"
+      ],
+      "outlet": "themarker",
+      "claim_text": "דירת 4 חדרים ממוצעת בתל אביב עולה 11 אלף שקל",
+      "verified_source_figure": "למ\"ס, לוח 4.9, רבעון שלישי 2026 מול רבעון שלישי 2025: תל אביב, 3.5-4 חדרים: 8,918.6 ש\"ח בממוצע (+2.1% בשנה). 11 אלף ש\"ח גבוה מכך בכ-23% (חישוב שלנו).",
+      "verdict": "imprecise",
+      "note": "כותרת המשנה מדברת על דירה \"ממוצעת\", ואילו התקציר בעמוד הכתבה (מסומן כנוצר בסיוע AI) מכנה את אותו סכום \"שכירות חציונית\". אלה מדדים שונים. הפער מהלמ\"ס אינו סתירה: יד2 משקף מחיר מבוקש בדירות שמתפרסמות, והלמ\"ס ממוצע חוזים הכולל דירות 3.5 חדרים. הקורא בחלק הנגיש לא מקבל הבחנה זו."
+    },
+    {
+      "claim_id": "c7",
+      "scope": [
+        "headline",
+        "page_summary"
+      ],
+      "outlet": "themarker",
+      "claim_text": "דירוג הערים: נהריה מובילה בעליית המחירים (15.8%); בשפלה ומישור החוף הדרומי ההיצע ירד בכמעט 20% והמחיר החציוני עלה ב-12.5%; רעננה שנייה אחרי תל אביב ברמת המחיר",
+      "verified_source_figure": null,
+      "verdict": "source_unreadable",
+      "note": "הטבלה המלאה חסומה בתשלום. נתוני נהריה והשפלה מופיעים בתקציר מסומן כנוצר בסיוע AI בקוד העמוד, ולא נבדקו מול טבלת יד2. נהריה ורעננה אינן מופיעות בלוח 4.9 של הלמ\"ס (ערים מעל 100 אלף תושבים), ולכן אין הצלבה עירונית. מחוז הצפון, 3.5-4 חדרים: +3.3%; מחוז הדרום: +3.0%, אך אלה אזורים רחבים ולא מקבילים."
+    }
+  ],
+  "summary_he": "מחירי השכירות עלו ב-2026, אבל התיאור \"זינוק\" מוגזם ברמה הארצית: בלמ\"ס דירות 3.5-4 חדרים התייקרו ב-1.8% וכלל הדירות ב-3.6% (רבעון שלישי, שנתי). נתוני הביקוש וההיצע של יד2 לא אומתו, כי לא נמצא פרסום מקורי. דירוג הערים חסום בתשלום.",
+  "methodology_note": "נתוני הלמ\"ס נקראו ישירות מלוח 4.9; שיעורי השינוי לפי גודל דירה חושבו על ידינו. נתוני 4.8%/2.6% לקוחים מדיווחי עיתונות על הלמ\"ס, וההודעה הרשמית עצמה לא נפתחה. יד2 (מודעות) והלמ\"ס (חוזים) אינם מדדים זהים, והתקופות שונות."
+}

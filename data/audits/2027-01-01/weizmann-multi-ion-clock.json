@@ -1,0 +1,211 @@
+{
+  "slug": "weizmann-multi-ion-clock",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 7,
+      "headline": "זמן היונים: שעונים שפותחו במכון ויצמן למדע עשויים לשנות את הגדרת משך השנייה",
+      "url": "https://www.ynet.co.il/environment-science/article/bkhcu007zql",
+      "body_ok": 1,
+      "body_note": "Full body retrieved. Claims: UTC relies on cesium atomic clocks, accurate/stable enough to drift less than 1 second over the next 100 million years; over the last 20 years, clocks measuring time even more precisely have been developed, based on single atoms, and are candidates to replace cesium clocks as the UTC standard. A new study from Prof. Roee Ozeri's lab at the Weizmann Institute shows that increasing the number of ions (charged atoms) in next-generation multi-ion clocks makes them more stable while preserving accuracy. Researchers built two multi-ion clocks and measured their relative ticking rate; this measurement, published recently in Physical Review Letters, turned out to be one of the ten most precise time measurements ever made. The findings may contribute to a more precise definition of the second, to mapping Earth above/below ground, to black-hole and star research, and to the search for dark matter."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "Ozeri Weizmann multi-ion optical clock Physical Review Letters 2026 frequency comparison",
+      "מכון ויצמן רועי עוזרי שעון אטומי יונים Physical Review Letters עשר המדידות המדויקות",
+      "Weizmann Institute \"Just a second\" multi-ion clocks calcium strontium \"10 most precise\"",
+      "NIST-F2 cesium fountain \"100 million years\"",
+      "optical clock frequency ratio measurement uncertainty below 1e-17"
+    ],
+    "sources": [
+      {
+        "name": "PRIMARY: Sokolik, Ozeri & Akerman, \"Direct comparison of multi-ion optical clocks based on 40Ca+ and 88Sr+\", arXiv:2602.05626v1 (5.2.2026); פורסם ב-PRL 137, 243401 (8.12.2026 לפי תוצאת החיפוש), DOI 10.1103/kny3-9tsz",
+        "url": "https://arxiv.org/abs/2602.05626",
+        "read": "full text of preprint v1; published PRL version NOT read (APS bot check)",
+        "finding": "יציבות משותפת 1.37(12)e-15 בשנייה עם 9 יוני סידן ו-6 יוני סטרונציום; יחס 1.082076536381896986(18), אי-ודאות יחסית כ-1.7e-17; שיפור בסדר גודל לעומת מדידות עקיפות. אין במאמר דירוג \"עשר המדידות\"."
+      },
+      {
+        "name": "הודעת מכון ויצמן \"Just a second\", EurekAlert, 31.12.2026",
+        "url": "https://www.eurekalert.org/news-releases/1157631",
+        "read": "via WebFetch (quoted excerpts)",
+        "finding": "מקור הניסוחים \"one of the 10 most precise time measurements ever made\", \"could help redefine the second\" ונתון הצזיום."
+      },
+      {
+        "name": "גוף כתבת ynet",
+        "url": "https://www.ynet.co.il/environment-science/article/bkhcu007zql",
+        "read": "full (JSON-LD)",
+        "finding": "בסוף הכתבה: \"הכתבה פורסמה לראשונה במגזין מכון ויצמן למדע\"."
+      },
+      {
+        "name": "NIST: NIST-F1/F2",
+        "url": "https://www.nist.gov/node/436591",
+        "read": "via WebFetch",
+        "finding": "NIST-F1 (צזיום): סטייה של שנייה ב-100 מיליון שנה; NIST-F2: כשליש שנייה."
+      },
+      {
+        "name": "BIPM, redefinition of the second",
+        "url": "https://www.bipm.org/en/-/2024-02-20-redefinition-second",
+        "read": "via WebFetch",
+        "finding": "הגדרה חדשה צפויה ב-2030 או מאוחר יותר, בכפוף לקריטריונים."
+      },
+      {
+        "name": "CCTF roadmap, arXiv:2307.14141",
+        "url": "https://arxiv.org/abs/2307.14141",
+        "read": "search summary and keyword extracts",
+        "finding": "תקני צזיום ברמת 1e-16; תקנים אופטיים טובים בכשני סדרי גודל."
+      },
+      {
+        "name": "BACON 2021",
+        "url": "https://arxiv.org/abs/2005.14694",
+        "read": "abstract",
+        "finding": "3 יחסים, 6e-18 עד 8e-18"
+      },
+      {
+        "name": "BACON 2025/6",
+        "url": "https://arxiv.org/abs/2512.21428",
+        "read": "abstract",
+        "finding": "3 יחסים, 3.2e-18 או פחות"
+      },
+      {
+        "name": "PTB In+/Yb+",
+        "url": "https://arxiv.org/abs/2402.16807",
+        "read": "abstract",
+        "finding": "יחס אחד, 4.4e-18"
+      },
+      {
+        "name": "European fiber network",
+        "url": "https://arxiv.org/abs/2604.27963",
+        "read": "abstract",
+        "finding": "השוואת Yb+(E3) בין NPL ל-PTB, 7.7e-18"
+      },
+      {
+        "name": "PTB Al+/Sr",
+        "url": "https://arxiv.org/abs/2606.23151",
+        "read": "abstract",
+        "finding": "2.611701431781462651(36), כ-1.4e-17 (חישוב שלנו)"
+      },
+      {
+        "name": "PTB Yb+(E3)/Sr",
+        "url": "https://arxiv.org/abs/2612.18825",
+        "read": "abstract + keyword extracts",
+        "finding": "1.0e-17; הוגש 11.12.2026, אחרי פרסום המאמר ב-PRL"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "מדידת יחס התקתוק \"התבררה כאחת מעשר מדידות הזמן המדויקות ביותר אי-פעם\"",
+      "verified_source_figure": "הודעת מכון ויצמן: \"one of the 10 most precise time measurements ever made\". נוסח ה-preprint אינו כולל דירוג כזה. אי-הוודאות היחסית: כ-1.7e-17.",
+      "verdict": "imprecise",
+      "note": "ynet לא הוסיפה את הטענה: היא מופיעה בהודעת המכון, בלי קריטריון ספירה. מצאנו לפחות עשר השוואות תדר עם אי-ודאות קטנה יותר (BACON 2021: 3; BACON 2025: 3; In+/Yb+; Yb+ NPL-PTB; Al+/Sr; Yb+/Sr, שהוגשה אחרי הפרסום). בספירה מילולית הדירוג אינו מתקיים כיום; אם סופרים צמדי אטומים שונים בלבד, ומדידות חוזרות פעם אחת, הוא סביר. הסקירה שלנו אינה ממצה. בנוסף, נמדד יחס בין תדרים ולא זמן."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "הגדלת מספר היונים בשעונים הופכת אותם ליציבים יותר",
+      "verified_source_figure": "המאמר: \"we demonstrate improved stability as a function of the number of ions\"; נבדקו 1, 3 ו-9 יוני סידן מול 6 יוני סטרונציום.",
+      "verdict": "accurate",
+      "note": "השיפור קטן מהחזוי לפי שורש N, כנראה בגלל רעש הלייזר. הוא הודגם בשעון הסידן בלבד; הכתבה מציינת זאת בציטוט."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "היציבות משתפרת \"תוך שמירה על הדיוק\"",
+      "verified_source_figure": "במאמר: ההסטות שמקורן בשרשרת היונים דוכאו (מיקרו-תנועה מתחת ל-1e-18, קוודרופול 0±1e-18); אי-הוודאות נשלטת על ידי קרינת גוף שחור, כ-1.8e-17.",
+      "verdict": "accurate",
+      "note": "הכוונה היא שריבוי היונים לא הוסיף שגיאה משמעותית ברמת הדיוק של הניסוי. המאמר אינו מציג מדידה נפרדת של הדיוק כתלות במספר היונים, ושעונים מובילים אחרים מדויקים יותר (רמת 1e-18)."
+    },
+    {
+      "claim_id": "c4",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "שעוני הצזיום שעליהם נשען UTC יסטו בפחות משנייה ב-100 מיליון השנים הקרובות",
+      "verified_source_figure": "NIST: NIST-F1, שעון צזיום, היה סוטה בשנייה ב-100 מיליון שנה ו-NIST-F2 בכשליש שנייה. שנייה ב-100 מיליון שנה היא כ-3.2e-16, תואם לרמת 1e-16 של תקני הצזיום.",
+      "verdict": "accurate",
+      "note": "אין כאן בלבול עם שעונים אופטיים, שהנתון המקביל להם הוא מיליארדי שנים. הנתון מתאר את תקני הצזיום הראשוניים הטובים ביותר, לא כל שעון שתורם ל-UTC."
+    },
+    {
+      "claim_id": "c5",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "שעונים מבוססי יון בודד מדויקים לפחות פי מאה משעוני צזיום, והם מועמדים להחליפם",
+      "verified_source_figure": "המאמר: שעונים אופטיים הגיעו לרמת 1e-18; מפת הדרכים של CCTF: טובים בכשני סדרי גודל מהצזיום.",
+      "verdict": "accurate",
+      "note": "המועמדים כוללים גם שעוני סריג של אטומים ניטרליים רבים, ולא רק \"אטומים בודדים\" כפי שמשתמע מהפתיח."
+    },
+    {
+      "claim_id": "c6",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "היחס בין התדרים נקבע בדיוק של 17 ספרות אחרי הנקודה, לאורך כ-170 שעות: \"בדיוק 1.082076536381896986\"",
+      "verified_source_figure": "המאמר: 1.082076536381896986(18), 170 שעות מדידה במשך שבועיים.",
+      "verdict": "accurate",
+      "note": "הערך ומשך המדידה זהים למקור. הכתבה משמיטה את אי-הוודאות (18 ביחידות הספרה האחרונה), ולכן שתי הספרות האחרונות אינן ודאיות; המילה \"בדיוק\" היא מציטוט של עוזרי."
+    },
+    {
+      "claim_id": "c7",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "תדר הסידן חושב בדיוק רב פי שלושה מהידוע",
+      "verified_source_figure": "המאמר: 411042129776400.21(4) Hz, \"reducing its uncertainty by a factor of three\".",
+      "verdict": "accurate",
+      "note": "תואם למקור."
+    },
+    {
+      "claim_id": "c8",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "\"את אחד השעונים היוניים היציבים ביותר שפותחו\" (ציטוט של ד\"ר אקרמן)",
+      "verified_source_figure": "המאמר: התוצאה \"not far from the most stable ion clocks\"; חסם עליון של 9.6(8)e-16 בשנייה לאחד השעונים.",
+      "verdict": "overstated",
+      "note": "הציטוט חזק מניסוח המאמר, שממקם את השעון קרוב ליציבים ביותר ולא ביניהם. הניסוח מיוחס לחוקר וחוזר בהודעת המכון."
+    },
+    {
+      "claim_id": "c9",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "השעונים \"עשויים לשנות את הגדרת משך השנייה\"",
+      "verified_source_figure": "הודעת המכון: \"could help redefine the second\". המאמר: \"establishes a foundation for next-generation optical frequency standards\", בלי לטעון שהניסוי ישנה את ההגדרה. BIPM: הגדרה חדשה צפויה ב-2030 או מאוחר יותר.",
+      "verdict": "imprecise",
+      "note": "טענה צופה פני עתיד ומסויגת. הכותרת מייחסת את השינוי לשעונים האלה, בעוד שהמקור מדבר על תרומה לתהליך בינלאומי. גוף הכתבה מדויק יותר (\"עשויות לתרום\")."
+    },
+    {
+      "claim_id": "c10",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet (bkhcu007zql)",
+      "claim_text": "הממצאים עשויים לתרום למיפוי כדור הארץ, לחקר חורים שחורים וכוכבים ולחיפוש חומר אפל",
+      "verified_source_figure": "המאמר מזכיר גאודזיה יחסותית ומבחני פיזיקה יסודית. חומר אפל מופיע בהודעת המכון; חורים שחורים וחומר אפל אינם מוזכרים ב-preprint.",
+      "verdict": "accurate",
+      "note": "יישומים עתידיים אפשריים המוצגים בלשון מסויגת, לא תוצאות של המחקר. הפסיקה מתייחסת לנאמנות למקור בלבד."
+    }
+  ],
+  "summary_he": "הטענה הבולטת בכתבה, שמדובר ב\"אחת מעשר מדידות הזמן המדויקות ביותר אי-פעם\", סווגה כלא מדויקת (imprecise). ynet לא הוסיפה אותה: היא מופיעה בהודעת מכון ויצמן, אך לא בנוסח המאמר שקראנו, ואין לה קריטריון ספירה. מצאנו לפחות עשר השוואות תדר עם אי-ודאות קטנה יותר, אחת מהן הוגשה אחרי פרסום המאמר; הדירוג סביר רק אם סופרים צמדי אטומים שונים ולא כל מדידה. הממצא המרכזי מדויק: המאמר מדגים שהיציבות משתפרת כשמספר יוני הסידן עולה מ-1 ל-3 ול-9, אם כי פחות מהחזוי בתאוריה. גם \"תוך שמירה על הדיוק\" נתמך, אך המאמר אינו מציג מדידה נפרדת של הדיוק לפי מספר היונים. נתון הצזיום, פחות משנייה ב-100 מיליון שנה, נכון ואינו בלבול עם שעונים אופטיים: לפי NIST הוא מתאים לשעון הצזיום NIST-F1. הכותרת, שלפיה השעונים \"עשויים לשנות את הגדרת משך השנייה\", סווגה כלא מדויקת, משום שהמקור מדבר על תרומה אפשרית לתהליך בינלאומי שצפוי להבשיל ב-2030 או אחריה. הציטוט \"אחד השעונים היוניים היציבים ביותר שפותחו\" סווג כמוגזם (overstated), כי במאמר נכתב שהתוצאה \"לא רחוקה\" מהשעונים היציבים ביותר. הכתבה היא פרסום חוזר ממגזין מכון ויצמן, והדבר מצוין רק בסופה. המאמר נקרא בגרסת ה-arXiv מפברואר 2026; הגרסה שפורסמה ב-Physical Review Letters הייתה חסומה, ולכן לא נבדק אם יש בה שינויים."
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "antisemitism-cam-report-2026",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 14,
+      "headline": "עלייה באנטישמיות: כמחצית מהתקריות של השמאל הקיצוני, זינוק בימין הקיצוני",
+      "url": "https://www.ynet.co.il/judaism/article/yokra15006757",
+      "body_ok": 1,
+      "body_note": "Full body retrieved. Source: a new study published by the research center of CAM (the movement to combat antisemitism) on global antisemitism in 2026. Claims: antisemitism in 2026 not only increased but changed character (more violent, broader ideological spread). CAM's research center documented 8,346 antisemitic incidents worldwide in 2026, up 24% from 6,709 in the equivalent prior-year period. Antisemitic discourse rose ~8%, while violent acts of aggression jumped 66%. Incidents attributed to far-right actors jumped from 552 (2025) to 2,017 (2026) -- a 265% increase; far-right now responsible for ~24% of all documented incidents vs ~8% a year earlier. Far-left remains the largest single ideological source (42% of incidents), then far-right (24%), then Islamist actors (16%); ~17% attributed to other/unidentified actors. Classic antisemitism rose sharply to 2,955 incidents (a 292% jump) [body truncated at this point in fetch -- subagent should get the rest via web search/primary source for complete breakdown]."
+    }
+  ],
+  "primary_source_search": {
+    "status": "source_not_found",
+    "organization": "Combat Antisemitism Movement (CAM), Antisemitism Research Center (ARC)",
+    "note": "דוח או הודעה שנתית של CAM לשנת 2026 לא אותרו באתר הארגון (עמודי המחקרים, הנתונים וההודעות לעיתונות, 1.1.2027) ולא בחיפוש בעברית ובאנגלית. עמוד המחקרים נטען חלקית (Load More), וגישה ישירה לממשק החיפוש של האתר נחסמה. אותם מספרים מופיעים ב-ynetnews וב-Yeshiva World News, ללא קישור לדוח; אלה דיווחים על אותם נתוני CAM ולא אימות עצמאי.",
+    "full_body_retrieved": true,
+    "checked": [
+      "https://combatantisemitism.org/studies-reports/",
+      "https://combatantisemitism.org/research/",
+      "https://combatantisemitism.org/press-release/",
+      "https://combatantisemitism.org/data-on-antisemitism/",
+      "https://combatantisemitism.org/studies-reports/antisemitic-incidents-surge-172-in-germany-in-november-driven-by-swastika-vandalism-spree-arc-monthly-report-finds/",
+      "https://www.ynetnews.com/jewish-world/article/b1q6btqzqe",
+      "https://www.theyeshivaworld.com/news/general/2643630/alarming-surge-report-finds-antisemitic-violence-jumped-66-worldwide-in-2026.html"
+    ]
+  },
+  "claims": [
+    {
+      "claim": "כותרת: \"כמחצית מהתקריות של השמאל הקיצוני\"",
+      "outlet": "ynet",
+      "verified_figure": "42% לפי גוף הכתבה עצמו (וכך גם ב-ynetnews וב-YWN)",
+      "verdict": "overstated",
+      "note": "42% הם כשתי חמישיות, 8 נקודות אחוז פחות ממחצית. השמאל הקיצוני הוא אכן הקטגוריה הגדולה ביותר, אך לא כמחצית. הפסיקה היא מול גוף הכתבה; הדוח המקורי לא אותר. הקשר חסר: בנתוני CAM קודמים חלקו היה 68.4% ב-2024 ו-61.0% עד 28.8.2025 (חושב מהספירות), כלומר נתח של 42% נמוך בהרבה מהעבר. https://combatantisemitism.org/data-on-antisemitism/"
+    },
+    {
+      "claim": "כותרת: \"עלייה באנטישמיות... זינוק בימין הקיצוני\"",
+      "outlet": "ynet",
+      "verified_figure": "לפי גוף הכתבה: +24% בסך התקריות; ימין קיצוני 552 ל-2,017",
+      "verdict": "source_not_found",
+      "note": "הכותרת תואמת את גוף הכתבה בחלק זה, אך הנתונים השנתיים עצמם לא אומתו מול דוח CAM."
+    },
+    {
+      "claim": "גוף: 8,346 תקריות בעולם ב-2026, עלייה של 24% לעומת 6,709 בתקופה המקבילה",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר. החשבון תקין: 24.4%",
+      "verdict": "source_not_found",
+      "note": "סבירות חלקית ל-6,709: CAM פרסם 6,333 תקריות לינואר-נובמבר 2025. גבולות התקופה אינם מוגדרים בכתבה. https://combatantisemitism.org/studies-reports/antisemitic-incidents-surge-172-in-germany-in-november-driven-by-swastika-vandalism-spree-arc-monthly-report-finds/"
+    },
+    {
+      "claim": "גוף: השיח האנטישמי עלה בכ-8%, מעשי התוקפנות האלימים זינקו ב-66%",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר; לא פורסמו מספרים מוחלטים",
+      "verdict": "source_not_found",
+      "note": "הכתבה אינה מגדירה \"תוקפנות אלימה\" ואינה מוסרת בסיס. שני השיעורים לבדם אינם מסבירים עלייה כוללת של 24% אלא אם כ-28% מתקריות 2025 היו אלימות, בעוד שבנתוני CAM עד 28.8.2025 אלימות ואיומים היו 234 מתוך 4,503 (5.2%). ייתכן שקטגוריה נוספת, כגון ונדליזם, עלתה בחדות ולא דווחה, או שההגדרה שונה. https://combatantisemitism.org/data-on-antisemitism/"
+    },
+    {
+      "claim": "גוף: תקריות ימין קיצוני 552 ל-2,017 (+265%); מכ-8% לכ-24% מהתקריות",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר. החשבון תקין: +265.4%; 8.2% ו-24.2%",
+      "verdict": "source_not_found",
+      "note": "552 סביר מול 403 שפרסם CAM עד 28.8.2025. CAM דיווח על 10.0% בפברואר ו-10.2% במרץ 2026, ועל 29.5% בשבוע שדווח ב-27.12.2026, כך שנראה שהעלייה התרכזה בהמשך השנה. לא ניתן לבדוק אם שיטת האיסוף השתנתה. https://combatantisemitism.org/data-on-antisemitism/ ; https://www.jpost.com/diaspora/antisemitism/article-919441"
+    },
+    {
+      "claim": "גוף: שמאל קיצוני 42%, ימין קיצוני 24%, איסלאמיסטים 16%, אחרים/לא מזוהים כ-17%",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר; הסכום 99%",
+      "verdict": "source_not_found",
+      "note": "הפער של נקודת אחוז אחת מתיישב עם עיגול ואינו מעיד על שגיאה. אותם ארבעה ערכים מופיעים ב-ynetnews. https://www.ynetnews.com/jewish-world/article/b1q6btqzqe"
+    },
+    {
+      "claim": "גוף: אנטישמיות קלאסית 2,955 תקריות (+292%)",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר. הבסיס המשתמע ל-2025: כ-754",
+      "verdict": "source_not_found",
+      "note": "הבסיס סביר מול 494 תקריות קלאסיות שפרסם CAM עד 28.8.2025. https://combatantisemitism.org/data-on-antisemitism/"
+    },
+    {
+      "claim": "גוף: בהשפעה איסלאמיסטית 1,839 (+121%); הקשורה לשואה 522 (+81%); אנטי-ישראלית/אנטי-ציונית 2,730 (-40%)",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר. בסיסים משתמעים ל-2025: כ-832, כ-288, כ-4,550",
+      "verdict": "source_not_found",
+      "note": "יחד עם הקלאסית הסכום הוא 8,046, כלומר 300 תקריות (3.6%) ללא סיווג בכתבה. הבסיסים סבירים מול נתוני CAM עד 28.8.2025 (683, 214, 2,928). https://combatantisemitism.org/data-on-antisemitism/"
+    },
+    {
+      "claim": "גוף: אירופה 4,070 תקריות (כ-40%+), כמעט מחצית מהעולם; גרמניה +339%, איטליה +113%, צרפת +59%, אוסטרליה +30%, ארה\"ב +16%, בריטניה -10%, קנדה -9%",
+      "outlet": "ynet",
+      "verified_figure": "הדוח לא אותר. 4,070 מתוך 8,346 = 48.8%, תואם ל\"כמעט מחצית\"",
+      "verdict": "source_not_found",
+      "note": "לא נמסרו מספרים מוחלטים למדינות, ולכן לא ניתן לבדוק את שיעורי השינוי."
+    }
+  ]
+}

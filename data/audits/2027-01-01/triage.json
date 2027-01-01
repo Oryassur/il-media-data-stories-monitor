@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-01",
+  "collect": {
+    "raw_files": ["data/raw/2026-12-31.jsonl", "data/raw/2027-01-01.jsonl"],
+    "outlets_with_ok_data": ["ynet", "walla", "n12", "kan", "haaretz", "i24", "globes", "themarker"],
+    "outlets_blocked_or_missing": ["israelhayom", "ch14", "makorrishon", "calcalist"],
+    "note": "8/12 ok, matching the known-blocked GitHub-runner-IP list in CLAUDE.md",
+    "unique_top20_items_per_outlet_total": 352,
+    "skipped_already_in_audited_urls": "not separately counted this run (audited_urls.txt filter applied before candidate list was built)",
+    "triaged_candidates": 352
+  },
+  "triage_summary": {
+    "data_story_yes": 10,
+    "data_story_yes_note": "10 flagged articles clustering into 8 stories (n12+themarker cluster on CBS migration data; ynet+themarker cluster on the rail privatization report)",
+    "detect_excluded": 9,
+    "detect_excluded_items": [
+      {"outlet": "i24", "headline": "IDF records nearly 17,000 targets across Iran, Lebanon, Syria and Gaza in 2026 annual summary", "reason": "official registry/factual tally (IDF's own mechanically compiled annual operations count)"},
+      {"outlet": "walla", "headline": "מעל מ-14 אלף גיחות מבצעיות ועשרות אלפי מטרות: סיכום שנת 2026", "reason": "official registry/factual tally (same IDF annual summary as the i24 item)"},
+      {"outlet": "walla", "headline": "נרצח בכל 33 שעות: הסיפורים מאחורי 268 הנרצחים בישראל ב-2026", "reason": "official registry/factual tally (mechanical annual headcount of homicide victims; the 'every 33 hours' framing is trivial arithmetic on the undisputed count, not a disputable statistical claim)"},
+      {"outlet": "themarker", "headline": "יום המסחר האחרון ב-2026 ננעל בירידות; ת\"א 35 עלה ב-15.5% בשנה החולפת", "reason": "stock/market/rates data (index annual return)"},
+      {"outlet": "themarker", "headline": "דאו ג'ונס נסוג ב-1%; הנפט מזנק ב-6% בשל חשש מתקיפה באיראן", "reason": "stock/market/rates data (single-day trading moves)"},
+      {"outlet": "ynet", "headline": "מס התיירות במדינה האירופית יזנק מחר ב-567%", "reason": "official registry/factual tally (mechanically published government tax-rate change, analogous to rates data; nothing to verify against a primary source beyond the gazetted rate)"},
+      {"outlet": "n12", "headline": "עוד מכה לכיס: התעריפים שקופצים בחצות", "reason": "official registry/factual tally (mechanical indexed/mandated fee changes taking effect Jan 1)"},
+      {"outlet": "themarker", "headline": "רשות החברות: דו\"ח נתיבי איילון לא מוכיח שהמנכ\"לית פעלה בניגוד עניינים", "reason": "official registry/factual tally (administrative review's conclusion, analogous to a court ruling -- nothing to verify against a primary source, the outlet cites the finding directly)"},
+      {"outlet": "themarker", "headline": "18 אלף דירות בחולון: הופקדה \"התוכנית המורכבת ביותר במערכת התכנון\"", "reason": "official registry/factual tally (planning-committee deposit of a statutory plan; the unit count is a mechanical filing detail, not a disputable empirical claim)"}
+    ],
+    "no_data_story": 333,
+    "no_data_story_note": "Remaining candidates were security/military news (heavy Iran-tension coverage), political news, court/criminal news, opinion columns, human-interest, sport, lifestyle and entertainment pieces with no citable study/report/survey basis. Two borderline items (an n12 lab-test investigation of shawarma stands, and a themarker feature on unlit/dangerous roads) were fetched but dropped after inspection: the shawarma item's retrievable text was a short video-teaser with no actual lab figures, and the roads feature's retrievable text (paywalled) was scene-setting narrative with no statistics -- neither left enough material to build a judgable claims table."
+  },
+  "fetch": {
+    "flagged_for_body_fetch": 13,
+    "fetched_ok": 11,
+    "fetched_not_data_story_on_inspection": 2,
+    "dropped_after_fetch": [
+      {"outlet": "n12", "headline": "תחקיר השווארמה הגדול: התוצאות המטרידות", "url": "https://www.mako.co.il/news-shorts/2026-m12_w05/shorts-497dcd66b47c2a1033.htm", "reason": "Retrieved text is a short video-teaser ('meat passed, but the salads get complicated') with no actual lab-test figures; the full investigative report was not reachable at this URL."},
+      {"outlet": "themarker", "headline": "\"אי־אפשר להקריב בני אדם\": הכבישים שמסכנים את הנהגים", "url": "https://www.themarker.com/news/transport/2026-12-30/ty-article-magazine/.premium/000001a2-a963-da8c-a9e3-fbff42520000", "reason": "Paywalled; retrievable text was scene-setting narrative only, no road-safety statistics present to audit."}
+    ]
+  },
+  "cluster": {
+    "stories_published": 8,
+    "capped_at_12": false,
+    "slugs": [
+      "israel-net-migration-2026",
+      "academic-brain-drain-2025",
+      "education-budget-taub-center",
+      "rental-price-surge-yad2",
+      "mutual-fund-fee-hike-2027",
+      "railway-privatization-report",
+      "antisemitism-cam-report-2026",
+      "weizmann-multi-ion-clock"
+    ]
+  }
+}

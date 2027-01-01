@@ -1,0 +1,93 @@
+{
+  "slug": "education-budget-taub-center",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 8,
+      "headline": "ביזור המערכת מסוכן והתקציב אינו חריג: הדו\"ח המפתיע על מערכת החינוך",
+      "url": "https://www.themarker.com/news/education/2026-12-31/ty-article/.premium/000001a2-c6d9-d9fc-adba-eedfc5ac0000",
+      "body_ok": 0,
+      "body_note": "Paywalled; only the lede paragraph was retrievable: 'The Israeli education system swallows huge budgets without producing results -- so the claim often goes. Is it true? Researcher Nachum Blass, head of the education policy program at the Taub Center, doubts it, saying it is supported by the facts only partially.' No specific figures were present in the retrievable text; the full comparison (budget levels vs. peer countries, decentralization claims) is in the paywalled body. Subagent should locate the underlying Taub Center report/publication directly."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "נחום בלס מרכז טאוב תקציב מערכת החינוך ביזור דצמבר 2026",
+      "Taub Center Nachum Blass education budget decentralization OECD State of the Nation 2026",
+      "מרכז טאוב דו\"ח מצב המדינה 2026 פרק חינוך בלס ביזור תקציב החינוך OECD הוצאה לתלמיד",
+      "\"מאחורי זעקות השבר\" נחום בלס מרכז טאוב מערכת החינוך",
+      "Education at a Glance 2025 Israel country note expenditure per student USD PPP OECD average primary secondary % of GDP",
+      "מרכז טאוב בלס דצמבר 2026 תקציב לתלמיד 73% 20% אוטונומיה מנהלים שוודיה אנגליה מערכת החינוך"
+    ],
+    "sources": [
+      {
+        "name": "PRIMARY: נחום בלס, 'מאחורי זעקות השבר: על מצבה של מערכת החינוך בישראל 2026', דוח מצב המדינה 2026, מרכז טאוב, דצמבר 2026 (36 עמ')",
+        "url": "https://www.taubcenter.org.il/wp-content/uploads/2026/12/SNR-2026-HEB-Educ1-Educ36.pdf",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "מרכז טאוב - עמוד המחקר ותקציר",
+        "url": "https://www.taubcenter.org.il/research/snr-2026-education/",
+        "type": "primary",
+        "readable": true
+      },
+      {
+        "name": "משרד החינוך, מינהל כלכלה - תזכיר EAG 2025 (עיבוד נתוני OECD, ספטמבר 2025)",
+        "url": "https://meyda.education.gov.il/files/MinhalCalcala/EAG2025_tazkir.pdf",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "mako - סיקור אותו פרק, 31.12.2026 (נקרא דרך כלי סיכום)",
+        "url": "https://www.mako.co.il/home-family-kids/Article-f08066e4e67c2a1034.htm",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "OECD Education at a Glance 2026 - Israel country note",
+        "url": "https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/israel_b61ec67f-en.html",
+        "type": "cross_check",
+        "readable": false,
+        "note": "HTTP 403"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "themarker",
+      "claim_text": "התקציב (של מערכת החינוך) אינו חריג",
+      "verified_source_figure": "טאוב, עמ' 27: 'אין מדובר בגידול חריג בהשוואה למדינות ה-OECD'. עמ' 11: הגידול בהשקעה התקציבית לתלמיד 'בשנים האחרונות' היה 10%-25%, דומה לגידול ב-OECD או נופל ממנו. לוח 1: בשנים 2000-2026 גדל התקציב הריאלי לתלמיד ב-73%. תרשים 2 (2021, ישראל=100%): ממוצע ה-OECD הוא 203% בקדם-יסודי, 105% ביסודי ו-127% בעל-יסודי.",
+      "verdict": "imprecise",
+      "note": "הכיוון נתמך בדוח, אך הכותרת משמיטה את בסיס ההשוואה: הדוח שולל גידול חריג, וההשוואה שלו היא לפי תלמיד. הוא מצהיר (עמ' 4, הערה 2) שאינו עוסק בחלקו של תקציב החינוך בתמ\"ג או בתקציב המדינה. דווקא במדדים אלה ישראל גבוהה מאוד: לפי תזכיר משרד החינוך על EAG 2025, ההוצאה ב-2022 הייתה 7.2% תמ\"ג לעומת 5.7% ב-OECD; בחינוך היסודי עד העל-תיכוני 4.7% לעומת 3.3%, מקום ראשון מ-35; וחלק החינוך בהוצאה הממשלתית (16.2%) הוא השני בגובהו. גם קביעת הדוח על קצב הגידול תלויה בתקופה: לפי אותו תזכיר ההוצאה לתלמיד גדלה ב-2015-2022 ב-3.1% בשנה בישראל לעומת 1.8% ב-OECD, ובתרשים 2 של טאוב עצמו הפער מול ה-OECD הצטמצם בין 2010 ל-2021 בחינוך היסודי והעל-יסודי, אף שגדל מאז 2017. ייתכן שגוף הכתבה, שלא היה נגיש, מבהיר זאת."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "headline"
+      ],
+      "outlet": "themarker",
+      "claim_text": "ביזור המערכת מסוכן",
+      "verified_source_figure": "טאוב, עמ' 27, על העברת סמכויות ממשרד החינוך לרשויות המקומיות ולמנהלים והרחבת סמכויות ההורים: 'להערכתי מדובר במהלכים בעלי סיכויי הצלחה מועטים וסיכונים מרובים'. עמ' 26: בשוודיה נרשמו אחרי הרפורמה ירידה חדה בהישגים במשך כמעט שני עשורים והתרחבות פערים בין רשויות.",
+      "verdict": "accurate",
+      "note": "הניסוח תואם במהותו את מסקנת המחבר. זו הערכה מפורשת שלו, הנשענת על סקירת מקרים (שוודיה, אנגליה, ניהול עצמי וגפ\"ן), ולא ממצא כמותי סיבתי. הראיות מעורבות: באנגליה הציונים עלו מעט בקריאה, נותרו יציבים במתמטיקה וירדו במדעים, ובשוודיה שביעות הרצון של ההורים גבוהה יותר ואין כוונה לסגת מעיקרי הרפורמה. הדוח מגדיר את העצמת האוטונומיה של מנהלים 'פתרון חלקי בלבד'."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "lede"
+      ],
+      "outlet": "themarker",
+      "claim_text": "הטענה שמערכת החינוך בולעת תקציבי עתק בלי לייצר תוצאות נתמכת בעובדות באופן חלקי בלבד, לפי בלס",
+      "verified_source_figure": "טאוב, עמ' 19: הטענה שההישגים הלימודיים 'אינם הולמים את הגידול העצום בתקציבים המושקעים בחינוך נתמכת בעובדות רק באופן חלקי'.",
+      "verdict": "accurate",
+      "note": "כמעט ציטוט ישיר. הדוח מסייג שבפיזה 2025 נפלו הישגי ישראל משמעותית מהמצופה לפי ההשקעה בחינוך (עמ' 18, הערה 18). הפסיקה נוגעת לייחוס לדוח; גוף הכתבה מאחורי חומת תשלום ולא נבדק."
+    }
+  ]
+}

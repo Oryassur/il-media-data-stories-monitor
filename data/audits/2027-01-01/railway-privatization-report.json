@@ -1,0 +1,192 @@
+{
+  "slug": "railway-privatization-report",
+  "date": "2027-01-01",
+  "cluster": [
+    {
+      "outlet": "ynet",
+      "rank": 13,
+      "headline": "מהפכה על הפסים: הדוח שממליץ להעביר את הפעלת הרכבת לזכיינים פרטיים",
+      "url": "https://www.ynet.co.il/news/article/hyovicmzqg",
+      "body_ok": 1,
+      "body_note": "Full body retrieved. The final report of the inter-ministerial team for improving/streamlining Israel Railways service was submitted today to the Transport Minister (Keren Turner) and Finance Minister (Liran Avisar Ben Chorin), for their decision on whether/how to adopt its recommendations. Report follows over a year without a permanent CEO, plus signaling-system and freight-train malfunctions and station availability issues. Team formed by government decision, co-chaired by former Transport Ministry DG Moshe Ben Zaken and deputy budgets commissioner Eli Bing; includes heads of Public Transport Authority, Government Companies Authority deputy, Accountant General deputy, wages deputy commissioner, Transport Ministry rail division head, and Israel Railways acting CEO. Top recommendations: a staged framework for bringing in private concessionaires to operate lines, and outsourcing equipment/infrastructure maintenance. Report states rail's current share of total trips and targets (figure was mid-sentence/truncated in fetch -- subagent should re-fetch or find via web search for the exact modal-share and passenger-growth figures and targets cited)."
+    },
+    {
+      "outlet": "themarker",
+      "rank": 6,
+      "headline": "קידום הפרטה ו\"גמישות ניהולית\": ההמלצות לרכבת ישראל שירגיזו את העובדים",
+      "url": "https://www.themarker.com/news/transport/2026-12-31/ty-article/.premium/000001a2-cd0b-d607-a7ff-ff1f9dac0000",
+      "body_ok": 1,
+      "body_note": "Paywalled; lede only: a year after an inter-ministerial team was formed to improve/streamline Israel Railways' poor service, its recommendations were submitted to Transport Minister Keren Turner and Finance Minister Liran Avisar Ben Chorin. Top recommendation: a staged framework for bringing in concessionaires to operate lines, and outsourcing equipment/infrastructure maintenance. Same report as the ynet item."
+    }
+  ],
+  "primary_source_search": {
+    "status": "not_found",
+    "note": "הדוח הסופי של הצוות (31.12.2026, 85 עמודים לפי אייס) לא אותר ברשת, וגם לא הודעה לעיתונות של משרדי התחבורה או האוצר. הנתונים הוצלבו עם מסמכים רשמיים קודמים ועם כלי תקשורת נוספים שציטטו את הדוח. הצלבה בין כלי תקשורת מאשרת שכך נכתב בדוח, אך אינה אימות עצמאי של הנתון.",
+    "queries": [
+      "דוח סופי צוות בין-משרדי לשיפור ולייעול השירות ברכבת ישראל משה בן זקן אלי בינג זכיינים נתח נסיעות",
+      "gov.il דוח הצוות לשיפור ולייעול השירות ברכבת ישראל החלטת ממשלה 3582 pdf",
+      "Israel Railways inter-ministerial report December 2026 private concessionaires modal share 3.5% 9.4% subsidy per passenger 48.8 shekels",
+      "הצוות הבין-משרדי רכבת ישראל דוח סופי דצמבר 2026 3.5% 9.4% סובסידיה 48.8 נהגי קטר",
+      "site:gov.il הצוות הבין משרדי לשיפור ולייעול השירות ברכבת דוח מלא הודעה לעיתונות 31.12.2026"
+    ],
+    "sources": [
+      {
+        "name": "דו\"ח צוות לבחינת מבנה ארגוני רכבת ישראל, דצמבר 2025 - דוח ממשלתי קודם ונפרד, לא הדוח הסופי",
+        "url": "https://www.gov.il/BlobFolder/reports/israel-train-structure-report/he/Publishes_israel-train-structure-report.pdf",
+        "type": "official_prior_report",
+        "readable": true
+      },
+      {
+        "name": "רכבת ישראל, דוח תקופתי 2025",
+        "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/israeltrain_financial_report_2025_year/he/companies_data_and_reports_israeltrain_financial_report_2025_year.pdf",
+        "type": "official_data",
+        "readable": true
+      },
+      {
+        "name": "רכבת ישראל, דוח תקופתי 2024",
+        "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/israeltrain_financial_report_2024_year/he/companies_data_and_reports_israeltrain_financial_report_2024_year.pdf",
+        "type": "official_data",
+        "readable": true
+      },
+      {
+        "name": "כלכליסט - הכנסות הרכבת ב-2019",
+        "url": "https://www.calcalist.co.il/articles/0,7340,L-3900919,00.html",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "וואלה - הדוח הסופי",
+        "url": "https://www.walla.co.il/cars/car-news/383968927",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "אייס - הדוח הסופי",
+        "url": "https://www.ice.co.il/auto/news/article/1143497",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "mako/N12 - הדוח הסופי",
+        "url": "https://www.mako.co.il/news-money/2026_q4/Article-663bd15eb4dc2a1034.htm",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "אמס - הדוח הסופי",
+        "url": "https://www.emess.co.il/radio/1994583",
+        "type": "cross_check",
+        "readable": true
+      },
+      {
+        "name": "UK DfT Rail Trends factsheet 2015",
+        "url": "https://assets.publishing.service.gov.uk/media/5a80c4d4ed915d74e33fc4d1/rail-trends-factsheet-2015.pdf",
+        "type": "official_data",
+        "readable": true
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "חלקה של הרכבת מסך הנסיעות עמד ב-2024 על כ-3.5%, לעומת ממוצע של 9.4% במדינות ההשוואה",
+      "verified_source_figure": "הדוח הסופי לא אותר. אותם מספרים מצוטטים ממנו גם ב-mako, באייס ובאמס. הדוח הממשלתי מדצמבר 2025 (עמ' 5) אינו כולל נתח נסיעות, אך מצא שנוסע-ק\"מ לתושב נמוך בישראל בכ-63% מממוצע האיחוד האירופי.",
+      "verdict": "source_not_found",
+      "note": "ynet לא ציינה מהן מדינות ההשוואה ואם הנתח נמדד בנסיעות או בנוסע-ק\"מ. הפער היחסי (3.5 מול 9.4, כ-63% לפי חישוב שלנו) זהה לפער בנוסע-ק\"מ לתושב בדוח הקודם, ולכן סדר הגודל סביר, אך זה אינו אימות של הנתון."
+    },
+    {
+      "claim_id": "c2",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "מספר הנסיעות לנפש נמוך בעשרות אחוזים ממדינות ההשוואה",
+      "verified_source_figure": "65.4 מיליון נסיעות ב-2024 (דוח תקופתי 2025), כ-6.6 לנפש בחישוב שלנו לפי כ-10 מיליון תושבים. לפי אמס, הדוח הסופי מציין 6.6 לעומת 24.1, פער של כ-73%. הדוח מדצמבר 2025: פער של כ-63% בנוסע-ק\"מ לתושב.",
+      "verdict": "accurate",
+      "note": "הכיוון וסדר הגודל נתמכים גם במסמך ממשלתי קודם. הניסוח של ynet מתון ביחס לפער המדווח. ממוצע ההשוואה, 24.1, נשען על דיווח משני בלבד."
+    },
+    {
+      "claim_id": "c3",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "הסובסידיה הריאלית לנוסע זינקה מ-21.6 שקל ב-2019 לכ-48.8 שקל ב-2024",
+      "verified_source_figure": "הדוח הסופי לא אותר; וואלה, mako ואייס מצטטים נתונים דומים. דמי הפעלה: 1.58 מיליארד שקל ב-2019 (כלכליסט) ו-2.995 מיליארד ב-2024 (דוח תקופתי). הכנסות מנוסעים: 737 מיליון ב-2019 ו-242 מיליון ב-2024. הדוח מדצמבר 2025 (עמ' 11): ההוצאה הממוצעת של המדינה לנוסע עלתה ב-37%, מ-37 ל-51 שקל.",
+      "verdict": "imprecise",
+      "note": "המספרים תואמים לדיווחים על הדוח, וסדר הגודל סביר. אבל ההשוואה בין השנים אינה נקייה: בתקופה זו חלק מפדיון הכרטיסים עבר לגבייה ישירה של משרד התחבורה ומגיע לרכבת כדמי הפעלה (דוח תקופתי 2024), והדוח מדצמבר 2025 (עמ' 10, הערה 20) מציין שחלק מהגידול בסובסידיה נובע משינויים טכניים בסיווג ההכנסות. בחישוב שלנו, נומינלי וכולל דמי הפעלה למטענים, דמי ההפעלה לנסיעה הוכפלו (כ-23 לכ-46 שקל), ואילו דמי ההפעלה והפדיון יחד עלו בכ-47% בלבד (כ-34 לכ-50 שקל). ynet ציינה שיש מחלוקת על נתוני הסובסידיה, אך לא הסבירה את שינוי הסיווג."
+    },
+    {
+      "claim_id": "c4",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "במדדים הרשמיים הרכבת בולטת לטובה בהשוואה בינלאומית, עם 95.7% דיוק",
+      "verified_source_figure": "דוחות תקופתיים של הרכבת: 95.69% ב-2022, 94.2% ב-2023, 95.6% ב-2024. ב-2025: 94.05%, גם לאחר נטרול אזעקות, וברבעון הרביעי 92.01%. לפי אייס, וואלה ואמס הממוצע בהשוואה הוא 89.5%.",
+      "verdict": "imprecise",
+      "note": "הנתון קרוב לערכי 2022 ו-2024, אך ynet לא ציינה לאיזו שנה הוא מתייחס, והנתון השנתי האחרון שמצאנו נמוך ממנו. גם ההשוואה הבינלאומית מוגבלת: הרכבת סופרת איחור רק מעל 5:59 דקות ורק בתחנת היעד, לעומת 2:59 בשווייץ ובדנמרק (דוח דצמבר 2025, עמ' 9-10). ynet הביאה את הסתייגות הדוח שהמדדים אינם משקפים את חוויית הנוסע, אך לא את הבדלי ההגדרה."
+    },
+    {
+      "claim_id": "c5",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "שיעור הביטולים עומד על 0.57%",
+      "verified_source_figure": "הדוח הסופי לא אותר; וואלה מצטטת 0.57% לעומת כ-3% בממוצע במדינות ההשוואה. הדוח מדצמבר 2025 (עמ' 9) מציג עלייה בשיעור הביטולים מפחות מ-2% ל-6% בשנים 2019-2024, ומייחס חלק אפשרי ממנה למלחמה.",
+      "verdict": "source_not_found",
+      "note": "יש פער של פי עשרה בין שני מסמכים ממשלתיים בהפרש של כשנה. ייתכן שמקורו בהגדרה או בתקופה שונות, אך לא ניתן להכריע בלי הדוח הסופי. ynet ציינה שסגירות ועבודות מתוכננות אינן נספרות כביטול, אך לא ציינה שנה או את הנתון הקודם."
+    },
+    {
+      "claim_id": "c6",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "שעות הנהיגה של נהגי הרכבת ירדו מכ-5.25 לכ-3.5 שעות ביום",
+      "verified_source_figure": "לא נמצא מקור רשמי נגיש. הנתון אינו מופיע בדוח מדצמבר 2025 ולא אותר בדוחות התקופתיים.",
+      "verdict": "source_not_found",
+      "note": "ynet לא ציינה בין אילו שנים חלה הירידה, ולכן קשה להעריך את קצב השינוי."
+    },
+    {
+      "claim_id": "c7",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "תוכניות הפיתוח בהיקף כ-60 מיליארד שקל, מהן 46 מיליארד מתוקצבים וכ-15 מיליארד בפרויקטים ממשיכים",
+      "verified_source_figure": "דוח תקופתי 2025: מסגרת פיתוח של כ-46 מיליארד שקל לשנים 2021-2025, בנוסף ל-19 מיליארד מהתוכנית הקודמת. הדוח מדצמבר 2025 (עמ' 3): למעלה מ-60 מיליארד.",
+      "verdict": "accurate",
+      "note": "46 המיליארד והסך הכולל נתמכים במסמכים רשמיים. 15 המיליארד לפרויקטים ממשיכים לא אומתו; בדוח התקופתי מופיעים 19 מיליארד לתוכנית הקודמת, וייתכן שמדובר ביתרה. ynet לא ציינה שמסגרת ה-46 מיליארד היא לשנים 2021-2025."
+    },
+    {
+      "claim_id": "c8",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "הרכבת מעסיקה יותר מ-5,000 עובדים",
+      "verified_source_figure": "דוח תקופתי 2025: 5,145 עובדים ב-31.12.2025.",
+      "verdict": "accurate",
+      "note": "תואם."
+    },
+    {
+      "claim_id": "c9",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "בריטניה רשמה עלייה חדה במספר הנסיעות אחרי הרפורמה",
+      "verified_source_figure": "משרד התחבורה הבריטי: מ-735 מיליון נסיעות ב-1994/95 ל-1.65 מיליארד ב-2014/15.",
+      "verdict": "accurate",
+      "note": "העלייה מתועדת. הסמיכות בזמן אינה מוכיחה שהרפורמה גרמה לה; ynet הציגה גם את ביקורת הדוח על הפיצול בבריטניה ואת החזרה החלקית להפעלה ציבורית."
+    }
+  ],
+  "themarker_note": "לא נרשמו טענות ל-TheMarker: בכותרת, בכותרת המשנה ובפתיח הגלויים אין נתונים כמותיים, וגוף הכתבה חסום בתשלום ולא נקרא.",
+  "summary_he": "הדוח הסופי של הצוות לא אותר ברשת, ולכן הנתונים נבדקו מול דוחות הרכבת, דוח ממשלתי קודם מדצמבר 2025 ודיווחים נוספים. הממצא המרכזי נוגע לסובסידיה לנוסע, שלפי ynet עלתה מ-21.6 ל-48.8 שקל: המספרים תואמים לדיווחים על הדוח, אך חלק מהעלייה משקף מעבר של פדיון כרטיסים לדמי ההפעלה, ו-ynet לא הסבירה זאת. נתון הדיוק, 95.7%, הובא בלי שנה, בעוד שב-2025 דווח על 94.05%. נתון הביטולים, 0.57%, רחוק מ-6% בדוח הממשלתי הקודם, והפער לא הוסבר. נתח הנסיעות, 3.5% לעומת 9.4%, סביר אך לא אומת במקור. מתוך תשע טענות של ynet, ארבע מדויקות, שתיים לא מדויקות ולשלוש לא נמצא מקור. ב-TheMarker לא היו נתונים לבדיקה בחלק הגלוי."
+}
