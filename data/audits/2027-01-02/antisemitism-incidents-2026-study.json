@@ -1,0 +1,160 @@
+{
+  "slug": "antisemitism-incidents-2026-study",
+  "date": "2027-01-02",
+  "cluster": [
+    {
+      "outlet": "i24",
+      "rank": 4,
+      "headline": "Antisemitism: incidents worldwide rose by nearly 25% in 2026 - study",
+      "url": "https://www.i24news.tv/en/news/international/artc-antisemitism-incidents-worldwide-rose-by-nearly-25-in-2026-study",
+      "body_ok": 1,
+      "body_note": "Body retrieved, appears complete. Source: Campaign Against Antisemitism (CAM) / its research arm ARC, preliminary annual data published New Year's Eve. Claims: incidents rose ~25% vs 2025; weekly average 161 (~1/hour); final week (Dec 24-31) had 111 incidents (11 fewer than prior week); last 4 weeks totaled 462; final-week regional breakdown Europe 52 (Germany 29), MENA 34, US 6; attribution 45% far-right, ~1/3 radical Islam, 14.4% far-left, remainder unclassified; type breakdown 57 verbal/54 action (45 vandalism, 6 violence/threats, 3 harassment); antisemitic graffiti rose ~40% week-over-week."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found_partial",
+    "status_note": "CAM's public incident dashboard and its 2025 annual report were read. The 2026 preliminary release / final weekly briefing itself (the document carrying 8,374, 111 and 462) was not located on CAM's site; its content is known only through outlets that received it.",
+    "source_name_note": "Correct name: Combat Antisemitism Movement (CAM); research arm: Antisemitism Research Center (ARC). i24 wrote 'Campaign Against Antisemitism (CAM)'. Campaign Against Antisemitism (CAA) is a different, UK-based organization. Attribution error, not a judged data claim.",
+    "queries": [
+      "Combat Antisemitism Movement Antisemitism Research Center ARC 2026 annual data incidents rose 25% weekly average 161",
+      "ARC weekly report antisemitic incidents December 24-31 2026 111 incidents Germany 29 CAM",
+      "התנועה למאבק באנטישמיות CAM נתונים 2026 עלייה 25% אירועים אנטישמיים 161 בשבוע",
+      "Combat Antisemitism Movement 8,374 antisemitic incidents 2026 annual preliminary data",
+      "weekly report December 31 2026 antisemitic incidents 111 far-right 45% vandalism",
+      "CAM 2026 annual antisemitism report 8,346 incidents 6,709 in 2025 violence 66% far-left Europe 4,070",
+      "combatantisemitism.org 2026 annual data report antisemitic incidents 8,346 far-left far-right 2,017",
+      "8,374 תקריות אנטישמיות 2026 וואלה CAM השבוע האחרון 111 תקריות ימין קיצוני",
+      "CAM weekly antisemitism report December 2026 ARC monitored antisemitic incidents worldwide jpost December 13"
+    ],
+    "sources": [
+      {
+        "name": "CAM public incident dashboard (share cards, queried 2027-01-02; live data, counts by date filter)",
+        "url": "https://incidents.combatantisemitism.org/api/og?t=custom&cs=2026-01-01&ce=2026-12-31",
+        "read": true
+      },
+      {
+        "name": "CAM/ARC 2025 annual data report (PDF, 2026-03)",
+        "url": "https://combatantisemitism.org/wp-content/uploads/2026/03/2025CAMannualdatareport.pdf",
+        "read": true
+      },
+      {
+        "name": "CAM-authored weekly report in Jerusalem Post, 2026-12-27 (previous week: 122)",
+        "url": "https://www.jpost.com/diaspora/antisemitism/article-919441",
+        "read": true
+      },
+      {
+        "name": "CAM final weekly briefing / preliminary 2026 release",
+        "url": null,
+        "read": "not located; guessed weekly-report URLs returned 404 and the research page listed weekly reports only through June 2026"
+      },
+      {
+        "name": "Jerusalem Post on the preliminary release (secondary)",
+        "url": "https://www.jpost.com/diaspora/antisemitism/article-920031",
+        "read": "secondary, read"
+      },
+      {
+        "name": "JNS on the preliminary release (secondary)",
+        "url": "https://www.jns.org/news/antisemitism/global-antisemitic-incidents-surge-nearly-25-in-2026-watchdog-says",
+        "read": "secondary, read"
+      },
+      {
+        "name": "Ynetnews on CAM's 2026 annual report: 8,346 incidents, ideology for full year (secondary)",
+        "url": "https://www.ynetnews.com/jewish-world/article/b1q6btqzqe",
+        "read": "secondary, read"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "annual-rise-25pct",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "Antisemitic incidents worldwide rose by nearly 25% in 2026 compared with 2025",
+      "verified_source_figure": "CAM dashboard: 8,378 incidents in 2026 vs 6,730 in 2025 = +24.5%.",
+      "verdict": "accurate",
+      "note": "Matches CAM's current database. Caveats: preliminary data, and the 2025 baseline moved: CAM's own 2025 annual report published 6,819, against which 2026 would be about +22.9%. The article gives neither total. The figure counts incidents recorded by CAM, not all incidents worldwide."
+    },
+    {
+      "claim_id": "weekly-average-161",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "Average of 161 incidents per week, almost one per hour",
+      "verified_source_figure": "CAM dashboard: 8,378 / 52 weeks = about 161 per week, about 23 per day.",
+      "verdict": "accurate",
+      "note": "Consistent with the annual total; 23 a day is just under one per hour."
+    },
+    {
+      "claim_id": "ideology-45pct-far-right",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "45% of 'these incidents' attributed to the far right, about one-third to radical Islam, 14.4% to the far left",
+      "verified_source_figure": "Full year 2026, CAM dashboard: far left 3,535 (42.2%), far right 2,041 (24.4%), Islamist 1,354 (16.2%) of 8,378. Dec 24-31 only: far right 34, Islamist 29, far left 12 of 80 (42.5% / 36.3% / 15%).",
+      "verdict": "misinterpreted",
+      "note": "(Headline scope here means the subheadline.) The percentages describe the final week only; Jerusalem Post and JNS both say so explicitly. i24's subheadline sits directly under the annual headline and says 'these incidents', attaching a one-week split to the whole year. In the annual data the order is reversed: the far left is the largest category and the far right is about 24%. In the body the sentence follows the final-week paragraph, so the scope there is ambiguous rather than plainly wrong."
+    },
+    {
+      "claim_id": "final-week-111",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "The final week, December 24 to 31, saw 111 incidents, 11 fewer than the previous week",
+      "verified_source_figure": "CAM's own previous weekly report: 122 (so 111 would be 11 fewer). Dashboard filtered to Dec 24-31: 80; Dec 17-23: 135.",
+      "verdict": "unsupported",
+      "note": "111 is repeated identically by Jerusalem Post and JNS, so i24 appears to relay CAM's briefing faithfully, but the briefing was not located and the reachable CAM dashboard shows 80 for these dates. A possible reason, not confirmed, is that weekly reports count incidents by when they were logged, or that entries are still being added. Not marked contradicted because the counting bases may differ."
+    },
+    {
+      "claim_id": "last-four-weeks-462",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "The last four weeks of 2026 totaled 462 incidents",
+      "verified_source_figure": "CAM dashboard: 455 for Dec 4-31; 479 for Dec 3-31.",
+      "verdict": "accurate",
+      "note": "Within about 2% of the 28-day count in a live database; exact window boundaries are not stated. Context the article omits: 462 is about 115 a week, well below the 161 annual average."
+    },
+    {
+      "claim_id": "final-week-regions",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "Final week by region: Europe 52 (29 in Germany), Middle East and North Africa 34, United States 6",
+      "verified_source_figure": "CAM dashboard for Dec 24-31: Germany 23, United States 5, out of 80. Europe and MENA totals were not checked on the dashboard.",
+      "verdict": "unsupported",
+      "note": "Same basis gap as the 111 total. Jerusalem Post and JNS report identical figures from CAM's briefing, but no reachable CAM source shows them."
+    },
+    {
+      "claim_id": "final-week-types",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "57 verbal incidents and 54 actions: 45 vandalism, 6 violence or threats, 3 harassment/intimidation/exclusion",
+      "verified_source_figure": "CAM dashboard for Dec 24-31: 43 rhetoric, 37 acts, of which 31 vandalism and 3 violence or threats (remainder 3).",
+      "verdict": "unsupported",
+      "note": "Internally consistent (57+54=111; 45+6+3=54) and identical in Jerusalem Post, but not corroborated by a reachable CAM source. The general pattern (rhetoric slightly ahead, acts mostly vandalism) does hold on the dashboard."
+    },
+    {
+      "claim_id": "graffiti-up-40pct",
+      "scope": [
+        "body"
+      ],
+      "outlet": "i24",
+      "claim_text": "Antisemitic graffiti incidents rose by nearly 40% in December 24-31 compared with the previous week",
+      "verified_source_figure": "CAM dashboard: 30 graffiti incidents for Dec 24-31 vs 41 for Dec 17-23, a decrease of about 27%.",
+      "verdict": "unsupported",
+      "note": "Jerusalem Post carries the same claim from CAM's briefing. The reachable CAM data points the other way, but it may use a different counting basis and the last week may be incomplete, so this is not marked contradicted. The article gives no absolute numbers."
+    }
+  ],
+  "summary_he": "הטעות המהותית ביותר בכתבה היא בכותרת המשנה: הפילוח האידאולוגי (45% ימין קיצוני, כשליש אסלאם רדיקלי, 14.4% שמאל קיצוני) מתייחס לשבוע האחרון של השנה בלבד, אך הוצמד לכותרת על נתוני 2026 כולה. בנתוני השנה המלאה במאגר הציבורי של הארגון התמונה הפוכה: השמאל הקיצוני הוא הקטגוריה הגדולה ביותר (כ-42%), אחריו הימין הקיצוני (כ-24%) והאסלאמיסטים (כ-16%). הכותרת הראשית עצמה מדויקת: במאגר רשומים 8,378 אירועים ב-2026 לעומת 6,730 ב-2025, עלייה של 24.5%. עם זאת, בדוח השנתי ל-2025 פרסם הארגון בסיס גבוה יותר, 6,819 אירועים, ולפיו העלייה היא כ-23%. גם הממוצע של 161 אירועים בשבוע והסכום של 462 אירועים בארבעת השבועות האחרונים תואמים את המאגר בקירוב. לעומת זאת, נתוני השבוע האחרון (111 אירועים, הפילוח לפי אזור ולפי סוג) לא אומתו: המאגר מציג 80 אירועים בלבד לתאריכים 24–31 בדצמבר, ייתכן בשל שיטת ספירה שונה או עדכון חלקי. גם העלייה של כמעט 40% בגרפיטי לא אומתה, ובמאגר נרשמה דווקא ירידה מ-41 ל-30. הנתונים השבועיים מופיעים באופן זהה בג'רוזלם פוסט, ולכן נראה שהכתבה העבירה נאמנה את הודעת הארגון, אך ההודעה המקורית לא אותרה. בנוסף, שם הארגון שגוי בכתבה: מדובר ב-Combat Antisemitism Movement ולא ב-Campaign Against Antisemitism, שהוא ארגון בריטי אחר."
+}

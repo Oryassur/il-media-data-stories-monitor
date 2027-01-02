@@ -1,0 +1,294 @@
+{
+  "slug": "vc-industry-survey-2026",
+  "date": "2027-01-02",
+  "cluster": [
+    {
+      "outlet": "themarker",
+      "rank": 14,
+      "headline": "משקיעות מהר יותר ופחות עוזרות ליזמים: השינוי של תעשיית ההון סיכון",
+      "url": "https://www.themarker.com/d-academy/2026-12-31/ty-article-magazine/000001a2-bcd3-da91-afeb-fcdf173a0000",
+      "body_ok": 1,
+      "body_note": "Body retrieved, appears complete (article itself not subscriber-walled; only print/reader-mode features are). Source: unpublished/non-peer-reviewed December-2026 working paper by Gompers (Harvard), Gornall (Columbia), Kaplan (Chicago), Strebulaev (Stanford), repeating a 2016 survey of VC investors -- 1,234 responses from 1,076 funds (3.7% response rate), 103 funds answered both rounds. Article cites dozens of figures comparing 2016 vs now: deal speed, diligence hours, board-approval requirements, portfolio involvement, valuation methodology, AI-overvaluation views, liquidity outlook, plus separate NVCA/industry figures (AUM, unicorn counts, Series A size, fundraising decline, IPO counts) not attributed to the survey itself."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "note": "Primary source is NBER Working Paper 36114 (December 2026), read in full text from the PDF. The NVCA 2026 Yearbook PDF was text-searched for the cited figures, not read end to end. Article body read in full.",
+    "queries": [
+      "Gompers Gornall Kaplan Strebulaev 2026 working paper venture capitalists survey decade later \"1,234\" responses how venture capital decisions changed",
+      "Gompers Gornall Kaplan Strebulaev \"How Have Venture Capitalists\" OR \"How Do Venture Capitalists Make Decisions\" ten years later December 2026 NBER SSRN",
+      "NVCA 2026 Yearbook US venture capital AUM $1.38 trillion 2025 fundraising $67 billion VC-backed IPOs 49 2022 $223 billion",
+      "Will Gornall Columbia Business School OR \"University of British Columbia\" finance professor 2026",
+      "\"Gornall\" Columbia Business School visiting associate professor finance venture capital \"Columbia\" willgornall.com"
+    ],
+    "sources": [
+      {
+        "name": "Gompers, Gornall, Kaplan & Strebulaev, 'How Do Venture Capitalists Make Decisions? Ten Years Later', NBER WP 36114, Dec 2026",
+        "url": "https://www.nber.org/system/files/working_papers/w36114/w36114.pdf",
+        "read": true
+      },
+      {
+        "name": "NVCA 2026 Yearbook (data by PitchBook)",
+        "url": "https://nvca.org/wp-content/uploads/2026/04/NVCA-2026-Yearbook-4.9.26.pdf",
+        "read": "text-searched for the cited figures only"
+      },
+      {
+        "name": "UBC Sauder faculty page, Will Gornall",
+        "url": "https://www.sauder.ubc.ca/people/will-gornall",
+        "read": true
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "headline-faster-less-help",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "משקיעות מהר יותר ופחות עוזרות ליזמים: השינוי של תעשיית ההון סיכון",
+      "verified_source_figure": "Paper: 'VC investing has become faster and less hands-on' (intro); 'faster and more hands-off' (conclusion). Days to close 83→55; hours with portfolio companies 18.3→13.0. Value-add: strategic guidance 87→70%, operational 65→52%, hiring employees 46→35%, hiring board members 58→27%, customers 69→62%; connecting to investors 72→70% (not significant).",
+      "verdict": "accurate",
+      "note": "The headline closely tracks the authors' own summary, so it is not a cherry-pick. The body discloses that only 30 of 61 measures changed significantly. Nuances: help connecting to future investors did not change (omitted by the article), and within the repeat firms help hiring employees (+1.3) and connecting customers (+0.6) did not fall."
+    },
+    {
+      "claim_id": "sample-and-response-rate",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "1,234 משקיעים מ-1,076 קרנות, בארה\"ב ומחוצה לה; שיעור מענה 3.7%",
+      "verified_source_figure": "1,234 institutional VCs at 1,076 firms; 39% of VCs outside the US. The 3.7% rate is 1,683 total responses out of 46,093 people contacted (6.2% in 2016).",
+      "verdict": "accurate",
+      "note": "The 3.7% refers to all 1,683 responses, before 449 non-institutional respondents were excluded, not to the 1,234. The article does not explain this, but discloses the low rate as a limitation."
+    },
+    {
+      "claim_id": "early-stage-share",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "שיעור הקרנות שמשקיעות רק בשלבים מוקדמים גדל מ-36% ל-58%",
+      "verified_source_figure": "36% (2016) → 58% (624 of 1,076 firms, 2026)",
+      "verdict": "accurate",
+      "note": "Presented, correctly, as a change in sample composition."
+    },
+    {
+      "claim_id": "61-metrics-30-significant-panel-80",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "מתוך 61 מדדים ב-30 נמצאו שינויים מובהקים; בקרב 103 הקרנות שהשתתפו בשני הסקרים עוצמת השינוי כ-80% בממוצע מהמדגם המלא",
+      "verified_source_figure": "30 of 61 significant after Benjamini-Hochberg correction; within-firm changes average 80% of full-sample differences across those 30; 103 repeat firms.",
+      "verdict": "accurate",
+      "note": "The average hides wide variation (Appendix Table 2): help hiring board members 34%, target stake 53%, strategic guidance 58%, weekly interaction 58%, versus days to close 112% and unanimity 100%. The 'faster' finding therefore replicates within firms more strongly than much of the 'helping less' finding. The article correctly says the group is small, non-random and did not all answer every question."
+    },
+    {
+      "claim_id": "days-to-close",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "זמן סגירת עסקה ירד בממוצע מ-83 יום ל-55",
+      "verified_source_figure": "83 → 55 days on average (significant at 1%); -26.4 days within repeat firms (67 firms)",
+      "verdict": "accurate",
+      "note": "The strongest support for 'faster'."
+    },
+    {
+      "claim_id": "days-to-close-subgroups",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "49 יום בקרנות המשקיעות ב-AI לעומת 74 ביתר הקרנות; 24 יום בקרנות מ-100 המובילות",
+      "verified_source_figure": "49 vs 74 days; Top-100 (Jackson-Strebulaev Venture Ranking) 24 days vs 56 for others",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_id": "diligence-hours-references",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "שעות בדיקת נאותות ירדו מ-118 ל-70, ושיחות עם ממליצים מעשר לשבע; ירידת השעות לא מובהקת בקרב המשיבים לשני הסקרים",
+      "verified_source_figure": "118 → 70 hours; 10 → 7 references. Within repeat firms: hours -7.8 (not significant, 49 firms), references -3.0 (significant at 1%).",
+      "verdict": "accurate",
+      "note": "The article discloses the non-significance, though not that the within-firm drop was only about 8 hours versus 48 in the full sample."
+    },
+    {
+      "claim_id": "unanimous-approval",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "שיעור הקרנות שדורשות הסכמה פה אחד ירד מ-49% ל-31%",
+      "verified_source_figure": "49% → 31%; -17.2 points within repeat firms",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_id": "deals-and-term-sheets",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "מספר העסקות החציוני בשנה ירד מארבע לשלוש; הצעות השקעה לעסקה 1.4→1.2, ללא ירידה בממוצע בקרב המשיבים לשני הסקרים",
+      "verified_source_figure": "Median deals per year 4 → 3; median term sheets per closed deal 1.4 → 1.2; the mean did not fall within repeat firms",
+      "verdict": "accurate",
+      "note": "The reading that final-stage competition has not increased is also the authors'."
+    },
+    {
+      "claim_id": "weekly-support-hours",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "שעות שבועיות לליווי חברות הפורטפוליו ירדו מ-18.3 ל-13",
+      "verified_source_figure": "18.3 → 13.0 hours (-29%); -4.6 hours within repeat firms (significant at 1%)",
+      "verdict": "accurate",
+      "note": "A core support for 'helping less', and it holds within firms."
+    },
+    {
+      "claim_id": "weekly-contact-first-six-months",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "קשר עם ההנהלה לפחות פעם בשבוע בחצי השנה הראשונה ירד מ-62% ל-33%",
+      "verified_source_figure": "61.7% → 33.0%, interaction with a typical portfolio company's management in the first six months after investment (Table 17)",
+      "verdict": "accurate",
+      "note": "Within repeat firms the change was about 58% of the full-sample change, a caveat the article omits for this measure."
+    },
+    {
+      "claim_id": "strategic-advice-and-director-hiring",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "ייעוץ אסטרטגי ירד מ-87% ל-70% מהחברות; סיוע בגיוס דירקטורים מ-58% ל-27%, אך רק כ-11 נקודות בקרב הקרנות שהשתתפו בשני הסקרים",
+      "verified_source_figure": "Strategic guidance 87% → 70% of portfolio companies (-9.6 points within repeat firms); hire board members 58% → 27% (-10.6 points within repeat firms, 49 firms)",
+      "verdict": "accurate",
+      "note": "In the article the 11-point panel figure follows the director-hiring sentence and matches the source for that measure. The percentages are shares of portfolio companies, not of funds, and the article words this correctly."
+    },
+    {
+      "claim_id": "large-vs-small-funds",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "קרנות מעל 100 מיליון דולר: ייעוץ אסטרטגי 75% מול 66%, סיוע בגיוס עובדים 40% מול 30%; לפני עשור השיעורים היו דומים",
+      "verified_source_figure": "75% vs 66%; 40% vs 30%; subsamples split at $100M; in 2016 smaller firms provided these 'about as widely as larger firms'",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_id": "target-ownership-stake",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "יעד האחזקה הממוצע ירד מ-23% ל-13%",
+      "verified_source_figure": "23% → 13% full sample; only -5.5 points within repeat firms (significant at 1%)",
+      "verdict": "accurate",
+      "note": "Correct full-sample figure, but the article omits that the within-firm decline is only a little more than half as large, although it gives such caveats for other measures."
+    },
+    {
+      "claim_id": "valuation-methods",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "55% קובעים שווי לפי סכום השקעה ויעד אחזקה (60% מוקדם, 20% מאוחר); 80% חברות דומות; 70% מכפילים; שליש לא עורכים תחזיות תזרים לעומת חמישית",
+      "verified_source_figure": "55% (60% early, 20% late; 49% in 2016); comparable companies important to 80%; sales/earnings multiples 70%; do not forecast cash flows 33% vs 20% in 2016 (+7.6 points within repeat firms, not significant)",
+      "verdict": "accurate",
+      "note": "The article itself notes the forecasting rise was not significant among repeat firms."
+    },
+    {
+      "claim_id": "team-and-gut",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "95% מייחסים חשיבות לצוות ההנהלה, מחצית רואים בו הגורם החשוב ביותר; 41% מחליטים לעתים קרובות לפי תחושת בטן",
+      "verified_source_figure": "Team important 95%, most important 50%; 'often make gut investment decisions' 41% (44% in 2016, difference not significant)",
+      "verdict": "accurate",
+      "note": "The questionnaire item is narrower: gut decisions when meeting the management team for the first time. The article follows the paper's own shorthand."
+    },
+    {
+      "claim_id": "ai-overvaluation",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "כ-87% סבורים ש-AI מתומחרת ביתר, כ-60% באופן משמעותי; 85% מושקעים; 88% מהמושקעים סבורים כך; לפני עשור מעל 90% לגבי חדי-קרן וכמעט 40% השקיעו בהם",
+      "verified_source_figure": "87% overvalued (60% significantly, 26% slightly); 85% invest personally or through a fund; 88% of AI investors vs 83% of non-investors; 2016: over 90% on unicorns, just under 40% had invested",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_id": "liquidity-and-secondaries",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "86% רואים בנזילות אתגר חשוב לחמש השנים הקרובות; 49% מהקרנות מכרו אחזקה לקרן סקנדרי או לצד שלישי בחמש השנים האחרונות",
+      "verified_source_figure": "86%; 48.6% (reported as 49%)",
+      "verdict": "accurate",
+      "note": "Both questions were new in 2026, so they have no 2016 comparison; the article claims none."
+    },
+    {
+      "claim_id": "expected-outperformance",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "87% מצפים שהשקעותיהם יכו את שוק המניות בעשר שנים (93% לפני עשור); 60% לגבי התעשייה כולה (71%)",
+      "verified_source_figure": "87% vs 93%; 60% vs 71%; the questionnaire asks about the next ten years",
+      "verdict": "accurate",
+      "note": ""
+    },
+    {
+      "claim_id": "industry-context-figures",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "נכסים מנוהלים בארה\"ב 364 מיליארד→1.38 טריליון דולר; חדי-קרן 104→859; סבב A חציוני 4.1→15 מיליון דולר; הנפקות מגובות הון סיכון 85→49",
+      "verified_source_figure": "NVCA 2026 Yearbook: AUM $364B → $1,376.99B; unicorns 104 → 859; median Series A $4.1M → $15.0M; VC-backed IPOs 85 (2015) → 49 (2025)",
+      "verdict": "accurate",
+      "note": "Not survey findings: industry data quoted in the paper's introduction and confirmed in the NVCA Yearbook. The IPO series is volatile (198 in 2021, 42 in 2022, 44 in 2024), so 2025 is a slight rise on recent years."
+    },
+    {
+      "claim_id": "fundraising-decline",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "גיוסי קרנות הון הסיכון בארה\"ב ירדו בכ-70%, מ-223 מיליארד דולר ב-2022 ל-67 מיליארד ב-2025",
+      "verified_source_figure": "NVCA 2026 Yearbook: $222.7B (2022) → $67.0B (2025), a 69.9% fall",
+      "verdict": "accurate",
+      "note": "Correctly attributed to NVCA via the paper. 2022 was the series peak; against 2015 ($45.5B) 2025 is higher."
+    },
+    {
+      "claim_id": "gornall-affiliation",
+      "scope": [
+        "body"
+      ],
+      "outlet": "themarker",
+      "claim_text": "וויל גורנל (קולומביה)",
+      "verified_source_figure": "Paper and UBC Sauder faculty page: University of British Columbia, Canada",
+      "verdict": "contradicted",
+      "in_scope": false,
+      "in_scope_note": "Bibliographic detail (a co-author's academic affiliation), not a data/analysis claim per the auditable-claim scope rule -- excluded from this story's worst-verdict pill and from red-flag triggering, but kept here for transparency.",
+      "note": "Probably a confusion of the University of British Columbia with Columbia University in New York. No Columbia University affiliation was found. Factual slip with no effect on the findings."
+    }
+  ],
+  "summary_he": "הטעות היחידה שנמצאה בכתבה שולית: היא משייכת את החוקר וויל גורנל ל\"קולומביה\", אך לפי המאמר ולפי אתר האוניברסיטה הוא חבר סגל באוניברסיטת בריטיש קולומביה שבקנדה. המקור הראשוני אותר ונקרא: נייר עבודה 36114 של NBER מדצמבר 2026. כל נתוני הסקר שנבדקו תואמים אותו. הכותרת \"משקיעות מהר יותר ופחות עוזרות ליזמים\" משקפת היטב את ניסוח החוקרים עצמם, שלפיו ההשקעה נעשתה \"מהירה יותר ופחות מעורבת\". הכתבה גם מציינת שרק 30 מ-61 המדדים השתנו באופן מובהק, ומפרטת את מגבלות הסקר. עם זאת, הממוצע של כ-80% בקרב הקרנות שהשיבו לשני הסקרים מסתיר פערים: קיצור זמן הסגירה נשמר אצלן במלואו, אך הירידה בסיוע בגיוס דירקטורים הייתה רק כשליש מזו שבמדגם המלא. יעד האחזקה ירד אצלן ב-5.5 נקודות האחוז בלבד, לעומת כעשר נקודות במדגם המלא, והכתבה אינה מציינת זאת. היא גם אינה מציינת שהסיוע בחיבור למשקיעים בסבבים הבאים כמעט לא השתנה (72% לעומת 70%). נתוני הרקע על נכסים מנוהלים, חדי-קרן, סבבי A, הנפקות וגיוסים אינם ממצאי הסקר, והם אומתו מול השנתון של איגוד קרנות ההון סיכון האמריקאי (NVCA) לשנת 2026."
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "idf-terror-attacks-vs-settler-violence",
+  "date": "2027-01-02",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 13,
+      "headline": "צה\"ל התגאה בירידה במספר הפיגועים בגדה, אך התעלם מהטרור היהודי",
+      "url": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd8f-de77-a7e7-ffbf3c510000",
+      "body_ok": 1,
+      "body_note": "Paywalled beyond lead paragraphs. Lead carries: IDF spokesperson (evening of Jan 1, 2027) published Judea & Samaria Division year-in-review data, said Palestinian-attack count was 'the lowest since 2011' without giving the actual number. Article says this omitted settler violence, which it says rose markedly: OCHA recorded 2,600+ settler-violence incidents this year (7+/day average); an unnamed security source gave lower figures than OCHA but still ~40% higher than 2025. Also notes (not a data claim) that the State Attorney's High Court department head said part of West Bank nationalist crime meets the legal definition of terrorism."
+    }
+  ],
+  "primary_source_search": {
+    "status": "partial: הודעת דובר צה\"ל המקורית לא אותרה באתר צה\"ל; תוכנה אומת דרך כמה כלי תקשורת שפרסמו אותה. דוחות המצב של OCHA נקראו ישירות, אך הסך השנתי (2,650+) נמסר בתדרוך דובר האו\"ם ונקרא דרך דיווחי תקשורת. נתוני מערכת הביטחון על פשיעה לאומנית ידועים רק מדיווחי תקשורת",
+    "queries": [
+      "אוגדת יהודה ושומרון סיכום שנת 2026 מספר הפיגועים הנמוך ביותר מאז 2011 דובר צה\"ל",
+      "IDF Judea and Samaria Division 2026 summary number of terror attacks lowest since 2011 West Bank",
+      "OCHA West Bank settler attacks 2026 total more than 2,600 incidents",
+      "settler violence nationalist crime 2026 compared to 2025 increase percent IDF Shin Bet data year end",
+      "פשיעה לאומנית 2026 עלייה לעומת 2025 נתונים גורם ביטחוני",
+      "צה\"ל סיכום שנה 2026 אוגדת איו\"ש 30 פיגועים 57 ב-2025 מאז 2011 אתר צה\"ל idf.il",
+      "OCHA statement December 2026 West Bank settler attacks average per day 2025 total",
+      "Farhan Haq OCHA 2,650 settler attacks 2026 West Bank noon briefing",
+      "OCHA 1,836 settler attacks 2025 West Bank average five per day",
+      "Shin Bet annual terror attacks West Bank by year 2012-2021",
+      "מספר פיגועים ביהודה ושומרון לפי שנה 2011-2026 נתוני צה\"ל שב\"כ"
+    ],
+    "sources": [
+      {
+        "name": "הארץ, 1.1.2027 - הכתבה הנבדקת",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd8f-de77-a7e7-ffbf3c510000",
+        "read": "partial: חומת תשלום, רק הפתיח"
+      },
+      {
+        "name": "Haaretz English, 1.1.2027 - הגרסה האנגלית",
+        "url": "https://www.haaretz.com/west-bank/2027-01-01/ty-article/.premium/idf-touts-west-bank-terror-decline-in-2026-while-ignoring-settler-attacks/000001a2-d0c9-d295-a7ef-dec96de60000",
+        "read": "partial: כותרות משנה ופתיח"
+      },
+      {
+        "name": "Jerusalem Post, 31.12.2026 - נתוני צה\"ל: 30 פיגועים ב-2026, 57 ב-2025, 50 ב-2020, 48 ב-2019",
+        "url": "https://www.jpost.com/israel-news/defense-news/article-920008",
+        "read": true
+      },
+      {
+        "name": "סרוגים, 31.12.2026 - הודעת אוגדת איו\"ש",
+        "url": "https://www.srugim.co.il/101020674-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%90%D7%95%D7%92%D7%93%D7%AA-%D7%90%D7%99%D7%95%D7%A9-%D7%94%D7%9B%D7%99-%D7%9E%D7%A2%D7%98-%D7%A4%D7%99%D7%92%D7%95%D7%A2%D7%99%D7%9D-%D7%9E%D7%90%D7%96",
+        "read": true
+      },
+      {
+        "name": "ynet - סיכום צה\"ל ביו\"ש 2026",
+        "url": "https://www.ynet.co.il/news/article/rk1vmgvzqg",
+        "read": true
+      },
+      {
+        "name": "JNS, 31.12.2026",
+        "url": "https://www.jns.org/news/israel-news/judea-and-samaria-terror-at-15-year-low-idf-says-in-end-of-year-summary",
+        "read": true
+      },
+      {
+        "name": "כיכר השבת, 31.12.2026",
+        "url": "https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
+        "read": true
+      },
+      {
+        "name": "JDN - נתוני פיקוד המרכז: 57 פיגועי ירי, דריסה ודקירה ב-2025",
+        "url": "https://www.jdn.co.il/news/2677074/",
+        "read": true
+      },
+      {
+        "name": "מרכז המידע למודיעין ולטרור, יולי 2026 - הגדרת \"פיגועים משמעותיים\"",
+        "url": "https://www.terrorism-info.org.il/app/uploads/2026/08/H_127_26.pdf",
+        "read": "partial: פרק הפיגועים ביו\"ש"
+      },
+      {
+        "name": "המרכז הירושלמי לענייני חוץ וביטחון - ספירה רחבה: 2,623 פיגועים עד סוף אוגוסט 2026",
+        "url": "https://he.jcfa.org/pa-funding-west-bank-terror-attacks/",
+        "read": true
+      },
+      {
+        "name": "ynet, 2022 - נתוני שב\"כ: 1,570 פיגועים ביו\"ש ב-2021",
+        "url": "https://www.ynet.co.il/news/article/hjrt30uti",
+        "read": true
+      },
+      {
+        "name": "OCHA, דוח מצב 22.10.2026 - 2,159 תקיפות, 7.4 ביום לעומת 5 ביום ב-2025",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-22-october-2026",
+        "read": true
+      },
+      {
+        "name": "OCHA, דוח מצב 31.12.2026 - 1,119 תקיפות בין 1.9 ל-28.12; אין סך שנתי",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+        "read": true
+      },
+      {
+        "name": "OCHA, אינפוגרפיקה 21.10.2026 - 1,836 תקיפות ב-2025",
+        "url": "https://www.ochaopt.org/sites/default/files/West%20Bank_info-graphic_21_October_2026_version_3.pdf",
+        "read": "לא נפתח; הנתון מתקציר חיפוש"
+      },
+      {
+        "name": "Daily Sabah, 24.12.2026 - דובר האו\"ם פרחאן חק: יותר מ-2,650 תקיפות",
+        "url": "https://www.dailysabah.com/world/mid-east/west-bank-sees-record-high-israeli-settler-attacks-in-2026-un",
+        "read": true
+      },
+      {
+        "name": "Clash Report - יותר מ-2,650 ב-2026 מול 1,836 ב-2025",
+        "url": "https://clashreport.com/world/articles/west-bank-settler-attacks-hit-record-high-in-2026-u-n-says-gjedpqwnylq",
+        "read": true
+      },
+      {
+        "name": "וואלה, 24.11.2026 - נתונים פנימיים של צה\"ל: כ-1,200 אירועי פשיעה לאומנית מול 845 ב-2025",
+        "url": "https://www.walla.co.il/news/military/383962791",
+        "read": true
+      },
+      {
+        "name": "Jerusalem Post, 24.11.2026 - אותם נתונים",
+        "url": "https://www.jpost.com/israel-news/defense-news/article-915926",
+        "read": true
+      },
+      {
+        "name": "Fox News, 10.12.2026 - גורם בצה\"ל: 1,215 אירועי פשיעה לאומנית עד כה מול כ-810 ב-2025; 1,096 אירועי טרור פלסטיני מול 1,075",
+        "url": "https://www.foxnews.com/world/huckabee-presses-israel-settler-violence-warns-distorted-figures-democrats-ramp-up-scrutiny",
+        "read": true
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "idf-selective-framing-palestinian-vs-settler",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "צה\"ל הציג את הירידה במספר הפיגועים בגדה אך לא הזכיר את העלייה באלימות המתנחלים",
+      "verified_source_figure": "צה\"ל: 30 פיגועים ב-2026 מול 57 ב-2025 (כ-47%-). באותה תקופה: OCHA - יותר מ-2,650 תקיפות מתנחלים מול 1,836 (כ-44%+); נתונים פנימיים של צה\"ל - כ-1,200 אירועי פשיעה לאומנית עד נובמבר מול 845 בכל 2025 (כ-42%+)",
+      "verdict": "cherry_picked",
+      "note": "פסק הדין מתייחס להצגת הנתונים של צה\"ל, לא לדיווח של הארץ, שטענתו נתמכת. סרוגים, ynet ו-JNS, שפרסמו את ההודעה, אינם מזכירים בה אלימות מתנחלים, אף שבידי צה\"ל היו נתונים על עלייה חדה. שני המדדים סופרים תופעות שונות, ולכן העלייה אינה סותרת את נתון הפיגועים; הבעיה היא ההשמטה. ההודעה המקורית לא אותרה, ולכן ההשמטה נבדקה דרך הדיווחים עליה. גם בצד הפלסטיני הבחירה במדד משנה: לפי גורם בצה\"ל (Fox News), הספירה הרחבה הכוללת אירועי חיכוך כמעט לא השתנתה, 1,096 ב-2026 (עד תחילת דצמבר) מול 1,075 ב-2025."
+    },
+    {
+      "claim_id": "idf-attacks-lowest-since-2011",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "דובר צה\"ל: מספר הפיגועים באזור היה הנמוך ביותר מאז 2011",
+      "verified_source_figure": "30 פיגועים ב-2026 לפי צה\"ל, מול 57 ב-2025, 50 ב-2020 ו-48 ב-2019. ספירה רחבה: 2,623 פיגועים בינואר-אוגוסט 2026, מול 1,570 בכל 2021 לפי שב\"כ",
+      "verdict": "imprecise",
+      "note": "הציטוט מדויק והנתון מתיישב עם שנות ההשוואה שנמצאו, אך לא נמצאה סדרה מלאה ל-2011-2018 ולכן השיא לא אומת באופן עצמאי. ההודעה, כפי שדווחה, אינה מגדירה \"פיגוע\". נתון 2025 (57) הוגדר בפיקוד המרכז כפיגועי ירי, דריסה ודקירה, ומרכז המידע למודיעין ולטרור מחריג מ\"פיגועים משמעותיים\" יידוי אבנים ובקבוקי תבערה; סביר שגם ה-30 נספרו כך, אך הדבר לא אושר. בספירה הרחבה 2026 אינה השנה הנמוכה ביותר, בכפוף לכך שהמקורות שונים ואולי גם שיטת הספירה. הארץ, בחלק הגלוי, אינו מוסר את המספר או את ההגדרה. יש גם סתירות בין כלי התקשורת בשיוך נתוני 2022-2024 לשנים, שאינן משנות את נתון 2026."
+    },
+    {
+      "claim_id": "ocha-2600-settler-incidents",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "OCHA תיעד יותר מ-2,600 מקרי אלימות מתנחלים בשנה החולפת",
+      "verified_source_figure": "יותר מ-2,650 תקיפות שגרמו לנפגעים או לנזק לרכוש, עד אמצע דצמבר 2026 (דובר האו\"ם, 23.12.2026)",
+      "verdict": "accurate",
+      "note": "הנתון של הארץ נמוך מעט מהעדכון האחרון, ו\"יותר מ-2,600\" נכון. הספירה של OCHA כוללת רק תקיפות שגרמו לנפגעים או לנזק, ואינה סופית לשנה כולה. דיווח אחד (Palinfo) ייחס לתקיפות עלייה של 79%, אך לפי Daily Sabah ה-79% מתייחסים לעקורים."
+    },
+    {
+      "claim_id": "ocha-seven-per-day",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "יותר משבע תקיפות בממוצע ביום",
+      "verified_source_figure": "7.4 ביום עד אמצע אוקטובר 2026, מול 5 ביום ב-2025 (OCHA). חישוב: 2,650 חלקי 365 = 7.3",
+      "verdict": "accurate",
+      "note": "נקרא ישירות בדוח OCHA מ-22.10.2026 ומתיישב עם הסך השנתי."
+    },
+    {
+      "claim_id": "security-source-40pct-rise",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "מקור ביטחוני: נתונים נמוכים מאלה של OCHA, אך עלייה של כ-40% בתקריות לעומת 2025",
+      "verified_source_figure": "כ-1,200 אירועים עד נובמבר 2026 מול 845 בכל 2025, כ-42%+ (נתונים פנימיים של צה\"ל, וואלה ו-JPost). לפי Fox News: 1,215 מול כ-810, כ-50%+",
+      "verdict": "accurate",
+      "note": "המקור עצמו אנונימי ולא ניתן לאימות ישיר, אך נתונים צבאיים שפורסמו בנפרד תומכים הן בסדר הגודל והן בכך שהמספרים נמוכים מ-OCHA. ההשוואה שפורסמה היא של כ-11 חודשים מול שנה מלאה, ולכן העלייה השנתית הסופית כנראה גבוהה מ-40%. ההבדל מ-OCHA עשוי לנבוע מהגדרות ומשיטת תיעוד שונות."
+    }
+  ],
+  "summary_he": "הממצא המרכזי נוגע להצגת הנתונים של צה\"ל, ולא לטעות של הארץ: צה\"ל הבליט את הירידה בפיגועים הפלסטיניים, ולפי הדיווחים על ההודעה לא הזכיר את העלייה החדה באלימות המתנחלים באותו אזור ובאותה שנה. הארץ לא מסר בחלק הגלוי של הכתבה את מספר הפיגועים; לפי נתוני צה\"ל שפורסמו בג'רוזלם פוסט מדובר ב-30 פיגועים ב-2026, לעומת 57 ב-2025. הקביעה \"הנמוך ביותר מאז 2011\" אינה מדויקת דיה, משום שההגדרה של \"פיגוע\" לא צוינה. נראה שהיא מתייחסת לפיגועי ירי, דקירה ודריסה בלבד, בלי יידוי אבנים ובקבוקי תבערה. בספירה רחבה יותר נרשמו 2,623 פיגועים רק עד סוף אוגוסט 2026, יותר מ-1,570 שספר השב\"כ בכל 2021. נתוני OCHA שהביא הארץ נכונים: האו\"ם דיווח על יותר מ-2,650 תקיפות מתנחלים עד אמצע דצמבר, ועל ממוצע של 7.4 ביום עד אמצע אוקטובר, לעומת 5 ביום ב-2025. גם העלייה של כ-40% שמסר המקור הביטחוני נתמכת בנתונים פנימיים של צה\"ל: כ-1,200 אירועים עד נובמבר, לעומת 845 בכל 2025. שני המדדים סופרים תופעות שונות, ולכן העלייה באלימות המתנחלים אינה מפריכה את נתון הפיגועים, אלא מראה מה הושמט. הודעת צה\"ל המקורית לא אותרה, והבדיקה נשענת על הדיווחים עליה."
+}

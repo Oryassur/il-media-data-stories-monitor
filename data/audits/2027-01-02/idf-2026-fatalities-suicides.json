@@ -1,0 +1,232 @@
+{
+  "slug": "idf-2026-fatalities-suicides",
+  "date": "2027-01-02",
+  "cluster": [
+    {
+      "outlet": "haaretz",
+      "rank": 11,
+      "headline": "צה\"ל: 113 חיילים נהרגו ב־2026, מגמת העלייה במספר המתאבדים נמשכת",
+      "url": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd6e-de77-a7e7-ffff136a0000",
+      "body_ok": 1,
+      "body_note": "Paywalled beyond the lead paragraphs, but lead itself (by Yaniv Kubovich) carries the core figures: 113 soldiers killed in 2026 vs 152 (2025) and 368 (2024); 50 killed in operational activity (38 Lebanon, 4 Gaza); 26 suicides in 2026, 'highest since 2010' (28 in 2010), sixth consecutive year of increase, prior years cited: 2025=22, 2024=21, 2023=17 (7 post-Oct.7), 2022=14 (pre-war). Source: official IDF year-end data published 1.1.2027."
+    },
+    {
+      "outlet": "ynet",
+      "rank": 17,
+      "headline": "113 חללים ב-2026: הנתונים הקשים - ואיך בצה\"ל מנסים לשנות את התמונה",
+      "url": "https://www.ynet.co.il/news/article/yokra15008564",
+      "body_ok": 1,
+      "body_note": "Body retrieved (no JSON-LD articleBody found, but page text readable). Adds: total fatalities by year 2023=562, 2024=368, 2025=152, 2026=113; suicide breakdown by status 16 conscripts/7 reservists/3 career soldiers; mental-health support infrastructure (~400 standing + 800 reserve mental-health officers, ~1,300 preparedness sessions); post-discharge review figures (24 cases reviewed, military framework applied in 13, Defense Ministry recognized 5); named programs Pakal, Ma'agal HaSherut, an AI conversation simulator."
+    }
+  ],
+  "primary_source_search": {
+    "status": "found",
+    "queries": [
+      "נתוני צה\"ל 2026 חללים 113 התאבדויות 26 חיילים סיכום שנה",
+      "IDF 2026 annual data 113 soldiers died 26 suicides highest since 2010 January 2027",
+      "מספר המתאבדים בצה\"ל לפי שנים 2010 28 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 מרכז המחקר והמידע כנסת",
+      "IDF suicides per year 2019 2020 2021 2022 2023 2024 2025 annual casualty figures 11 suicides 2021 9 suicides 2020",
+      "צה\"ל נתוני חללים 2020 התאבדויות 9 חיילים לעומת 12 ב-2019 הנתון הנמוך",
+      "IDF 2020 annual report soldiers died 28 deaths nine suicides compared to 2019 twelve suicides",
+      "IDF suicides 2011 21 2012 14 2013 7 2014 15 2015 15 2016 15 2017 16 2018 9 soldiers suicide annual statistics",
+      "idf.il דובר צה\"ל נתוני חללים ונפגעים שנת 2026 אגף כוח האדם הודעה רשמית אובדנות",
+      "IDF soldier suicides 2012 14 2013 seven 2014 15 2015 number decline year",
+      "IDF casualty figures 558 soldiers killed 2023 363 in 2024 annual data total 2022 44 suicides 17",
+      "17 IDF suicides in 2023 ten before October 7 seven after war began 2023 soldiers suicide IDF data"
+    ],
+    "sources": [
+      {
+        "name": "צה\"ל - \"סיכום נתוני נפגעים 2026\" (7-page IDF slide deck, PDF created 31.12.2026; copy hosted on mako CDN, linked from ha-makom, not on an idf.il domain)",
+        "url": "https://img.mako.co.il/2026/12/31/0978ecad-7982-40f4-9288-8f26d57bba94.pdf",
+        "read": true
+      },
+      {
+        "name": "mako/N12 coverage of the same release",
+        "url": "https://www.mako.co.il/news-military/2027_q1/Article-e211b993f6ec2a1034.htm",
+        "read": true
+      },
+      {
+        "name": "המקום הכי חם בגיהנום - coverage, links the PDF",
+        "url": "https://www.ha-makom.co.il/idf-suicides-2026/",
+        "read": true
+      },
+      {
+        "name": "emess - coverage",
+        "url": "https://www.emess.co.il/radio/1994984",
+        "read": true
+      },
+      {
+        "name": "Jerusalem Post - IDF suicides 2005-2021 by year",
+        "url": "https://www.jpost.com/israel-news/article-692212",
+        "read": true
+      },
+      {
+        "name": "ynetnews - 2020 IDF data (28 deaths, 9 suicides)",
+        "url": "https://www.ynetnews.com/article/r1nDt8k0P",
+        "read": true
+      },
+      {
+        "name": "Times of Israel - 2024 IDF data: 2023 suicides split 10 before / 7 after Oct 7",
+        "url": "https://www.timesofisrael.com/idf-suicide-rate-rises-amid-ongoing-war-and-mass-reservist-call-ups/",
+        "read": "search excerpt only"
+      },
+      {
+        "name": "IDF - Summary of IDF Casualties Over the Past Two Years (Jan 2025): 2023=558, 2024=363, 2022=44 as first published",
+        "url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/january-25-pr/summary-of-idf-casualties-over-the-past-two-years",
+        "read": "search excerpt only; page fetch returned empty"
+      },
+      {
+        "name": "Israel Hayom - 2026 suicide data",
+        "url": "https://www.israelhayom.co.il/news/defense/article/22187586",
+        "read": "no - HTTP 403"
+      },
+      {
+        "name": "Makor Rishon - 2026 suicide data",
+        "url": "https://www.makorrishon.co.il/news/defence/article/412058",
+        "read": "no - HTTP 403"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "haaretz-113-killed",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "113 חיילים נהרגו ב-2026",
+      "verified_source_figure": "IDF PDF p.2: 113 total fatalities ('חללים') = 50 operational + 19 illness + 26 under investigation (suspected suicide) + 18 accidents (13 civilian road, 5 other).",
+      "verdict": "imprecise",
+      "note": "The number is exact, but 'נהרגו' (killed) is applied to an all-cause death count; 19 died of illness and 26 are suspected suicides. The IDF uses 'חללים'. Partly mitigated: the lead itself states only 50 were killed in operational activity and lists the 26 suicides."
+    },
+    {
+      "claim_id": "haaretz-yoy-totals",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "לעומת 152 ב-2025 ו-368 ב-2024",
+      "verified_source_figure": "IDF PDF p.7: 2024=368, 2025=152, 2026=113.",
+      "verdict": "accurate",
+      "note": "Original year-end releases gave 363 (2024) and 151 (2025); the IDF later updated both. The article uses the current series."
+    },
+    {
+      "claim_id": "haaretz-operational-50",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "50 נהרגו בפעילות מבצעית, בהם 38 בלבנון ו-4 בעזה",
+      "verified_source_figure": "IDF PDF p.2: 50 operational. Location split (38 Lebanon, 4 Gaza, 2 Judea and Samaria, 6 home front) is not in the PDF; reported identically by mako and ha-makom.",
+      "verdict": "accurate",
+      "note": "The 50 is verified in the primary document; the location split only through other outlets' matching coverage. 38+4=42; the article says 'בהם' (among them), so there is no arithmetic conflict."
+    },
+    {
+      "claim_id": "suicides-26-highest-since-2010",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": [
+        "haaretz",
+        "ynet"
+      ],
+      "claim_text": "26 מקרי התאבדות ב-2026 - הנתון הגבוה ביותר מאז 2010, אז נרשמו 28",
+      "verified_source_figure": "IDF PDF p.6: 2010=28, 2011=21, 2012=14, 2013=6, 2014=15, 2015=13, 2016=15, 2017=16, 2018=9, 2019=12, 2020=9, 2021=11, 2022=14, 2023=17, 2024=21, 2025=22, 2026=26.",
+      "verdict": "accurate",
+      "note": "No year from 2011 to 2025 reached 26; the maximum was 22. Caveats: the IDF category is 'חללים שנסיבות מותם בתחקור' (circumstances under investigation), not finally determined suicides, and these are raw counts, not rates adjusted for the enlarged wartime force. The figure is in the body of both stories; Haaretz's headline carries only the rising trend."
+    },
+    {
+      "claim_id": "haaretz-sixth-consecutive-year",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "מגמת העלייה במספר המתאבדים נמשכת, זו השנה השישית ברציפות",
+      "verified_source_figure": "IDF PDF p.6: 2020=9, 2021=11, 2022=14, 2023=17, 2024=21, 2025=22, 2026=26: six consecutive year-on-year increases (2021 through 2026).",
+      "verdict": "accurate",
+      "note": "The article's own cited figures (2022-2026) show only four increases, so a reader cannot verify 'sixth' from them; 2020 and 2021 complete the run. 2020=9 and 2021=11 are independently corroborated by contemporaneous JPost/ynet reports. The 2020 base was the joint-lowest since 2013, and the 2024-2025 step was only +1."
+    },
+    {
+      "claim_id": "haaretz-prior-years-suicides",
+      "scope": [
+        "body"
+      ],
+      "outlet": "haaretz",
+      "claim_text": "22 ב-2025, 21 ב-2024, 17 ב-2023 (שבעה מהם אחרי 7 באוקטובר), 14 ב-2022",
+      "verified_source_figure": "IDF PDF p.6: 2022=14, 2023=17, 2024=21, 2025=22. The 10 before / 7 after Oct 7 split comes from Times of Israel reporting of earlier IDF data, not the 2026 PDF.",
+      "verdict": "accurate",
+      "note": "2025 was first published as 21 and later updated to 22. The 7-after-Oct-7 split was seen in a search excerpt only."
+    },
+    {
+      "claim_id": "ynet-total-fatalities-series",
+      "scope": [
+        "headline",
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "562 חללים ב-2023, 368 ב-2024, 152 ב-2025 ו-113 ב-2026",
+      "verified_source_figure": "IDF PDF p.7: 2023=562, 2024=368, 2025=152, 2026=113.",
+      "verdict": "accurate",
+      "note": "Exact match. First-published 2023/2024 totals were 558/363; later updates explain the gap. Context not in the series: 2022=44, so 2026 is still about 2.6 times the last pre-war year."
+    },
+    {
+      "claim_id": "ynet-suicide-breakdown",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "16 חיילי חובה, שבעה משרתי מילואים ושלושה אנשי קבע",
+      "verified_source_figure": "IDF PDF p.2: 16 conscripts, 7 reservists, 3 career; total 26.",
+      "verdict": "accurate",
+      "note": "Exact match."
+    },
+    {
+      "claim_id": "ynet-deaths-fall-suicides-rise",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "לצד הירידה במספר החללים הכולל, נתוני האובדנות הנמצאים בתחקור ממשיכים לעלות",
+      "verified_source_figure": "IDF PDF pp.6-7: total 562>368>152>113 while suspected suicides rose 17>21>22>26 (2023-2026).",
+      "verdict": "accurate",
+      "note": "Both directions hold in every year. Ynet keeps the 'under investigation' qualifier. The headline phrase on the IDF trying to change the picture is editorial and was not judged."
+    },
+    {
+      "claim_id": "ynet-mental-health-figures",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "כ-400 קב\"נים בקבע ועוד כ-800 במילואים; כ-1,300 עיבודים נפשיים ביחידות",
+      "verified_source_figure": "IDF PDF p.4: about 400 mental-health officers in career service/civilian IDF employees, about 800 reserve; about 1,300 mental-health processing sessions ('עיבודי ברה\"ן') during the year.",
+      "verdict": "accurate",
+      "note": "Ynet's term is 'עיבודים' (post-event processing sessions), matching the IDF; 'preparedness sessions' in this file's body_note is a mistranslation, not an article error. The IDF's 400 includes civilian employees (אע\"צ)."
+    },
+    {
+      "claim_id": "ynet-almoz-committee-cases",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "נבחנו 24 מקרים, ב-13 מהם הוחל המתווה הצבאי וחמישה הוכרו גם במשרד הביטחון",
+      "verified_source_figure": "IDF PDF p.2: 24 civilians whose death was examined for a link to IDF circumstances; 13 recognised under the framework; 5 of the 13 recognised as fallen by the Defense Ministry.",
+      "verdict": "accurate",
+      "note": "The IDF footnote says the remaining cases are still under review, so 13 of 24 is not a final approval rate. These cases are outside the 113 and the 26."
+    },
+    {
+      "claim_id": "ynet-pakal-120-battalions",
+      "scope": [
+        "body"
+      ],
+      "outlet": "ynet",
+      "claim_text": "תוכנית פק\"ל פועלת ביותר מ-120 גדודים",
+      "verified_source_figure": "emess coverage: 'יותר מ-120 גדודים'. Not in the IDF PDF.",
+      "verdict": "accurate",
+      "note": "Corroborated only by another outlet's matching report of IDF information, not by the primary document."
+    }
+  ],
+  "summary_he": "לא נמצאה טעות מהותית בנתונים או במגמות: שתי הכתבות תואמות את מסמך צה\"ל \"סיכום נתוני נפגעים 2026\", שאותר כקובץ PDF (עותק המתארח בשרתי mako) ונקרא במלואו. ההסתייגות היחידה היא ניסוחית: \"הארץ\" כותב ש-113 חיילים \"נהרגו\", אף שמדובר בכלל החללים מכל הסיבות, ובהם 19 שמתו ממחלה ו-26 שמותם נחקר בחשד לאובדנות; 50 בלבד נפלו בפעילות מבצעית, נתון שהכתבה עצמה מציינת. הטענה \"השנה השישית ברציפות\" נכונה: 9 מקרים ב-2020, 11 ב-2021, 14 ב-2022, 17 ב-2023, 21 ב-2024, 22 ב-2025 ו-26 ב-2026, כלומר שש עליות רצופות. עם זאת, הנתונים שהכתבה מצטטת מתחילים ב-2022 ומציגים רק ארבע עליות, ולכן הקורא אינו יכול לאמת את הטענה מתוכה. גם \"הגבוה ביותר מאז 2010\" נכון: בשנים 2011–2025 השיא היה 22 מקרים, לעומת 28 ב-2010. יש לזכור שצה\"ל מגדיר את המקרים \"חללים שנסיבות מותם בתחקור\", ושמדובר במספרים מוחלטים ולא בשיעור ביחס לגודל הכוח המשרת, שגדל במלחמה. סדרת החללים ב-ynet (562, 368, 152, 113) זהה לנתוני צה\"ל; פערים קלים מפרסומים קודמים (558 ו-363 לשנים 2023 ו-2024) נובעים מעדכונים מאוחרים. גם פילוח המתאבדים, נתוני הקב\"נים ונתוני ועדת אלמוז (24, 13 ו-5) תואמים את המסמך. הפילוח הגאוגרפי (38 בלבנון, 4 בעזה) ומספר הגדודים בתוכנית פק\"ל אינם במסמך, ואומתו רק מול דיווחים תואמים בכלי תקשורת אחרים."
+}

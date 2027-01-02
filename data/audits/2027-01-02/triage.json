@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "collect": {
+    "raw_files": ["data/raw/2027-01-01.jsonl", "data/raw/2027-01-02.jsonl"],
+    "outlets_with_ok_data": ["ynet", "walla", "n12", "kan", "haaretz", "i24", "globes", "themarker"],
+    "outlets_blocked_or_missing": ["israelhayom", "ch14", "makorrishon", "calcalist"],
+    "note": "8/12 ok, matching the known-blocked GitHub-runner-IP list in CLAUDE.md (kan also had intermittent ok:0 rows within the window, counted as present since at least one ok:1 fetch existed)",
+    "unique_top20_items_per_outlet_total": 389,
+    "skipped_already_in_audited_urls": 25,
+    "triaged_candidates": 364
+  },
+  "triage_summary": {
+    "data_story_yes": 5,
+    "data_story_yes_note": "5 flagged articles clustering into 4 stories (haaretz+ynet cluster on the IDF's 2026 fatalities/suicide year-end figures)",
+    "detect_excluded": 11,
+    "detect_excluded_items": [
+      {"outlet": "themarker", "headline": "יום המסחר האחרון ב-2026 ננעל בירידות; ת\"א 35 עלה ב-15.5% בשנה החולפת", "reason": "stock/market/rates data (index annual return)"},
+      {"outlet": "themarker", "headline": "על רקע החשש מתקיפה באיראן, יום המסחר האחרון של השנה ננעל בירידות", "reason": "stock/market/rates data (duplicate market-close coverage)"},
+      {"outlet": "themarker", "headline": "עליות מתונות בבורסה: מדד הבנקים מוסיף 1.3%, אלביט ונובה יורדות", "reason": "stock/market/rates data (single-day index/stock moves)"},
+      {"outlet": "themarker", "headline": "\"הסיכון השתלם\": כמה השיגו קרנות ההשתלמות ב-2026, ומהו המסלול המוביל", "reason": "stock/market/rates data (annual fund-track yields, analogous to index-return reporting)"},
+      {"outlet": "themarker", "headline": "הימור של 170 מיליון דולר: מור נכנסת לסאנפלאוור - לפי שווי של 3 מיליארד", "reason": "official/company-disclosed deal valuation, not a study or survey -- nothing to verify beyond the companies' own disclosed transaction terms"},
+      {"outlet": "themarker", "headline": "קנס של כרבע מיליון שקל לעיריית ת\"א: סירבה לחשוף איך פועלות מצלמות חניה", "reason": "official registry/factual tally (regulatory fine amount, mechanically reported)"},
+      {"outlet": "haaretz", "headline": "עד כה תועדו יותר מ־20 שיגורים, לא דווח על נפילות ונפגעים", "reason": "event measurement (live war reporting, point-in-time missile-launch count)"},
+      {"outlet": "haaretz", "headline": "צה\"ל: זוהו יותר מ־30 שיגורים לישראל מתחילת המערכה", "reason": "event measurement (live war reporting, point-in-time missile-launch count)"},
+      {"outlet": "i24", "headline": "Magnitude 3.8 earthquake felt in Arava region, Israeli media report", "reason": "event measurement (seismic reading)"},
+      {"outlet": "walla", "headline": "השנה החדשה נפתחת בהתחממות - מתי המגמה תתהפך? | התחזית", "reason": "event measurement (weather forecast/readings)"},
+      {"outlet": "ynet", "headline": "מתי הגשם יחזור - ואיתו קור עז | התחזית המלאה והשיאים של 2026", "reason": "event measurement (weather forecast/readings)"}
+    ],
+    "no_data_story": 348,
+    "no_data_story_note": "An exceptionally heavy breaking-news day: Israel and the US launched strikes on Iran overnight (Operation 'Brit Emet'), so the overwhelming majority of homepage real estate across all 8 reachable outlets was live war coverage, politics (Iran/Eisenkot/Trump), West Bank protest coverage, crime, and New Year's human-interest/entertainment pieces -- none resting on a citable study/report/survey. One borderline item (themarker, 'הכלי הסיני שיוצר צונאמי סייבר בישראל', a piece on a Chinese-built AI pentesting tool purportedly fueling a wave of cyberattacks) was fetched but dropped after inspection: the retrievable text was a paywalled teaser naming only the tool's author and GitHub release, with no statistics or named security-firm report to verify against."
+  },
+  "fetch": {
+    "flagged_for_body_fetch": 6,
+    "fetched_ok": 5,
+    "fetched_partial_paywalled": 2,
+    "fetched_not_data_story_on_inspection": 1,
+    "dropped_after_fetch": [
+      {"outlet": "themarker", "headline": "הכלי הסיני שיוצר צונאמי סייבר בישראל", "url": "https://www.themarker.com/technation/2026-12-31/ty-article/.highlight/000001a2-c741-dc56-a5ef-d77189550000", "reason": "Paywalled teaser only; no statistics or named source/report to verify -- just names the tool's author and its GitHub release."}
+    ]
+  },
+  "cluster": {
+    "stories_published": 4,
+    "capped_at_12": false,
+    "slugs": [
+      "antisemitism-incidents-2026-study",
+      "vc-industry-survey-2026",
+      "idf-2026-fatalities-suicides",
+      "idf-terror-attacks-vs-settler-violence"
+    ]
+  }
+}
